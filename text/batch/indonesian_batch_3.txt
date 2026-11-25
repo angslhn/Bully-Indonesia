@@ -979,7 +979,7 @@ EN: Escort Complete
 ID: Pengantaran Selesai
 >>> GENERAL.bin #1524 id=0x336610AC max=6 tags=-
 EN: Lift
-ID: Lift
+ID: Angkat
 >>> GENERAL.bin #1525 id=0x33783DF7 max=13 tags=~t~
 EN: ~t~ Open
 ID: ~t~ Buka
@@ -2773,7 +2773,7 @@ EN: Commiting crimes fills your trouble meter. If a prefect sees you, he'll try 
 ID: Melakukan kejahatan mengisi meter masalahmu. Kalau prefek melihatmu, dia akan mencoba menangkapmu.
 >>> GENERAL.bin #2122 id=0x4C0F3BA5 max=29 tags=-
 EN: Busting In Part I
-ID: Menerobos Masuk Bagian I
+ID: Menerobos Bagian 1
 >>> GENERAL.bin #2123 id=0x4C16EB8D max=20 tags=-
 EN: Photo taken.
 ID: Foto diambil.
@@ -3124,19 +3124,19 @@ EN: Safe
 ID: Aman
 >>> GENERAL.bin #2239 id=0x50792EFC max=27 tags=-
 EN: A Little Help II
-ID: Sedikit Bantuan II
+ID: Sedikit Bantuan 2
 >>> GENERAL.bin #2240 id=0x50792EFD max=29 tags=-
 EN: A Little Help III
-ID: Sedikit Bantuan III
+ID: Sedikit Bantuan 3
 >>> GENERAL.bin #2241 id=0x50792EFE max=27 tags=-
 EN: A Little Help IV
-ID: Sedikit Bantuan IV
+ID: Sedikit Bantuan 4
 >>> GENERAL.bin #2242 id=0x50792EFF max=26 tags=-
 EN: A Little Help V
-ID: Sedikit Bantuan V
+ID: Sedikit Bantuan 5
 >>> GENERAL.bin #2243 id=0x50792F00 max=27 tags=-
 EN: A Little Help VI
-ID: Sedikit Bantuan VI
+ID: Sedikit Bantuan 6
 >>> GENERAL.bin #2244 id=0x508B577C max=22 tags=-
 EN: Movie Tickets
 ID: Tiket Bioskop

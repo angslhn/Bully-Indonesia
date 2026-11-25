@@ -55,7 +55,7 @@ ID: Percepat
 
 >>> FRONTEND.bin #12 id=0x0286A881 max=10 tags=-
 EN: Sprint
-ID: Sprint
+ID: Lari Cepat
 
 >>> FRONTEND.bin #13 id=0x0353871B max=36 tags=-
 EN: No Pictures Available
@@ -259,7 +259,7 @@ ID: Bola Dodge
 
 >>> FRONTEND.bin #63 id=0x09B3CBAE max=13 tags=-
 EN: Keep-ups
-ID: Keep-ups
+ID: Jaga Bola
 
 >>> FRONTEND.bin #64 id=0x09B3CBAF max=27 tags=-
 EN: Penalty Shootout
@@ -407,7 +407,7 @@ ID: Set Kimia Bom Bau
 
 >>> FRONTEND.bin #100 id=0x14803AF6 max=48 tags=-
 EN: Chemistry set itching powder
-ID: Set kimia bubuk gatal
+ID: Set Kimia Bubuk Gatal
 
 >>> FRONTEND.bin #101 id=0x14803AF7 max=40 tags=-
 EN: Full ammo chemistry set
@@ -519,7 +519,7 @@ ID: Tidak Ada Objek Misi
 
 >>> FRONTEND.bin #128 id=0x25D6F6C2 max=13 tags=-
 EN: Headbutt
-ID: Tendangan kepala
+ID: Sundulan
 
 >>> FRONTEND.bin #129 id=0x25D6F6C3 max=41 tags=-
 EN: Good projectile accuracy
@@ -1991,7 +1991,7 @@ ID: Jarak Tempuh di Papan Luncur
 
 >>> FRONTEND.bin #496 id=0x28BE0D66 max=34 tags=~a~
 EN: Endless Summer : ~a~
-ID: Endless Summer : ~a~
+ID: Musim Panas Tanpa Akhir : ~a~
 
 >>> FRONTEND.bin #497 id=0x28DFC720 max=154 tags=-
 EN: Data may be corrupted. Check memory card (8MB)(for PlayStation®2) in MEMORY CARD slot 1.
@@ -2451,7 +2451,7 @@ ID: Tugas: ~a~
 
 >>> FRONTEND.bin #611 id=0x5BBE22DF max=29 tags=-
 EN: Reset to Defaults
-ID: Setel Ulang ke Default
+ID: Setel Ulang ke Bawaan
 
 >>> FRONTEND.bin #612 id=0x5BC1454B max=20 tags=-
 EN: Aspect Ratio
@@ -2583,7 +2583,7 @@ ID: ~a~!~n~Akses ke kartu memori (8MB)(untuk PlayStation~rtm~2) di slot KARTU ME
 
 >>> FRONTEND.bin #644 id=0x6D3421B1 max=13 tags=-
 EN: Uppercut
-ID: Uppercut
+ID: Pukulan Naik
 
 >>> FRONTEND.bin #645 id=0x6D3421B2 max=15 tags=-
 EN: Leg Sweep
@@ -2595,7 +2595,7 @@ ID: Tendangan Kuat
 
 >>> FRONTEND.bin #647 id=0x6D3421B4 max=34 tags=-
 EN: 5-Hit Combo unlocked
-ID: Combo 5 Pukulan Terbuka
+ID: Kombinasi 5 Pukulan Terbuka
 
 >>> FRONTEND.bin #648 id=0x6D3421B5 max=26 tags=-
 EN: Roundhouse Kick
@@ -2775,23 +2775,23 @@ ID: Tekan ~x~ untuk lanjut
 
 >>> FRONTEND.bin #692 id=0x7610EBDC max=15 tags=-
 EN: CHAPTER I
-ID: BAB I
+ID: BAB 1
 
 >>> FRONTEND.bin #693 id=0x7610EBDD max=17 tags=-
 EN: CHAPTER II
-ID: BAB II
+ID: BAB 2
 
 >>> FRONTEND.bin #694 id=0x7610EBDE max=19 tags=-
 EN: CHAPTER III
-ID: BAB III
+ID: BAB 3
 
 >>> FRONTEND.bin #695 id=0x7610EBDF max=17 tags=-
 EN: CHAPTER IV
-ID: BAB IV
+ID: BAB 4
 
 >>> FRONTEND.bin #696 id=0x7610EBE0 max=15 tags=-
 EN: CHAPTER V
-ID: BAB V
+ID: BAB 5
 
 >>> FRONTEND.bin #697 id=0x7610EBE1 max=24 tags=-
 EN: ENDLESS SUMMER
@@ -2799,7 +2799,7 @@ ID: MUSIM PANAS TANPA AKHIR
 
 >>> FRONTEND.bin #698 id=0x7610EBE2 max=38 tags=-
 EN: CHAPTER SEVEN : SUMMER
-ID: BAB TUJUH : MUSIM PANAS
+ID: BAB 7 : MUSIM PANAS
 
 >>> FRONTEND.bin #699 id=0x7635834E max=12 tags=-
 EN: classes

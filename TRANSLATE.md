@@ -267,7 +267,7 @@ Tiga tingkat, ditentukan oleh **jenis teksnya**:
 
 ```
 EN: SAVE              ID: SIMPAN
-EN: CHAPTER II        ID: BAB II
+EN: CHAPTER 2         ID: BAB 2
 EN: OFF               ID: MATI
 EN: STATUS            ID: STATUS
 ```
@@ -337,6 +337,57 @@ python tools/batch.py case --write    # perbaiki di file
 
 Alat itu hanya mengubah baris `ID:`, tidak menyentuh header, `EN:`, tag, atau
 urutan blok, dan aman dijalankan berulang.
+
+#### 2.6a Penomoran: pakai angka Arab
+
+Nomor seri game ditulis dengan **angka Arab**, bukan angka Romawi. Pembaca
+Indonesia jauh lebih terbiasa dengan `BAB 2` daripada `BAB II`, dan campuran
+keduanya di satu layar terlihat tidak konsisten.
+
+```
+EN: CHAPTER I        ID: BAB 1          (bukan BAB I)
+EN: CHAPTER IV       ID: BAB 4          (bukan BAB IV)
+EN: A Little Help II ID: Sedikit Bantuan 2
+EN: Busting In Part I ID: Menerobos Bagian 1
+```
+
+Angka yang **dieja** di teks Inggris juga disamakan, supaya satu seri memakai
+gaya yang sama:
+
+```
+EN: CHAPTER SEVEN : SUMMER    ID: BAB 7 : MUSIM PANAS
+```
+
+**Pengecualian — jangan diubah:**
+
+- Nama diri dan peristiwa bersejarah: `Perang Dunia II`, `Henry VIII`.
+- Bukan angka sama sekali: `V` pada `Sweater Leher V` (bentuk leher baju),
+  `I` sebagai kata ganti bahasa Inggris.
+
+#### 2.6b Nama gerakan, jurus, dan kontrol
+
+Nama gerakan **diterjemahkan**, karena pemain membacanya sebagai instruksi,
+bukan sebagai nama merek. Satu daftar harus memakai istilah yang seragam.
+
+```
+EN: Uppercut         ID: Pukulan Naik
+EN: Leg Sweep        ID: Sapu Kaki
+EN: Heavy Kick       ID: Tendangan Kuat
+EN: Roundhouse Kick  ID: Tendangan Putaran
+EN: Overhead Punch   ID: Pukulan Atas
+EN: Headbutt         ID: Sundulan          (bukan "Tendangan kepala")
+EN: Grapple          ID: Cengkeram
+EN: Sprint           ID: Lari Cepat
+```
+
+Istilah `Combo` **jangan dicampur** dengan `Kombinasi`. Pakai satu saja:
+
+```
+EN: 5-Hit Combo      ID: Kombinasi 5 Pukulan     (bukan "Combo 5 Pukulan")
+```
+
+Nama diri tetap utuh meski berada di daftar yang sama: `Gary`, `Petey`,
+`Bullworth`. Nama merek pakaian tetap utuh: `Aquaberry`, `Spandex`.
 
 ---
 

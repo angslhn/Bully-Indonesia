@@ -38,7 +38,7 @@ text/batch/indonesian_batch_1.txt    725 baris   menu / FRONTEND      [selesai]
 text/batch/indonesian_batch_2.txt   1200 baris   GENERAL #0-1199      [selesai]
 text/batch/indonesian_batch_3.txt   1200 baris   GENERAL #1200-2399   [selesai]
 text/batch/indonesian_batch_4.txt    933 baris   GENERAL #2400-3332   [selesai]
-text/batch/indonesian_batch_5.txt   1192 baris   dialog Bab 1
+text/batch/indonesian_batch_5.txt   1192 baris   dialog Bab 1         [selesai]
 text/batch/indonesian_batch_6.txt   1103 baris   sisa Bab 1 + Bab 2
 text/batch/indonesian_batch_7.txt   1184 baris   sisa Bab 2 + Bab 3
 text/batch/indonesian_batch_8.txt   1170 baris   sisa Bab 3 + Bab 4
@@ -232,6 +232,26 @@ awal kalimat dan kata setelah `~n~` tetap kapital.
 
 Periksa: `python tools/batch.py check` (laporan `eyd`).
 Perbaiki: `python tools/batch.py case --write`.
+
+### 3.7b Penomoran dan nama gerakan
+
+**Angka Arab, bukan Romawi** untuk nomor seri game:
+
+```
+CHAPTER I -> BAB 1        A Little Help II -> Sedikit Bantuan 2
+```
+
+Pengecualian: nama diri/peristiwa (`Perang Dunia II`), dan `V` pada
+`Sweater Leher V` (bentuk leher baju, bukan angka).
+
+**Nama gerakan & kontrol diterjemahkan**, dan satu daftar wajib seragam:
+
+```
+Uppercut -> Pukulan Naik      Headbutt -> Sundulan (bukan "Tendangan kepala")
+Sprint   -> Lari Cepat        Grapple  -> Cengkeram
+```
+
+Pakai `Kombinasi`, jangan campur dengan `Combo`.
 
 ### 3.8 Panjang
 

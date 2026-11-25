@@ -182,7 +182,12 @@ def label_pendek(teks):
         return True
     if any(c in bersih for c in ".!?"):
         return False
-    return len(bersih.split()) <= 4
+    # Tanda baca berdiri sendiri (mis. ':' pada "Musim Panas Tanpa Akhir : ~a~")
+    # BUKAN kata. Dulu token itu ikut dihitung, sehingga label 4 kata dianggap
+    # 5 kata, lolos dari pengecualian, lalu kata fungsinya "diperbaiki" padahal
+    # judul. Hitung hanya token yang memuat huruf.
+    kata = [w for w in bersih.split() if any(c.isalpha() for c in w)]
+    return len(kata) <= 4
 
 
 def kata_bermasalah_eyd(teks):

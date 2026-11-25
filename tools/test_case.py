@@ -102,6 +102,24 @@ def main():
     kasus.append(("kata majemuk utuh", not gagal_majemuk,
                   "%d kasus berubah: %s" % (len(gagal_majemuk), gagal_majemuk)))
 
+    # 8b. tanda baca berdiri sendiri BUKAN kata saat menghitung panjang label
+    #     "Musim Panas Tanpa Akhir : ~a~" = 4 kata + ':' -> masih label judul,
+    #     jadi 'Tanpa' tidak boleh dikecilkan. Dulu ':' dihitung, label jadi
+    #     5 kata, dan alat salah "memperbaiki" judul yang sudah benar.
+    uji_label = [
+        "Musim Panas Tanpa Akhir : ~a~",
+        "Sedikit Bantuan Dari Kawan : ~a~",
+        "Pergi Ke Sekolah : ~a~",
+    ]
+    gagal_label = [t for t in uji_label if B.label_pendek(t) is False]
+    kasus.append(("label + tanda baca", not gagal_label,
+                  "%d label salah dihitung: %s" % (len(gagal_label), gagal_label)))
+
+    # 8c. kalimat panjang tetap TIDAK dibebaskan
+    uji_bukan_label = "Ia kabur Dari Guru lalu pergi Ke rumah."
+    kasus.append(("kalimat bukan label", not B.label_pendek(uji_bukan_label),
+                  "label_pendek=%r" % B.label_pendek(uji_bukan_label)))
+
     # 9. pelanggaran NYATA tetap harus diperbaiki
     uji_perbaiki = [
         ("Ia kabur Dari Guru lalu pergi Ke rumah.",

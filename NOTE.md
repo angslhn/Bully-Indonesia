@@ -23,6 +23,7 @@ tiga lapis.
 | 1 | 111 entri **hilang**, 12 entri terjemahannya **menempel di entri salah** | menu berisi teks yang tidak nyambung | jumlah `>>>` 614, bukan 725 |
 | 2 | 4 baris mengandung `®`, 2 baris kehilangan `~nbsp~` | karakter tidak tampil / tata letak rusak | `batch.py check` |
 | 3 | `work/AMERICAN.IMG` sudah tercemar terjemahan lama | inject memakai acuan yang salah | `inject` melaporkan 460, bukan 684 |
+| 4 | `label_pendek()` menghitung token `:` sebagai kata | label judul 4 kata dianggap 5 kata, lalu `case` "memperbaiki" kata depan yang sudah benar (`Musim Panas Tanpa Akhir : ~a~` → `Tanpa` dikecilkan) | `case` melaporkan 1 baris padahal teksnya sudah benar |
 
 Yang paling berbahaya adalah **#1**, karena `batch.py check` versi lama
 **meloloskannya**. Semua tag benar, semua ASCII benar — yang salah hanya
@@ -171,7 +172,7 @@ supaya satu adegan/misi tidak terbelah ke dua penerjemah berbeda.
 | 2 | 1.200 | `GENERAL.bin` #0–1199 | item, pakaian, statistik, tips, pesan | ✅ selesai |
 | 3 | 1.200 | `GENERAL.bin` #1200–2399 | lanjutan: misi, lokasi, peringatan | ✅ selesai |
 | 4 | 933 | `GENERAL.bin` #2400–3332 | lanjutan: pakaian, harga, sisa GENERAL | ✅ selesai |
-| 5 | 1.192 | 38 file `1_*` dan `1-*_SUB` | **dialog Bab 1** | ⬜ belum |
+| 5 | 1.192 | 38 file `1_*` dan `1-*_SUB` | **dialog Bab 1** | ✅ selesai |
 | 6 | 1.103 | 41 file `1_*`, `2_*`, `2-*_SUB` | sisa Bab 1 + **dialog Bab 2** | ⬜ belum |
 | 7 | 1.184 | 44 file `2_*`, `3_*`, `4-*_SUB` | sisa Bab 2 + **dialog Bab 3** | ⬜ belum |
 | 8 | 1.170 | 41 file `4_*`, `5_*`, `5-*_SUB` | sisa Bab 3 + **dialog Bab 4** | ⬜ belum |

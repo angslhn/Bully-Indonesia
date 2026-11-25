@@ -295,7 +295,7 @@ EN: Hey kid, I need you to run a delivery for me.
 ID: Hei, nak, aku perlu kau mengantar paket untukku.
 >>> GENERAL.bin #96 id=0x00C1D77E max=31 tags=-
 EN: Busting In Part II
-ID: Menerobos Bagian II
+ID: Menerobos Bagian 2
 >>> GENERAL.bin #97 id=0x00CEBD2D max=8 tags=-
 EN: Jerry
 ID: 
@@ -1990,7 +1990,7 @@ EN: Urban Parade Sweater
 ID: Sweater Parade Kota
 >>> GENERAL.bin #661 id=0x11D015C7 max=41 tags=-
 EN: Lambswool V-Neck Sweater
-ID: Sweater V Leher Wol Domba
+ID: Sweater Leher V Wol Domba
 >>> GENERAL.bin #662 id=0x11D015C8 max=31 tags=-
 EN: LS Training Jacket
 ID: Jaket Latihan LS

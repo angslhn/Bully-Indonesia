@@ -287,6 +287,16 @@ backup/          ISO asli + file teks asli (jangan dihapus)
 - [x] **Batch 4 (GENERAL, 933 baris) diterjemah & masuk ISO** — 881 terisi,
        52 kosong (semuanya nama diri/tag/angka). Diverifikasi langsung dari ISO:
        881/881 cocok, 0 gagal. Batch 1–3 dicek ulang: tetap utuh.
-- [ ] Terjemahan fase 1: batch 5–10 (6.894 baris sisa)
+- [x] **Batch 5 (dialog Bab 1, 1.192 baris) diterjemah & masuk ISO** — 1.186
+       terisi (99,5%), 6 kosong. 38 file dialog, 286 baris pakai `kau` dan
+       **0** pakai `kamu`. Diverifikasi langsung dari ISO: 1.186/1.186 cocok.
+- [x] **Normalisasi istilah b1–b5** — 30 baris: nama gerakan ke Indonesia
+       (`Uppercut`→`Pukulan Naik`, `Headbutt`→`Sundulan`, `Sprint`→`Lari Cepat`),
+       `Combo`→`Kombinasi` seragam, angka Romawi→Arab (`BAB II`→`BAB 2`),
+       plus 4 kelalaian yang terbukti dari kembarannya. Diverifikasi dari ISO.
+- [x] **Bug alat diperbaiki:** `label_pendek()` menghitung token `:` sebagai
+       kata, sehingga label judul 4 kata dianggap 5 kata dan `case` salah
+       mengecilkan kata depan. Uji regresi `test_case.py` bertambah 2 kasus.
+- [ ] Terjemahan fase 1: batch 6–10 (5.703 baris sisa)
 - [ ] Terjemahan fase 2: 27 baris (`text/scripts_english.txt`)
 - [ ] Uji main di PCSX2 (belum pernah sama sekali)
