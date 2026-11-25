@@ -1,0 +1,3558 @@
+; indonesian_batch_8 - 1170 baris - file: 4-0_SUB.bin, 4-B1D_SUB.bin, 4-B1_SUB.bin, 4-B2B_SUB.bin, 4-B2_SUB.bin, 4-G4_SUB.bin, 4-S12B_SUB.bin, 4-S12_SUB.bin, 4_01.bin, 4_02.bin, 4_03.bin, 4_03_2D.bin, 4_04.bin, 4_05.bin, 4_06.bin, 4_07.bin, 4_B1.bin, 4_B2.bin, 4_B3.bin, 4_G4.bin, 4_G5.bin, 4_G6.bin, 4_S12.bin, 5-01_SUB.bin, 5-02B_SUB.bin, 5-02_SUB.bin, 5-03_SUB.bin, 5-04_SUB.bin, 5-05B_SUB.bin, 5-05_SUB.bin, 5-06_SUB.bin, 5-07_SUB.bin, 5-09B_SUB.bin, 5-09_SUB.bin, 5-0_SUB.bin, 5-BC_SUB.bin, 5-B_SUB.bin, 5-G5_SUB.bin, 5_01.bin, 5_02.bin, 5_03.bin
+; Baca RULES.md dulu. Aturan lengkap: TRANSLATE.md.
+; Isi HANYA baris 'ID:'. '>>>' dan 'EN:' jangan diubah.
+; 'ID:' kosong = tetap teks Inggris. 'EN:' hanya acuan baca.
+; Tag ~n~ ~i~ ~t~ ~R1~ dan simbol tombol WAJIB dipertahankan.
+; Selesai: serahkan file ini apa adanya ke penggabung.
+
+>>> 4-0_SUB.bin #0 id=0x6D4821D2 max=67 tags=-
+EN: The thing is Pete... now that I'm cool,
+ID: 
+>>> 4-0_SUB.bin #1 id=0x6D4821D3 max=73 tags=-
+EN: I'm not sure we can be friends any more...
+ID: 
+>>> 4-0_SUB.bin #2 id=0x6D4821D4 max=10 tags=-
+EN: What!?
+ID: 
+>>> 4-0_SUB.bin #3 id=0x6D4821D5 max=36 tags=-
+EN: I'm messing with you.
+ID: 
+>>> 4-0_SUB.bin #4 id=0x6D4821D6 max=97 tags=-
+EN: Real funny Jimmy. Well, when you're done with this place
+ID: 
+>>> 4-0_SUB.bin #5 id=0x6D4821D7 max=50 tags=-
+EN: a career on the stage awaits,
+ID: 
+>>> 4-0_SUB.bin #6 id=0x6D4821D8 max=90 tags=-
+EN: maybe, maybe like a male stripper or something, huh!
+ID: 
+>>> 4-0_SUB.bin #7 id=0x6D4821D9 max=8 tags=-
+EN: What?
+ID: 
+>>> 4-0_SUB.bin #8 id=0x6D4821DA max=45 tags=-
+EN: So umm... what about Gary?
+ID: 
+>>> 4-0_SUB.bin #9 id=0x6D482254 max=67 tags=-
+EN: I haven't seen him, but whenever I hear
+ID: 
+>>> 4-0_SUB.bin #10 id=0x6D482255 max=93 tags=-
+EN: somebody say I used to be a girl and had a sex change,
+ID: 
+>>> 4-0_SUB.bin #11 id=0x6D482256 max=106 tags=-
+EN: or that my mother slept with Crabblesnitch to get me in here,
+ID: 
+>>> 4-0_SUB.bin #12 id=0x6D482257 max=34 tags=-
+EN: I think to myself...
+ID: 
+>>> 4-0_SUB.bin #13 id=0x6D482258 max=8 tags=-
+EN: Gary!
+ID: 
+>>> 4-0_SUB.bin #14 id=0x6D482259 max=81 tags=-
+EN: What a jerk. You know he even called me a dork.
+ID: 
+>>> 4-0_SUB.bin #15 id=0x6D48225A max=60 tags=-
+EN: Well I guess he's not always wrong.
+ID: 
+>>> 4-0_SUB.bin #16 id=0x6D48225B max=52 tags=-
+EN: Is that what you really think?
+ID: 
+>>> 4-0_SUB.bin #17 id=0x6D48225C max=27 tags=-
+EN: Whatever, Jimmy.
+ID: 
+>>> 4-0_SUB.bin #18 id=0x6D48225D max=102 tags=-
+EN: You know I stand up for you and you still think I'm a dork.
+ID: 
+>>> 4-0_SUB.bin #19 id=0x6D4822D7 max=24 tags=-
+EN: You're a jerk.
+ID: 
+>>> 4-0_SUB.bin #20 id=0x6D4822D8 max=57 tags=-
+EN: And you're a dork so we're equal.
+ID: 
+>>> 4-0_SUB.bin #21 id=0x6D4822D9 max=38 tags=-
+EN: Whatever, I'm leaving.
+ID: 
+>>> 4-0_SUB.bin #22 id=0x6D4822DA max=10 tags=-
+EN: Ugghh!
+ID: 
+>>> 4-0_SUB.bin #23 id=0x6D4822DB max=90 tags=-
+EN: Now maybe next time you'll watch where you're going.
+ID: 
+>>> 4-0_SUB.bin #24 id=0x6D4822DC max=43 tags=-
+EN: What did you do that for?
+ID: 
+>>> 4-0_SUB.bin #25 id=0x6D4822DD max=83 tags=-
+EN: Oh, I'm sorry, psycho, did I hit your boyfriend?
+ID: 
+>>> 4-0_SUB.bin #26 id=0x6D4822DE max=86 tags=-
+EN: Yeah, psycho. You gonna try to kick our asses now?
+ID: 
+>>> 4-0_SUB.bin #27 id=0x6D4822DF max=67 tags=-
+EN: No. I think I'll do that more publicly.
+ID: 
+>>> 4-0_SUB.bin #28 id=0x6D4822E0 max=88 tags=-
+EN: Oh, I'm really scared right now, I'm really scared.
+ID: 
+>>> 4-0_SUB.bin #29 id=0x6D48235A max=69 tags=-
+EN: I take down line backers every day, pal.
+ID: 
+>>> 4-0_SUB.bin #30 id=0x6D48235B max=66 tags=-
+EN: Whatever pretty boy, you'll get yours.
+ID: 
+>>> 4-0_SUB.bin #31 id=0x6D48235C max=46 tags=-
+EN: Yeah, we'll see about that.
+ID: 
+>>> 4-0_SUB.bin #32 id=0x6D48235D max=74 tags=-
+EN: Go have some fun in the communal showers...
+ID: 
+>>> 4-0_SUB.bin #33 id=0x6D48235E max=97 tags=-
+EN: oooh I just dropped my soap... please pick it up for me!
+ID: 
+>>> 4-0_SUB.bin #34 id=0x6D48235F max=12 tags=-
+EN: Losers!
+ID: 
+>>> 4-0_SUB.bin #35 id=0x6D482360 max=27 tags=-
+EN: Petey get up ...
+ID: 
+>>> 4-0_SUB.bin #36 id=0x6D482361 max=95 tags=-
+EN: I think we found some new people to have some fun with.
+ID: 
+
+>>> 4-B1D_SUB.bin #0 id=0x5C4822C3 max=52 tags=-
+EN: Maybe now you'll listen to me.
+ID: 
+>>> 4-B1D_SUB.bin #1 id=0x5C4822C4 max=41 tags=-
+EN: Here, here just take it.
+ID: 
+>>> 4-B1D_SUB.bin #2 id=0x5C4822C5 max=100 tags=-
+EN: You're just like everyone else, picking on the little man.
+ID: 
+>>> 4-B1D_SUB.bin #3 id=0x5C4822C6 max=64 tags=-
+EN: I'm not like everyone else, honestly.
+ID: 
+>>> 4-B1D_SUB.bin #4 id=0x5C4822C7 max=73 tags=-
+EN: Now listen. We both want the same thing...
+ID: 
+>>> 4-B1D_SUB.bin #5 id=0x5C4822C8 max=52 tags=-
+EN: to teach those jocks a lesson.
+ID: 
+>>> 4-B1D_SUB.bin #6 id=0x5C4822C9 max=45 tags=-
+EN: From now on we're buddies.
+ID: 
+>>> 4-B1D_SUB.bin #7 id=0x5C4822CA max=74 tags=-
+EN: You have a funny way of showing friendship!
+ID: 
+>>> 4-B1D_SUB.bin #8 id=0x5C4822CB max=55 tags=-
+EN: We're friends, we work together.
+ID: 
+
+>>> 4-B1_SUB.bin #0 id=0x57E2E9EF max=116 tags=-
+EN: Earnest, what are you doing? Give it up, dork. You work for me now.
+ID: 
+>>> 4-B1_SUB.bin #1 id=0x57E2E9F0 max=93 tags=-
+EN: You're pathetic. You've defeated my weakest compadres.
+ID: 
+>>> 4-B1_SUB.bin #2 id=0x57E2E9F1 max=46 tags=-
+EN: You've just met your match!
+ID: 
+>>> 4-B1_SUB.bin #3 id=0x57E2E9F2 max=73 tags=-
+EN: I want us to be friends! I need your help!
+ID: 
+>>> 4-B1_SUB.bin #4 id=0x57E2E9F3 max=46 tags=-
+EN: I've had friends like you -
+ID: 
+>>> 4-B1_SUB.bin #5 id=0x57E2E9F4 max=90 tags=-
+EN: the kind who treat you like dog muck on their shoes.
+ID: 
+>>> 4-B1_SUB.bin #6 id=0x57E2E9F5 max=26 tags=-
+EN: No thanks, bud.
+ID: 
+>>> 4-B1_SUB.bin #7 id=0x57E2E9F6 max=13 tags=-
+EN: Come on!
+ID: 
+>>> 4-B1_SUB.bin #8 id=0x57E2E9F7 max=59 tags=-
+EN: It's my brains against your brawn.
+ID: 
+>>> 4-B1_SUB.bin #9 id=0x57E2EA71 max=53 tags=-
+EN: Welcome to hell, Jimmy Hopkins!
+ID: 
+
+>>> 4-B2B_SUB.bin #0 id=0x7DFC38E4 max=36 tags=-
+EN: That's right, losers!
+ID: 
+>>> 4-B2B_SUB.bin #1 id=0x7DFC38E5 max=8 tags=-
+EN: Yeah!
+ID: 
+>>> 4-B2B_SUB.bin #2 id=0x7DFC38E6 max=57 tags=-
+EN: Ah Jimmy! You did it, you did it!
+ID: 
+>>> 4-B2B_SUB.bin #3 id=0x7DFC38E7 max=40 tags=-
+EN: I'm king of the school!
+ID: 
+>>> 4-B2B_SUB.bin #4 id=0x7DFC38E8 max=69 tags=-
+EN: You beat them all in front of everybody.
+ID: 
+>>> 4-B2B_SUB.bin #5 id=0x7DFC38E9 max=48 tags=-
+EN: Thanks for your help, Petey.
+ID: 
+>>> 4-B2B_SUB.bin #6 id=0x7DFC38EA max=48 tags=-
+EN: Ahh, this is gonna be great!
+ID: 
+
+>>> 4-B2_SUB.bin #0 id=0x70F42F90 max=29 tags=-
+EN: Who is that gimp?
+ID: 
+>>> 4-B2_SUB.bin #1 id=0x70F42F91 max=43 tags=-
+EN: Yeah... who is that gimp?
+ID: 
+>>> 4-B2_SUB.bin #2 id=0x70F42F92 max=60 tags=-
+EN: Oh it's that little squirt Hopkins.
+ID: 
+>>> 4-B2_SUB.bin #3 id=0x70F42F93 max=45 tags=-
+EN: Yeah, that squirt Hopkins.
+ID: 
+>>> 4-B2_SUB.bin #4 id=0x70F42F94 max=34 tags=-
+EN: You're dead Hopkins.
+ID: 
+>>> 4-B2_SUB.bin #5 id=0x70F42F95 max=33 tags=-
+EN: Yeah, dead Hopkins.
+ID: 
+>>> 4-B2_SUB.bin #6 id=0x70F42F96 max=83 tags=-
+EN: Why don't you stop repeating everything he says,
+ID: 
+>>> 4-B2_SUB.bin #7 id=0x70F42F97 max=33 tags=-
+EN: and get on with it?
+ID: 
+
+>>> 4-G4_SUB.bin #0 id=0x4647E1C1 max=5 tags=-
+EN: Hi.
+ID: 
+>>> 4-G4_SUB.bin #1 id=0x4647E1C2 max=6 tags=-
+EN: Hey.
+ID: 
+>>> 4-G4_SUB.bin #2 id=0x4647E1C3 max=34 tags=-
+EN: I know. It's funny. 
+ID: 
+>>> 4-G4_SUB.bin #3 id=0x4647E1C4 max=73 tags=-
+EN: I'm the girl in the dirty pictures. Ha ha.
+ID: 
+>>> 4-G4_SUB.bin #4 id=0x4647E1C5 max=46 tags=-
+EN: What are you talking about?
+ID: 
+>>> 4-G4_SUB.bin #5 id=0x4647E1C6 max=52 tags=-
+EN: Don't pretend you don't know. 
+ID: 
+>>> 4-G4_SUB.bin #6 id=0x4647E1C7 max=31 tags=-
+EN: Everybody knows...
+ID: 
+>>> 4-G4_SUB.bin #7 id=0x4647E1C8 max=19 tags=-
+EN: Knows what?
+ID: 
+>>> 4-G4_SUB.bin #8 id=0x4647E1C9 max=62 tags=-
+EN: There's posters of me all over town.
+ID: 
+>>> 4-G4_SUB.bin #9 id=0x4647E243 max=17 tags=-
+EN: Oh, those.
+ID: 
+>>> 4-G4_SUB.bin #10 id=0x4647E244 max=53 tags=-
+EN: Now everyone thinks I'm a slut.
+ID: 
+>>> 4-G4_SUB.bin #11 id=0x4647E245 max=60 tags=-
+EN: Great. My parents will be so proud.
+ID: 
+>>> 4-G4_SUB.bin #12 id=0x4647E246 max=46 tags=-
+EN: I'll probably get expelled.
+ID: 
+>>> 4-G4_SUB.bin #13 id=0x4647E247 max=45 tags=-
+EN: Look, it could be worse...
+ID: 
+>>> 4-G4_SUB.bin #14 id=0x4647E248 max=8 tags=-
+EN: How? 
+ID: 
+>>> 4-G4_SUB.bin #15 id=0x4647E249 max=52 tags=-
+EN: How exactly could it be worse?
+ID: 
+>>> 4-G4_SUB.bin #16 id=0x4647E24A max=73 tags=-
+EN: I mean, sure, I've been a bitch at times, 
+ID: 
+>>> 4-G4_SUB.bin #17 id=0x4647E24B max=67 tags=-
+EN: been nasty, but I don't deserve this...
+ID: 
+>>> 4-G4_SUB.bin #18 id=0x4647E24C max=27 tags=-
+EN: My life is over.
+ID: 
+>>> 4-G4_SUB.bin #19 id=0x4647E2C6 max=43 tags=-
+EN: I mean I've always wanted
+ID: 
+>>> 4-G4_SUB.bin #20 id=0x4647E2C7 max=57 tags=-
+EN: to be a model, but not like this.
+ID: 
+>>> 4-G4_SUB.bin #21 id=0x4647E2C8 max=46 tags=-
+EN: Everybody's laughing at me.
+ID: 
+>>> 4-G4_SUB.bin #22 id=0x4647E2C9 max=27 tags=-
+EN: I can't bear it.
+ID: 
+>>> 4-G4_SUB.bin #23 id=0x4647E2CA max=59 tags=-
+EN: Everybody's always laughing at me.
+ID: 
+>>> 4-G4_SUB.bin #24 id=0x4647E2CB max=74 tags=-
+EN: Well, maybe you're not as insecure as I am.
+ID: 
+>>> 4-G4_SUB.bin #25 id=0x4647E2CC max=59 tags=-
+EN: OK, I just wanted to be popular...
+ID: 
+>>> 4-G4_SUB.bin #26 id=0x4647E2CD max=46 tags=-
+EN: and now everybody hates me.
+ID: 
+>>> 4-G4_SUB.bin #27 id=0x4647E2CE max=45 tags=-
+EN: Well I guess I deserve it.
+ID: 
+>>> 4-G4_SUB.bin #28 id=0x4647E2CF max=59 tags=-
+EN: I'll tell you what, you wait here.
+ID: 
+>>> 4-G4_SUB.bin #29 id=0x4647E349 max=69 tags=-
+EN: I'll get rid of those posters for you...
+ID: 
+>>> 4-G4_SUB.bin #30 id=0x4647E34A max=45 tags=-
+EN: or at least cover them up.
+ID: 
+>>> 4-G4_SUB.bin #31 id=0x4647E34B max=48 tags=-
+EN: Would you? I'd do it myself,
+ID: 
+>>> 4-G4_SUB.bin #32 id=0x4647E34C max=43 tags=-
+EN: but I can't deal with it.
+ID: 
+>>> 4-G4_SUB.bin #33 id=0x4647E34D max=45 tags=-
+EN: I'm really losing it here.
+ID: 
+>>> 4-G4_SUB.bin #34 id=0x4647E34E max=36 tags=-
+EN: Just hang in there...
+ID: 
+
+>>> 4-S12B_SUB.bin #0 id=0x102C4032 max=20 tags=-
+EN: Here you go.
+ID: 
+>>> 4-S12B_SUB.bin #1 id=0x102C4033 max=69 tags=-
+EN: Oh Jimmy, what took you so long? Thanks.
+ID: 
+>>> 4-S12B_SUB.bin #2 id=0x102C4034 max=19 tags=-
+EN: No problem.
+ID: 
+>>> 4-S12B_SUB.bin #3 id=0x102C4035 max=106 tags=-
+EN: Oh man, I can't believe this! My first time with a teacher...
+ID: 
+>>> 4-S12B_SUB.bin #4 id=0x102C4036 max=55 tags=-
+EN: Aww man, this is gonna be great!
+ID: 
+>>> 4-S12B_SUB.bin #5 id=0x102C4037 max=60 tags=-
+EN: Hey Jimmy. What are you doing here?
+ID: 
+>>> 4-S12B_SUB.bin #6 id=0x102C4038 max=60 tags=-
+EN: Nothing... what are you doing here?
+ID: 
+>>> 4-S12B_SUB.bin #7 id=0x102C4039 max=50 tags=-
+EN: Well - it's a little awkward.
+ID: 
+>>> 4-S12B_SUB.bin #8 id=0x102C403A max=85 tags=-
+EN: But since you've been such a good friend to me...
+ID: 
+>>> 4-S12B_SUB.bin #9 id=0x102C40B4 max=100 tags=-
+EN: Ms. Philips, she's asked me... me, of all people... she...
+ID: 
+>>> 4-S12B_SUB.bin #10 id=0x102C40B5 max=76 tags=-
+EN: can you believe... she's asked me on a date!
+ID: 
+>>> 4-S12B_SUB.bin #11 id=0x102C40B6 max=78 tags=-
+EN: Wait, she asked you? I think you're mistaken.
+ID: 
+>>> 4-S12B_SUB.bin #12 id=0x102C40B7 max=17 tags=-
+EN: Ahh, what?
+ID: 
+>>> 4-S12B_SUB.bin #13 id=0x102C40B8 max=26 tags=-
+EN: Yeah... I mean,
+ID: 
+>>> 4-S12B_SUB.bin #14 id=0x102C40B9 max=73 tags=-
+EN: I think there's been some sort of mistake.
+ID: 
+>>> 4-S12B_SUB.bin #15 id=0x102C40BA max=88 tags=-
+EN: You sure you haven't been hittin' the bottle again?
+ID: 
+>>> 4-S12B_SUB.bin #16 id=0x102C40BB max=50 tags=-
+EN: No... I mean, yes, I am sure.
+ID: 
+>>> 4-S12B_SUB.bin #17 id=0x102C40BC max=22 tags=-
+EN: Well OK then.
+ID: 
+>>> 4-S12B_SUB.bin #18 id=0x102C40BD max=36 tags=-
+EN: Hitting the bottle...
+ID: 
+>>> 4-S12B_SUB.bin #19 id=0x102C4137 max=60 tags=-
+EN: Lionel, you came... you look great.
+ID: 
+>>> 4-S12B_SUB.bin #20 id=0x102C4138 max=31 tags=-
+EN: So do you, Deidre.
+ID: 
+>>> 4-S12B_SUB.bin #21 id=0x102C4139 max=17 tags=-
+EN: Thank you.
+ID: 
+>>> 4-S12B_SUB.bin #22 id=0x102C413A max=27 tags=-
+EN: Wait.... wha...?
+ID: 
+>>> 4-S12B_SUB.bin #23 id=0x102C413B max=64 tags=-
+EN: Jimmy! What are you still doing here?
+ID: 
+>>> 4-S12B_SUB.bin #24 id=0x102C413C max=40 tags=-
+EN: Ahhh, what do you mean?
+ID: 
+>>> 4-S12B_SUB.bin #25 id=0x102C413D max=76 tags=-
+EN: This boy is an angel! He's been magnificent.
+ID: 
+>>> 4-S12B_SUB.bin #26 id=0x102C413E max=31 tags=-
+EN: And he is so cute!
+ID: 
+>>> 4-S12B_SUB.bin #27 id=0x102C413F max=22 tags=-
+EN: Cute... nice.
+ID: 
+>>> 4-S12B_SUB.bin #28 id=0x102C4140 max=45 tags=-
+EN: Come on, Lionel, let's go.
+ID: 
+>>> 4-S12B_SUB.bin #29 id=0x102C41BA max=17 tags=-
+EN: Bye Jimmy.
+ID: 
+>>> 4-S12B_SUB.bin #30 id=0x102C41BB max=66 tags=-
+EN: Jimmy - you should get back to school.
+ID: 
+>>> 4-S12B_SUB.bin #31 id=0x102C41BC max=53 tags=-
+EN: Wait! Miss Philips! Aww, man...
+ID: 
+
+>>> 4-S12_SUB.bin #0 id=0x6D2F2DAA max=57 tags=-
+EN: Jimmy... you've interrupted me...
+ID: 
+>>> 4-S12_SUB.bin #1 id=0x6D2F2DAB max=19 tags=-
+EN: Oh - sorry.
+ID: 
+>>> 4-S12_SUB.bin #2 id=0x6D2F2DAC max=36 tags=-
+EN: Don't worry about it.
+ID: 
+>>> 4-S12_SUB.bin #3 id=0x6D2F2DAD max=17 tags=-
+EN: Can I see?
+ID: 
+>>> 4-S12_SUB.bin #4 id=0x6D2F2DAE max=34 tags=-
+EN: Sure - take a look -
+ID: 
+>>> 4-S12_SUB.bin #5 id=0x6D2F2DAF max=128 tags=-
+EN: I think I have finally caught the essence of what it means to be a banana.
+ID: 
+>>> 4-S12_SUB.bin #6 id=0x6D2F2DB0 max=69 tags=-
+EN: I really feel my work is moving forward.
+ID: 
+>>> 4-S12_SUB.bin #7 id=0x6D2F2DB1 max=125 tags=-
+EN: Here's the thing... art is lost on me. I've always been more into music.
+ID: 
+>>> 4-S12_SUB.bin #8 id=0x6D2F2DB2 max=114 tags=-
+EN: You know, having thoughts for another really makes your work glow.
+ID: 
+>>> 4-S12_SUB.bin #9 id=0x6D2F2E2C max=27 tags=-
+EN: How do you mean?
+ID: 
+>>> 4-S12_SUB.bin #10 id=0x6D2F2E2D max=73 tags=-
+EN: When people do things, incredible things, 
+ID: 
+>>> 4-S12_SUB.bin #11 id=0x6D2F2E2E max=90 tags=-
+EN: when people blossom and grow, that really moves me. 
+ID: 
+>>> 4-S12_SUB.bin #12 id=0x6D2F2E2F max=36 tags=-
+EN: You know what I mean.
+ID: 
+>>> 4-S12_SUB.bin #13 id=0x6D2F2E30 max=22 tags=-
+EN: Not really...
+ID: 
+>>> 4-S12_SUB.bin #14 id=0x6D2F2E31 max=102 tags=-
+EN: I'm in love Jimmy, and I want to make tonight very special.
+ID: 
+>>> 4-S12_SUB.bin #15 id=0x6D2F2E32 max=123 tags=-
+EN: Would you mind going to collect a few things, while I work my muse out?
+ID: 
+>>> 4-S12_SUB.bin #16 id=0x6D2F2E33 max=107 tags=-
+EN: A dress, some perfume and my pearl necklace from the jewelers,
+ID: 
+>>> 4-S12_SUB.bin #17 id=0x6D2F2E34 max=76 tags=-
+EN: not too much... I must look my best tonight.
+ID: 
+>>> 4-S12_SUB.bin #18 id=0x6D2F2E35 max=71 tags=-
+EN: Tonight! Wow... of course! Is this legal?
+ID: 
+>>> 4-S12_SUB.bin #19 id=0x6D2F2EAF max=120 tags=-
+EN: Of course it's legal. Whatever can you mean? Go on, my dear, hurry...
+ID: 
+
+>>> 4_01.bin #0 id=0x0053BE2E max=69 tags=-
+EN: You are in a WORLD of trouble young man.
+ID: 
+>>> 4_01.bin #1 id=0x0074798F max=83 tags=-
+EN: Did you get the sketches done for the dance yet?
+ID: 
+>>> 4_01.bin #2 id=0x00754332 max=107 tags=-
+EN: Ohmigod this is disgusting!  I'll have to go change.  Ohmigod.
+ID: 
+>>> 4_01.bin #3 id=0x00970934 max=62 tags=-
+EN: Mandy what happened?  You're a mess.
+ID: 
+>>> 4_01.bin #4 id=0x00978C2D max=133 tags=-
+EN: Don't touch me you perverted twisted sicko peeping Tom creepy son of a bitch!
+ID: 
+>>> 4_01.bin #5 id=0x00B912BC max=41 tags=-
+EN: Are you in there, Karen?
+ID: 
+>>> 4_01.bin #6 id=0x00DCF108 max=57 tags=-
+EN: What did I come to do here again?
+ID: 
+>>> 4_01.bin #7 id=0x0120C425 max=62 tags=-
+EN: Oh yeah, the sketches for the dance.
+ID: 
+>>> 4_01.bin #8 id=0x012109BC max=64 tags=-
+EN: Me neither.  That's like soooo weird.
+ID: 
+>>> 4_01.bin #9 id=0x0E0F86E7 max=33 tags=-
+EN: You attacked Mandy.
+ID: 
+>>> 4_01.bin #10 id=0x0E0F86E8 max=43 tags=-
+EN: You were spotted by Mandy
+ID: 
+>>> 4_01.bin #11 id=0x0E0F86E9 max=36 tags=-
+EN: You attacked Earnest.
+ID: 
+>>> 4_01.bin #12 id=0x119B8896 max=20 tags=-
+EN: Yeah, I bet.
+ID: 
+>>> 4_01.bin #13 id=0x119C94B4 max=62 tags=-
+EN: I've got some nice pictures for you.
+ID: 
+>>> 4_01.bin #14 id=0x11E1F67B max=5 tags=-
+EN: Ok.
+ID: 
+>>> 4_01.bin #15 id=0x12033C03 max=109 tags=-
+EN: Hopkins I see you there!  You're so not getting away with this.
+ID: 
+>>> 4_01.bin #16 id=0x12040291 max=130 tags=-
+EN: Oooh... I can't wait to see them.  I'm an avid student of anatomy you know.
+ID: 
+>>> 4_01.bin #17 id=0x12265029 max=67 tags=-
+EN: Can't wait to get out of these clothes.
+ID: 
+>>> 4_01.bin #18 id=0x12485BC5 max=69 tags=-
+EN: Why does this stuff always happen to me?
+ID: 
+>>> 4_01.bin #19 id=0x126A675F max=69 tags=-
+EN: No, I'm over here.  Come check this out.
+ID: 
+>>> 4_01.bin #20 id=0x128CB577 max=90 tags=-
+EN: Get out of here you sleazy sick slimy pig!  Get OUT!
+ID: 
+>>> 4_01.bin #21 id=0x12AE7D84 max=71 tags=-
+EN: Keep trying. Maybe one day you'll get it.
+ID: 
+>>> 4_01.bin #22 id=0x12AEBC78 max=67 tags=-
+EN: Maybe it's because you're such a bitch?
+ID: 
+>>> 4_01.bin #23 id=0x12AEBF87 max=156 tags=-
+EN: Ah, much better... now I'm ready to dazzle everyone with my charisma and popularity again.
+ID: 
+>>> 4_01.bin #24 id=0x248B9367 max=26 tags=-
+EN: Jock Respect -5
+ID: 
+>>> 4_01.bin #25 id=0x2C2BE45F max=34 tags=-
+EN: Don't get too close.
+ID: 
+>>> 4_01.bin #26 id=0x3791FFC6 max=40 tags=-
+EN: This is soooo annoying.
+ID: 
+>>> 4_01.bin #27 id=0x37B23412 max=45 tags=-
+EN: Get out of here you creep!
+ID: 
+>>> 4_01.bin #28 id=0x381A6A86 max=137 tags=-
+EN: Where did they go? It's like there is a thief in the laundry room or something.
+ID: 
+>>> 4_01.bin #29 id=0x387FC2A9 max=69 tags=-
+EN: You pervert, get out of the girls' dorm!
+ID: 
+>>> 4_01.bin #30 id=0x450952B3 max=46 tags=-
+EN: Get some pictures of Mandy.
+ID: 
+>>> 4_01.bin #31 id=0x450952B4 max=73 tags=-
+EN: Return the pics to Earnest at the library.
+ID: 
+>>> 4_01.bin #32 id=0x450952B5 max=66 tags=-
+EN: Return to the pictures to the library.
+ID: 
+>>> 4_01.bin #33 id=0x53C551DB max=38 tags=-
+EN: Enter the girls' dorm.
+ID: 
+>>> 4_01.bin #34 id=0x53C551DC max=33 tags=-
+EN: Get one more photo.
+ID: 
+>>> 4_01.bin #35 id=0x69F60EBA max=1 tags=-
+EN:  
+ID: 
+>>> 4_01.bin #36 id=0x6E801965 max=114 tags=-
+EN: This is much better.  I hope it doesn't make me smell like a nerd.
+ID: 
+>>> 4_01.bin #37 id=0x6E81270F max=109 tags=-
+EN: Fine fine fine!  I'll go get the stuff for you in the bathroom.
+ID: 
+>>> 4_01.bin #38 id=0x6EC4B517 max=156 tags=-
+EN: Ah, much better... now I'm ready to dazzle everyone with my charisma and popularity again.
+ID: 
+>>> 4_01.bin #39 id=0x6F710550 max=104 tags=-
+EN: Some weirdo threw something at me.  I just can't believe it.
+ID: 
+
+>>> 4_02.bin #0 id=0x000F1FE5 max=24 tags=-
+EN: Go away Jimmy!
+ID: 
+>>> 4_02.bin #1 id=0x0047C8F2 max=40 tags=-
+EN: Open the security door.
+ID: 
+>>> 4_02.bin #2 id=0x00533588 max=81 tags=-
+EN: Earnest!  The air compressor is malfunctioning!
+ID: 
+>>> 4_02.bin #3 id=0x00747991 max=102 tags=-
+EN: Hey, losers, mind telling me where your fearless leader is?
+ID: 
+>>> 4_02.bin #4 id=0x00760A3B max=62 tags=-
+EN: You better tell me where Earnest is.
+ID: 
+>>> 4_02.bin #5 id=0x00FEFF2E max=52 tags=-
+EN: Alert! Barbarians at the gate!
+ID: 
+>>> 4_02.bin #6 id=0x011FFE1E max=40 tags=-
+EN: Leave us alone!  Bully!
+ID: 
+>>> 4_02.bin #7 id=0x01218FCE max=27 tags=-
+EN: Where's Earnest?
+ID: 
+>>> 4_02.bin #8 id=0x0122155D max=60 tags=-
+EN: What are you even doing here Jimmy?
+ID: 
+>>> 4_02.bin #9 id=0x01428C34 max=27 tags=-
+EN: I invented that!
+ID: 
+>>> 4_02.bin #10 id=0x0142D03B max=109 tags=-
+EN: Forget it Hopkins!  You're not getting in without the key-code.
+ID: 
+>>> 4_02.bin #11 id=0x01445F61 max=59 tags=-
+EN: Awake! Awake! We are under attack!
+ID: 
+>>> 4_02.bin #12 id=0x07430F62 max=26 tags=-
+EN: Jock Respect +5
+ID: 
+>>> 4_02.bin #13 id=0x07430F66 max=29 tags=-
+EN: Nerd Respect -100
+ID: 
+>>> 4_02.bin #14 id=0x0B2DA9F7 max=34 tags=-
+EN: Ok, ok... it's 1138.
+ID: 
+>>> 4_02.bin #15 id=0x0D8E4B8A max=38 tags=-
+EN: Enter the observatory.
+ID: 
+>>> 4_02.bin #16 id=0x119CD73C max=66 tags=-
+EN: Hey, can you tell me where Earnest is?
+ID: 
+>>> 4_02.bin #17 id=0x1202F87E max=17 tags=-
+EN: Fall back!
+ID: 
+>>> 4_02.bin #18 id=0x12033979 max=88 tags=-
+EN: Your door is gone Earnest!  Now I'm coming for YOU!
+ID: 
+>>> 4_02.bin #19 id=0x128D7B87 max=73 tags=-
+EN: Hey guys, I need to know where Earnest is.
+ID: 
+>>> 4_02.bin #20 id=0x12CFBE7A max=95 tags=-
+EN: He's at the observatory, but don't tell him I told you.
+ID: 
+>>> 4_02.bin #21 id=0x269DECBA max=41 tags=-
+EN: Destroy the transformer.
+ID: 
+>>> 4_02.bin #22 id=0x2B5F245C max=27 tags=-
+EN: Observatory Door
+ID: 
+>>> 4_02.bin #23 id=0x345189EE max=46 tags=-
+EN: Get the key-code from Thad.
+ID: 
+>>> 4_02.bin #24 id=0x381A2A95 max=85 tags=-
+EN: It's our brains against your brawn and we'll win!
+ID: 
+>>> 4_02.bin #25 id=0x381A6B0B max=60 tags=-
+EN: Leave now Jimmy and spare yourself!
+ID: 
+>>> 4_02.bin #26 id=0x383B6D11 max=80 tags=-
+EN: "The observatory, he went to the observatory."
+ID: 
+>>> 4_02.bin #27 id=0x38A31AE0 max=62 tags=-
+EN: Pull back!  There's too many of him!
+ID: 
+>>> 4_02.bin #28 id=0x3B922470 max=73 tags=-
+EN: Ask the nerds about Earnest's whereabouts.
+ID: 
+>>> 4_02.bin #29 id=0x46AE8456 max=40 tags=-
+EN: Get on the spud cannon.
+ID: 
+>>> 4_02.bin #30 id=0x4C747E37 max=57 tags=-
+EN: Make your way to the observatory.
+ID: 
+>>> 4_02.bin #31 id=0x57DB1109 max=69 tags=-
+EN: Go to the side alley beside the library.
+ID: 
+>>> 4_02.bin #32 id=0x6EC5C243 max=69 tags=-
+EN: Can't we just play Grottos and Gremlins?
+ID: 
+>>> 4_02.bin #33 id=0x6EE680BE max=26 tags=-
+EN: You like spuds?
+ID: 
+>>> 4_02.bin #34 id=0x6EE8D9FD max=38 tags=-
+EN: Get out of here Jimmy!
+ID: 
+>>> 4_02.bin #35 id=0x6F08CBCB max=66 tags=-
+EN: What's up nerdlings?  Where's Earnest?
+ID: 
+>>> 4_02.bin #36 id=0x6F2B1857 max=107 tags=-
+EN: I'm afraid your diplomacy skill is too low. We won't tell you.
+ID: 
+>>> 4_02.bin #37 id=0x6F92CA47 max=95 tags=-
+EN: He was just here, but is now on a most important quest.
+ID: 
+>>> 4_02.bin #38 id=0x6F92CB4C max=43 tags=-
+EN: You can't beat all of us!
+ID: 
+>>> 4_02.bin #39 id=0x6FB44F4A max=31 tags=-
+EN: We don't like you!
+ID: 
+>>> 4_02.bin #40 id=0x6FB518E8 max=36 tags=-
+EN: Never! For the guild!
+ID: 
+>>> 4_02.bin #41 id=0x6FB6ACA3 max=81 tags=-
+EN: Ow... Ok... he's on his way to the observatory.
+ID: 
+>>> 4_02.bin #42 id=0x743E2867 max=46 tags=-
+EN: Get the key-code from Thad.
+ID: 
+>>> 4_02.bin #43 id=0x76882961 max=52 tags=-
+EN: Destroy the observatory doors.
+ID: 
+
+>>> 4_03.bin #0 id=0x000D4B25 max=90 tags=-
+EN: There's too many... abandon this barricade, retreat!
+ID: 
+>>> 4_03.bin #1 id=0x00526B6E max=31 tags=-
+EN: 984 H-Fly!  Trips!
+ID: 
+>>> 4_03.bin #2 id=0x00758429 max=31 tags=-
+EN: To the barricades.
+ID: 
+>>> 4_03.bin #3 id=0x00DB1B44 max=27 tags=-
+EN: 32 Counter Trap!
+ID: 
+>>> 4_03.bin #4 id=0x00FEB90B max=33 tags=-
+EN: I can't believe it.
+ID: 
+>>> 4_03.bin #5 id=0x0B2D666F max=59 tags=-
+EN: Fall back boys!  We're going home!
+ID: 
+>>> 4_03.bin #6 id=0x119C4F1F max=55 tags=-
+EN: This is actually kinda exciting.
+ID: 
+>>> 4_03.bin #7 id=0x119CD946 max=24 tags=-
+EN: Are they gone?
+ID: 
+>>> 4_03.bin #8 id=0x11BE5C3F max=67 tags=-
+EN: The spud gun's down!  Everybody charge!
+ID: 
+>>> 4_03.bin #9 id=0x1248E0CF max=41 tags=-
+EN: We gotta pull back guys!
+ID: 
+>>> 4_03.bin #10 id=0x126AA965 max=59 tags=-
+EN: Give us back the photos you pervs.
+ID: 
+>>> 4_03.bin #11 id=0x128B2038 max=29 tags=-
+EN: Z-Crash 38 Sweep!
+ID: 
+>>> 4_03.bin #12 id=0x20E05A69 max=50 tags=-
+EN: The jocks breached the gates.
+ID: 
+>>> 4_03.bin #13 id=0x36D809B8 max=57 tags=-
+EN: You left the Observatory grounds.
+ID: 
+>>> 4_03.bin #14 id=0x37D50A4B max=45 tags=-
+EN: I think... I think we won.
+ID: 
+>>> 4_03.bin #15 id=0x37D61363 max=46 tags=-
+EN: Set Blue 42!  Hut hut HIKE!
+ID: 
+>>> 4_03.bin #16 id=0x37F8A380 max=52 tags=-
+EN: Y-Zoom Screen Left!  Go go GO!
+ID: 
+>>> 4_03.bin #17 id=0x385EC5C9 max=26 tags=-
+EN: 34 Power!  Now!
+ID: 
+>>> 4_03.bin #18 id=0x56AE1EA9 max=26 tags=-
+EN: Jock Respect -5
+ID: 
+>>> 4_03.bin #19 id=0x5BE045EA max=48 tags=-
+EN: Get back to the observatory.
+ID: 
+>>> 4_03.bin #20 id=0x5BE045F0 max=36 tags=-
+EN: Defend the barricade.
+ID: 
+>>> 4_03.bin #21 id=0x5BE045F2 max=67 tags=-
+EN: You are too far away to help the nerds.
+ID: 
+>>> 4_03.bin #22 id=0x5BE0466E max=26 tags=-
+EN: Protect Melvin.
+ID: 
+>>> 4_03.bin #23 id=0x5BE04670 max=15 tags=-
+EN: Barricade
+ID: 
+>>> 4_03.bin #24 id=0x5BE04671 max=10 tags=-
+EN: Melvin
+ID: 
+>>> 4_03.bin #25 id=0x5BE04672 max=26 tags=-
+EN: Melvin is down.
+ID: 
+>>> 4_03.bin #26 id=0x5BE046F0 max=36 tags=-
+EN: Get to the barricade.
+ID: 
+>>> 4_03.bin #27 id=0x5BE046F1 max=40 tags=-
+EN: Get on the spud cannon.
+ID: 
+>>> 4_03.bin #28 id=0x5BE046F2 max=88 tags=-
+EN: Stop the jocks from reaching the observatory gates.
+ID: 
+>>> 4_03.bin #29 id=0x5BE046F3 max=67 tags=-
+EN: You are too far away to help the nerds.
+ID: 
+>>> 4_03.bin #30 id=0x5BE046F4 max=27 tags=-
+EN: Observatory Door
+ID: 
+>>> 4_03.bin #31 id=0x6F0A1B78 max=71 tags=-
+EN: "Dirty little creeps, you're going down."
+ID: 
+>>> 4_03.bin #32 id=0x6F0A1D7E max=60 tags=-
+EN: We're doomed! The Jocks are coming!
+ID: 
+>>> 4_03.bin #33 id=0x6F0B29A3 max=69 tags=-
+EN: "Don't mess with Mandy, she's OUR girl!"
+ID: 
+>>> 4_03.bin #34 id=0x6FB517E0 max=43 tags=-
+EN: Jocks! Jocks at the gate!
+ID: 
+>>> 4_03.bin #35 id=0x7A96A799 max=64 tags=-
+EN: Do not leave the Observatory grounds.
+ID: 
+>>> 4_03.bin #36 id=0x7B25CD2C max=71 tags=-
+EN: You didn't reach the Observatory in time.
+ID: 
+
+>>> 4_03_2D.bin #0 id=0x00301E55 max=86 tags=-
+EN: Jimmy!  What are you doing?  Get back in position.
+ID: 
+>>> 4_03_2D.bin #1 id=0x00974D40 max=104 tags=-
+EN: They've taken the second barricade.  Withdraw in good order!
+ID: 
+>>> 4_03_2D.bin #2 id=0x009859E1 max=86 tags=-
+EN: The outer barricade has been breached!  Fall back!
+ID: 
+>>> 4_03_2D.bin #3 id=0x119BCB13 max=135 tags=-
+EN: They've come through from the side!  Jimmy, come back, get to the spud cannon!
+ID: 
+>>> 4_03_2D.bin #4 id=0x11BE5C3D max=67 tags=-
+EN: Jimmy! Where do you think you're going?
+ID: 
+>>> 4_03_2D.bin #5 id=0x11BEE146 max=80 tags=-
+EN: I still need more time.  Science is hard work!
+ID: 
+>>> 4_03_2D.bin #6 id=0x12243AF5 max=81 tags=-
+EN: Hold them back with barrage of potatoes, Jimmy!
+ID: 
+>>> 4_03_2D.bin #7 id=0x1224BD78 max=40 tags=-
+EN: Done!  The system's up.
+ID: 
+>>> 4_03_2D.bin #8 id=0x12269545 max=100 tags=-
+EN: They're inside!  All is almost lost.  Melvin!  Protect me!
+ID: 
+>>> 4_03_2D.bin #9 id=0x126A6866 max=71 tags=-
+EN: Almost done!  Just keep those jocks away.
+ID: 
+>>> 4_03_2D.bin #10 id=0x12ADAFD5 max=66 tags=-
+EN: Jimmy!  Don't abandon the spud cannon!
+ID: 
+>>> 4_03_2D.bin #11 id=0x3819E3EE max=29 tags=-
+EN: I need more time.
+ID: 
+>>> 4_03_2D.bin #12 id=0x385D769B max=59 tags=-
+EN: Jimmy!  Don't leave your position.
+ID: 
+>>> 4_03_2D.bin #13 id=0x385DB715 max=102 tags=-
+EN: The last barricade has fallen!  Jimmy!  What are you doing!
+ID: 
+>>> 4_03_2D.bin #14 id=0x38804942 max=95 tags=-
+EN: Eureka it's done!  Oh... drat.  Hang on!  Almost there!
+ID: 
+>>> 4_03_2D.bin #15 id=0x6EA26A0B max=80 tags=-
+EN: It's not over yet, Jimmy! Get back to the gun!
+ID: 
+>>> 4_03_2D.bin #16 id=0x6F4DAA8C max=38 tags=-
+EN: Defend the barricades.
+ID: 
+>>> 4_03_2D.bin #17 id=0x6FB62717 max=92 tags=-
+EN: Jimmy, get to the spud cannon!  It's our last chance!
+ID: 
+
+>>> 4_04.bin #0 id=0x000D8D2D max=33 tags=-
+EN: Almost out of here.
+ID: 
+>>> 4_04.bin #1 id=0x0074B884 max=26 tags=-
+EN: Wait up for me!
+ID: 
+>>> 4_04.bin #2 id=0x0074BA0F max=38 tags=-
+EN: The funhouse is scary.
+ID: 
+>>> 4_04.bin #3 id=0x00764D4A max=36 tags=-
+EN: The exit is this way.
+ID: 
+>>> 4_04.bin #4 id=0x00764DC7 max=38 tags=-
+EN: Hello!  Anybody there?
+ID: 
+>>> 4_04.bin #5 id=0x0096C397 max=33 tags=-
+EN: Mommy!  I'm scared!
+ID: 
+>>> 4_04.bin #6 id=0x00978DB6 max=31 tags=-
+EN: I'm really scared.
+ID: 
+>>> 4_04.bin #7 id=0x009813CB max=76 tags=-
+EN: Hmm... maybe I can use this to my advantage.
+ID: 
+>>> 4_04.bin #8 id=0x00BAEA08 max=62 tags=-
+EN: How are we supposed to get up there?
+ID: 
+>>> 4_04.bin #9 id=0x00BB2A7C max=15 tags=-
+EN: Anybody!?
+ID: 
+>>> 4_04.bin #10 id=0x00E2CBEE max=41 tags=-
+EN: Disable the last miners.
+ID: 
+>>> 4_04.bin #11 id=0x01441C5F max=43 tags=-
+EN: Don't like the steam huh?
+ID: 
+>>> 4_04.bin #12 id=0x01B1A9B4 max=50 tags=-
+EN: Disable the remaining miners.
+ID: 
+>>> 4_04.bin #13 id=0x0250ADB5 max=26 tags=-
+EN: Find the nerds.
+ID: 
+>>> 4_04.bin #14 id=0x082CF8E3 max=6 tags=-
+EN: None
+ID: 
+>>> 4_04.bin #15 id=0x0B2CE264 max=38 tags=-
+EN: We're lost, aren't we?
+ID: 
+>>> 4_04.bin #16 id=0x0E201679 max=38 tags=-
+EN: Bucky was knocked out.
+ID: 
+>>> 4_04.bin #17 id=0x122479E9 max=34 tags=-
+EN: This place is nasty.
+ID: 
+>>> 4_04.bin #18 id=0x12265134 max=34 tags=-
+EN: I want to go home...
+ID: 
+>>> 4_04.bin #19 id=0x12470D9F max=48 tags=-
+EN: Why is this happening to me?
+ID: 
+>>> 4_04.bin #20 id=0x1248A058 max=57 tags=-
+EN: How do you get out of this place?
+ID: 
+>>> 4_04.bin #21 id=0x126A2141 max=95 tags=-
+EN: It's like the place is possessed for real or something.
+ID: 
+>>> 4_04.bin #22 id=0x128BA6C6 max=156 tags=-
+EN: I'm so glad you got here Jimmy!  The jocks have taken over!  You gotta get us out of here!
+ID: 
+>>> 4_04.bin #23 id=0x128BEC5D max=43 tags=-
+EN: Where did that come from?
+ID: 
+>>> 4_04.bin #24 id=0x12CFBF00 max=48 tags=-
+EN: Help us get past the miners.
+ID: 
+>>> 4_04.bin #25 id=0x18010176 max=8 tags=-
+EN: Fatty
+ID: 
+>>> 4_04.bin #26 id=0x1F841FF0 max=55 tags=-
+EN: Activate the graveyard controls.
+ID: 
+>>> 4_04.bin #27 id=0x2A9ABC4A max=26 tags=-
+EN: Help the nerds.
+ID: 
+>>> 4_04.bin #28 id=0x2A9ABC4B max=60 tags=-
+EN: Lead the nerds out of the funhouse.
+ID: 
+>>> 4_04.bin #29 id=0x2A9ABC4C max=59 tags=-
+EN: Get to the graveyard control room.
+ID: 
+>>> 4_04.bin #30 id=0x2A9ABC4D max=60 tags=-
+EN: Find your way out of the graveyard.
+ID: 
+>>> 4_04.bin #31 id=0x2A9ABC4E max=57 tags=-
+EN: Escort the nerds out of the maze.
+ID: 
+>>> 4_04.bin #32 id=0x2A9ABC4F max=64 tags=-
+EN: Escort the nerds out of the funhouse.
+ID: 
+>>> 4_04.bin #33 id=0x2A9ABC51 max=46 tags=-
+EN: Get back into the funhouse.
+ID: 
+>>> 4_04.bin #34 id=0x2EBF8D80 max=26 tags=-
+EN: Now find Bucky.
+ID: 
+>>> 4_04.bin #35 id=0x37917AB6 max=76 tags=-
+EN: It's like the place is haunted or something.
+ID: 
+>>> 4_04.bin #36 id=0x37B38134 max=19 tags=-
+EN: What the!??
+ID: 
+>>> 4_04.bin #37 id=0x37B3C5CA max=90 tags=-
+EN: Why'd we ever go to the funhouse in the first place?
+ID: 
+>>> 4_04.bin #38 id=0x37B3C8D7 max=90 tags=-
+EN: This is like when dad used to lock me in the closet.
+ID: 
+>>> 4_04.bin #39 id=0x37B40745 max=62 tags=-
+EN: Your task is complete, brave knight!
+ID: 
+>>> 4_04.bin #40 id=0x37B4094D max=26 tags=-
+EN: I feel so lost!
+ID: 
+>>> 4_04.bin #41 id=0x37D69C88 max=46 tags=-
+EN: Hey where did everybody go?
+ID: 
+>>> 4_04.bin #42 id=0x3818D8D7 max=43 tags=-
+EN: I don't like this at all.
+ID: 
+>>> 4_04.bin #43 id=0x3818D9DA max=41 tags=-
+EN: That's totally not safe.
+ID: 
+>>> 4_04.bin #44 id=0x381A6A88 max=40 tags=-
+EN: I gotta get outta here.
+ID: 
+>>> 4_04.bin #45 id=0x47083CA7 max=52 tags=-
+EN: You let too many jocks escape.
+ID: 
+>>> 4_04.bin #46 id=0x47083CA8 max=38 tags=-
+EN: You left the funhouse.
+ID: 
+>>> 4_04.bin #47 id=0x47083CA9 max=34 tags=-
+EN: You ran out of time.
+ID: 
+>>> 4_04.bin #48 id=0x47083CAA max=36 tags=-
+EN: You were knocked out.
+ID: 
+>>> 4_04.bin #49 id=0x4D2E5A1F max=55 tags=-
+EN: Travel to the Carnival funhouse.
+ID: 
+>>> 4_04.bin #50 id=0x4D2E5A20 max=40 tags=-
+EN: Meet up with the nerds.
+ID: 
+>>> 4_04.bin #51 id=0x4D2E5BA8 max=76 tags=-
+EN: Take out the jocks with the graveyard props.
+ID: 
+>>> 4_04.bin #52 id=0x4D2E5C2B max=52 tags=-
+EN: Search the maze for the nerds.
+ID: 
+>>> 4_04.bin #53 id=0x4D2E5CAE max=45 tags=-
+EN: Disable all of the miners.
+ID: 
+>>> 4_04.bin #54 id=0x4D2E5CAF max=57 tags=-
+EN: Follow the nerds out of the mine.
+ID: 
+>>> 4_04.bin #55 id=0x5956CD46 max=20 tags=~x~
+EN: ~x~ USE PROP
+ID: 
+>>> 4_04.bin #56 id=0x5CD6028C max=73 tags=-
+EN: One of the jocks made it to the next room.
+ID: 
+>>> 4_04.bin #57 id=0x5EB437FD max=62 tags=-
+EN: Use the props to take out the jocks.
+ID: 
+>>> 4_04.bin #58 id=0x64A34559 max=43 tags=~x~
+EN: ~x~ TOGGLE MANUAL CONTROL
+ID: 
+>>> 4_04.bin #59 id=0x6D8C0FCF max=8 tags=-
+EN: Bucky
+ID: 
+>>> 4_04.bin #60 id=0x6EA1E1F1 max=22 tags=-
+EN: Thanks Jimmy.
+ID: 
+>>> 4_04.bin #61 id=0x6EA2EE14 max=50 tags=-
+EN: Hahah!  See you losers later.
+ID: 
+>>> 4_04.bin #62 id=0x6EE6803B max=27 tags=-
+EN: Guys!  I'm lost!
+ID: 
+>>> 4_04.bin #63 id=0x6F0A5F86 max=41 tags=-
+EN: This is not fun anymore.
+ID: 
+>>> 4_04.bin #64 id=0x6F2D773D max=40 tags=-
+EN: Hey guys!  Wait for us.
+ID: 
+>>> 4_04.bin #65 id=0x6F4F3C3D max=45 tags=-
+EN: Come on!  Don't be a wimp!
+ID: 
+>>> 4_04.bin #66 id=0x6FB493DD max=80 tags=-
+EN: Man... this is more confusing than math class.
+ID: 
+>>> 4_04.bin #67 id=0x6FBF644A max=26 tags=-
+EN: Jock Respect -5
+ID: 
+>>> 4_04.bin #68 id=0x755A5309 max=26 tags=-
+EN: Now find Fatty.
+ID: 
+>>> 4_04.bin #69 id=0x7C8938A6 max=38 tags=-
+EN: Fatty was knocked out.
+ID: 
+
+>>> 4_05.bin #0 id=0x000D4CAD max=38 tags=-
+EN: Hey... check this out!
+ID: 
+>>> 4_05.bin #1 id=0x000D903B max=83 tags=-
+EN: Whatever.  I was just messing around back there!
+ID: 
+>>> 4_05.bin #2 id=0x000E59DE max=106 tags=-
+EN: Sure thing you big bull... but you gotta keep the costume on.
+ID: 
+>>> 4_05.bin #3 id=0x000FA801 max=46 tags=-
+EN: You!  Leave the Bull alone!
+ID: 
+>>> 4_05.bin #4 id=0x00301FDE max=74 tags=-
+EN: I'm so cool man.  Everyone's jealous of me.
+ID: 
+>>> 4_05.bin #5 id=0x00316F0A max=29 tags=-
+EN: Aaaaaaaaaaaaaaah!
+ID: 
+>>> 4_05.bin #6 id=0x0031B088 max=34 tags=-
+EN: Looking good ladies!
+ID: 
+>>> 4_05.bin #7 id=0x0031B210 max=67 tags=-
+EN: Awh man... why are you wasting my time?
+ID: 
+>>> 4_05.bin #8 id=0x0031F390 max=66 tags=-
+EN: Nobody beats the mascot but the jocks!
+ID: 
+>>> 4_05.bin #9 id=0x0051E558 max=64 tags=-
+EN: Hey guys, you ready for the big game?
+ID: 
+>>> 4_05.bin #10 id=0x0051E5E0 max=43 tags=-
+EN: You guys smell so pretty.
+ID: 
+>>> 4_05.bin #11 id=0x0052F287 max=45 tags=-
+EN: Bull... you got butchered!
+ID: 
+>>> 4_05.bin #12 id=0x00537810 max=38 tags=-
+EN: Enough messing around!
+ID: 
+>>> 4_05.bin #13 id=0x0053BE2D max=27 tags=-
+EN: Hey Bull, dance!
+ID: 
+>>> 4_05.bin #14 id=0x0053FD20 max=40 tags=-
+EN: Ain't that the truth...
+ID: 
+>>> 4_05.bin #15 id=0x007582A1 max=41 tags=-
+EN: What's your problem man?
+ID: 
+>>> 4_05.bin #16 id=0x00758431 max=69 tags=-
+EN: This is like a scary movie or something.
+ID: 
+>>> 4_05.bin #17 id=0x007585B8 max=83 tags=-
+EN: I can't believe I'm the mascot. This is so cool!
+ID: 
+>>> 4_05.bin #18 id=0x00764E4B max=36 tags=-
+EN: Oh crap, there he is.
+ID: 
+>>> 4_05.bin #19 id=0x00BA60E4 max=85 tags=-
+EN: The jocks totally respect me when I'm the mascot.
+ID: 
+>>> 4_05.bin #20 id=0x00DC6CFC max=27 tags=-
+EN: Up here suckers!
+ID: 
+>>> 4_05.bin #21 id=0x00FEBCA6 max=120 tags=-
+EN: Looking good ladies, looking good! Can I practice with you some time?
+ID: 
+>>> 4_05.bin #22 id=0x0121D046 max=38 tags=-
+EN: This is getting scary.
+ID: 
+>>> 4_05.bin #23 id=0x0142051D max=73 tags=-
+EN: Come on guys, you can get me in can't you?
+ID: 
+>>> 4_05.bin #24 id=0x0142CDAD max=45 tags=-
+EN: Hey guys!  Where'd you go?
+ID: 
+>>> 4_05.bin #25 id=0x01435449 max=33 tags=-
+EN: I'm getting maaaad!
+ID: 
+>>> 4_05.bin #26 id=0x0144606B max=46 tags=-
+EN: Yeah... if they let you in.
+ID: 
+>>> 4_05.bin #27 id=0x014460EA max=67 tags=-
+EN: Let's go toss those girls off the roof.
+ID: 
+>>> 4_05.bin #28 id=0x08D0A9EB max=26 tags=-
+EN: Jock Respect -5
+ID: 
+>>> 4_05.bin #29 id=0x0B2C19D3 max=64 tags=-
+EN: You're messing with the wrong mascot!
+ID: 
+>>> 4_05.bin #30 id=0x0B2C19D4 max=17 tags=-
+EN: Stop that!
+ID: 
+>>> 4_05.bin #31 id=0x0B2D256D max=71 tags=-
+EN: Why does everyone always beat the mascot?
+ID: 
+>>> 4_05.bin #32 id=0x119BCC1B max=33 tags=-
+EN: I'm gonna maim you.
+ID: 
+>>> 4_05.bin #33 id=0x119C52B6 max=67 tags=-
+EN: What are you doing to our whipping-boy?
+ID: 
+>>> 4_05.bin #34 id=0x119D5F56 max=48 tags=-
+EN: Haha!  Nerds on the rampage!
+ID: 
+>>> 4_05.bin #35 id=0x11E1F905 max=40 tags=-
+EN: Whoa!  What's all this?
+ID: 
+>>> 4_05.bin #36 id=0x1202F771 max=62 tags=-
+EN: You've got to be kidding me.  Nerds?
+ID: 
+>>> 4_05.bin #37 id=0x1204049F max=22 tags=-
+EN: Come on then!
+ID: 
+>>> 4_05.bin #38 id=0x12264EA8 max=22 tags=-
+EN: Fire at will!
+ID: 
+>>> 4_05.bin #39 id=0x12479227 max=33 tags=-
+EN: Nerds?!  What the?!
+ID: 
+>>> 4_05.bin #40 id=0x12485DD3 max=34 tags=-
+EN: You are so annoying!
+ID: 
+>>> 4_05.bin #41 id=0x1269DEBB max=71 tags=-
+EN: Hey guys... see you at the party tonight?
+ID: 
+>>> 4_05.bin #42 id=0x128B633A max=27 tags=-
+EN: Haha you sucker!
+ID: 
+>>> 4_05.bin #43 id=0x128CF5F1 max=62 tags=-
+EN: You can't beat him!  That's our job!
+ID: 
+>>> 4_05.bin #44 id=0x12AD6F58 max=66 tags=-
+EN: Haha... of course.  You're the mascot.
+ID: 
+>>> 4_05.bin #45 id=0x12AE79F4 max=57 tags=-
+EN: You... defeated... the... mascot.
+ID: 
+>>> 4_05.bin #46 id=0x12AF0087 max=19 tags=-
+EN: Go team go!
+ID: 
+>>> 4_05.bin #47 id=0x14769460 max=55 tags=-
+EN: You've earned the Mascot Outfit.
+ID: 
+>>> 4_05.bin #48 id=0x294E6937 max=86 tags=-
+EN: Travel to the football field and annoy the mascot.
+ID: 
+>>> 4_05.bin #49 id=0x294E6938 max=48 tags=-
+EN: Lead the mascot to the pool.
+ID: 
+>>> 4_05.bin #50 id=0x294E6939 max=69 tags=-
+EN: Enter the pool area and find the mascot.
+ID: 
+>>> 4_05.bin #51 id=0x294E693A max=31 tags=-
+EN: Defeat the mascot.
+ID: 
+>>> 4_05.bin #52 id=0x378FE779 max=34 tags=-
+EN: Activate bull power!
+ID: 
+>>> 4_05.bin #53 id=0x37B3C8D4 max=69 tags=-
+EN: Hey man, leave the Bullworth Bull alone!
+ID: 
+>>> 4_05.bin #54 id=0x37D50639 max=31 tags=-
+EN: Looking good dude!
+ID: 
+>>> 4_05.bin #55 id=0x37D656E9 max=74 tags=-
+EN: Man... You shouldn't have touched the Bull!
+ID: 
+>>> 4_05.bin #56 id=0x37F68A36 max=50 tags=-
+EN: Hey!  Don't touch the mascot!
+ID: 
+>>> 4_05.bin #57 id=0x37F68C43 max=24 tags=-
+EN: What's up man?
+ID: 
+>>> 4_05.bin #58 id=0x37F71255 max=17 tags=-
+EN: Hell yeah!
+ID: 
+>>> 4_05.bin #59 id=0x37F79655 max=60 tags=-
+EN: Help me guys, Jimmy's being a jerk!
+ID: 
+>>> 4_05.bin #60 id=0x37F798E2 max=45 tags=-
+EN: It's kinda stuffy in here.
+ID: 
+>>> 4_05.bin #61 id=0x37F7DA6B max=102 tags=-
+EN: What's your problem kid?  You've been following me all day.
+ID: 
+>>> 4_05.bin #62 id=0x37F8617F max=33 tags=-
+EN: I hate you Hopkins!
+ID: 
+>>> 4_05.bin #63 id=0x3819E80B max=27 tags=-
+EN: Go for the eyes!
+ID: 
+>>> 4_05.bin #64 id=0x381A6A05 max=34 tags=-
+EN: Ok thanks... see ya'
+ID: 
+>>> 4_05.bin #65 id=0x381AF3A8 max=83 tags=-
+EN: ... right in the family jewels.  It was awesome!
+ID: 
+>>> 4_05.bin #66 id=0x383D3DB3 max=40 tags=-
+EN: I'm gonna pummel you...
+ID: 
+>>> 4_05.bin #67 id=0x38804940 max=8 tags=-
+EN: Help!
+ID: 
+>>> 4_05.bin #68 id=0x3881DBF5 max=102 tags=-
+EN: Nice dance... my school spirit has increased significantly.
+ID: 
+>>> 4_05.bin #69 id=0x38A42B20 max=57 tags=-
+EN: See ya'... good luck at the game.
+ID: 
+>>> 4_05.bin #70 id=0x3CC07E1E max=1 tags=-
+EN:  
+ID: 
+>>> 4_05.bin #71 id=0x56763CA4 max=10 tags=-
+EN: Mascot
+ID: 
+>>> 4_05.bin #72 id=0x68EEDAE6 max=13 tags=~x~
+EN: ~x~ Skip
+ID: 
+>>> 4_05.bin #73 id=0x69757791 max=53 tags=-
+EN: Get back to the football field.
+ID: 
+>>> 4_05.bin #74 id=0x6E7FD7DC max=34 tags=-
+EN: I can't get through.
+ID: 
+>>> 4_05.bin #75 id=0x6EA26B96 max=60 tags=-
+EN: Hey, can you hook me up with Mandy?
+ID: 
+>>> 4_05.bin #76 id=0x6EA2ED0C max=40 tags=-
+EN: You're such a buttwipe.
+ID: 
+>>> 4_05.bin #77 id=0x6EA33220 max=81 tags=-
+EN: I've got the strength of a bull man.  Back off!
+ID: 
+>>> 4_05.bin #78 id=0x6EA377BB max=90 tags=-
+EN: Sometimes ya' just gotta take the bull by the horns.
+ID: 
+>>> 4_05.bin #79 id=0x6EE7CDE0 max=52 tags=-
+EN: ... and now you pay the price.
+ID: 
+>>> 4_05.bin #80 id=0x6F0A5F84 max=55 tags=-
+EN: Don't mess with the mascot, man.
+ID: 
+>>> 4_05.bin #81 id=0x6F0A9EFC max=57 tags=-
+EN: This suit needs air conditioning.
+ID: 
+>>> 4_05.bin #82 id=0x6F2B17DB max=57 tags=-
+EN: So are any of you hotties single?
+ID: 
+>>> 4_05.bin #83 id=0x6F2D76C1 max=53 tags=-
+EN: Watch out!  It's nerd fighters!
+ID: 
+>>> 4_05.bin #84 id=0x6F9204C3 max=38 tags=-
+EN: Man... you're so cool.
+ID: 
+>>> 4_05.bin #85 id=0x6F9350DC max=13 tags=-
+EN: Get him!
+ID: 
+>>> 4_05.bin #86 id=0x6FB4D55F max=43 tags=-
+EN: Ok... I'm going to do it.
+ID: 
+>>> 4_05.bin #87 id=0x6FB55E01 max=34 tags=-
+EN: Leave me alone jerk.
+ID: 
+>>> 4_05.bin #88 id=0x72549D6B max=34 tags=-
+EN: The mascot got away.
+ID: 
+>>> 4_05.bin #89 id=0x72549D6C max=53 tags=-
+EN: You ruined the mascot's outfit.
+ID: 
+
+>>> 4_06.bin #0 id=0x000D9146 max=36 tags=-
+EN: Bullworth Bulls rock!
+ID: 
+>>> 4_06.bin #1 id=0x000DD3C7 max=55 tags=-
+EN: Let's see your moves mascot-boy.
+ID: 
+>>> 4_06.bin #2 id=0x000E98CA max=31 tags=-
+EN: You suck too much.
+ID: 
+>>> 4_06.bin #3 id=0x0030A3DF max=80 tags=-
+EN: Here take this glue bottle. It's full of glue.
+ID: 
+>>> 4_06.bin #4 id=0x0030E771 max=62 tags=-
+EN: Hahahaha yeah.  It'll be super leet.
+ID: 
+>>> 4_06.bin #5 id=0x00316DFE max=67 tags=-
+EN: Hahaha. Funny and sad at the same time.
+ID: 
+>>> 4_06.bin #6 id=0x0051E4D6 max=52 tags=-
+EN: You dance real good for a boy.
+ID: 
+>>> 4_06.bin #7 id=0x00526E78 max=102 tags=-
+EN: What is going on you scrawny bunch of weaklivered chickens?
+ID: 
+>>> 4_06.bin #8 id=0x0052AEF3 max=19 tags=-
+EN: Go team go!
+ID: 
+>>> 4_06.bin #9 id=0x0052B28F max=55 tags=-
+EN: Well done. No pummeling for you.
+ID: 
+>>> 4_06.bin #10 id=0x0052F511 max=187 tags=-
+EN: Straight to business, eh? Ok, there's a switch box on the score board on the field. Get to it and switch it.
+ID: 
+>>> 4_06.bin #11 id=0x0053FEAA max=151 tags=-
+EN: Cut the crap Melvin.  It was sort of funny the first 20 times but it's getting old now.
+ID: 
+>>> 4_06.bin #12 id=0x0074BA07 max=135 tags=-
+EN: Careful.  Patrols are everywhere.  We are in grave danger at this very moment.
+ID: 
+>>> 4_06.bin #13 id=0x0074FF1C max=83 tags=-
+EN: Hey would you look at how much our mascot sucks?
+ID: 
+>>> 4_06.bin #14 id=0x007691DD max=67 tags=-
+EN: Do you take that medication from coach?
+ID: 
+>>> 4_06.bin #15 id=0x0096808B max=31 tags=-
+EN: Nasty.  I like it.
+ID: 
+>>> 4_06.bin #16 id=0x00974DC1 max=73 tags=-
+EN: And it'll blow up in Ted's face.  Not bad.
+ID: 
+>>> 4_06.bin #17 id=0x00B8D23E max=52 tags=-
+EN: Sounds easy.  What will it do?
+ID: 
+>>> 4_06.bin #18 id=0x00B9154C max=52 tags=-
+EN: Come on, do your little dance.
+ID: 
+>>> 4_06.bin #19 id=0x00B99742 max=71 tags=-
+EN: Hey mascot, do that awesome dance you do.
+ID: 
+>>> 4_06.bin #20 id=0x00BB29FE max=62 tags=-
+EN: Alright guys, let's hit the showers.
+ID: 
+>>> 4_06.bin #21 id=0x00DBA4E8 max=73 tags=-
+EN: Guys! Our mascot's trying to embarrass us!
+ID: 
+>>> 4_06.bin #22 id=0x00FEFDA1 max=90 tags=-
+EN: Hey guys!  Our mascot hasn't been practicing enough!
+ID: 
+>>> 4_06.bin #23 id=0x00FEFE27 max=55 tags=-
+EN: I love it dude. You're so dorky.
+ID: 
+>>> 4_06.bin #24 id=0x00FF83B6 max=147 tags=-
+EN: Go create a sticky situation on the team benches. Get it? Hehehe. A sticky situation.
+ID: 
+>>> 4_06.bin #25 id=0x011FB886 max=38 tags=-
+EN: Come on, dance for us.
+ID: 
+>>> 4_06.bin #26 id=0x012040A5 max=27 tags=-
+EN: Not good enough.
+ID: 
+>>> 4_06.bin #27 id=0x01214C40 max=22 tags=-
+EN: Interception!
+ID: 
+>>> 4_06.bin #28 id=0x01428E3D max=64 tags=-
+EN: Strategy meeting coming up.  Lets go.
+ID: 
+>>> 4_06.bin #29 id=0x014399DE max=52 tags=-
+EN: Alright done.  Lets go change.
+ID: 
+>>> 4_06.bin #30 id=0x0B2C1A4F max=76 tags=-
+EN: Did you forget what I said about messing up?
+ID: 
+>>> 4_06.bin #31 id=0x0B2CE373 max=17 tags=-
+EN: All right.
+ID: 
+>>> 4_06.bin #32 id=0x0B2E3196 max=126 tags=-
+EN: This is not the time for mascot antics you feckless bum.  Get outta here!
+ID: 
+>>> 4_06.bin #33 id=0x0B2E331E max=97 tags=-
+EN: This isn't a game mascot boy.  Quit your prancing about.
+ID: 
+>>> 4_06.bin #34 id=0x119C0E9F max=81 tags=-
+EN: Mr. Burton has a new playbook for the big game.
+ID: 
+>>> 4_06.bin #35 id=0x11BD942E max=53 tags=-
+EN: You'll dance for me, won't you?
+ID: 
+>>> 4_06.bin #36 id=0x11BE9FCB max=50 tags=-
+EN: Yeah boy. You sure can dance.
+ID: 
+>>> 4_06.bin #37 id=0x11BEE252 max=73 tags=-
+EN: Guys!  The mascot boy's screwing up again.
+ID: 
+>>> 4_06.bin #38 id=0x11BF65D6 max=59 tags=-
+EN: What the hell are you girls doing?
+ID: 
+>>> 4_06.bin #39 id=0x11BF66DE max=165 tags=-
+EN: Agent Bull, before I give you any sensitive information I must ask you for the secret password.
+ID: 
+>>> 4_06.bin #40 id=0x11BFA9E5 max=97 tags=-
+EN: You guys are a bunch of no good weak wristed damn wimps!
+ID: 
+>>> 4_06.bin #41 id=0x11E024CD max=60 tags=-
+EN: You suck.  I'm gonna kick your ass.
+ID: 
+>>> 4_06.bin #42 id=0x12022D52 max=80 tags=-
+EN: You!  Mascot boy!  Get the hell offa my field.
+ID: 
+>>> 4_06.bin #43 id=0x120270DE max=106 tags=-
+EN: Work your asses off, boys.  I gotta reprogram the scoreboard.
+ID: 
+>>> 4_06.bin #44 id=0x1202B3ED max=57 tags=-
+EN: You better get better real quick.
+ID: 
+>>> 4_06.bin #45 id=0x1202B56E max=43 tags=-
+EN: Only jocks beat the bull!
+ID: 
+>>> 4_06.bin #46 id=0x1203C112 max=120 tags=-
+EN: The football game will be good, but not as good as a wrestling match.
+ID: 
+>>> 4_06.bin #47 id=0x12044417 max=113 tags=-
+EN: Your quest, young Jimmy is perilous but the rewards are glorious.
+ID: 
+>>> 4_06.bin #48 id=0x12254717 max=102 tags=-
+EN: There's a rumor that someone is going to screw up the game.
+ID: 
+>>> 4_06.bin #49 id=0x1248162B max=48 tags=-
+EN: Thanks Bucky.  Now get lost.
+ID: 
+>>> 4_06.bin #50 id=0x12485AC2 max=27 tags=-
+EN: Yeah.  I got it.
+ID: 
+>>> 4_06.bin #51 id=0x12695C44 max=114 tags=-
+EN: Is it, quit messing around before I lose my patience and hurt you?
+ID: 
+>>> 4_06.bin #52 id=0x126A6653 max=29 tags=-
+EN: Dance for me boy!
+ID: 
+>>> 4_06.bin #53 id=0x126AA8DE max=41 tags=-
+EN: You should come this way
+ID: 
+>>> 4_06.bin #54 id=0x128BA9D6 max=40 tags=-
+EN: Come on, you can do it.
+ID: 
+>>> 4_06.bin #55 id=0x128C2BD7 max=45 tags=-
+EN: Yu-uck! Like sicky yu-UCK!
+ID: 
+>>> 4_06.bin #56 id=0x128D37FD max=27 tags=-
+EN: Come on!  Dance!
+ID: 
+>>> 4_06.bin #57 id=0x13BA9F5A max=36 tags=-
+EN: Go to the school gym.
+ID: 
+>>> 4_06.bin #58 id=0x13BA9F5B max=55 tags=-
+EN: Enhance the jock's sports drink.
+ID: 
+>>> 4_06.bin #59 id=0x13BA9F5D max=38 tags=-
+EN: Sports drink enhanced.
+ID: 
+>>> 4_06.bin #60 id=0x13BA9F5E max=36 tags=-
+EN: Leave the school gym.
+ID: 
+>>> 4_06.bin #61 id=0x13FF3A90 max=69 tags=-
+EN: Swap the game ball with the rigged ball.
+ID: 
+>>> 4_06.bin #62 id=0x13FF3A92 max=43 tags=-
+EN: You lost the rigged ball.
+ID: 
+>>> 4_06.bin #63 id=0x13FF3A93 max=38 tags=-
+EN: Pick up the game ball.
+ID: 
+>>> 4_06.bin #64 id=0x13FF3A95 max=53 tags=-
+EN: Put the rigged ball in the bag.
+ID: 
+>>> 4_06.bin #65 id=0x170E0C5A max=40 tags=~t~
+EN: ~t~ Hack the Scoreboard
+ID: 
+>>> 4_06.bin #66 id=0x1E169A82 max=74 tags=-
+EN: Dance in front of Thad to unlock the gates.
+ID: 
+>>> 4_06.bin #67 id=0x20B18B07 max=60 tags=~t~
+EN: Press ~t~ to plant the rigged ball.
+ID: 
+>>> 4_06.bin #68 id=0x21E1EF8C max=27 tags=-
+EN: Jock Respect -15
+ID: 
+>>> 4_06.bin #69 id=0x23890788 max=45 tags=-
+EN: Glue the player's benches.
+ID: 
+>>> 4_06.bin #70 id=0x2389078A max=31 tags=~t~
+EN: ~t~ Glue the Bench
+ID: 
+>>> 4_06.bin #71 id=0x2389078C max=20 tags=-
+EN: Bench Glued.
+ID: 
+>>> 4_06.bin #72 id=0x23AB5523 max=64 tags=-
+EN: Spread marbles on the football field.
+ID: 
+>>> 4_06.bin #73 id=0x23AB55A5 max=100 tags=-
+EN: Get more marbles from Melvin's stash behind the bleachers.
+ID: 
+>>> 4_06.bin #74 id=0x23CDA2BE max=34 tags=-
+EN: Hack the scoreboard.
+ID: 
+>>> 4_06.bin #75 id=0x23CDA2C3 max=52 tags=-
+EN: Operation trojan cow complete.
+ID: 
+>>> 4_06.bin #76 id=0x276C1B33 max=34 tags=-
+EN: Talk to nerd agents.
+ID: 
+>>> 4_06.bin #77 id=0x2782F0AA max=83 tags=~n~ ~n~ ~L1~ ~x~
+EN: Do the Cow Dance.~n~ ~n~Hold ~L1~ and press ~x~.
+ID: 
+>>> 4_06.bin #78 id=0x2A6EF49D max=40 tags=-
+EN: You attacked the nerds.
+ID: 
+>>> 4_06.bin #79 id=0x2C51EB4C max=40 tags=-
+EN: Talk to the nerd agent.
+ID: 
+>>> 4_06.bin #80 id=0x2C60433C max=53 tags=-
+EN: Get back to the school grounds.
+ID: 
+>>> 4_06.bin #81 id=0x2DEB7E99 max=31 tags=-
+EN: Objective Complete
+ID: 
+>>> 4_06.bin #82 id=0x2DEB7E9A max=50 tags=-
+EN: Talk to the final nerd agent.
+ID: 
+>>> 4_06.bin #83 id=0x378FA3F3 max=36 tags=-
+EN: Do your dance mascot!
+ID: 
+>>> 4_06.bin #84 id=0x378FE46E max=53 tags=-
+EN: Lets go get something to drink.
+ID: 
+>>> 4_06.bin #85 id=0x379027F9 max=64 tags=-
+EN: Scatter them over the football field.
+ID: 
+>>> 4_06.bin #86 id=0x379028FE max=36 tags=-
+EN: That's totally grody!
+ID: 
+>>> 4_06.bin #87 id=0x379137B3 max=60 tags=-
+EN: Be careful out there my brave bull.
+ID: 
+>>> 4_06.bin #88 id=0x37B27923 max=161 tags=-
+EN: It'll change the text of the scoreboard. I re-programmed it. You'll like it. The jocks won't.
+ID: 
+>>> 4_06.bin #89 id=0x37B34141 max=93 tags=-
+EN: God. And to imagine, you don't even get paid for this.
+ID: 
+>>> 4_06.bin #90 id=0x37B38449 max=8 tags=-
+EN: Nice.
+ID: 
+>>> 4_06.bin #91 id=0x3818D7D1 max=66 tags=-
+EN: Don't get caught with your pants down!
+ID: 
+>>> 4_06.bin #92 id=0x3818D9D6 max=36 tags=-
+EN: Please dance for me.!
+ID: 
+>>> 4_06.bin #93 id=0x383B6D0F max=149 tags=-
+EN: You're in grave danger of a knuckle sandwich if you don't get on with it, that's what.
+ID: 
+>>> 4_06.bin #94 id=0x383BAF90 max=161 tags=-
+EN: Here's a ball we've rigged.  Get to the shed by the field and swap it for the real game ball.
+ID: 
+>>> 4_06.bin #95 id=0x383C782B max=73 tags=-
+EN: Could you like get out of our locker room?
+ID: 
+>>> 4_06.bin #96 id=0x383D3EB3 max=45 tags=-
+EN: You still any good mascot?
+ID: 
+>>> 4_06.bin #97 id=0x385DFC26 max=64 tags=-
+EN: Hahaha. Man. I'm so glad I'm not you.
+ID: 
+>>> 4_06.bin #98 id=0x385F07C7 max=33 tags=-
+EN: Yeay school spirit!
+ID: 
+>>> 4_06.bin #99 id=0x38723606 max=100 tags=-
+EN: Get the dog away from the bag so you can access it safely.
+ID: 
+>>> 4_06.bin #100 id=0x387FC1A4 max=41 tags=-
+EN: This is too much for me.
+ID: 
+>>> 4_06.bin #101 id=0x387FC53C max=52 tags=-
+EN: That's what I'm talking about.
+ID: 
+>>> 4_06.bin #102 id=0x388003AA max=48 tags=-
+EN: You're so dorky.  I love it.
+ID: 
+>>> 4_06.bin #103 id=0x38808E52 max=55 tags=-
+EN: You suck.  You earned a beating.
+ID: 
+>>> 4_06.bin #104 id=0x38821DFC max=71 tags=-
+EN: Not bad. Maybe you should join our squad.
+ID: 
+>>> 4_06.bin #105 id=0x51D4FAD6 max=52 tags=-
+EN: That Frisbee might be helpful.
+ID: 
+>>> 4_06.bin #106 id=0x624C6A80 max=71 tags=-
+EN: Dance in front of jocks to distract them.
+ID: 
+>>> 4_06.bin #107 id=0x624C6A81 max=156 tags=~R2~ ~s~
+EN: Press ~R2~ + ~s~ to start the cow dance, followed by the prompted button presses to dance.
+ID: 
+>>> 4_06.bin #108 id=0x624C6A82 max=125 tags=~R2~
+EN: Press ~R2~ to stop the Cow Dance, but be careful it will fail the dance.
+ID: 
+>>> 4_06.bin #109 id=0x624C6A86 max=111 tags=-
+EN: Use the Cow Dance to distract the jocks and avoid fighting them.
+ID: 
+>>> 4_06.bin #110 id=0x63817361 max=48 tags=-
+EN: You left the school grounds.
+ID: 
+>>> 4_06.bin #111 id=0x6E80A283 max=62 tags=-
+EN: I keep forgetting how dorky that is.
+ID: 
+>>> 4_06.bin #112 id=0x6EA1E482 max=78 tags=-
+EN: You are ridiculous, yet amusing.  Well done. 
+ID: 
+>>> 4_06.bin #113 id=0x6EA43ECE max=120 tags=-
+EN: Did you hear how that other team all went to a nudist beach together?
+ID: 
+>>> 4_06.bin #114 id=0x6EC42E89 max=106 tags=-
+EN: Where the hell are you girls running off to?!  GET BACK HERE!
+ID: 
+>>> 4_06.bin #115 id=0x6EC53BB2 max=52 tags=-
+EN: Come on mascot, do your thing.
+ID: 
+>>> 4_06.bin #116 id=0x6EC580C0 max=86 tags=-
+EN: Hey, remember when I used to kick your ass mascot?
+ID: 
+>>> 4_06.bin #117 id=0x6EC64753 max=100 tags=-
+EN: Man, I think the nerds still have those pictures of Mandy.
+ID: 
+>>> 4_06.bin #118 id=0x6EE6C238 max=74 tags=-
+EN: Not bad for a guy in a furry animal outfit.
+ID: 
+>>> 4_06.bin #119 id=0x6EE6C23D max=165 tags=-
+EN: The jocks keep their game sports drink in a cooler.  Go urinate in it. Enhance it, if you will.
+ID: 
+>>> 4_06.bin #120 id=0x6EE78CDE max=120 tags=-
+EN: Get off the field you costumed freak.  We're running a practice here!
+ID: 
+>>> 4_06.bin #121 id=0x6EE80F58 max=90 tags=-
+EN: Everybody!  The mascot's trying to make us look bad!
+ID: 
+>>> 4_06.bin #122 id=0x6EE854F5 max=69 tags=-
+EN: You know what happens when you screw up.
+ID: 
+>>> 4_06.bin #123 id=0x6F08CB44 max=20 tags=-
+EN: So pathetic.
+ID: 
+>>> 4_06.bin #124 id=0x6F09115F max=29 tags=-
+EN: Haha. Funny joke.
+ID: 
+>>> 4_06.bin #125 id=0x6F0A5BEE max=73 tags=-
+EN: Time to dance, and you better not mess up.
+ID: 
+>>> 4_06.bin #126 id=0x6F2CF027 max=57 tags=-
+EN: What'd you do to our real mascot?
+ID: 
+>>> 4_06.bin #127 id=0x6F4EF8AE max=36 tags=-
+EN: Let's see your moves.
+ID: 
+>>> 4_06.bin #128 id=0x6F6FF617 max=73 tags=-
+EN: Hey, you!  What do you think you're doing?
+ID: 
+>>> 4_06.bin #129 id=0x6F70BF37 max=55 tags=-
+EN: What are you doing to the Bull?!
+ID: 
+>>> 4_06.bin #130 id=0x6F70C035 max=40 tags=-
+EN: Hey Jimmy. Nice outfit.
+ID: 
+>>> 4_06.bin #131 id=0x6F714755 max=76 tags=-
+EN: Last one in the locker room is a rotten egg.
+ID: 
+>>> 4_06.bin #132 id=0x6F7148D8 max=114 tags=-
+EN: I'm so going to kick ass in this game.  I'm on the top of my game.
+ID: 
+>>> 4_06.bin #133 id=0x6F7187CB max=93 tags=-
+EN: Hey guys, I think our mascot is going to embarrass us.
+ID: 
+>>> 4_06.bin #134 id=0x6F71CE6A max=36 tags=-
+EN: Nice work mascot-boy.
+ID: 
+>>> 4_06.bin #135 id=0x6F9202B4 max=60 tags=-
+EN: Hey Bucky, tell me what I gotta do.
+ID: 
+>>> 4_06.bin #136 id=0x6F9245BC max=168 tags=-
+EN: Yeah I know.  Shows off my figure doesn't it?  But enough about me, how do I mess up those Jocks?
+ID: 
+>>> 4_06.bin #137 id=0x6F93D667 max=92 tags=-
+EN: Ha ha. No.  But it will do.  Okay, here's the deal...
+ID: 
+>>> 4_06.bin #138 id=0x6F941AFC max=74 tags=-
+EN: Alright gotta get a plan.  What's the plan?
+ID: 
+>>> 4_06.bin #139 id=0x6FB59EFD max=43 tags=-
+EN: You!  What are you doing?
+ID: 
+
+>>> 4_07.bin #0 id=0x11BE1B46 max=62 tags=-
+EN: Hahaha... ok... you're off the hook.
+ID: 
+>>> 4_07.bin #1 id=0x11BF68E7 max=20 tags=-
+EN: Dance.  Now.
+ID: 
+>>> 4_07.bin #2 id=0x11E13070 max=85 tags=-
+EN: You know the rules.  Screw up and you get worked.
+ID: 
+>>> 4_07.bin #3 id=0x12AD6CC5 max=73 tags=-
+EN: Hahaha.... that stupid dance cracks me up.
+ID: 
+>>> 4_07.bin #4 id=0x37906F15 max=43 tags=-
+EN: Dance for me Bull, dance!
+ID: 
+>>> 4_07.bin #5 id=0x385F4B54 max=76 tags=-
+EN: I'll give you a little reminder to not suck.
+ID: 
+
+>>> 4_B1.bin #0 id=0x000EDD5F max=86 tags=-
+EN: Your brawn is no match for my superior technology.
+ID: 
+>>> 4_B1.bin #1 id=0x00968423 max=144 tags=-
+EN: No one appreciates an intelligent personality around here.  No one.  It isn't fair.
+ID: 
+>>> 4_B1.bin #2 id=0x00B998CA max=90 tags=-
+EN: This is just a prototype... soon we'll ALL have one.
+ID: 
+>>> 4_B1.bin #3 id=0x00FF8227 max=45 tags=-
+EN: Hahaha!  You'll like this!
+ID: 
+>>> 4_B1.bin #4 id=0x09A2EC5D max=29 tags=-
+EN: Nerd Respect +100
+ID: 
+>>> 4_B1.bin #5 id=0x12470D9C max=76 tags=-
+EN: Yeah... I have chicken legs.  So what?  Huh?
+ID: 
+>>> 4_B1.bin #6 id=0x1248193B max=81 tags=-
+EN: Why do you have to be such a bully Jimmy?  Why?
+ID: 
+>>> 4_B1.bin #7 id=0x128CF5F4 max=38 tags=-
+EN: This is for you Jimmy!
+ID: 
+>>> 4_B1.bin #8 id=0x2A20ABA9 max=50 tags=-
+EN: Destroy the power generators.
+ID: 
+>>> 4_B1.bin #9 id=0x383C761B max=57 tags=-
+EN: Can you even SPELL potato, Jimmy?
+ID: 
+>>> 4_B1.bin #10 id=0x385FCFDD max=106 tags=-
+EN: You guys treat us nerds like dirt.  One day you'll regret it!
+ID: 
+>>> 4_B1.bin #11 id=0x45684B71 max=67 tags=-
+EN: The Spud Gun is available in your room.
+ID: 
+>>> 4_B1.bin #12 id=0x6EA1E16C max=123 tags=-
+EN: Can't we all just get along?  No!  We can't!  Because you're a bastard!
+ID: 
+>>> 4_B1.bin #13 id=0x6F2C2581 max=45 tags=-
+EN: Oh you'll like this Jimmy!
+ID: 
+>>> 4_B1.bin #14 id=0x6F4D6800 max=165 tags=-
+EN: You think it's funny now, but one day I'll invent a better nuclear bomb.  Then you'll be sorry.
+ID: 
+>>> 4_B1.bin #15 id=0x6F4DAB8B max=38 tags=-
+EN: Got a present for you!
+ID: 
+>>> 4_B1.bin #16 id=0x6F7039A5 max=48 tags=-
+EN: Watch out!  Flying potatoes!
+ID: 
+>>> 4_B1.bin #17 id=0x6F70C1C2 max=71 tags=-
+EN: One day I'll be rich and you'll be sorry!
+ID: 
+>>> 4_B1.bin #18 id=0x6F928638 max=90 tags=-
+EN: You'll never take me alive!  Never, you hear, never!
+ID: 
+
+>>> 4_B2.bin #0 id=0x000FA886 max=52 tags=-
+EN: Got grass in your teeth again?
+ID: 
+>>> 4_B2.bin #1 id=0x00747782 max=29 tags=-
+EN: Incoming captain.
+ID: 
+>>> 4_B2.bin #2 id=0x00968113 max=45 tags=-
+EN: Opposition has possession!
+ID: 
+>>> 4_B2.bin #3 id=0x00970723 max=6 tags=-
+EN: Hey!
+ID: 
+>>> 4_B2.bin #4 id=0x00DCAD7B max=27 tags=-
+EN: Cover your face!
+ID: 
+>>> 4_B2.bin #5 id=0x00DD340C max=8 tags=-
+EN: Pass!
+ID: 
+>>> 4_B2.bin #6 id=0x00FD68DA max=64 tags=-
+EN: Get over here!  I need some blocking!
+ID: 
+>>> 4_B2.bin #7 id=0x00FE7605 max=40 tags=-
+EN: You'll never get by me!
+ID: 
+>>> 4_B2.bin #8 id=0x00FF85BB max=52 tags=-
+EN: You're not going to like this!
+ID: 
+>>> 4_B2.bin #9 id=0x0142D0C3 max=31 tags=-
+EN: Get Hopkins!  Now!
+ID: 
+>>> 4_B2.bin #10 id=0x0B2C9DD3 max=38 tags=-
+EN: This is going to hurt!
+ID: 
+>>> 4_B2.bin #11 id=0x0B2DAA7D max=33 tags=-
+EN: Interference!  Now!
+ID: 
+>>> 4_B2.bin #12 id=0x0B2DAA7F max=13 tags=-
+EN: Captain!
+ID: 
+>>> 4_B2.bin #13 id=0x119CD83F max=71 tags=-
+EN: You think I'm tough?  Ted's even tougher.
+ID: 
+>>> 4_B2.bin #14 id=0x1202B36A max=19 tags=-
+EN: Tackle him!
+ID: 
+>>> 4_B2.bin #15 id=0x12254594 max=60 tags=-
+EN: You're messing with the best Jimmy!
+ID: 
+>>> 4_B2.bin #16 id=0x1247D7C4 max=45 tags=-
+EN: I'm getting tired of this!
+ID: 
+>>> 4_B2.bin #17 id=0x126959B1 max=6 tags=-
+EN: Ted!
+ID: 
+>>> 4_B2.bin #18 id=0x126A6449 max=19 tags=-
+EN: Substitute!
+ID: 
+>>> 4_B2.bin #19 id=0x126AA6D2 max=27 tags=-
+EN: You!  You're in!
+ID: 
+>>> 4_B2.bin #20 id=0x126AEDF4 max=8 tags=-
+EN: Here!
+ID: 
+>>> 4_B2.bin #21 id=0x17B4CA01 max=5 tags=-
+EN: Ted
+ID: 
+>>> 4_B2.bin #22 id=0x2A655C76 max=52 tags=-
+EN: Take out Ted's defensive line.
+ID: 
+>>> 4_B2.bin #23 id=0x2A655C77 max=62 tags=~n~ ~n~
+EN: This is your chance.~n~ ~n~Sack Ted.
+ID: 
+>>> 4_B2.bin #24 id=0x2B15DF46 max=137 tags=-
+EN: Dodge the balls that Ted throws, pick them up and throw them back at the jocks.
+ID: 
+>>> 4_B2.bin #25 id=0x37F81CF0 max=8 tags=-
+EN: Ball!
+ID: 
+>>> 4_B2.bin #26 id=0x37F860F7 max=50 tags=-
+EN: You're really pissing me off.
+ID: 
+>>> 4_B2.bin #27 id=0x37F8A2FE max=22 tags=-
+EN: Heads up Ted!
+ID: 
+>>> 4_B2.bin #28 id=0x383C3191 max=46 tags=-
+EN: This one's for you Hopkins!
+ID: 
+>>> 4_B2.bin #29 id=0x388089BD max=34 tags=-
+EN: Quick!  Replace him!
+ID: 
+>>> 4_B2.bin #30 id=0x38808A3B max=73 tags=-
+EN: Having difficulties standing up Jimmy boy?
+ID: 
+>>> 4_B2.bin #31 id=0x3881576F max=97 tags=-
+EN: You'll have to get through me before you can get to Ted!
+ID: 
+>>> 4_B2.bin #32 id=0x38A31BE7 max=19 tags=-
+EN: Watch this!
+ID: 
+>>> 4_B2.bin #33 id=0x6E812A1E max=45 tags=-
+EN: He's got a ball!  Get him.
+ID: 
+>>> 4_B2.bin #34 id=0x6EA1E400 max=43 tags=-
+EN: Jimmy, you ain't nothin'!
+ID: 
+>>> 4_B2.bin #35 id=0x6EC68DF0 max=46 tags=-
+EN: You lying down again Jimmy?
+ID: 
+>>> 4_B2.bin #36 id=0x6F2C2589 max=50 tags=-
+EN: Get him before he hits Damon!
+ID: 
+>>> 4_B2.bin #37 id=0x6F7187CA max=50 tags=-
+EN: My ball in your face Hopkins!
+ID: 
+>>> 4_B2.bin #38 id=0x6F720E5C max=40 tags=-
+EN: Better run now Hopkins!
+ID: 
+>>> 4_B2.bin #39 id=0x6FB44ECA max=43 tags=-
+EN: Having a hard time, wimp?
+ID: 
+>>> 4_B2.bin #40 id=0x6FB55DFC max=46 tags=-
+EN: You better watch out Jimmy!
+ID: 
+
+>>> 4_B3.bin #0 id=0x00DCF187 max=15 tags=-
+EN: Look out!
+ID: 
+>>> 4_B3.bin #1 id=0x0143144C max=6 tags=-
+EN: Ted!
+ID: 
+
+>>> 4_G4.bin #0 id=0x0015D7BE max=97 tags=-
+EN: That's it... I'm going to try out for the football team.
+ID: 
+>>> 4_G4.bin #1 id=0x009855CD max=66 tags=-
+EN: Good job young man. Oh look, I'm late.
+ID: 
+>>> 4_G4.bin #2 id=0x00BAE901 max=102 tags=-
+EN: I can't believe someone would cover up something like that.
+ID: 
+>>> 4_G4.bin #3 id=0x01435444 max=88 tags=-
+EN: You know, for a psychopath you're not a bad kisser.
+ID: 
+>>> 4_G4.bin #4 id=0x0143DDEA max=111 tags=-
+EN: I'm so going to have a dream about her tonight.  I just know it.
+ID: 
+>>> 4_G4.bin #5 id=0x0B2D6982 max=71 tags=-
+EN: Because you've been a very bad boy, Thad.
+ID: 
+>>> 4_G4.bin #6 id=0x119B0405 max=99 tags=-
+EN: That is her for sure... I recognize the mole on her back.
+ID: 
+>>> 4_G4.bin #7 id=0x119BCA16 max=66 tags=-
+EN: "Hey, I was looking at that you jerk."
+ID: 
+>>> 4_G4.bin #8 id=0x119D1BCC max=100 tags=-
+EN: I just can't figure out what it is they're trying to sell.
+ID: 
+>>> 4_G4.bin #9 id=0x1202B468 max=57 tags=-
+EN: Oh you are the sweetest boy ever.
+ID: 
+>>> 4_G4.bin #10 id=0x1202F565 max=85 tags=-
+EN: Seems like there's just no shame left these days.
+ID: 
+>>> 4_G4.bin #11 id=0x12033C86 max=123 tags=-
+EN: I wonder Mandy...  if I bought you expensive jewelry would you be mine?
+ID: 
+>>> 4_G4.bin #12 id=0x120448AE max=46 tags=-
+EN: What you do that for Jimmy?
+ID: 
+>>> 4_G4.bin #13 id=0x126A64CF max=62 tags=-
+EN: Hey...  get out of here you pervert.
+ID: 
+>>> 4_G4.bin #14 id=0x126AA962 max=154 tags=-
+EN: Oh no.  You've been defaced.  Luckily I have an almost unlimited supply of fresh posters.
+ID: 
+>>> 4_G4.bin #15 id=0x126AEB66 max=111 tags=-
+EN: What a lovely looking young lady... and what a charming out fit.
+ID: 
+>>> 4_G4.bin #16 id=0x12735B67 max=48 tags=-
+EN: Do not leave Bullworth Town.
+ID: 
+>>> 4_G4.bin #17 id=0x128C2F6C max=151 tags=-
+EN: Oh Mandy...  you're so pretty.  I wish you were my cousin...  then daddy wouldn't mind.
+ID: 
+>>> 4_G4.bin #18 id=0x128C72F6 max=41 tags=-
+EN: You're just saying that.
+ID: 
+>>> 4_G4.bin #19 id=0x26F80A28 max=34 tags=-
+EN: Buy more spray cans.
+ID: 
+>>> 4_G4.bin #20 id=0x28EAFE99 max=52 tags=-
+EN: Tag over the posters of Mandy.
+ID: 
+>>> 4_G4.bin #21 id=0x28EAFE9A max=50 tags=-
+EN: Meet Mandy by the boys' dorm.
+ID: 
+>>> 4_G4.bin #22 id=0x291A447A max=33 tags=-
+EN: You attacked Mandy.
+ID: 
+>>> 4_G4.bin #23 id=0x3790B1A3 max=114 tags=-
+EN: Someone covered you up Mandy?  Don't worry, I have a fresh poster.
+ID: 
+>>> 4_G4.bin #24 id=0x3791BC36 max=93 tags=-
+EN: That is not an appropriate costume, I shouldn't think.
+ID: 
+>>> 4_G4.bin #25 id=0x37B2750C max=55 tags=-
+EN: Man... I just love cheerleaders.
+ID: 
+>>> 4_G4.bin #26 id=0x37B2FB21 max=69 tags=-
+EN: That's what I'm talking about.  Oh yeah.
+ID: 
+>>> 4_G4.bin #27 id=0x37D5D0DE max=66 tags=-
+EN: These posters are all over town today.
+ID: 
+>>> 4_G4.bin #28 id=0x3819A2F1 max=120 tags=-
+EN: That's what's nice about poorer people... they have less inhibitions.
+ID: 
+>>> 4_G4.bin #29 id=0x383C339A max=90 tags=-
+EN: One day I'll get enough money to take her on a date.
+ID: 
+>>> 4_G4.bin #30 id=0x385F07C6 max=73 tags=-
+EN: Heh... I'd like me a piece of that action.
+ID: 
+>>> 4_G4.bin #31 id=0x55C6C52B max=34 tags=-
+EN: You ran out of time.
+ID: 
+>>> 4_G4.bin #32 id=0x680926DC max=41 tags=-
+EN: You left Bullworth Town.
+ID: 
+>>> 4_G4.bin #33 id=0x6C09C457 max=26 tags=-
+EN: Jock Respect +5
+ID: 
+>>> 4_G4.bin #34 id=0x6C09C45B max=27 tags=-
+EN: Nerd Respect -10
+ID: 
+>>> 4_G4.bin #35 id=0x6E37FDFC max=53 tags=-
+EN: Thad cleaned up another poster.
+ID: 
+>>> 4_G4.bin #36 id=0x6E801DFE max=100 tags=-
+EN: I'll show you that I mean it Jimmy, just give me a chance.
+ID: 
+>>> 4_G4.bin #37 id=0x6E80E50F max=83 tags=-
+EN: All right Mandy, I've fixed your little problem.
+ID: 
+>>> 4_G4.bin #38 id=0x6E8129A1 max=106 tags=-
+EN: That looks like it was taken inside the Bullworth girls dorm.
+ID: 
+>>> 4_G4.bin #39 id=0x6E816CA9 max=85 tags=-
+EN: Good thing my wife didn't see me looking at that.
+ID: 
+>>> 4_G4.bin #40 id=0x6E81F33C max=153 tags=-
+EN: What do you see in those meat-head jocks?  They don't have money and breeding like I do.
+ID: 
+>>> 4_G4.bin #41 id=0x6EA223F0 max=48 tags=-
+EN: Mandy sure is sweet looking.
+ID: 
+>>> 4_G4.bin #42 id=0x6EA2AD1B max=118 tags=-
+EN: You can say what you want about the jocks, but their girls are fine.
+ID: 
+>>> 4_G4.bin #43 id=0x6EA331A1 max=50 tags=-
+EN: Yeah... for sure.  Bye Jimmy.
+ID: 
+>>> 4_G4.bin #44 id=0x6EA3BABF max=71 tags=-
+EN: Who did this?  Some art-hater, obviously.
+ID: 
+>>> 4_G4.bin #45 id=0x6EC5C139 max=40 tags=-
+EN: What'd you do that for?
+ID: 
+>>> 4_G4.bin #46 id=0x6EC5C4D3 max=140 tags=-
+EN: There! Once your reputation has been destroyed, perhaps you'll date us commoners.
+ID: 
+>>> 4_G4.bin #47 id=0x6F09D86F max=57 tags=-
+EN: That's just highly inappropriate.
+ID: 
+>>> 4_G4.bin #48 id=0x6F0A18E7 max=116 tags=-
+EN: Hmm... perhaps I'll call her.  I'm sure my charm will win her over.
+ID: 
+>>> 4_G4.bin #49 id=0x6F0A5F88 max=41 tags=-
+EN: Thanks.  See you around?
+ID: 
+>>> 4_G4.bin #50 id=0x6F4D66FD max=66 tags=-
+EN: I wish my girlfriend looked like that.
+ID: 
+>>> 4_G4.bin #51 id=0x6F6FB624 max=93 tags=-
+EN: That was extremely rude.  I better teach you a lesson.
+ID: 
+>>> 4_G4.bin #52 id=0x6FB51867 max=43 tags=-
+EN: Is that... is that Mandy?
+ID: 
+>>> 4_G4.bin #53 id=0x6FB59DF6 max=57 tags=-
+EN: That's her real phone number too.
+ID: 
+>>> 4_G4.bin #54 id=0x6FBDF557 max=83 tags=-
+EN: Tag over the posters of Mandy in Bullworth Town.
+ID: 
+>>> 4_G4.bin #55 id=0x6FBDF5D1 max=46 tags=-
+EN: Clear out the school first.
+ID: 
+>>> 4_G4.bin #56 id=0x7807E42F max=34 tags=-
+EN: Mandy now likes you.
+ID: 
+
+>>> 4_G5.bin #0 id=0x11E1F676 max=81 tags=-
+EN: Man... Ted's going to so mad when he sees this.
+ID: 
+>>> 4_G5.bin #1 id=0x1248E25D max=80 tags=-
+EN: I guess Mandy isn't just for the team anymore.
+ID: 
+
+>>> 4_G6.bin #0 id=0x37D697EA max=71 tags=-
+EN: Someone's going to pay for this... later.
+ID: 
+>>> 4_G6.bin #1 id=0x6EC47315 max=133 tags=-
+EN: Who put these posters up?  I'm not sure if I should thank him or beat him up.
+ID: 
+
+>>> 4_S12.bin #0 id=0x0031F30C max=31 tags=-
+EN: Glad I could help.
+ID: 
+>>> 4_S12.bin #1 id=0x00DCAF84 max=62 tags=-
+EN: Thanks Jimmy, you really are a dear.
+ID: 
+>>> 4_S12.bin #2 id=0x04A84D20 max=13 tags=-
+EN: Necklace
+ID: 
+>>> 4_S12.bin #3 id=0x09920FBD max=33 tags=-
+EN: You have the dress.
+ID: 
+>>> 4_S12.bin #4 id=0x0B2D246E max=60 tags=-
+EN: Oh, you're so welcome Miss Philips.
+ID: 
+>>> 4_S12.bin #5 id=0x0F3C210B max=52 tags=-
+EN: Take the items to Ms. Philips.
+ID: 
+>>> 4_S12.bin #6 id=0x105166AA max=12 tags=-
+EN: Perfume
+ID: 
+>>> 4_S12.bin #7 id=0x11E0A7C9 max=20 tags=-
+EN: Smells good.
+ID: 
+>>> 4_S12.bin #8 id=0x255D7CF6 max=36 tags=-
+EN: You have the perfume.
+ID: 
+>>> 4_S12.bin #9 id=0x293959B0 max=33 tags=~a~
+EN: You dropped the ~a~
+ID: 
+>>> 4_S12.bin #10 id=0x2C520395 max=48 tags=~a~
+EN: Get the ~a~ back from Peanut
+ID: 
+>>> 4_S12.bin #11 id=0x36000730 max=116 tags=-
+EN: Peanut got the Gift. Get it from him before he reaches Ms. Philips.
+ID: 
+>>> 4_S12.bin #12 id=0x360437BA max=78 tags=-
+EN: Peanut beat you to Ms. Philips with the gift.
+ID: 
+>>> 4_S12.bin #13 id=0x3881DBFB max=22 tags=-
+EN: Thanks Jimmy.
+ID: 
+>>> 4_S12.bin #14 id=0x43E978FB max=33 tags=-
+EN: Pick up a necklace.
+ID: 
+>>> 4_S12.bin #15 id=0x44833392 max=27 tags=-
+EN: Pick up a dress.
+ID: 
+>>> 4_S12.bin #16 id=0x480C3C3C max=116 tags=-
+EN: Peanut has dropped the Gift. Retrieve it and get it to Ms. Philips.
+ID: 
+>>> 4_S12.bin #17 id=0x49D7B604 max=38 tags=-
+EN: You have the necklace.
+ID: 
+>>> 4_S12.bin #18 id=0x53595FB2 max=66 tags=-
+EN: Get the gift before Peanut gets to it.
+ID: 
+>>> 4_S12.bin #19 id=0x54387E73 max=36 tags=-
+EN: Pick up some perfume.
+ID: 
+>>> 4_S12.bin #20 id=0x673DD180 max=48 tags=-
+EN: Pick up Ms. Philips' things.
+ID: 
+>>> 4_S12.bin #21 id=0x6932BEEE max=8 tags=-
+EN: Dress
+ID: 
+>>> 4_S12.bin #22 id=0x6F920028 max=59 tags=-
+EN: A pearl necklace for Miss Philips.
+ID: 
+>>> 4_S12.bin #23 id=0x6F9289CF max=48 tags=-
+EN: You're great Jimmy.  Thanks.
+ID: 
+>>> 4_S12.bin #24 id=0x77887DE3 max=43 tags=-
+EN: You attacked Ms. Philips.
+ID: 
+
+>>> 5-01_SUB.bin #0 id=0x11942674 max=33 tags=-
+EN: This is a disgrace!
+ID: 
+>>> 5-01_SUB.bin #1 id=0x11942675 max=90 tags=-
+EN: It's appalling... I don't want plague! Or a pet rat!
+ID: 
+>>> 5-01_SUB.bin #2 id=0x11942676 max=43 tags=-
+EN: This is your fault Jimmy!
+ID: 
+>>> 5-01_SUB.bin #3 id=0x11942677 max=41 tags=-
+EN: Huh? What? No, it isn't.
+ID: 
+>>> 5-01_SUB.bin #4 id=0x11942678 max=55 tags=-
+EN: What are you guys talking about?
+ID: 
+>>> 5-01_SUB.bin #5 id=0x11942679 max=146 tags=-
+EN: The library is full of rats! And I've got my pre-pre-pre med tests next week, amigo!
+ID: 
+>>> 5-01_SUB.bin #6 id=0x1194267A max=40 tags=-
+EN: You're such a lame-o...
+ID: 
+>>> 5-01_SUB.bin #7 id=0x1194267B max=57 tags=-
+EN: Some king you turned out to be...
+ID: 
+>>> 5-01_SUB.bin #8 id=0x1194267C max=53 tags=-
+EN: Oh how I long for the old days.
+ID: 
+>>> 5-01_SUB.bin #9 id=0x119426F6 max=106 tags=-
+EN: Sure, we were laughed at and mercilessly bullied by everyone,
+ID: 
+>>> 5-01_SUB.bin #10 id=0x119426F7 max=118 tags=-
+EN: but at least you could study without fear of rodents coming near us!
+ID: 
+>>> 5-01_SUB.bin #11 id=0x119426F8 max=15 tags=-
+EN: Aaarghhh!
+ID: 
+>>> 5-01_SUB.bin #12 id=0x119426F9 max=46 tags=-
+EN: Oh my God! Oh my God! Help!
+ID: 
+>>> 5-01_SUB.bin #13 id=0x119426FA max=13 tags=-
+EN: Get off!
+ID: 
+>>> 5-01_SUB.bin #14 id=0x119426FB max=67 tags=-
+EN: Ugh, did you piss yourself again Algie?
+ID: 
+>>> 5-01_SUB.bin #15 id=0x119426FC max=69 tags=-
+EN: No! I swear! I spilled soda on myself...
+ID: 
+>>> 5-01_SUB.bin #16 id=0x119426FD max=64 tags=-
+EN: Soda. Right. What a bunch of sissies.
+ID: 
+>>> 5-01_SUB.bin #17 id=0x119426FE max=60 tags=-
+EN: Well, I'm not afraid of a few rats.
+ID: 
+>>> 5-01_SUB.bin #18 id=0x119426FF max=26 tags=-
+EN: Jeez. Pathetic.
+ID: 
+
+>>> 5-02B_SUB.bin #0 id=0x03AE30F3 max=55 tags=-
+EN: Well, pauper, what did you find?
+ID: 
+>>> 5-02B_SUB.bin #1 id=0x03AE30F4 max=52 tags=-
+EN: Yeah... who took our trophies?
+ID: 
+>>> 5-02B_SUB.bin #2 id=0x03AE30F5 max=69 tags=-
+EN: Don't tell me... it was the tooth fairy.
+ID: 
+>>> 5-02B_SUB.bin #3 id=0x03AE30F6 max=139 tags=-
+EN: Yeah... either it was the tooth fairy, or the greaseballs... I wonder which one!
+ID: 
+>>> 5-02B_SUB.bin #4 id=0x03AE30F7 max=116 tags=-
+EN: Actually, trust fund babies - it was neither. It was those townies.
+ID: 
+>>> 5-02B_SUB.bin #5 id=0x03AE30F8 max=24 tags=-
+EN: Which townies?
+ID: 
+>>> 5-02B_SUB.bin #6 id=0x03AE30F9 max=64 tags=-
+EN: The ones who hang out by the factory.
+ID: 
+>>> 5-02B_SUB.bin #7 id=0x03AE30FA max=114 tags=-
+EN: Them? Why would they steal our trophies? Don't talk crap, Hopkins.
+ID: 
+>>> 5-02B_SUB.bin #8 id=0x03AE30FB max=69 tags=-
+EN: I'm not. I've got a picture to prove it.
+ID: 
+>>> 5-02B_SUB.bin #9 id=0x03AE3175 max=73 tags=-
+EN: Why? They don't have any problems with us.
+ID: 
+>>> 5-02B_SUB.bin #10 id=0x03AE3176 max=132 tags=-
+EN: Yeah, poor kids just love rich kids who act like stuck-up jerks, don't they?
+ID: 
+>>> 5-02B_SUB.bin #11 id=0x03AE3177 max=64 tags=-
+EN: Listen, you over-fortunate numbskull,
+ID: 
+>>> 5-02B_SUB.bin #12 id=0x03AE3178 max=90 tags=-
+EN: they did everything. Put Johnny Vincent in the home,
+ID: 
+>>> 5-02B_SUB.bin #13 id=0x03AE3179 max=74 tags=-
+EN: let the rats out of the library, everything
+ID: 
+>>> 5-02B_SUB.bin #14 id=0x03AE317A max=45 tags=-
+EN: - including your trophies.
+ID: 
+>>> 5-02B_SUB.bin #15 id=0x03AE317B max=6 tags=-
+EN: Why?
+ID: 
+>>> 5-02B_SUB.bin #16 id=0x03AE317C max=46 tags=-
+EN: Because I listened to Gary.
+ID: 
+>>> 5-02B_SUB.bin #17 id=0x03AE317D max=34 tags=-
+EN: So it is your fault.
+ID: 
+>>> 5-02B_SUB.bin #18 id=0x03AE317E max=41 tags=-
+EN: No, it was Gary's fault.
+ID: 
+>>> 5-02B_SUB.bin #19 id=0x03AE31F8 max=78 tags=-
+EN: You my friend have got delusions of grandeur.
+ID: 
+>>> 5-02B_SUB.bin #20 id=0x03AE31F9 max=53 tags=-
+EN: Nobody cares about you or Gary.
+ID: 
+>>> 5-02B_SUB.bin #21 id=0x03AE31FA max=53 tags=-
+EN: You're ridiculous. Come on Bif,
+ID: 
+>>> 5-02B_SUB.bin #22 id=0x03AE31FB max=123 tags=-
+EN: let's leave this 'king of the school' to his pathetic little fantasies.
+ID: 
+>>> 5-02B_SUB.bin #23 id=0x03AE31FC max=45 tags=-
+EN: You are an idiot, Hopkins.
+ID: 
+>>> 5-02B_SUB.bin #24 id=0x03AE31FD max=38 tags=-
+EN: I've got a photograph.
+ID: 
+>>> 5-02B_SUB.bin #25 id=0x03AE31FE max=80 tags=-
+EN: You know what you can do with that, don't you?
+ID: 
+
+>>> 5-02_SUB.bin #0 id=0x2AA56C15 max=40 tags=-
+EN: Oh, here he is! Mr Big!
+ID: 
+>>> 5-02_SUB.bin #1 id=0x2AA56C16 max=41 tags=-
+EN: Yeah, it was you, creep!
+ID: 
+>>> 5-02_SUB.bin #2 id=0x2AA56C17 max=20 tags=-
+EN: What was me?
+ID: 
+>>> 5-02_SUB.bin #3 id=0x2AA56C18 max=48 tags=-
+EN: Don't play innocent with us.
+ID: 
+>>> 5-02_SUB.bin #4 id=0x2AA56C19 max=80 tags=-
+EN: I tried that when father caught me with nanny.
+ID: 
+>>> 5-02_SUB.bin #5 id=0x2AA56C1A max=48 tags=-
+EN: He gave me a good thrashing,
+ID: 
+>>> 5-02_SUB.bin #6 id=0x2AA56C1B max=71 tags=-
+EN: and I've got half a mind to give you one.
+ID: 
+>>> 5-02_SUB.bin #7 id=0x2AA56C1C max=57 tags=-
+EN: Hey, look, just get to the point.
+ID: 
+>>> 5-02_SUB.bin #8 id=0x2AA56C1D max=71 tags=-
+EN: Someone stole our boxing trophies, buddy.
+ID: 
+>>> 5-02_SUB.bin #9 id=0x2AA56C97 max=34 tags=-
+EN: They were heirlooms.
+ID: 
+>>> 5-02_SUB.bin #10 id=0x2AA56C98 max=64 tags=-
+EN: Well it wasn't me rich boy, so relax.
+ID: 
+>>> 5-02_SUB.bin #11 id=0x2AA56C99 max=67 tags=-
+EN: Well if it wasn't you, then who was it?
+ID: 
+>>> 5-02_SUB.bin #12 id=0x2AA56C9A max=53 tags=-
+EN: I bet it was those greaseballs.
+ID: 
+>>> 5-02_SUB.bin #13 id=0x2AA56C9B max=60 tags=-
+EN: I know it! They've always hated us.
+ID: 
+>>> 5-02_SUB.bin #14 id=0x2AA56C9C max=66 tags=-
+EN: So much for peace in our time, pauper!
+ID: 
+>>> 5-02_SUB.bin #15 id=0x2AA56C9D max=46 tags=-
+EN: Just great. Let's get them.
+ID: 
+>>> 5-02_SUB.bin #16 id=0x2AA56C9E max=111 tags=-
+EN: Yes, it's time to teach those poor, disrespectful scum a lesson.
+ID: 
+>>> 5-02_SUB.bin #17 id=0x2AA56C9F max=62 tags=-
+EN: Wait... relax. Maybe it wasn't them.
+ID: 
+>>> 5-02_SUB.bin #18 id=0x2AA56CA0 max=45 tags=-
+EN: Maybe it was someone else?
+ID: 
+>>> 5-02_SUB.bin #19 id=0x2AA56D1A max=57 tags=-
+EN: Nobody hates us, apart from them.
+ID: 
+>>> 5-02_SUB.bin #20 id=0x2AA56D1B max=93 tags=-
+EN: Oh yeah they do, everyone hates you, you're all awful!
+ID: 
+>>> 5-02_SUB.bin #21 id=0x2AA56D1C max=52 tags=-
+EN: Oh, la-de-da, now he tells us!
+ID: 
+>>> 5-02_SUB.bin #22 id=0x2AA56D1D max=45 tags=-
+EN: You are pathetic, Hopkins.
+ID: 
+>>> 5-02_SUB.bin #23 id=0x2AA56D1E max=60 tags=-
+EN: You're not a leader. Out of my way.
+ID: 
+>>> 5-02_SUB.bin #24 id=0x2AA56D1F max=57 tags=-
+EN: Come on, men. Let's go! It's war!
+ID: 
+>>> 5-02_SUB.bin #25 id=0x2AA56D20 max=40 tags=-
+EN: OK, hold on. Wait here.
+ID: 
+>>> 5-02_SUB.bin #26 id=0x2AA56D21 max=90 tags=-
+EN: I'll go get your trophy back from those greaseballs.
+ID: 
+>>> 5-02_SUB.bin #27 id=0x2AA56D22 max=13 tags=-
+EN: Ah, man!
+ID: 
+
+>>> 5-03_SUB.bin #0 id=0x43B6B1B6 max=31 tags=-
+EN: It's not my fault.
+ID: 
+>>> 5-03_SUB.bin #1 id=0x43B6B1B7 max=62 tags=-
+EN: Well, where'd he go then, you tramp?
+ID: 
+>>> 5-03_SUB.bin #2 id=0x43B6B1B8 max=41 tags=-
+EN: Who you calling a tramp?
+ID: 
+>>> 5-03_SUB.bin #3 id=0x43B6B1B9 max=111 tags=-
+EN: I loved Johnny, not exclusively I'll grant you, but I loved him!
+ID: 
+>>> 5-03_SUB.bin #4 id=0x43B6B1BA max=24 tags=-
+EN: Now he's gone.
+ID: 
+>>> 5-03_SUB.bin #5 id=0x43B6B1BB max=36 tags=-
+EN: Hey, what's going on?
+ID: 
+>>> 5-03_SUB.bin #6 id=0x43B6B1BC max=92 tags=-
+EN: Johnny's disappeared! Gone crazy, abducted by aliens!
+ID: 
+>>> 5-03_SUB.bin #7 id=0x43B6B1BD max=45 tags=-
+EN: I bet it was you, Hopkins.
+ID: 
+>>> 5-03_SUB.bin #8 id=0x43B6B1BE max=100 tags=-
+EN: Yeah, since you turned up, everything's gone really weird.
+ID: 
+>>> 5-03_SUB.bin #9 id=0x43B6B238 max=33 tags=-
+EN: King of the school.
+ID: 
+>>> 5-03_SUB.bin #10 id=0x43B6B239 max=104 tags=-
+EN: Who's the daddio now? Huh? My love has gone! Find him, king.
+ID: 
+>>> 5-03_SUB.bin #11 id=0x43B6B23A max=92 tags=-
+EN: Quit poking me. You're both acting crazy. Cut it out.
+ID: 
+>>> 5-03_SUB.bin #12 id=0x43B6B23B max=48 tags=-
+EN: Now tell me, where's Johnny?
+ID: 
+>>> 5-03_SUB.bin #13 id=0x43B6B23C max=55 tags=-
+EN: I don't know. Nobody's seen him.
+ID: 
+>>> 5-03_SUB.bin #14 id=0x43B6B23D max=123 tags=-
+EN: He got a little broken-hearted after we split up but it's not my fault!
+ID: 
+>>> 5-03_SUB.bin #15 id=0x43B6B23E max=130 tags=-
+EN: Someone said they saw a couple of asylum orderlies driving up to his house,
+ID: 
+>>> 5-03_SUB.bin #16 id=0x43B6B23F max=64 tags=-
+EN: but you know how people love to talk.
+ID: 
+>>> 5-03_SUB.bin #17 id=0x43B6B240 max=34 tags=-
+EN: Johnny wasn't crazy.
+ID: 
+>>> 5-03_SUB.bin #18 id=0x43B6B241 max=29 tags=-
+EN: Asylum orderlies?
+ID: 
+>>> 5-03_SUB.bin #19 id=0x43B6B2BB max=74 tags=-
+EN: He was a real leader... not like you Jimmy.
+ID: 
+>>> 5-03_SUB.bin #20 id=0x43B6B2BC max=73 tags=-
+EN: Look, I'll get you your boy back, alright?
+ID: 
+>>> 5-03_SUB.bin #21 id=0x43B6B2BD max=38 tags=-
+EN: See you later, freaks.
+ID: 
+
+>>> 5-04_SUB.bin #0 id=0x5CC7F757 max=50 tags=-
+EN: I don't believe this! Oh, no!
+ID: 
+>>> 5-04_SUB.bin #1 id=0x5CC7F758 max=31 tags=-
+EN: How did it happen?
+ID: 
+>>> 5-04_SUB.bin #2 id=0x5CC7F759 max=41 tags=-
+EN: Hopkins! Come here, boy!
+ID: 
+>>> 5-04_SUB.bin #3 id=0x5CC7F75A max=48 tags=-
+EN: Hey - what's up, Mr. Burton?
+ID: 
+>>> 5-04_SUB.bin #4 id=0x5CC7F75B max=90 tags=-
+EN: What's up? What's up? My gym is up! In flames. Look!
+ID: 
+>>> 5-04_SUB.bin #5 id=0x5CC7F75C max=41 tags=-
+EN: Damn! How'd that happen?
+ID: 
+>>> 5-04_SUB.bin #6 id=0x5CC7F75D max=114 tags=-
+EN: As if you don't know! You're a degenerate! To think I trusted you!
+ID: 
+>>> 5-04_SUB.bin #7 id=0x5CC7F75E max=57 tags=-
+EN: It wasn't me. Yeah, I'm no saint,
+ID: 
+>>> 5-04_SUB.bin #8 id=0x5CC7F75F max=111 tags=-
+EN: but I tried to bring order to this school, to stop the bullying!
+ID: 
+>>> 5-04_SUB.bin #9 id=0x5CC7F7D9 max=120 tags=-
+EN: Bullying? I don't care about bullying! In fact, I encourage bullying.
+ID: 
+>>> 5-04_SUB.bin #10 id=0x5CC7F7DA max=52 tags=-
+EN: Builds moral fiber. Makes men!
+ID: 
+>>> 5-04_SUB.bin #11 id=0x5CC7F7DB max=113 tags=-
+EN: 'Cause you didn't make the team, you had to ruin it for everyone.
+ID: 
+>>> 5-04_SUB.bin #12 id=0x5CC7F7DC max=27 tags=-
+EN: Yeah, you bully!
+ID: 
+>>> 5-04_SUB.bin #13 id=0x5CC7F7DD max=62 tags=-
+EN: You're a pig! You've ruined my life!
+ID: 
+>>> 5-04_SUB.bin #14 id=0x5CC7F7DE max=106 tags=-
+EN: What are you talking about? I never wanted to be on the team.
+ID: 
+>>> 5-04_SUB.bin #15 id=0x5CC7F7DF max=135 tags=-
+EN: You like to torment weak kids, and you've got the personality of a jock strap.
+ID: 
+>>> 5-04_SUB.bin #16 id=0x5CC7F7E0 max=109 tags=-
+EN: Well I've called the police. You'll be killed for this, my boy.
+ID: 
+>>> 5-04_SUB.bin #17 id=0x5CC7F7E1 max=22 tags=-
+EN: It wasn't me.
+ID: 
+>>> 5-04_SUB.bin #18 id=0x5CC7F7E2 max=43 tags=-
+EN: You're done for, Hopkins.
+ID: 
+>>> 5-04_SUB.bin #19 id=0x5CC7F85C max=48 tags=-
+EN: Help! Help! I can't breathe!
+ID: 
+>>> 5-04_SUB.bin #20 id=0x5CC7F85D max=33 tags=-
+EN: What! Who was that?
+ID: 
+>>> 5-04_SUB.bin #21 id=0x5CC7F85E max=71 tags=-
+EN: It's Juri. There's people trapped inside!
+ID: 
+>>> 5-04_SUB.bin #22 id=0x5CC7F85F max=43 tags=-
+EN: I'm really scared! Mommy!
+ID: 
+>>> 5-04_SUB.bin #23 id=0x5CC7F860 max=73 tags=-
+EN: Man, you guys are pathetic. I'll get them.
+ID: 
+>>> 5-04_SUB.bin #24 id=0x5CC7F861 max=52 tags=-
+EN: Where's the fire extinguisher?
+ID: 
+>>> 5-04_SUB.bin #25 id=0x5CC7F862 max=66 tags=-
+EN: By the stairs next to the locker room.
+ID: 
+>>> 5-04_SUB.bin #26 id=0x5CC7F863 max=74 tags=-
+EN: But don't think I've forgiven you, Hopkins!
+ID: 
+
+>>> 5-05B_SUB.bin #0 id=0x7F32151C max=27 tags=-
+EN: Oh my God! Corn!
+ID: 
+>>> 5-05B_SUB.bin #1 id=0x7F32151D max=52 tags=-
+EN: I didn't have corn for dinner!
+ID: 
+>>> 5-05B_SUB.bin #2 id=0x7F32151E max=24 tags=-
+EN: This is awful!
+ID: 
+>>> 5-05B_SUB.bin #3 id=0x7F32151F max=38 tags=-
+EN: Yuck! Goddamn I stink!
+ID: 
+>>> 5-05B_SUB.bin #4 id=0x7F321520 max=85 tags=-
+EN: I'm gonna have to shower for days... with bleach!
+ID: 
+>>> 5-05B_SUB.bin #5 id=0x7F321521 max=73 tags=-
+EN: Ahhh, this is worse than when I got hazed!
+ID: 
+
+>>> 5-05_SUB.bin #0 id=0x75D93CF8 max=40 tags=-
+EN: What're you looking at?
+ID: 
+>>> 5-05_SUB.bin #1 id=0x75D93CF9 max=13 tags=-
+EN: Nothing.
+ID: 
+>>> 5-05_SUB.bin #2 id=0x75D93CFA max=88 tags=-
+EN: Well, it looks like you're looking at me, scum bag.
+ID: 
+>>> 5-05_SUB.bin #3 id=0x75D93CFB max=106 tags=-
+EN: Like I said, nothing...  oh come on. I don't wanna fight you.
+ID: 
+>>> 5-05_SUB.bin #4 id=0x75D93CFC max=27 tags=-
+EN: My name's Jimmy.
+ID: 
+>>> 5-05_SUB.bin #5 id=0x75D93CFD max=81 tags=-
+EN: Zoe. I was at Bullworth once. I got kicked out.
+ID: 
+>>> 5-05_SUB.bin #6 id=0x75D93CFE max=6 tags=-
+EN: Why?
+ID: 
+>>> 5-05_SUB.bin #7 id=0x75D93CFF max=74 tags=-
+EN: Let's just say Mr. Burton is a dirty creep.
+ID: 
+>>> 5-05_SUB.bin #8 id=0x75D93D00 max=125 tags=-
+EN: Seriously! I would love to teach that guy a lesson. He bullies everyone.
+ID: 
+>>> 5-05_SUB.bin #9 id=0x75D93D7A max=60 tags=-
+EN: You know, he goes jogging every day
+ID: 
+>>> 5-05_SUB.bin #10 id=0x75D93D7B max=86 tags=-
+EN: and regularly uses the port-a-potties in the park.
+ID: 
+>>> 5-05_SUB.bin #11 id=0x75D93D7C max=8 tags=-
+EN: Yuck.
+ID: 
+>>> 5-05_SUB.bin #12 id=0x75D93D7D max=95 tags=-
+EN: Yeah, so if we could catch him in one on top of a hill,
+ID: 
+>>> 5-05_SUB.bin #13 id=0x75D93D7E max=102 tags=-
+EN: then Mr. Burton could have a really interesting time in it.
+ID: 
+>>> 5-05_SUB.bin #14 id=0x75D93D7F max=67 tags=-
+EN: Yeah, but they're all chained together.
+ID: 
+>>> 5-05_SUB.bin #15 id=0x75D93D80 max=62 tags=-
+EN: We'll need to get some bolt cutters.
+ID: 
+>>> 5-05_SUB.bin #16 id=0x75D93D81 max=123 tags=-
+EN: Go get some from the Spazz Industries building and meet me at the park.
+ID: 
+>>> 5-05_SUB.bin #17 id=0x75D93D82 max=45 tags=-
+EN: Make sure no one sees you.
+ID: 
+
+>>> 5-06_SUB.bin #0 id=0x0EEA8299 max=43 tags=-
+EN: Hey Jimmy. How you doing?
+ID: 
+>>> 5-06_SUB.bin #1 id=0x0EEA829A max=50 tags=-
+EN: Terrible. Everybody hates me.
+ID: 
+>>> 5-06_SUB.bin #2 id=0x0EEA829B max=95 tags=-
+EN: Everybody might hate you... but everybody laughs at me.
+ID: 
+>>> 5-06_SUB.bin #3 id=0x0EEA829C max=107 tags=-
+EN: Yeah... that's true. Those kids are jerks anyway. But I tried.
+ID: 
+>>> 5-06_SUB.bin #4 id=0x0EEA829D max=12 tags=-
+EN: I know.
+ID: 
+>>> 5-06_SUB.bin #5 id=0x0EEA829E max=99 tags=-
+EN: I mean, I tried to do the right thing, make people happy,
+ID: 
+>>> 5-06_SUB.bin #6 id=0x0EEA829F max=81 tags=-
+EN: stop all the fighting, make everyone calm down.
+ID: 
+>>> 5-06_SUB.bin #7 id=0x0EEA82A0 max=45 tags=-
+EN: Now everyone laughs at me.
+ID: 
+>>> 5-06_SUB.bin #8 id=0x0EEA82A1 max=86 tags=-
+EN: People used to be scared of me and now I'm a joke.
+ID: 
+>>> 5-06_SUB.bin #9 id=0x0EEA831B max=52 tags=-
+EN: It was Gary - it must've been.
+ID: 
+>>> 5-06_SUB.bin #10 id=0x0EEA831C max=99 tags=-
+EN: I know, I can't deal with the fact that that kid beat me.
+ID: 
+>>> 5-06_SUB.bin #11 id=0x0EEA831D max=137 tags=-
+EN: Well it ain't over yet... God, one minor set-back and you're acting like a baby
+ID: 
+>>> 5-06_SUB.bin #12 id=0x0EEA831E max=31 tags=-
+EN: - you're pathetic.
+ID: 
+>>> 5-06_SUB.bin #13 id=0x0EEA831F max=93 tags=-
+EN: I've been expelled. They're just waiting for my mother
+ID: 
+>>> 5-06_SUB.bin #14 id=0x0EEA8320 max=100 tags=-
+EN: to come back from her 58th honeymoon, then I'm outta here.
+ID: 
+>>> 5-06_SUB.bin #15 id=0x0EEA8321 max=48 tags=-
+EN: How is that a minor setback?
+ID: 
+>>> 5-06_SUB.bin #16 id=0x0EEA8322 max=12 tags=-
+EN: Losers.
+ID: 
+>>> 5-06_SUB.bin #17 id=0x0EEA8323 max=38 tags=-
+EN: Shut up, you fat dork.
+ID: 
+>>> 5-06_SUB.bin #18 id=0x0EEA8324 max=93 tags=-
+EN: Whatever. You and your has-been friend don't scare me.
+ID: 
+>>> 5-06_SUB.bin #19 id=0x0EEA839E max=69 tags=-
+EN: See? Even a dork like that laughs at me.
+ID: 
+>>> 5-06_SUB.bin #20 id=0x0EEA839F max=73 tags=-
+EN: We gotta prove Gary was behind everything.
+ID: 
+>>> 5-06_SUB.bin #21 id=0x0EEA83A0 max=59 tags=-
+EN: We don't even know if it was Gary.
+ID: 
+>>> 5-06_SUB.bin #22 id=0x0EEA83A1 max=106 tags=-
+EN: All we know is townie kids beat up a bunch of Bullworth kids.
+ID: 
+>>> 5-06_SUB.bin #23 id=0x0EEA83A2 max=57 tags=-
+EN: I mean I don't even care anymore.
+ID: 
+>>> 5-06_SUB.bin #24 id=0x0EEA83A3 max=92 tags=-
+EN: Well, we've got to find out what's going on. Come on.
+ID: 
+>>> 5-06_SUB.bin #25 id=0x0EEA83A4 max=78 tags=-
+EN: OK, but if we're gonna take on those townies,
+ID: 
+>>> 5-06_SUB.bin #26 id=0x0EEA83A5 max=62 tags=-
+EN: we're gonna need a bunch of back-up.
+ID: 
+>>> 5-06_SUB.bin #27 id=0x0EEA83A6 max=64 tags=-
+EN: Someone big, who doesn't hate me yet.
+ID: 
+>>> 5-06_SUB.bin #28 id=0x0EEA83A7 max=13 tags=-
+EN: Russell!
+ID: 
+>>> 5-06_SUB.bin #29 id=0x0EEA8421 max=76 tags=-
+EN: He'll be at his house in Old Bullworth Vale.
+ID: 
+
+>>> 5-07_SUB.bin #0 id=0x27FBC83A max=69 tags=-
+EN: We got to teach that Edgar kid a lesson.
+ID: 
+>>> 5-07_SUB.bin #1 id=0x27FBC83B max=59 tags=-
+EN: Aah, we've got the old Jimmy back.
+ID: 
+>>> 5-07_SUB.bin #2 id=0x27FBC83C max=41 tags=-
+EN: That kid is a lunatic...
+ID: 
+>>> 5-07_SUB.bin #3 id=0x27FBC83D max=100 tags=-
+EN: I bet if we knock some sense into him, he'll turn on Gary.
+ID: 
+>>> 5-07_SUB.bin #4 id=0x27FBC83E max=43 tags=-
+EN: Alright, what's the plan?
+ID: 
+>>> 5-07_SUB.bin #5 id=0x27FBC83F max=41 tags=-
+EN: It's really complicated.
+ID: 
+>>> 5-07_SUB.bin #6 id=0x27FBC840 max=10 tags=-
+EN: Great.
+ID: 
+>>> 5-07_SUB.bin #7 id=0x27FBC841 max=92 tags=-
+EN: Yeah. I march in there, and beat the crap out of him.
+ID: 
+>>> 5-07_SUB.bin #8 id=0x27FBC842 max=53 tags=-
+EN: Uh, well, at least it's subtle.
+ID: 
+>>> 5-07_SUB.bin #9 id=0x27FBC8BC max=22 tags=-
+EN: That's right.
+ID: 
+
+>>> 5-09B_SUB.bin #0 id=0x4E8C9AA8 max=15 tags=-
+EN: I did it!
+ID: 
+>>> 5-09B_SUB.bin #1 id=0x4E8C9AA9 max=73 tags=-
+EN: That's great. Listen, we've got a problem.
+ID: 
+>>> 5-09B_SUB.bin #2 id=0x4E8C9AAA max=52 tags=-
+EN: I'm the king, Petey. The king!
+ID: 
+>>> 5-09B_SUB.bin #3 id=0x4E8C9AAB max=83 tags=-
+EN: Whatever. You're a king with a load of problems.
+ID: 
+>>> 5-09B_SUB.bin #4 id=0x4E8C9AAC max=106 tags=-
+EN: I've only been gone a couple hours. What could have happened?
+ID: 
+>>> 5-09B_SUB.bin #5 id=0x4E8C9AAD max=88 tags=-
+EN: All kinds of things. Remember that promise you made
+ID: 
+>>> 5-09B_SUB.bin #6 id=0x4E8C9AAE max=95 tags=-
+EN: about restoring law and order and improving the school?
+ID: 
+>>> 5-09B_SUB.bin #7 id=0x4E8C9AAF max=76 tags=-
+EN: Let's just say it ain't exactly coming true.
+ID: 
+>>> 5-09B_SUB.bin #8 id=0x4E8C9AB0 max=78 tags=-
+EN: Well if anyone wants a fight, I'm right here.
+ID: 
+>>> 5-09B_SUB.bin #9 id=0x4E8C9B2A max=120 tags=-
+EN: I think Gary must be behind it, but trust me, everyone wants a fight.
+ID: 
+>>> 5-09B_SUB.bin #10 id=0x4E8C9B2B max=81 tags=-
+EN: Listen, I've got to go. I'll talk to you later.
+ID: 
+>>> 5-09B_SUB.bin #11 id=0x4E8C9B2C max=13 tags=-
+EN: Aw, man.
+ID: 
+
+>>> 5-09_SUB.bin #0 id=0x5A1E537C max=34 tags=-
+EN: That is funny Jimmy.
+ID: 
+>>> 5-09_SUB.bin #1 id=0x5A1E537D max=67 tags=-
+EN: No, it's not. Jimmy, it's really funny.
+ID: 
+>>> 5-09_SUB.bin #2 id=0x5A1E537E max=26 tags=-
+EN: Chill out, man.
+ID: 
+>>> 5-09_SUB.bin #3 id=0x5A1E537F max=78 tags=-
+EN: Jimmy, I need to talk to you about something.
+ID: 
+>>> 5-09_SUB.bin #4 id=0x5A1E5380 max=69 tags=-
+EN: Not now, Pete, I'm basking in adulation.
+ID: 
+>>> 5-09_SUB.bin #5 id=0x5A1E5381 max=59 tags=-
+EN: I mean, running the school fairly.
+ID: 
+>>> 5-09_SUB.bin #6 id=0x5A1E5382 max=29 tags=-
+EN: Dude - so fairly.
+ID: 
+>>> 5-09_SUB.bin #7 id=0x5A1E5383 max=34 tags=-
+EN: No, Jimmy, please...
+ID: 
+>>> 5-09_SUB.bin #8 id=0x5A1E5384 max=24 tags=-
+EN: Pete - enough.
+ID: 
+>>> 5-09_SUB.bin #9 id=0x5A1E53FE max=34 tags=-
+EN: Yeah, shut up, Pete.
+ID: 
+>>> 5-09_SUB.bin #10 id=0x5A1E53FF max=53 tags=-
+EN: The court must know their king.
+ID: 
+>>> 5-09_SUB.bin #11 id=0x5A1E5400 max=69 tags=-
+EN: You know what Jimmy. Forget this school.
+ID: 
+>>> 5-09_SUB.bin #12 id=0x5A1E5401 max=64 tags=-
+EN: The whole town should know about you.
+ID: 
+>>> 5-09_SUB.bin #13 id=0x5A1E5402 max=38 tags=-
+EN: You're like the mayor.
+ID: 
+>>> 5-09_SUB.bin #14 id=0x5A1E5403 max=69 tags=-
+EN: You should leave your mark on City Hall.
+ID: 
+>>> 5-09_SUB.bin #15 id=0x5A1E5404 max=69 tags=-
+EN: Yeah, dude, take a dump on the doorstep.
+ID: 
+>>> 5-09_SUB.bin #16 id=0x5A1E5405 max=53 tags=-
+EN: No, you homunculus, not a dump.
+ID: 
+>>> 5-09_SUB.bin #17 id=0x5A1E5406 max=86 tags=-
+EN: It's something much more elegant. Paint a warning.
+ID: 
+>>> 5-09_SUB.bin #18 id=0x5A1E5407 max=100 tags=-
+EN: Yeah... that's a good idea. I'll show everyone who's boss.
+ID: 
+>>> 5-09_SUB.bin #19 id=0x5A1E5481 max=34 tags=-
+EN: That's right, Jimmy.
+ID: 
+>>> 5-09_SUB.bin #20 id=0x5A1E5482 max=50 tags=-
+EN: Alright. You girls wait here.
+ID: 
+>>> 5-09_SUB.bin #21 id=0x5A1E5483 max=83 tags=-
+EN: This is gonna be something they'll never forget.
+ID: 
+>>> 5-09_SUB.bin #22 id=0x5A1E5484 max=106 tags=-
+EN: Wait - Jimmy - don't forget about Gary!  Wait... wait for me!
+ID: 
+
+>>> 5-0_SUB.bin #0 id=0x541CB77B max=19 tags=-
+EN: Hey, Derby.
+ID: 
+>>> 5-0_SUB.bin #1 id=0x541CB77C max=20 tags=-
+EN: Hey, Johnny.
+ID: 
+>>> 5-0_SUB.bin #2 id=0x541CB77D max=20 tags=-
+EN: Hiya, Jimmy.
+ID: 
+>>> 5-0_SUB.bin #3 id=0x541CB77E max=27 tags=-
+EN: Whas'up brother?
+ID: 
+>>> 5-0_SUB.bin #4 id=0x541CB77F max=17 tags=-
+EN: Hey, Chad.
+ID: 
+>>> 5-0_SUB.bin #5 id=0x541CB780 max=57 tags=-
+EN: So, I'm like... 'Yo, it's Jimmy!'
+ID: 
+>>> 5-0_SUB.bin #6 id=0x541CB781 max=41 tags=-
+EN: Yo man, what's going on?
+ID: 
+>>> 5-0_SUB.bin #7 id=0x541CB782 max=62 tags=-
+EN: Oh, hey, girl, you're looking great.
+ID: 
+>>> 5-0_SUB.bin #8 id=0x541CB783 max=71 tags=-
+EN: Great, thank you for that sugar, darling.
+ID: 
+>>> 5-0_SUB.bin #9 id=0x541CB7FD max=66 tags=-
+EN: Alright boys, that's all I got to say.
+ID: 
+>>> 5-0_SUB.bin #10 id=0x541CB7FE max=10 tags=-
+EN: Later.
+ID: 
+>>> 5-0_SUB.bin #11 id=0x541CB7FF max=20 tags=-
+EN: Later Jimmy.
+ID: 
+>>> 5-0_SUB.bin #12 id=0x541CB800 max=24 tags=-
+EN: See you later.
+ID: 
+>>> 5-0_SUB.bin #13 id=0x541CB801 max=15 tags=-
+EN: Bye guys.
+ID: 
+>>> 5-0_SUB.bin #14 id=0x541CB802 max=8 tags=-
+EN: Pete!
+ID: 
+>>> 5-0_SUB.bin #15 id=0x541CB803 max=46 tags=-
+EN: Hey Jimmy, what's going on?
+ID: 
+>>> 5-0_SUB.bin #16 id=0x541CB804 max=83 tags=-
+EN: Everything. I did it man. I took over this dump.
+ID: 
+>>> 5-0_SUB.bin #17 id=0x541CB805 max=57 tags=-
+EN: These morons - are my morons now.
+ID: 
+>>> 5-0_SUB.bin #18 id=0x541CB806 max=76 tags=-
+EN: That's great... just don't turn into a jerk.
+ID: 
+>>> 5-0_SUB.bin #19 id=0x541CB880 max=64 tags=-
+EN: How could I? Hey baby, how you doing?
+ID: 
+>>> 5-0_SUB.bin #20 id=0x541CB881 max=36 tags=-
+EN: What'cha doing later?
+ID: 
+>>> 5-0_SUB.bin #21 id=0x541CB882 max=80 tags=-
+EN: Just remember Jimmy - not everybody likes you.
+ID: 
+>>> 5-0_SUB.bin #22 id=0x541CB883 max=41 tags=-
+EN: Correct... they LOVE me.
+ID: 
+>>> 5-0_SUB.bin #23 id=0x541CB884 max=36 tags=-
+EN: Well what about Gary?
+ID: 
+>>> 5-0_SUB.bin #24 id=0x541CB885 max=52 tags=-
+EN: Gary? Forget about that twerp.
+ID: 
+>>> 5-0_SUB.bin #25 id=0x541CB886 max=144 tags=-
+EN: Dude, it's me now, I run this place and you're my friend, so please try to be cool.
+ID: 
+>>> 5-0_SUB.bin #26 id=0x541CB887 max=55 tags=-
+EN: Ah man, you're bringing me down.
+ID: 
+>>> 5-0_SUB.bin #27 id=0x541CB888 max=92 tags=-
+EN: Come on, let's go milk this thing for all it's worth.
+ID: 
+>>> 5-0_SUB.bin #28 id=0x541CB889 max=52 tags=-
+EN: We might even find YOU a girl.
+ID: 
+
+>>> 5-BC_SUB.bin #0 id=0x39E264BC max=92 tags=-
+EN: You had enough?  You want some more? Come on big guy!
+ID: 
+>>> 5-BC_SUB.bin #1 id=0x39E264BD max=81 tags=-
+EN: You still think messing with me is a good idea?
+ID: 
+>>> 5-BC_SUB.bin #2 id=0x39E264BE max=19 tags=-
+EN: No. No, no.
+ID: 
+>>> 5-BC_SUB.bin #3 id=0x39E264BF max=48 tags=-
+EN: Good, that's what I thought.
+ID: 
+>>> 5-BC_SUB.bin #4 id=0x39E264C0 max=113 tags=-
+EN: Now... what made you think it was a good idea in the first place?
+ID: 
+>>> 5-BC_SUB.bin #5 id=0x39E264C1 max=50 tags=-
+EN: Awww man, I hate that school.
+ID: 
+>>> 5-BC_SUB.bin #6 id=0x39E264C2 max=76 tags=-
+EN: My parents couldn't afford to send me there 
+ID: 
+>>> 5-BC_SUB.bin #7 id=0x39E264C3 max=71 tags=-
+EN: and now I'm stuck in this dump of a town.
+ID: 
+>>> 5-BC_SUB.bin #8 id=0x39E264C4 max=57 tags=-
+EN: Gary said we'd make them all pay.
+ID: 
+>>> 5-BC_SUB.bin #9 id=0x39E2653E max=139 tags=-
+EN: Wait a second... Gary? That backstabbing two-faced sociopath put you up to this?
+ID: 
+>>> 5-BC_SUB.bin #10 id=0x39E2653F max=111 tags=-
+EN: I bet he said you two would take over the school or some crap...
+ID: 
+>>> 5-BC_SUB.bin #11 id=0x39E26540 max=34 tags=-
+EN: Hey, how'd you know?
+ID: 
+>>> 5-BC_SUB.bin #12 id=0x39E26541 max=62 tags=-
+EN: Because he told me the same garbage.
+ID: 
+>>> 5-BC_SUB.bin #13 id=0x39E26542 max=50 tags=-
+EN: Didn't do me any good either.
+ID: 
+>>> 5-BC_SUB.bin #14 id=0x39E26543 max=102 tags=-
+EN: Come on. You're going to help me make him pay for his lies.
+ID: 
+
+>>> 5-B_SUB.bin #0 id=0x17539CCD max=104 tags=-
+EN: Man, we don't have to fight. Just help us get back at Gary. 
+ID: 
+>>> 5-B_SUB.bin #1 id=0x17539CCE max=53 tags=-
+EN: He's the one who set us all up.
+ID: 
+>>> 5-B_SUB.bin #2 id=0x17539CCF max=92 tags=-
+EN: Whoa, whoa, whoa, some punk school kid comes in here 
+ID: 
+>>> 5-B_SUB.bin #3 id=0x17539CD0 max=113 tags=-
+EN: and takes out my boys and tells me we don't have to fight. Right!
+ID: 
+>>> 5-B_SUB.bin #4 id=0x17539CD1 max=62 tags=-
+EN: Alright, fine. We'll do it your way.
+ID: 
+>>> 5-B_SUB.bin #5 id=0x17539CD2 max=100 tags=-
+EN: Ya know, you're pretty tough for a kid who goes to school.
+ID: 
+>>> 5-B_SUB.bin #6 id=0x17539CD3 max=74 tags=-
+EN: And you're really dumb for one who doesn't.
+ID: 
+>>> 5-B_SUB.bin #7 id=0x17539CD4 max=31 tags=-
+EN: You're dead, punk.
+ID: 
+>>> 5-B_SUB.bin #8 id=0x17539CD5 max=60 tags=-
+EN: You're pathetic. Shut up and fight.
+ID: 
+
+>>> 5-G5_SUB.bin #0 id=0x7E21BCDD max=41 tags=-
+EN: Hey, whatcha looking at?
+ID: 
+>>> 5-G5_SUB.bin #1 id=0x7E21BCDE max=13 tags=-
+EN: Hey Zoe.
+ID: 
+>>> 5-G5_SUB.bin #2 id=0x7E21BCDF max=60 tags=-
+EN: You wanna have some fun, tough guy?
+ID: 
+>>> 5-G5_SUB.bin #3 id=0x7E21BCE0 max=29 tags=-
+EN: What kind of fun?
+ID: 
+>>> 5-G5_SUB.bin #4 id=0x7E21BCE1 max=88 tags=-
+EN: Not that kind... I only date older men, or junkies.
+ID: 
+>>> 5-G5_SUB.bin #5 id=0x7E21BCE2 max=34 tags=-
+EN: They're so romantic.
+ID: 
+>>> 5-G5_SUB.bin #6 id=0x7E21BCE3 max=52 tags=-
+EN: C'mon... what's wrong with me?
+ID: 
+>>> 5-G5_SUB.bin #7 id=0x7E21BCE4 max=86 tags=-
+EN: Well , everybody hates you, you're a little twerp,
+ID: 
+>>> 5-G5_SUB.bin #8 id=0x7E21BCE5 max=85 tags=-
+EN: you dress terribly, but apart from that, nothing!
+ID: 
+>>> 5-G5_SUB.bin #9 id=0x7E21BD5F max=26 tags=-
+EN: Oh, OK... good.
+ID: 
+>>> 5-G5_SUB.bin #10 id=0x7E21BD60 max=74 tags=-
+EN: Why don't we play a little game... come on.
+ID: 
+>>> 5-G5_SUB.bin #11 id=0x7E21BD61 max=80 tags=-
+EN: By older men I hope you don't mean Mr. Burton.
+ID: 
+>>> 5-G5_SUB.bin #12 id=0x7E21BD62 max=6 tags=-
+EN: Hey!
+ID: 
+
+>>> 5_01.bin #0 id=0x0030A5EC max=106 tags=-
+EN: They're probably leaving their filth everywhere.  Disgusting.
+ID: 
+>>> 5_01.bin #1 id=0x0031700F max=62 tags=-
+EN: I... think... I... might... faint...
+ID: 
+>>> 5_01.bin #2 id=0x0031F59D max=144 tags=-
+EN: Thank you Jimmy... if you have any late fees I think we can just forget about them.
+ID: 
+>>> 5_01.bin #3 id=0x0031F6A1 max=55 tags=-
+EN: ... this smells... like... Edna.
+ID: 
+>>> 5_01.bin #4 id=0x0074BB11 max=102 tags=-
+EN: Those filthy rats have no respect for my beautiful library.
+ID: 
+>>> 5_01.bin #5 id=0x011FB903 max=57 tags=-
+EN: ... I'm getting sorta dizzy here.
+ID: 
+>>> 5_01.bin #6 id=0x0143DDEE max=66 tags=-
+EN: Jimmy... use that poison gadget thing.
+ID: 
+>>> 5_01.bin #7 id=0x104E468D max=34 tags=-
+EN: You ran out of time.
+ID: 
+>>> 5_01.bin #8 id=0x104E468E max=46 tags=-
+EN: You attacked the librarian.
+ID: 
+>>> 5_01.bin #9 id=0x119CD634 max=120 tags=-
+EN: Yes those crates.  The rats appeared once those books were delivered.
+ID: 
+>>> 5_01.bin #10 id=0x1225C897 max=83 tags=-
+EN: Those critters are even worse than the students.
+ID: 
+>>> 5_01.bin #11 id=0x12699EC1 max=67 tags=-
+EN: I don't think that's good for my lungs.
+ID: 
+>>> 5_01.bin #12 id=0x126A654D max=111 tags=-
+EN: I want you to kill every single one of them Jimmy.  All of them.
+ID: 
+>>> 5_01.bin #13 id=0x128D7C06 max=88 tags=-
+EN: I did that a long time ago... I mean, thank you Ms.
+ID: 
+>>> 5_01.bin #14 id=0x3791BAB2 max=38 tags=-
+EN: Are you alright Jimmy?
+ID: 
+>>> 5_01.bin #15 id=0x37F753D1 max=69 tags=-
+EN: Please Jimmy, step up the extermination.
+ID: 
+>>> 5_01.bin #16 id=0x383C3212 max=60 tags=-
+EN: Come on child!  Use the rat poison.
+ID: 
+>>> 5_01.bin #17 id=0x383D8248 max=102 tags=-
+EN: Hopkins.  Would you please use that rat poison type gadget?
+ID: 
+>>> 5_01.bin #18 id=0x385DFBA6 max=59 tags=-
+EN: Kill those... those... dirty RATS!
+ID: 
+>>> 5_01.bin #19 id=0x3881566B max=120 tags=-
+EN: Well done Jimmy... now bring that awful poison contraption over here.
+ID: 
+>>> 5_01.bin #20 id=0x435428E2 max=27 tags=-
+EN: Nerd Respect +10
+ID: 
+>>> 5_01.bin #21 id=0x5816413B max=45 tags=-
+EN: Clear the library of rats.
+ID: 
+>>> 5_01.bin #22 id=0x6E801BF4 max=46 tags=-
+EN: There!  I see one!  Aaaaha!
+ID: 
+>>> 5_01.bin #23 id=0x6E80E60E max=45 tags=-
+EN: That can't be good for me.
+ID: 
+>>> 5_01.bin #24 id=0x6EE853F2 max=55 tags=-
+EN: I'm feeling a little woozy here.
+ID: 
+>>> 5_01.bin #25 id=0x6F2BE1FB max=22 tags=-
+EN: These crates?
+ID: 
+>>> 5_01.bin #26 id=0x6F2CAA0D max=50 tags=-
+EN: Things are getting... blurry.
+ID: 
+>>> 5_01.bin #27 id=0x6F2D72AA max=53 tags=-
+EN: That rat poison smells awful...
+ID: 
+>>> 5_01.bin #28 id=0x6F7039A4 max=59 tags=-
+EN: Jimmy... Jimmy... can you hear me?
+ID: 
+>>> 5_01.bin #29 id=0x6F710446 max=67 tags=-
+EN: I saw one nibbling on a book!  Kill it!
+ID: 
+>>> 5_01.bin #30 id=0x6F93D776 max=130 tags=-
+EN: Check the delivery crates to see if any of them are still lurking in there!
+ID: 
+>>> 5_01.bin #31 id=0x6FB6AB21 max=95 tags=-
+EN: Everything seems to be fine Ms. I think I got them all.
+ID: 
+
+>>> 5_02.bin #0 id=0x000DD1BC max=80 tags=-
+EN: No way man.  We've been busy with the townies.
+ID: 
+>>> 5_02.bin #1 id=0x000E154E max=73 tags=-
+EN: Where'd you hide those trophies you thief.
+ID: 
+>>> 5_02.bin #2 id=0x0030A56D max=92 tags=-
+EN: Hurry up... can't be late for the party at the docks.
+ID: 
+>>> 5_02.bin #3 id=0x00758637 max=111 tags=-
+EN: Man, I hope one of them bites the librarian.  She's such a cow.
+ID: 
+>>> 5_02.bin #4 id=0x00764F52 max=226 tags=-
+EN: Yeah.  And Johnny says that you're no friend of ours anymore, but since you got him out I'll let you walk away from this meeting.
+ID: 
+>>> 5_02.bin #5 id=0x00978CAF max=233 tags=-
+EN: No way man.  After the townies been saying all that stuff about Lola and made Johnny crazy, we don't care about those stuck up jerks.
+ID: 
+>>> 5_02.bin #6 id=0x00978EBA max=123 tags=-
+EN: I heard rats like to actually eat books. Man, wouldn't that be awesome?
+ID: 
+>>> 5_02.bin #7 id=0x00981240 max=99 tags=-
+EN: Alright Vance, did you guys steal the preppies' trophies?
+ID: 
+>>> 5_02.bin #8 id=0x00B9154A max=71 tags=-
+EN: Hahaha!  Rats in the Library.  Awesome!
+ID: 
+>>> 5_02.bin #9 id=0x00FDABE6 max=118 tags=-
+EN: Hehehe!  All the little nerds running around, screaming like girls.
+ID: 
+>>> 5_02.bin #10 id=0x0B2D24EF max=71 tags=-
+EN: Hahaha! Better hope you don't get rabies.
+ID: 
+>>> 5_02.bin #11 id=0x107094AA max=62 tags=-
+EN: Get proof of who stole the trophies.
+ID: 
+>>> 5_02.bin #12 id=0x107094AC max=34 tags=-
+EN: Travel to the docks.
+ID: 
+>>> 5_02.bin #13 id=0x107094AD max=83 tags=-
+EN: Photograph the townies with the stolen trophies.
+ID: 
+>>> 5_02.bin #14 id=0x107094AE max=43 tags=-
+EN: Return to the boxing gym.
+ID: 
+>>> 5_02.bin #15 id=0x107094AF max=55 tags=-
+EN: Find the prep's stolen trophies.
+ID: 
+>>> 5_02.bin #16 id=0x107094B0 max=86 tags=-
+EN: Go to the warehouse in Blue Skies Industrial Park.
+ID: 
+>>> 5_02.bin #17 id=0x107094B1 max=83 tags=-
+EN: Get a picture of the townies with the rat crate.
+ID: 
+>>> 5_02.bin #18 id=0x107094B2 max=73 tags=-
+EN: Go to the greaser hangout in New Coventry.
+ID: 
+>>> 5_02.bin #19 id=0x107094B3 max=64 tags=-
+EN: Destroying stuff will get you caught.
+ID: 
+>>> 5_02.bin #20 id=0x1070952D max=29 tags=-
+EN: You were spotted.
+ID: 
+>>> 5_02.bin #21 id=0x1070952E max=107 tags=-
+EN: Find the townies putting rats in the crates and get a picture.
+ID: 
+>>> 5_02.bin #22 id=0x119B0389 max=38 tags=-
+EN: Hey!  Quit squirming!
+ID: 
+>>> 5_02.bin #23 id=0x119B4504 max=92 tags=-
+EN: We gotta remember to put a few airholes in the crate.
+ID: 
+>>> 5_02.bin #24 id=0x119B8687 max=53 tags=-
+EN: The townies?  What do you mean?
+ID: 
+>>> 5_02.bin #25 id=0x11BEE3D8 max=13 tags=-
+EN: Yeah ok.
+ID: 
+>>> 5_02.bin #26 id=0x11E173FA max=33 tags=-
+EN: Now get outta here.
+ID: 
+>>> 5_02.bin #27 id=0x12269234 max=53 tags=-
+EN: Get in there you little sucker.
+ID: 
+>>> 5_02.bin #28 id=0x1248E35E max=81 tags=-
+EN: Man, I hope these little guys don't have fleas.
+ID: 
+>>> 5_02.bin #29 id=0x128BA8D9 max=27 tags=-
+EN: Ow!  It bit me.
+ID: 
+>>> 5_02.bin #30 id=0x128BECE8 max=36 tags=-
+EN: We'll see about that.
+ID: 
+>>> 5_02.bin #31 id=0x37D506BA max=74 tags=-
+EN: Townies, eh?  I think I know where to look.
+ID: 
+>>> 5_02.bin #32 id=0x37F7135C max=67 tags=-
+EN: Hey, tell me about the preppy trophies.
+ID: 
+>>> 5_02.bin #33 id=0x3818DAE4 max=38 tags=-
+EN: The townies?  Really?
+ID: 
+>>> 5_02.bin #34 id=0x383CBB39 max=102 tags=-
+EN: Well... since I already beat you, I guess I'll believe you.
+ID: 
+>>> 5_02.bin #35 id=0x3F11523A max=43 tags=-
+EN: Townies have spotted you.
+ID: 
+>>> 5_02.bin #36 id=0x3F11523B max=33 tags=-
+EN: You left the docks.
+ID: 
+>>> 5_02.bin #37 id=0x3F11523C max=34 tags=-
+EN: You've been spotted.
+ID: 
+>>> 5_02.bin #38 id=0x4116D566 max=38 tags=-
+EN: Get back to the docks.
+ID: 
+>>> 5_02.bin #39 id=0x5C656E83 max=27 tags=-
+EN: Prep Respect +10
+ID: 
+>>> 5_02.bin #40 id=0x6EA2ED93 max=142 tags=-
+EN: Yeah, they've been spreading rumours about Johnny.  That's what made him go crazy.
+ID: 
+>>> 5_02.bin #41 id=0x6EC4300C max=120 tags=-
+EN: Alright, come on.  They're burning those trophies down at the docks.
+ID: 
+>>> 5_02.bin #42 id=0x6F2BE508 max=135 tags=-
+EN: I can just imagine the look on their face when they get another crate of rats!
+ID: 
+>>> 5_02.bin #43 id=0x6F92CD57 max=64 tags=-
+EN: I guess I better get some proof then.
+ID: 
+
+>>> 5_03.bin #0 id=0x0031AF80 max=36 tags=-
+EN: I'm free you wankers!
+ID: 
+>>> 5_03.bin #1 id=0x0075C839 max=52 tags=-
+EN: I love her!  That's not crazy!
+ID: 
+>>> 5_03.bin #2 id=0x0075C8BF max=53 tags=-
+EN: Schoolboys.  Let's mess 'em up.
+ID: 
+>>> 5_03.bin #3 id=0x00769159 max=55 tags=-
+EN: Thanks for getting me out Jimmy.
+ID: 
+>>> 5_03.bin #4 id=0x00DBE870 max=40 tags=-
+EN: Damn... they're locked.
+ID: 
+>>> 5_03.bin #5 id=0x011FFA86 max=125 tags=-
+EN: Yeah... anyways... I gotta find Lola, see if it's true or not.  See ya'.
+ID: 
+>>> 5_03.bin #6 id=0x0B173A66 max=66 tags=-
+EN: Talk to the guard in the control room.
+ID: 
+>>> 5_03.bin #7 id=0x1092E352 max=85 tags=-
+EN: Sneak past the orderlies and find Johnny Vincent.
+ID: 
+>>> 5_03.bin #8 id=0x1092E353 max=74 tags=-
+EN: Be careful not to be seen by the orderlies.
+ID: 
+>>> 5_03.bin #9 id=0x1092E354 max=90 tags=-
+EN: Get to the laundry room and find the orderly outfit.
+ID: 
+>>> 5_03.bin #10 id=0x1092E5DA max=41 tags=-
+EN: Get to the control room.
+ID: 
+>>> 5_03.bin #11 id=0x1092E661 max=36 tags=-
+EN: Travel to the asylum.
+ID: 
+>>> 5_03.bin #12 id=0x11BD919C max=33 tags=-
+EN: I can believe that.
+ID: 
+>>> 5_03.bin #13 id=0x11BEA153 max=83 tags=-
+EN: You should've given up glue sniffing like I did.
+ID: 
+>>> 5_03.bin #14 id=0x11BF26E5 max=123 tags=-
+EN: Thanks for getting me kid.  Hey, let's go out the back way.  Follow me.
+ID: 
+>>> 5_03.bin #15 id=0x120272EF max=64 tags=-
+EN: I think I might have broke something.
+ID: 
+>>> 5_03.bin #16 id=0x12037C80 max=78 tags=-
+EN: Get an orderly uniform from the laundry room.
+ID: 
+>>> 5_03.bin #17 id=0x1203C10F max=62 tags=-
+EN: Jimmy, you gotta get me out of here.
+ID: 
+>>> 5_03.bin #18 id=0x1224FFF9 max=43 tags=-
+EN: Man... this is so boring.
+ID: 
+>>> 5_03.bin #19 id=0x1248172F max=97 tags=-
+EN: You can't keep me locked up!  I didn't do nuthin' wrong.
+ID: 
+>>> 5_03.bin #20 id=0x12699C37 max=50 tags=-
+EN: All right Johnny... have fun.
+ID: 
+>>> 5_03.bin #21 id=0x126A65D4 max=92 tags=-
+EN: I Dunno. Don't care, but he sure does yell a lot huh?
+ID: 
+>>> 5_03.bin #22 id=0x126AA7D9 max=78 tags=-
+EN: Here's someone who isn't one of us. Beat him!
+ID: 
+>>> 5_03.bin #23 id=0x12A64AE1 max=34 tags=-
+EN: You left the asylum.
+ID: 
+>>> 5_03.bin #24 id=0x12ADB260 max=92 tags=-
+EN: You gotta get into the control room to open the door.
+ID: 
+>>> 5_03.bin #25 id=0x12AF4498 max=62 tags=-
+EN: I'm not crazy.  Let me out you pigs!
+ID: 
+>>> 5_03.bin #26 id=0x14C2E846 max=43 tags=-
+EN: Open the cell room doors.
+ID: 
+>>> 5_03.bin #27 id=0x37B3C74F max=53 tags=-
+EN: Could I get a little help here?
+ID: 
+>>> 5_03.bin #28 id=0x388048BF max=43 tags=-
+EN: What are you waiting for?
+ID: 
+>>> 5_03.bin #29 id=0x3881D9EA max=31 tags=-
+EN: Anything going on?
+ID: 
+>>> 5_03.bin #30 id=0x3881DAF1 max=147 tags=-
+EN: Some of the local kids said they'd gotten together with Lola.  I went a little crazy.
+ID: 
+>>> 5_03.bin #31 id=0x38821C71 max=34 tags=-
+EN: I'm free!  I'm free!
+ID: 
+>>> 5_03.bin #32 id=0x41766D7B max=40 tags=-
+EN: Get back to the asylum.
+ID: 
+>>> 5_03.bin #33 id=0x493BEE11 max=46 tags=-
+EN: Get back inside the asylum.
+ID: 
+>>> 5_03.bin #34 id=0x6E80A38A max=66 tags=-
+EN: You do NOT have permission to be here.
+ID: 
+>>> 5_03.bin #35 id=0x6EE74641 max=60 tags=-
+EN: What's with the new kid in Block B?
+ID: 
+>>> 5_03.bin #36 id=0x6EE8DA86 max=118 tags=-
+EN: Don't they all.  I guess we'll have to knock him out with the ether.
+ID: 
+>>> 5_03.bin #37 id=0x6F090CC1 max=40 tags=-
+EN: The Dropouts set me up.
+ID: 
+>>> 5_03.bin #38 id=0x6F095159 max=43 tags=-
+EN: Looks like a quiet shift.
+ID: 
+>>> 5_03.bin #39 id=0x6F0A1CFD max=64 tags=-
+EN: How'd you get in there to begin with?
+ID: 
+>>> 5_03.bin #40 id=0x6F0AE388 max=48 tags=-
+EN: Hey Jimmy, I'm hurtin' here.
+ID: 
+>>> 5_03.bin #41 id=0x6F2D2FA0 max=140 tags=-
+EN: Ain't nothin' crazy about what I did and you know it.  You'd have done the same. 
+ID: 
+>>> 5_03.bin #42 id=0x6F2D76C2 max=67 tags=-
+EN: Get outta here or I'm calling the cops.
+ID: 
+>>> 5_03.bin #43 id=0x6F4DEB02 max=67 tags=-
+EN: Waitaminute!  Who are you?  Where am I?
+ID: 
+>>> 5_03.bin #44 id=0x6F4EB62E max=46 tags=-
+EN: "Sure, let me buzz you in."
+ID: 
+>>> 5_03.bin #45 id=0x6F6FB722 max=151 tags=-
+EN: Yeah, keeps going on about how he's not crazy and how he got framed and blah blah blah.
+ID: 
+>>> 5_03.bin #46 id=0x6F9289CD max=34 tags=-
+EN: You want your break?
+ID: 
+>>> 5_03.bin #47 id=0x6F945E0B max=36 tags=-
+EN: Are you that new guy?
+ID: 
+>>> 5_03.bin #48 id=0x7576B424 max=33 tags=-
+EN: Greaser Respect +10
+ID: 
+>>> 5_03.bin #49 id=0x7B298780 max=33 tags=-
+EN: Help Johnny escape.
+ID: 
+>>> 5_03.bin #50 id=0x7B298781 max=10 tags=-
+EN: Johnny
+ID: 
+>>> 5_03.bin #51 id=0x7B298784 max=52 tags=-
+EN: Escape the asylum with Johnny.
+ID: 
+>>> 5_03.bin #52 id=0x7B298801 max=38 tags=~t~
+EN:  ~t~ Unlock cell doors
+ID: 
+>>> 5_03.bin #53 id=0x7B298808 max=50 tags=-
+EN: Find a way out of the asylum.
+ID: 
+>>> 5_03.bin #54 id=0x7B298882 max=27 tags=-
+EN: Exit the asylum.
+ID: 
+>>> 5_03.bin #55 id=0x7EFA12E8 max=40 tags=-
+EN: Johnny was knocked out.
+ID: 
+

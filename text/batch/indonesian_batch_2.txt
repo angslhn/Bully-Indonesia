@@ -1,0 +1,3608 @@
+; indonesian_batch_2 - 1200 baris - file: GENERAL.bin
+; Baca RULES.md dulu. Aturan lengkap: TRANSLATE.md.
+; Isi HANYA baris 'ID:'. '>>>' dan 'EN:' jangan diubah.
+; 'ID:' kosong = tetap teks Inggris. 'EN:' hanya acuan baca.
+; Tag ~n~ ~i~ ~t~ ~R1~ dan simbol tombol WAJIB dipertahankan.
+; Selesai: serahkan file ini apa adanya ke penggabung.
+
+>>> GENERAL.bin #0 id=0x00002839 max=3 tags=-
+EN: No
+ID: 
+>>> GENERAL.bin #1 id=0x00002B4E max=12 tags=~i~ ~z~
+EN: ~i~:~z~
+ID: 
+>>> GENERAL.bin #2 id=0x00079C87 max=26 tags=-
+EN: Tightie Whities
+ID: 
+>>> GENERAL.bin #3 id=0x000D4A24 max=194 tags=-
+EN: I want to throw it in the toilet, but I'm afraid I'll get caught.  You're not afraid of getting caught, are you?
+ID: 
+>>> GENERAL.bin #4 id=0x000D8DB3 max=121 tags=-
+EN: You've been missing your bedtime consistently Jimmy.  That's not good.
+ID: 
+>>> GENERAL.bin #5 id=0x000E1444 max=76 tags=-
+EN: "He's such a creep Jimmy, I need your help."
+ID: 
+>>> GENERAL.bin #6 id=0x000E1654 max=93 tags=-
+EN: ... and I want you to stay out of trouble from now on.
+ID: 
+>>> GENERAL.bin #7 id=0x000E58D4 max=144 tags=-
+EN: You seem to have trouble adjusting to Bullworth life.  You will have to try harder.
+ID: 
+>>> GENERAL.bin #8 id=0x000EDDDD max=73 tags=-
+EN: Egging cars?  You can do better than that.
+ID: 
+>>> GENERAL.bin #9 id=0x000EDEE4 max=132 tags=-
+EN: It seems even the girls at Bullworth despise you... well that's encouraging.
+ID: 
+>>> GENERAL.bin #10 id=0x000EDFEF max=74 tags=-
+EN: I don't think you know what kindness means.
+ID: 
+>>> GENERAL.bin #11 id=0x000EE073 max=113 tags=-
+EN: Paying you to harass poor people makes me feel good about myself.
+ID: 
+>>> GENERAL.bin #12 id=0x000F1F61 max=50 tags=-
+EN: Will you get back my package?
+ID: 
+>>> GENERAL.bin #13 id=0x000F22F9 max=88 tags=-
+EN: Now, Derby is really stupid, malevolent and rich...
+ID: 
+>>> GENERAL.bin #14 id=0x000F65FD max=67 tags=-
+EN: I know somewhere you can crash tonight.
+ID: 
+>>> GENERAL.bin #15 id=0x000FA98F max=19 tags=-
+EN: Thanks son.
+ID: 
+>>> GENERAL.bin #16 id=0x0012C0A0 max=24 tags=-
+EN: Go-Kart Race 1
+ID: 
+>>> GENERAL.bin #17 id=0x0012C0A1 max=24 tags=-
+EN: Go-Kart Race 2
+ID: 
+>>> GENERAL.bin #18 id=0x0012C0A2 max=24 tags=-
+EN: Go-Kart Race 3
+ID: 
+>>> GENERAL.bin #19 id=0x0012C0A3 max=24 tags=-
+EN: Go-Kart Race 4
+ID: 
+>>> GENERAL.bin #20 id=0x0012C0A4 max=24 tags=-
+EN: Go-Kart Race 5
+ID: 
+>>> GENERAL.bin #21 id=0x001345CF max=5 tags=~i~
+EN: ~i~
+ID: 
+>>> GENERAL.bin #22 id=0x00144F5E max=5 tags=-
+EN: Min
+ID: 
+>>> GENERAL.bin #23 id=0x0015156D max=6 tags=~i~
+EN: ~i~%
+ID: 
+>>> GENERAL.bin #24 id=0x0015D531 max=97 tags=-
+EN: This 'borrowing' of bikes you do... it has to end Jimmy.
+ID: 
+>>> GENERAL.bin #25 id=0x0015D7BD max=121 tags=-
+EN: The prefects have been commenting on your tendencies towards violence.
+ID: 
+>>> GENERAL.bin #26 id=0x001627A5 max=8 tags=~tod~
+EN: ~tod~
+ID: 
+>>> GENERAL.bin #27 id=0x0016EBA0 max=17 tags=-
+EN: Spider Web
+ID: 
+>>> GENERAL.bin #28 id=0x001771C3 max=5 tags=-
+EN: Yes
+ID: 
+>>> GENERAL.bin #29 id=0x002F9AD3 max=149 tags=-
+EN: so it will surprise none of you to discover in a future life he'll end up in congress.
+ID: 
+>>> GENERAL.bin #30 id=0x002FDBCB max=118 tags=-
+EN: You seem to spend an inordinate of time in washrooms.  Most curious.
+ID: 
+>>> GENERAL.bin #31 id=0x00301DCF max=59 tags=-
+EN: Vere is your kostume, you svine?!?
+ID: 
+>>> GENERAL.bin #32 id=0x0030646D max=137 tags=-
+EN: Mr. Galloway seems to think you're hopeless in English.  I would tend to agree.
+ID: 
+>>> GENERAL.bin #33 id=0x0030A464 max=71 tags=-
+EN: I'm sick of this place.  Let's break out.
+ID: 
+>>> GENERAL.bin #34 id=0x0030E7F1 max=154 tags=-
+EN: You've been fighting with the local children Jimmy?  Why do you even associate with them?
+ID: 
+>>> GENERAL.bin #35 id=0x0030E8F2 max=172 tags=-
+EN: Hmm... when an officer of the law gives you an instruction, you are to obey it.  Do you understand?
+ID: 
+>>> GENERAL.bin #36 id=0x00312B7D max=186 tags=-
+EN: Some kids like to write on walls that don't belong to them.  You got a camera.  Take some pictures of them.
+ID: 
+>>> GENERAL.bin #37 id=0x00312C02 max=172 tags=-
+EN: My old lady is cheating on me.  Can you get me some pics so she won't take half when I divorce her?
+ID: 
+>>> GENERAL.bin #38 id=0x00312D89 max=38 tags=-
+EN: Thanks for doing that.
+ID: 
+>>> GENERAL.bin #39 id=0x00316C7E max=88 tags=-
+EN: OK, now all we gotta do is get back to the library.
+ID: 
+>>> GENERAL.bin #40 id=0x00316E01 max=137 tags=-
+EN: You are to respect the property and persons of the town Jimmy!  Do you hear me?
+ID: 
+>>> GENERAL.bin #41 id=0x0031B39B max=166 tags=-
+EN: You should stop fooling around in shop class.  You might learn something useful for your future.
+ID: 
+>>> GENERAL.bin #42 id=0x0031F6A7 max=153 tags=-
+EN: Someone needs to send those preps a message.  Tag up their part of town.  Can you do it?
+ID: 
+>>> GENERAL.bin #43 id=0x0032E85B max=15 tags=-
+EN: Mrs.McRae
+ID: 
+>>> GENERAL.bin #44 id=0x00522BF8 max=186 tags=-
+EN: I would have hoped that at least shop class would suit you.  But no, even menial labor seems too difficult.
+ID: 
+>>> GENERAL.bin #45 id=0x0052ADF0 max=121 tags=-
+EN: Well Jimmy, you'll have to learn that there's a price for misbehaving.
+ID: 
+>>> GENERAL.bin #46 id=0x0052AF7A max=172 tags=-
+EN: I understand that you dislike these so-called 'greasers', but this fighting is getting out of hand.
+ID: 
+>>> GENERAL.bin #47 id=0x0052E5FF max=8 tags=-
+EN: Attic
+ID: 
+>>> GENERAL.bin #48 id=0x0053770C max=34 tags=-
+EN: That is all Hopkins.
+ID: 
+>>> GENERAL.bin #49 id=0x0054002F max=128 tags=-
+EN: One of those stupid bullies kidnapped by teddy bear, will you get it back?
+ID: 
+>>> GENERAL.bin #50 id=0x005423AF max=22 tags=-
+EN: Time expired.
+ID: 
+>>> GENERAL.bin #51 id=0x00544026 max=104 tags=-
+EN: If you wanna be cool you gotta prove it and smash some cars.
+ID: 
+>>> GENERAL.bin #52 id=0x006522EE max=27 tags=-
+EN: Beach Bucket Hat
+ID: 
+>>> GENERAL.bin #53 id=0x006522EF max=27 tags=-
+EN: Urban Bucket Hat
+ID: 
+>>> GENERAL.bin #54 id=0x00743275 max=83 tags=-
+EN: Breaking into lockers?  That's illegal you know.
+ID: 
+>>> GENERAL.bin #55 id=0x00743479 max=205 tags=-
+EN: With the trustfund babies under control, it's time to turn my attention to their sworn enemies, those greaseball kids.
+ID: 
+>>> GENERAL.bin #56 id=0x0074347F max=92 tags=-
+EN: I need you to take a picture of my corrupt colleague.
+ID: 
+>>> GENERAL.bin #57 id=0x00747887 max=52 tags=-
+EN: Hey look at that teachers pet!
+ID: 
+>>> GENERAL.bin #58 id=0x00747A19 max=161 tags=-
+EN: If we get pictures of those spray painting vandals maybe we can put an end to their nonsense.
+ID: 
+>>> GENERAL.bin #59 id=0x0074BA0E max=99 tags=-
+EN: Eggs are for cooking, not throwing Jimmy.  Just ask Edna.
+ID: 
+>>> GENERAL.bin #60 id=0x00758327 max=93 tags=-
+EN: Your 'reputation' gets you nowhere with me, young man.
+ID: 
+>>> GENERAL.bin #61 id=0x007585B3 max=36 tags=-
+EN: Got some extra coins?
+ID: 
+>>> GENERAL.bin #62 id=0x007609BB max=76 tags=-
+EN: Looks like you've been quite busy, eh Jimmy?
+ID: 
+>>> GENERAL.bin #63 id=0x00764E50 max=139 tags=-
+EN: All right you feckless maggots... we'll be playing dodgeball for the next while.
+ID: 
+>>> GENERAL.bin #64 id=0x00871CBF max=10 tags=-
+EN: Nah...
+ID: 
+>>> GENERAL.bin #65 id=0x0096C314 max=163 tags=-
+EN: Perhaps you should leave Bullworth and become a gambler.  It seems your heart is more in that.
+ID: 
+>>> GENERAL.bin #66 id=0x0096C729 max=123 tags=-
+EN: The transformer is damaged and the gate opened, you dunces!  Fall back.
+ID: 
+>>> GENERAL.bin #67 id=0x00970933 max=128 tags=-
+EN: Jimmy, it seems like you just left my office... and now you're back again.
+ID: 
+>>> GENERAL.bin #68 id=0x0097492A max=95 tags=-
+EN: Brawling with adults Jimmy?!  That's just unacceptable.
+ID: 
+>>> GENERAL.bin #69 id=0x00974C36 max=52 tags=-
+EN: But this is my story, not his.
+ID: 
+>>> GENERAL.bin #70 id=0x00978D32 max=107 tags=-
+EN: Well... it looks like you've fought your way to the top Jimmy.
+ID: 
+>>> GENERAL.bin #71 id=0x0097D1C4 max=34 tags=-
+EN: Now get out of here.
+ID: 
+>>> GENERAL.bin #72 id=0x0098585D max=95 tags=-
+EN: Don't worry, they're not too dangerous.  Not that much.
+ID: 
+>>> GENERAL.bin #73 id=0x00989ADE max=133 tags=-
+EN: Do not talk back to teachers Jimmy.  Is even such a basic concept beyond you?
+ID: 
+>>> GENERAL.bin #74 id=0x00989B68 max=173 tags=-
+EN: You might as well get used to working off your bad deeds.  I understand it's quite common in prison.
+ID: 
+>>> GENERAL.bin #75 id=0x0098DB58 max=106 tags=-
+EN: Hey man, can you get me some TP?  It's a bit of an emergency.
+ID: 
+>>> GENERAL.bin #76 id=0x0098DC62 max=118 tags=-
+EN: So... you're the one behind the recent spate of bike thefts.  I see.
+ID: 
+>>> GENERAL.bin #77 id=0x0098DDEB max=123 tags=-
+EN: You know, you really shouldn't struggle when the prefects approach you.
+ID: 
+>>> GENERAL.bin #78 id=0x00A24CB5 max=38 tags=-
+EN: Gray Bullworth T-Shirt
+ID: 
+>>> GENERAL.bin #79 id=0x00A24CB6 max=34 tags=-
+EN: Bullworth Polo Shirt
+ID: 
+>>> GENERAL.bin #80 id=0x00A24CB7 max=26 tags=-
+EN: Team Polo Shirt
+ID: 
+>>> GENERAL.bin #81 id=0x00A24CB8 max=20 tags=-
+EN: Team T-Shirt
+ID: 
+>>> GENERAL.bin #82 id=0x00A24CB9 max=34 tags=-
+EN: Team Football Jersey
+ID: 
+>>> GENERAL.bin #83 id=0x00A24CBA max=45 tags=-
+EN: Team B-ball Jersey - White
+ID: 
+>>> GENERAL.bin #84 id=0x00A24CBB max=41 tags=-
+EN: Team B-ball Jersey - Red
+ID: 
+>>> GENERAL.bin #85 id=0x00A24CBC max=43 tags=-
+EN: Team B-ball Jersey - Blue
+ID: 
+>>> GENERAL.bin #86 id=0x00B2F4BF max=6 tags=~f~
+EN: +~f~
+ID: 
+>>> GENERAL.bin #87 id=0x00B8CEAB max=137 tags=-
+EN: There are several reports of townspeople having to restrain you.  I am shocked.
+ID: 
+>>> GENERAL.bin #88 id=0x00B8D1BD max=153 tags=-
+EN: I'll be taking some of these things... obviously you'll just use them to get in trouble.
+ID: 
+>>> GENERAL.bin #89 id=0x00B914C6 max=60 tags=-
+EN: But this place is a rotten onion...
+ID: 
+>>> GENERAL.bin #90 id=0x00B953B6 max=125 tags=-
+EN: Perhaps you should stop chasing girls so much and focus on your studies.
+ID: 
+>>> GENERAL.bin #91 id=0x00B9543D max=123 tags=-
+EN: It seems you've been preying on the weak, making them cry and so forth.
+ID: 
+>>> GENERAL.bin #92 id=0x00B9DDE6 max=57 tags=-
+EN: "It's not funny, please get him."
+ID: 
+>>> GENERAL.bin #93 id=0x00BA63F6 max=66 tags=-
+EN: Isn't there a law against slave labor?
+ID: 
+>>> GENERAL.bin #94 id=0x00BAE7FB max=53 tags=-
+EN: He was always so nice to me....
+ID: 
+>>> GENERAL.bin #95 id=0x00BB2979 max=78 tags=-
+EN: Hey kid, I need you to run a delivery for me.
+ID: 
+>>> GENERAL.bin #96 id=0x00C1D77E max=31 tags=-
+EN: Busting In Part II
+ID: 
+>>> GENERAL.bin #97 id=0x00CEBD2D max=8 tags=-
+EN: Jerry
+ID: 
+>>> GENERAL.bin #98 id=0x00DB1DCE max=100 tags=-
+EN: So you really think smashing up mail boxes is a good idea?
+ID: 
+>>> GENERAL.bin #99 id=0x00DB1EDB max=78 tags=-
+EN: WHISTLES Come on boy, I have a treat for you!
+ID: 
+>>> GENERAL.bin #100 id=0x00DBE45A max=132 tags=-
+EN: You could do a little public service, it will do you good.  Go mow the lawn.
+ID: 
+>>> GENERAL.bin #101 id=0x00DCAE79 max=113 tags=-
+EN: I see you got a lousy mark in Chemistry.  Too busy chasing girls?
+ID: 
+>>> GENERAL.bin #102 id=0x00DCB08E max=139 tags=-
+EN: whose alumni are nothing but arms dealers, serial killers and corporate lawyers.
+ID: 
+>>> GENERAL.bin #103 id=0x00DCB10D max=200 tags=-
+EN: I suppose you do most of your sleeping in class Jimmy?  Certainly, you don't seem to sleep when you're supposed to.
+ID: 
+>>> GENERAL.bin #104 id=0x00DCB10F max=92 tags=-
+EN: This recent spate of vandalism HAS to come to an end.
+ID: 
+>>> GENERAL.bin #105 id=0x00DCF105 max=46 tags=-
+EN: I appreciate it, young man.
+ID: 
+>>> GENERAL.bin #106 id=0x00DD338A max=60 tags=-
+EN: "Aw, make him stop. Please, Jimmy?"
+ID: 
+>>> GENERAL.bin #107 id=0x00DEB49B max=60 tags=~t~
+EN: Press ~t~ to exit your hiding spot.
+ID: 
+>>> GENERAL.bin #108 id=0x00DF38F3 max=46 tags=-
+EN: Where is the toilet paper!?
+ID: 
+>>> GENERAL.bin #109 id=0x00FD6BF2 max=153 tags=-
+EN: Now Jimmy, why don't you try to show that you've understood the seriousness of all this?
+ID: 
+>>> GENERAL.bin #110 id=0x00FDAE79 max=173 tags=-
+EN: Victimizing social losers is a time honored tradition Jimmy, but I feel you've been going overboard.
+ID: 
+>>> GENERAL.bin #111 id=0x00FDEEF1 max=38 tags=-
+EN: Dude, where's my bike?
+ID: 
+>>> GENERAL.bin #112 id=0x00FE770F max=107 tags=-
+EN: You seem to have an aptitude for senseless destruction, Jimmy.
+ID: 
+>>> GENERAL.bin #113 id=0x00FEB88E max=166 tags=-
+EN: What is it Jimmy? What are you afraid of? Wrestling is SERIOUS, now stop failing the damn class!
+ID: 
+>>> GENERAL.bin #114 id=0x00FEB912 max=48 tags=-
+EN: Haha!  Someone's in trouble.
+ID: 
+>>> GENERAL.bin #115 id=0x00FEFB93 max=140 tags=-
+EN: Ah... I see.  Perhaps your attitude can be explained by your bad luck with girls?
+ID: 
+>>> GENERAL.bin #116 id=0x00FF3FA0 max=92 tags=-
+EN: You've become quite the little bike thief it appears.
+ID: 
+>>> GENERAL.bin #117 id=0x00FFC431 max=118 tags=-
+EN: I am told that you are always in trouble Jimmy.  Very disappointing.
+ID: 
+>>> GENERAL.bin #118 id=0x011924CC max=22 tags=-
+EN: The METROtown
+ID: 
+>>> GENERAL.bin #119 id=0x011924CD max=19 tags=-
+EN: The OUTback
+ID: 
+>>> GENERAL.bin #120 id=0x011924CE max=33 tags=-
+EN: The NUCLEAR section
+ID: 
+>>> GENERAL.bin #121 id=0x011FFC11 max=130 tags=-
+EN: You better not do anything to disturb the football team's training program.
+ID: 
+>>> GENERAL.bin #122 id=0x01203E97 max=93 tags=-
+EN: Would you at least TRY to apply yourself in art class?
+ID: 
+>>> GENERAL.bin #123 id=0x01208117 max=210 tags=-
+EN: I'll get straight to the point.  I wish to show my affection to someone by placing a gift in their locker.  Can you help?
+ID: 
+>>> GENERAL.bin #124 id=0x0120C428 max=74 tags=-
+EN: A friend in need is a friend indeed friend.
+ID: 
+>>> GENERAL.bin #125 id=0x012107B4 max=99 tags=-
+EN: I do wish you would stop this bannister sliding of yours.
+ID: 
+>>> GENERAL.bin #126 id=0x01210833 max=52 tags=-
+EN: Hey, can you lend me a dollar?
+ID: 
+>>> GENERAL.bin #127 id=0x01218FD0 max=177 tags=-
+EN: What is it with you and writing on walls Jimmy?  Grafitti is not an artform, get it through your head.
+ID: 
+>>> GENERAL.bin #128 id=0x01236094 max=24 tags=-
+EN: Digital Camera
+ID: 
+>>> GENERAL.bin #129 id=0x01253F14 max=36 tags=-
+EN: Outdoor Go-Kart Track
+ID: 
+>>> GENERAL.bin #130 id=0x01424826 max=60 tags=-
+EN: Let's see what we've got, shall we?
+ID: 
+>>> GENERAL.bin #131 id=0x01428D3A max=163 tags=-
+EN: There's this girl you see... and I want to put some chocolates in her locker.  Will you do it?
+ID: 
+>>> GENERAL.bin #132 id=0x014311BC max=66 tags=-
+EN: Jimmy, won't you walk with me a while?
+ID: 
+>>> GENERAL.bin #133 id=0x014314CD max=88 tags=-
+EN: You're in my domain now Jimmy!!  Prepare to SUFFER!
+ID: 
+>>> GENERAL.bin #134 id=0x014354CB max=104 tags=-
+EN: And now you've added cruelty to dogs?  That's just charming.
+ID: 
+>>> GENERAL.bin #135 id=0x0143DA5B max=132 tags=-
+EN: You know what would be cool?  If you egged the girls' dorm.  Come on, do it!
+ID: 
+>>> GENERAL.bin #136 id=0x01441E6B max=34 tags=-
+EN: Thanks a lot, Jimmy.
+ID: 
+>>> GENERAL.bin #137 id=0x01483F0E max=17 tags=-
+EN: Upper body
+ID: 
+>>> GENERAL.bin #138 id=0x0156A1DD max=8 tags=-
+EN: Jimmy
+ID: 
+>>> GENERAL.bin #139 id=0x015D355A max=57 tags=-
+EN: Find and guide the patients back.
+ID: 
+>>> GENERAL.bin #140 id=0x015D7C41 max=50 tags=~x~
+EN: Press ~x~ to keep the ball up
+ID: 
+>>> GENERAL.bin #141 id=0x016277A1 max=135 tags=-
+EN: Use the change room to change into your wrestling outfit and attend gym class.
+ID: 
+>>> GENERAL.bin #142 id=0x0173210B max=38 tags=-
+EN: Return candy to Pedro.
+ID: 
+>>> GENERAL.bin #143 id=0x0185AD00 max=24 tags=-
+EN: Don't Hurt Me!
+ID: 
+>>> GENERAL.bin #144 id=0x01887D26 max=6 tags=-
+EN: Oww!
+ID: 
+>>> GENERAL.bin #145 id=0x01A6F0DF max=22 tags=-
+EN: Tiny Swimsuit
+ID: 
+>>> GENERAL.bin #146 id=0x01ABC5AE max=15 tags=~t~
+EN: ~t~ Enter
+ID: 
+>>> GENERAL.bin #147 id=0x01CE097D max=26 tags=-
+EN: Complete Mayhem
+ID: 
+>>> GENERAL.bin #148 id=0x01F967AF max=69 tags=-
+EN: Are in you in need of some support fire?
+ID: 
+>>> GENERAL.bin #149 id=0x021C4A87 max=113 tags=-
+EN: Your go-kart is at the school parking lot beside the bike garage.
+ID: 
+>>> GENERAL.bin #150 id=0x021EE70A max=29 tags=-
+EN: Wrestling Uniform
+ID: 
+>>> GENERAL.bin #151 id=0x022B0E83 max=19 tags=-
+EN: Clown Pants
+ID: 
+>>> GENERAL.bin #152 id=0x0232E116 max=5 tags=~a~
+EN: ~a~
+ID: 
+>>> GENERAL.bin #153 id=0x0243FD24 max=24 tags=-
+EN: School Uniform
+ID: 
+>>> GENERAL.bin #154 id=0x0243FD24 max=24 tags=-
+EN: School Uniform
+ID: 
+>>> GENERAL.bin #155 id=0x028DC95B max=24 tags=~t~
+EN: ~t~ Enter code
+ID: 
+>>> GENERAL.bin #156 id=0x02946A1D max=20 tags=-
+EN: High Striker
+ID: 
+>>> GENERAL.bin #157 id=0x029D2981 max=41 tags=-
+EN: You fell too far behind.
+ID: 
+>>> GENERAL.bin #158 id=0x02AB72C8 max=90 tags=~t~ ~w~
+EN: Press the ~t~" ~w~button to enter or exit a vehicle.
+ID: 
+>>> GENERAL.bin #159 id=0x02AB734C max=60 tags=~o~ ~w~
+EN: Then fire using the ~o~| ~w~button.
+ID: 
+>>> GENERAL.bin #160 id=0x02AB734D max=62 tags=~h~ ~w~
+EN: Then fire using the ~h~R1 ~w~button.
+ID: 
+>>> GENERAL.bin #161 id=0x02AB73D1 max=46 tags=~q~
+EN: Stop in the ~q~pink marker.
+ID: 
+>>> GENERAL.bin #162 id=0x02AB73D3 max=73 tags=-
+EN: There are eight different types of weapon.
+ID: 
+>>> GENERAL.bin #163 id=0x02AB73D4 max=166 tags=-
+EN: You can carry one of each type of weapon at a time - one type of pistol, one type of shotgun.   
+ID: 
+>>> GENERAL.bin #164 id=0x02AB7450 max=95 tags=~h~ ~w~
+EN: Press the ~h~L1~w~ button to set the camera behind you.
+ID: 
+>>> GENERAL.bin #165 id=0x02AB7451 max=93 tags=~t~ ~w~
+EN: Press the ~t~"~w~ button to set the camera behind you.
+ID: 
+>>> GENERAL.bin #166 id=0x02AB7452 max=93 tags=~o~ ~w~
+EN: Press the ~o~|~w~ button to set the camera behind you.
+ID: 
+>>> GENERAL.bin #167 id=0x02AB7453 max=140 tags=~h~ ~w~ ~h~ ~w~
+EN: Press ~h~L2~w~ button or ~h~R2~w~ button to cycle through your available weapons.
+ID: 
+>>> GENERAL.bin #168 id=0x02C8FEE2 max=10 tags=-
+EN: Justin
+ID: 
+>>> GENERAL.bin #169 id=0x030B48BA max=22 tags=~f~
+EN: Lap Time: ~f~
+ID: 
+>>> GENERAL.bin #170 id=0x0316899A max=93 tags=-
+EN: I'm collecting for the Prefect Benevolent Association.
+ID: 
+>>> GENERAL.bin #171 id=0x032E0F42 max=26 tags=-
+EN: Building Egged.
+ID: 
+>>> GENERAL.bin #172 id=0x03342E4A max=22 tags=-
+EN: Mr.Huntingdon
+ID: 
+>>> GENERAL.bin #173 id=0x033B8A9F max=46 tags=-
+EN: My services ain't free pal.
+ID: 
+>>> GENERAL.bin #174 id=0x03423A14 max=15 tags=-
+EN: Underwear
+ID: 
+>>> GENERAL.bin #175 id=0x034A7B72 max=17 tags=-
+EN: Zack Owens
+ID: 
+>>> GENERAL.bin #176 id=0x035AE2E9 max=43 tags=~t~
+EN: ~t~ Ride the Coaster - $1
+ID: 
+>>> GENERAL.bin #177 id=0x03CED552 max=13 tags=-
+EN: WARDROBE
+ID: 
+>>> GENERAL.bin #178 id=0x03D27CBA max=76 tags=-
+EN: You gotta pay the toll for being on our turf
+ID: 
+>>> GENERAL.bin #179 id=0x03EA6BF3 max=140 tags=~n~ ~n~ ~n~
+EN: Please insert the~n~game disc and close the~n~disc tray/disc cover~n~to continue.
+ID: 
+>>> GENERAL.bin #180 id=0x03F1DB27 max=31 tags=-
+EN: Spike Hawk - Blond
+ID: 
+>>> GENERAL.bin #181 id=0x03F1DB28 max=31 tags=-
+EN: Spike Hawk - Green
+ID: 
+>>> GENERAL.bin #182 id=0x03F1DB29 max=29 tags=-
+EN: Spike Hawk - Blue
+ID: 
+>>> GENERAL.bin #183 id=0x03F1DB2A max=27 tags=-
+EN: Spike Hawk - Red
+ID: 
+>>> GENERAL.bin #184 id=0x03F83112 max=53 tags=-
+EN: The Nerds are now your friends.
+ID: 
+>>> GENERAL.bin #185 id=0x0413CD35 max=33 tags=-
+EN: Checkered Party Hat
+ID: 
+>>> GENERAL.bin #186 id=0x041D8FE4 max=83 tags=-
+EN: You've earned the ability to give better taunts.
+ID: 
+>>> GENERAL.bin #187 id=0x041D8FE5 max=76 tags=~L1~ ~o~ ~s_taunt2~
+EN: Hold ~L1~ and press ~o~ to ~s_taunt2~ taunt.
+ID: 
+>>> GENERAL.bin #188 id=0x041D8FE6 max=80 tags=-
+EN: You can now deal with bullies from a distance.
+ID: 
+>>> GENERAL.bin #189 id=0x041F2111 max=83 tags=-
+EN: I'll bet those eggs would make a great omelette.
+ID: 
+>>> GENERAL.bin #190 id=0x041F2112 max=85 tags=-
+EN: Only a rotten apple would throw apples at someone
+ID: 
+>>> GENERAL.bin #191 id=0x041F2113 max=78 tags=-
+EN: I'd get rid of that snowball before it melts.
+ID: 
+>>> GENERAL.bin #192 id=0x041F2114 max=78 tags=-
+EN: This is like a normal slingshot, only better.
+ID: 
+>>> GENERAL.bin #193 id=0x041F2115 max=60 tags=-
+EN: Looks like a textbook of some kind.
+ID: 
+>>> GENERAL.bin #194 id=0x041F2116 max=50 tags=-
+EN: Looks like a character sheet.
+ID: 
+>>> GENERAL.bin #195 id=0x041F2117 max=102 tags=-
+EN: No monkies were harmed in the making of this monkey wrench!
+ID: 
+>>> GENERAL.bin #196 id=0x041F2118 max=104 tags=-
+EN: This is a fine looking bat.  Bet it will hit a lot of balls.
+ID: 
+>>> GENERAL.bin #197 id=0x041F2119 max=104 tags=-
+EN: Careful you don't put someone's eye out with this slingshot.
+ID: 
+>>> GENERAL.bin #198 id=0x041F211A max=26 tags=-
+EN: It's a red ring
+ID: 
+>>> GENERAL.bin #199 id=0x041F2194 max=27 tags=-
+EN: It's a blue ring
+ID: 
+>>> GENERAL.bin #200 id=0x041F2195 max=93 tags=-
+EN: You could launch a spud into orbit with this spud gun!
+ID: 
+>>> GENERAL.bin #201 id=0x041F2196 max=95 tags=-
+EN: This is the launcher that launched 1000 bottle rockets!
+ID: 
+>>> GENERAL.bin #202 id=0x041F2197 max=46 tags=-
+EN: Looks like some medicine...
+ID: 
+>>> GENERAL.bin #203 id=0x041F2198 max=93 tags=-
+EN: Make sure you dodge if you see this ball coming at you
+ID: 
+>>> GENERAL.bin #204 id=0x041F2199 max=177 tags=-
+EN: Franky Buchwitz's Rockin' Polka Party!  Banned in 30 states.  Parental Warning:  Contains polka music.
+ID: 
+>>> GENERAL.bin #205 id=0x041F219A max=97 tags=-
+EN: High quality paint. Great for all sorts of art projects.
+ID: 
+>>> GENERAL.bin #206 id=0x041F219B max=104 tags=-
+EN: Twice the size of a regular Beam Cola, and 10X the caffeine!
+ID: 
+>>> GENERAL.bin #207 id=0x041F219C max=10 tags=-
+EN: Marco?
+ID: 
+>>> GENERAL.bin #208 id=0x041F219D max=83 tags=-
+EN: Use this as a weapon?  That's just not cricket..
+ID: 
+>>> GENERAL.bin #209 id=0x041F2217 max=114 tags=-
+EN: This shield will protect you from all manner of foam padded swords
+ID: 
+>>> GENERAL.bin #210 id=0x041F2218 max=50 tags=-
+EN: I've always hated wolf plates
+ID: 
+>>> GENERAL.bin #211 id=0x041F2219 max=19 tags=-
+EN: Nice bush..
+ID: 
+>>> GENERAL.bin #212 id=0x041F221A max=116 tags=-
+EN: Mind if I have some of your tasty beverage to wash this down with? 
+ID: 
+>>> GENERAL.bin #213 id=0x041F221B max=120 tags=-
+EN: Small and round, don't leave them lying around or someone might slip.
+ID: 
+>>> GENERAL.bin #214 id=0x041F221C max=52 tags=-
+EN: Don't eat this.  You'll vomit.
+ID: 
+>>> GENERAL.bin #215 id=0x041F22A3 max=45 tags=-
+EN: It's true, candy is dandy.
+ID: 
+>>> GENERAL.bin #216 id=0x041F231D max=100 tags=-
+EN: Nothing says "make out with me" like a bouquet of flowers.
+ID: 
+>>> GENERAL.bin #217 id=0x041F231E max=97 tags=-
+EN: Looks very nice, but don't stand close when it explodes.
+ID: 
+>>> GENERAL.bin #218 id=0x041F231F max=73 tags=-
+EN: The highest grade imported itching powder.
+ID: 
+>>> GENERAL.bin #219 id=0x041F2320 max=62 tags=-
+EN: Death Robo Comic. He is such a hero!
+ID: 
+>>> GENERAL.bin #220 id=0x041F2321 max=116 tags=-
+EN: A magazine about scantily clad women and the things they get up to.
+ID: 
+>>> GENERAL.bin #221 id=0x041F2322 max=69 tags=-
+EN: A highly collectible piece of cardboard.
+ID: 
+>>> GENERAL.bin #222 id=0x041F2323 max=90 tags=-
+EN: Cheaply made teddy bear.  Great for saying "I care."
+ID: 
+>>> GENERAL.bin #223 id=0x041F2324 max=74 tags=-
+EN: Beautiful string of what looks like pearls.
+ID: 
+>>> GENERAL.bin #224 id=0x041F2325 max=95 tags=-
+EN: Gorgeous red dress, designed to excite the imagination.
+ID: 
+>>> GENERAL.bin #225 id=0x041F2326 max=147 tags=-
+EN: This fashionable fragrance is sensual yet confident, with just a hint of desperation.
+ID: 
+>>> GENERAL.bin #226 id=0x041F23A0 max=52 tags=-
+EN: A big chunk of un-cooked meat.
+ID: 
+>>> GENERAL.bin #227 id=0x041F23A1 max=163 tags=-
+EN: Just slightly freezerburned, and smells a bit off.  But maybe with just the right seasoning...
+ID: 
+>>> GENERAL.bin #228 id=0x041F23A2 max=76 tags=-
+EN: This key will unlock the gate to Tad's yard.
+ID: 
+>>> GENERAL.bin #229 id=0x041F23A3 max=41 tags=-
+EN: An old radio transistor.
+ID: 
+>>> GENERAL.bin #230 id=0x041F23A4 max=81 tags=-
+EN: Coursework lab notes.  Riveting reading indeed.
+ID: 
+>>> GENERAL.bin #231 id=0x041F23A5 max=92 tags=-
+EN: A gleaming can of soda pop. Refreshing and delicious.
+ID: 
+>>> GENERAL.bin #232 id=0x041F23A6 max=62 tags=-
+EN: A bottle of prescription medication.
+ID: 
+>>> GENERAL.bin #233 id=0x041F23A7 max=55 tags=-
+EN: You are too young to drink this.
+ID: 
+>>> GENERAL.bin #234 id=0x041F23A8 max=34 tags=-
+EN: A load of "laundry".
+ID: 
+>>> GENERAL.bin #235 id=0x041F23A9 max=69 tags=-
+EN: Scandalous photos, sure to cause a stir.
+ID: 
+>>> GENERAL.bin #236 id=0x041F2423 max=31 tags=-
+EN: The prank classic.
+ID: 
+>>> GENERAL.bin #237 id=0x041F2424 max=113 tags=-
+EN: Bag of dog feces.  Nasty stuff.  Don't forget to wash your hands.
+ID: 
+>>> GENERAL.bin #238 id=0x041F2425 max=53 tags=-
+EN: TEMP: Super Spudgun description
+ID: 
+>>> GENERAL.bin #239 id=0x041F2426 max=86 tags=-
+EN: Hopelessly dorky, this jacket belongs to Algernon.
+ID: 
+>>> GENERAL.bin #240 id=0x041F2427 max=59 tags=-
+EN: The diary of a nerdy teenage girl.
+ID: 
+>>> GENERAL.bin #241 id=0x041F2428 max=90 tags=-
+EN: A crustacean.  Tasty for those who are not allergic.
+ID: 
+>>> GENERAL.bin #242 id=0x041F2429 max=43 tags=-
+EN: TEMP: Dossier description
+ID: 
+>>> GENERAL.bin #243 id=0x041F242A max=69 tags=-
+EN: Red stick of lipstick belonging to Lola.
+ID: 
+>>> GENERAL.bin #244 id=0x041F242B max=86 tags=-
+EN: A razor destined to shave the hair of Edna's face.
+ID: 
+>>> GENERAL.bin #245 id=0x041F242C max=73 tags=-
+EN: Exchange your tickets for fabulous prizes.
+ID: 
+>>> GENERAL.bin #246 id=0x041F24A6 max=106 tags=-
+EN: Cheap plastic trophy.  Engraved with the name "Jimy Hoppins".
+ID: 
+>>> GENERAL.bin #247 id=0x041F24A7 max=135 tags=-
+EN: This handy tool could be used to cut bolts, chains and other metal fastenings.
+ID: 
+>>> GENERAL.bin #248 id=0x041F24A8 max=29 tags=-
+EN: A bag of laundry.
+ID: 
+>>> GENERAL.bin #249 id=0x041F24A9 max=109 tags=-
+EN: What better way to display school spirit than wear this outfit?
+ID: 
+>>> GENERAL.bin #250 id=0x041F24AA max=50 tags=-
+EN: TEMP: Scrub Brush description
+ID: 
+>>> GENERAL.bin #251 id=0x041F24AB max=12 tags=-
+EN: TP Roll
+ID: 
+>>> GENERAL.bin #252 id=0x041F24AD max=250 tags=~bullet~ ~bullet~ ~bullet~ ~bullet~ ~n~ ~bullet~ ~bullet~ ~bullet~ ~bullet~ ~n~ ~bullet~ ~bullet~ ~bullet~ ~bullet~ ~bullet~
+EN: Speed: ~bullet~ ~bullet~ ~bullet~ ~bullet~~n~Accel: ~bullet~ ~bullet~ ~bullet~ ~bullet~~n~Handling: ~bullet~ ~bullet~ ~bullet~ ~bullet~ ~bullet~
+ID: 
+>>> GENERAL.bin #253 id=0x041F24AE max=187 tags=~bullet~ ~bullet~ ~bullet~ ~n~ ~bullet~ ~bullet~ ~n~ ~bullet~ ~bullet~ ~bullet~ ~bullet~
+EN: Speed: ~bullet~ ~bullet~ ~bullet~~n~Accel: ~bullet~ ~bullet~~n~Handling: ~bullet~ ~bullet~ ~bullet~ ~bullet~
+ID: 
+>>> GENERAL.bin #254 id=0x041F24AF max=173 tags=~bullet~ ~bullet~ ~n~ ~bullet~ ~bullet~ ~n~ ~bullet~ ~bullet~ ~bullet~ ~bullet~
+EN: Speed: ~bullet~ ~bullet~~n~Accel: ~bullet~ ~bullet~ ~n~Handling: ~bullet~ ~bullet~ ~bullet~ ~bullet~
+ID: 
+>>> GENERAL.bin #255 id=0x041F2529 max=203 tags=~bullet~ ~bullet~ ~bullet~ ~n~ ~bullet~ ~bullet~ ~bullet~ ~n~ ~bullet~ ~bullet~ ~bullet~ ~bullet~
+EN: Speed: ~bullet~ ~bullet~ ~bullet~~n~Accel: ~bullet~ ~bullet~ ~bullet~~n~Handling: ~bullet~ ~bullet~ ~bullet~ ~bullet~
+ID: 
+>>> GENERAL.bin #256 id=0x041F252A max=297 tags=~bullet~ ~bullet~ ~bullet~ ~bullet~ ~bullet~ ~n~ ~bullet~ ~bullet~ ~bullet~ ~bullet~ ~n~ ~bullet~ ~bullet~ ~bullet~ ~n~
+EN: Speed: ~bullet~ ~bullet~ ~bullet~ ~bullet~ ~bullet~~n~Accel: ~bullet~ ~bullet~ ~bullet~ ~bullet~~n~Handling: ~bullet~ ~bullet~ ~bullet~~n~* Handles better on rough terrain
+ID: 
+>>> GENERAL.bin #257 id=0x041F252C max=250 tags=~bullet~ ~bullet~ ~bullet~ ~bullet~ ~bullet~ ~n~ ~bullet~ ~bullet~ ~bullet~ ~bullet~ ~bullet~ ~n~ ~bullet~ ~bullet~ ~bullet~
+EN: Speed: ~bullet~ ~bullet~ ~bullet~ ~bullet~ ~bullet~~n~Accel: ~bullet~ ~bullet~ ~bullet~ ~bullet~ ~bullet~~n~Handling: ~bullet~ ~bullet~ ~bullet~
+ID: 
+>>> GENERAL.bin #258 id=0x041F252D max=156 tags=~bullet~ ~bullet~ ~n~ ~bullet~ ~bullet~ ~n~ ~bullet~ ~bullet~ ~bullet~
+EN: Speed: ~bullet~ ~bullet~~n~Accel: ~bullet~ ~bullet~~n~Handling: ~bullet~ ~bullet~ ~bullet~
+ID: 
+>>> GENERAL.bin #259 id=0x041F252E max=132 tags=-
+EN: It's a rubber band.  It's in good condition.  What else do you need to know?
+ID: 
+>>> GENERAL.bin #260 id=0x041F252F max=86 tags=-
+EN: Lola's little black book.  It looks pretty full...
+ID: 
+>>> GENERAL.bin #261 id=0x041F2530 max=36 tags=-
+EN: A small ring of keys.
+ID: 
+>>> GENERAL.bin #262 id=0x041F2531 max=146 tags=-
+EN: A commendation for exemplary class performance.  Even Prefects must show it respect.
+ID: 
+>>> GENERAL.bin #263 id=0x041F2532 max=104 tags=-
+EN: A key for the foyer door located inside of Harrington House.
+ID: 
+>>> GENERAL.bin #264 id=0x0430773D max=22 tags=-
+EN: Bead Bracelet
+ID: 
+>>> GENERAL.bin #265 id=0x04342287 max=132 tags=~ambient~
+EN: Errands will always give you a reward. Watch for the ~ambient~ on the radar.
+ID: 
+>>> GENERAL.bin #266 id=0x04458014 max=15 tags=-
+EN: Final Lap
+ID: 
+>>> GENERAL.bin #267 id=0x047F10FF max=17 tags=-
+EN: Dress Code
+ID: 
+>>> GENERAL.bin #268 id=0x048C9BA9 max=17 tags=-
+EN: Yard Stick
+ID: 
+>>> GENERAL.bin #269 id=0x048C9BAD max=24 tags=-
+EN: Bag of Marbles
+ID: 
+>>> GENERAL.bin #270 id=0x048C9BAE max=22 tags=-
+EN: Fire Crackers
+ID: 
+>>> GENERAL.bin #271 id=0x048C9BAF max=20 tags=-
+EN: Can of Spuds
+ID: 
+>>> GENERAL.bin #272 id=0x048C9BB0 max=38 tags=-
+EN: Pack of Bottle Rockets
+ID: 
+>>> GENERAL.bin #273 id=0x048C9BB1 max=19 tags=-
+EN: Stink Bombs
+ID: 
+>>> GENERAL.bin #274 id=0x04A99E0F max=13 tags=-
+EN: Boarding
+ID: 
+>>> GENERAL.bin #275 id=0x04B1263F max=36 tags=-
+EN: All lockers perfumed.
+ID: 
+>>> GENERAL.bin #276 id=0x04BC0F7B max=24 tags=-
+EN: Lumberjack Hat
+ID: 
+>>> GENERAL.bin #277 id=0x04BC0F7C max=26 tags=-
+EN: Shortbeaked Cap
+ID: 
+>>> GENERAL.bin #278 id=0x04BC0F7D max=34 tags=-
+EN: Tradesman Cap - Blue
+ID: 
+>>> GENERAL.bin #279 id=0x04BC0F7E max=36 tags=-
+EN: Tradesman Cap - Brown
+ID: 
+>>> GENERAL.bin #280 id=0x04BC0F7F max=31 tags=-
+EN: Cowboy Hat - Brown
+ID: 
+>>> GENERAL.bin #281 id=0x04BD0AD6 max=40 tags=~i~
+EN: Spray ~i~ greaser tags.
+ID: 
+>>> GENERAL.bin #282 id=0x04CB1FFE max=13 tags=-
+EN: Climbing
+ID: 
+>>> GENERAL.bin #283 id=0x04DF0ADF max=13 tags=-
+EN: Stitches
+ID: 
+>>> GENERAL.bin #284 id=0x04DF697C max=27 tags=-
+EN: You got Fake ID.
+ID: 
+>>> GENERAL.bin #285 id=0x050323C7 max=27 tags=-
+EN: Get the package.
+ID: 
+>>> GENERAL.bin #286 id=0x050ED6CD max=33 tags=-
+EN: Start your engines!
+ID: 
+>>> GENERAL.bin #287 id=0x050ED6CE max=10 tags=-
+EN: Ready!
+ID: 
+>>> GENERAL.bin #288 id=0x050ED6CF max=6 tags=-
+EN: Set!
+ID: 
+>>> GENERAL.bin #289 id=0x050ED6D0 max=5 tags=-
+EN: Go!
+ID: 
+>>> GENERAL.bin #290 id=0x050ED6D1 max=27 tags=-
+EN: Place 1st to win
+ID: 
+>>> GENERAL.bin #291 id=0x050ED6D2 max=15 tags=-
+EN: Race Over
+ID: 
+>>> GENERAL.bin #292 id=0x050ED6D3 max=29 tags=-
+EN: You won the race!
+ID: 
+>>> GENERAL.bin #293 id=0x050ED6D4 max=24 tags=-
+EN: You placed 2nd
+ID: 
+>>> GENERAL.bin #294 id=0x050ED6D5 max=24 tags=-
+EN: You placed 3rd
+ID: 
+>>> GENERAL.bin #295 id=0x050ED6D6 max=24 tags=-
+EN: You placed 4th
+ID: 
+>>> GENERAL.bin #296 id=0x050ED750 max=24 tags=-
+EN: You placed 5th
+ID: 
+>>> GENERAL.bin #297 id=0x050ED751 max=26 tags=-
+EN: You placed last
+ID: 
+>>> GENERAL.bin #298 id=0x050ED752 max=62 tags=-
+EN: You get to advance to the next race.
+ID: 
+>>> GENERAL.bin #299 id=0x050ED753 max=64 tags=-
+EN: You failed to beat the Space Pirates!
+ID: 
+>>> GENERAL.bin #300 id=0x050ED754 max=15 tags=-
+EN: Hurry Up!
+ID: 
+>>> GENERAL.bin #301 id=0x0518C041 max=24 tags=-
+EN: Running Shorts
+ID: 
+>>> GENERAL.bin #302 id=0x051E120D max=99 tags=~x~ ~n~ ~n~ ~s~ ~n~ ~n~ ~x~ ~s~
+EN: ~x~ - Gas~n~ ~n~~s~ - Brake~n~ ~n~~x~ + ~s~ - Power slide
+ID: 
+>>> GENERAL.bin #303 id=0x0532D47E max=12 tags=-
+EN: Forgery
+ID: 
+>>> GENERAL.bin #304 id=0x053DF355 max=20 tags=-
+EN: Beach Rumble
+ID: 
+>>> GENERAL.bin #305 id=0x05498BCC max=147 tags=-
+EN: Slowly rotate the left analog stick in the direction of the arrow to open the locker.
+ID: 
+>>> GENERAL.bin #306 id=0x05631B13 max=43 tags=-
+EN: Get back to Mrs. Lisburn.
+ID: 
+>>> GENERAL.bin #307 id=0x0565C6EC max=8 tags=-
+EN: Casey
+ID: 
+>>> GENERAL.bin #308 id=0x056A7D92 max=12 tags=~t~
+EN: ~t~ Use
+ID: 
+>>> GENERAL.bin #309 id=0x05833ECC max=26 tags=-
+EN: Candy returned.
+ID: 
+>>> GENERAL.bin #310 id=0x05906496 max=13 tags=-
+EN: Good Boy
+ID: 
+>>> GENERAL.bin #311 id=0x05AB0DF4 max=66 tags=-
+EN: Take pictures of carnival attractions.
+ID: 
+>>> GENERAL.bin #312 id=0x05B3B790 max=19 tags=-
+EN: Red Bandana
+ID: 
+>>> GENERAL.bin #313 id=0x05B3B791 max=43 tags=-
+EN: Narrow Studded Punk Brace
+ID: 
+>>> GENERAL.bin #314 id=0x05B3B792 max=34 tags=-
+EN: Square Studded Brace
+ID: 
+>>> GENERAL.bin #315 id=0x05B3B793 max=40 tags=-
+EN: Wide Studded Punk Brace
+ID: 
+>>> GENERAL.bin #316 id=0x05B3B794 max=41 tags=-
+EN: Spiky Studded Punk Brace
+ID: 
+>>> GENERAL.bin #317 id=0x05B3B795 max=34 tags=-
+EN: Leather Archer Brace
+ID: 
+>>> GENERAL.bin #318 id=0x05B3B796 max=36 tags=-
+EN: Black Restraint Brace
+ID: 
+>>> GENERAL.bin #319 id=0x05B3B797 max=24 tags=-
+EN: Black Bracelet
+ID: 
+>>> GENERAL.bin #320 id=0x05B56AAB max=40 tags=-
+EN: Fighting Johnny Vincent
+ID: 
+>>> GENERAL.bin #321 id=0x05F07552 max=10 tags=-
+EN: Ready!
+ID: 
+>>> GENERAL.bin #322 id=0x060CEFA1 max=140 tags=~n~ ~n~ ~n~
+EN: Please insert the~n~game disc and close the~n~disc tray/disc cover~n~to continue.
+ID: 
+>>> GENERAL.bin #323 id=0x0628D200 max=17 tags=-
+EN: Everywhere
+ID: 
+>>> GENERAL.bin #324 id=0x063237EE max=38 tags=~t~
+EN: ~t~ Plant fire cracker
+ID: 
+>>> GENERAL.bin #325 id=0x063F316D max=114 tags=~R1~
+EN: Hold ~R1~ to target the mailbox and release it to throw the paper.
+ID: 
+>>> GENERAL.bin #326 id=0x063F316E max=130 tags=~L2~ ~R2~
+EN: Tap ~L2~ or ~R2~ to scroll through your weapon wheel and equip your papers.
+ID: 
+>>> GENERAL.bin #327 id=0x064A2554 max=17 tags=-
+EN: Rendezvous
+ID: 
+>>> GENERAL.bin #328 id=0x064B8B88 max=107 tags=-
+EN: Calm down big fella. Maybe you should go pick on someone else.
+ID: 
+>>> GENERAL.bin #329 id=0x06566B27 max=8 tags=-
+EN: Chuck
+ID: 
+>>> GENERAL.bin #330 id=0x066F1DDF max=15 tags=~i~
+EN: Zoe: $~i~
+ID: 
+>>> GENERAL.bin #331 id=0x067E874A max=34 tags=-
+EN: Photo Album unlocked
+ID: 
+>>> GENERAL.bin #332 id=0x067E874B max=29 tags=-
+EN: Yearbook unlocked
+ID: 
+>>> GENERAL.bin #333 id=0x067E874C max=45 tags=-
+EN: Extra Photo Album unlocked
+ID: 
+>>> GENERAL.bin #334 id=0x067E874D max=40 tags=-
+EN: Digital Camera unlocked
+ID: 
+>>> GENERAL.bin #335 id=0x067E874E max=40 tags=-
+EN: Carnival Bonus unlocked
+ID: 
+>>> GENERAL.bin #336 id=0x068345E3 max=27 tags=-
+EN: Harassing Adults
+ID: 
+>>> GENERAL.bin #337 id=0x06AA08A0 max=20 tags=-
+EN: Record Store
+ID: 
+>>> GENERAL.bin #338 id=0x06B505ED max=24 tags=~t~
+EN: ~t~ Use cannon
+ID: 
+>>> GENERAL.bin #339 id=0x06C1301C max=20 tags=-
+EN: Second Place
+ID: 
+>>> GENERAL.bin #340 id=0x06C7C5CC max=86 tags=-
+EN: Bike garages can only store one customizable bike.
+ID: 
+>>> GENERAL.bin #341 id=0x06CCDE60 max=10 tags=-
+EN: Riding
+ID: 
+>>> GENERAL.bin #342 id=0x06D247B7 max=13 tags=-
+EN: Ms.Kopke
+ID: 
+>>> GENERAL.bin #343 id=0x06DDF312 max=6 tags=-
+EN: Eggs
+ID: 
+>>> GENERAL.bin #344 id=0x06E39E30 max=52 tags=-
+EN: You were robbed in your sleep!
+ID: 
+>>> GENERAL.bin #345 id=0x06E39E31 max=43 tags=-
+EN: Someone stole your shoes!
+ID: 
+>>> GENERAL.bin #346 id=0x06E802A2 max=151 tags=-
+EN: Your trouble meter is located to the right of the radar and fills as you commit crimes.
+ID: 
+>>> GENERAL.bin #347 id=0x06E802A4 max=95 tags=-
+EN: Prefects will try to bust you on sight if they see you.
+ID: 
+>>> GENERAL.bin #348 id=0x06E802A5 max=109 tags=-
+EN: The prefects are the red dots on the radar. Watch out for them.
+ID: 
+>>> GENERAL.bin #349 id=0x06F2D910 max=13 tags=-
+EN: Swimming
+ID: 
+>>> GENERAL.bin #350 id=0x06F7810C max=19 tags=-
+EN: Devil Horns
+ID: 
+>>> GENERAL.bin #351 id=0x06F8A6C8 max=29 tags=-
+EN: Swirly Successful
+ID: 
+>>> GENERAL.bin #352 id=0x07080446 max=83 tags=~n~ ~vendetta~
+EN: You've unlocked the~n~~vendetta~ Prep Challenge.
+ID: 
+>>> GENERAL.bin #353 id=0x07113DC9 max=13 tags=-
+EN: Throwing
+ID: 
+>>> GENERAL.bin #354 id=0x0712CA4B max=67 tags=-
+EN: You didn't hit anyone. Try again later.
+ID: 
+>>> GENERAL.bin #355 id=0x072EAB00 max=67 tags=-
+EN: A bike is already stored in the garage.
+ID: 
+>>> GENERAL.bin #356 id=0x0740AD21 max=8 tags=-
+EN: Darts
+ID: 
+>>> GENERAL.bin #357 id=0x07659C3F max=10 tags=-
+EN: Norton
+ID: 
+>>> GENERAL.bin #358 id=0x076F15AA max=80 tags=-
+EN: A bike garage can store one customizable bike.
+ID: 
+>>> GENERAL.bin #359 id=0x076FAF0C max=13 tags=-
+EN: Continue
+ID: 
+>>> GENERAL.bin #360 id=0x076FAF0D max=8 tags=-
+EN: Retry
+ID: 
+>>> GENERAL.bin #361 id=0x077E00B2 max=8 tags=-
+EN: Tired
+ID: 
+>>> GENERAL.bin #362 id=0x0788D7AD max=53 tags=~t~
+EN: Press ~t~ To get Russell's Eggs
+ID: 
+>>> GENERAL.bin #363 id=0x079CE753 max=19 tags=-
+EN: Chemistry 1
+ID: 
+>>> GENERAL.bin #364 id=0x079CE754 max=19 tags=-
+EN: Chemistry 2
+ID: 
+>>> GENERAL.bin #365 id=0x079CE755 max=19 tags=-
+EN: Chemistry 3
+ID: 
+>>> GENERAL.bin #366 id=0x079CE756 max=19 tags=-
+EN: Chemistry 4
+ID: 
+>>> GENERAL.bin #367 id=0x079CE757 max=19 tags=-
+EN: Chemistry 5
+ID: 
+>>> GENERAL.bin #368 id=0x07AA0C73 max=36 tags=-
+EN: Hattrick vs. Galloway
+ID: 
+>>> GENERAL.bin #369 id=0x07B56CA7 max=15 tags=-
+EN: Gnome Hat
+ID: 
+>>> GENERAL.bin #370 id=0x07B56CAB max=24 tags=-
+EN: Gnome Trousers
+ID: 
+>>> GENERAL.bin #371 id=0x07B56CB3 max=19 tags=-
+EN: Gnome Tunic
+ID: 
+>>> GENERAL.bin #372 id=0x07BBA946 max=22 tags=-
+EN: I'm Telling! 
+ID: 
+>>> GENERAL.bin #373 id=0x07BDAFB9 max=19 tags=~i~
+EN: Chapter ~i~
+ID: 
+>>> GENERAL.bin #374 id=0x07C3590D max=15 tags=~i~
+EN: Round ~i~
+ID: 
+>>> GENERAL.bin #375 id=0x07C3590E max=15 tags=-
+EN: Time's Up
+ID: 
+>>> GENERAL.bin #376 id=0x07C3590F max=15 tags=-
+EN: Knock Out
+ID: 
+>>> GENERAL.bin #377 id=0x07C35910 max=12 tags=-
+EN: You Win
+ID: 
+>>> GENERAL.bin #378 id=0x07C35911 max=5 tags=-
+EN: Tie
+ID: 
+>>> GENERAL.bin #379 id=0x07C35912 max=17 tags=-
+EN: Last Round
+ID: 
+>>> GENERAL.bin #380 id=0x07C35913 max=10 tags=-
+EN: Fight!
+ID: 
+>>> GENERAL.bin #381 id=0x07C35914 max=17 tags=-
+EN: Round Time
+ID: 
+>>> GENERAL.bin #382 id=0x07C35915 max=43 tags=~s~
+EN: Hold ~s~ to knock him out
+ID: 
+>>> GENERAL.bin #383 id=0x07C3598F max=59 tags=~n~
+EN: You've earned~n~Extra Punch Damage
+ID: 
+>>> GENERAL.bin #384 id=0x07CB3FEA max=17 tags=-
+EN: Skateboard
+ID: 
+>>> GENERAL.bin #385 id=0x07D1493C max=48 tags=-
+EN: Please select your beverage.
+ID: 
+>>> GENERAL.bin #386 id=0x07D646E0 max=40 tags=-
+EN: Return to the bathroom.
+ID: 
+>>> GENERAL.bin #387 id=0x07EF007E max=19 tags=-
+EN: Observatory
+ID: 
+>>> GENERAL.bin #388 id=0x07EF7D63 max=17 tags=-
+EN: USE STEREO
+ID: 
+>>> GENERAL.bin #389 id=0x07EFFB59 max=12 tags=-
+EN: USE DTS
+ID: 
+>>> GENERAL.bin #390 id=0x08228BFD max=29 tags=-
+EN: Patient captured.
+ID: 
+>>> GENERAL.bin #391 id=0x08574FE0 max=31 tags=-
+EN: Rat Poison Sprayer
+ID: 
+>>> GENERAL.bin #392 id=0x08896CC6 max=38 tags=~i~
+EN: $~i~ damage inflicted.
+ID: 
+>>> GENERAL.bin #393 id=0x089A60A4 max=19 tags=-
+EN: Jock insult
+ID: 
+>>> GENERAL.bin #394 id=0x089B38BE max=6 tags=-
+EN: Safe
+ID: 
+>>> GENERAL.bin #395 id=0x08ABDA4C max=10 tags=-
+EN: Parker
+ID: 
+>>> GENERAL.bin #396 id=0x08E76442 max=153 tags=-
+EN: Bike stored successfully.  You must now save your game at a save point to save the bike.
+ID: 
+>>> GENERAL.bin #397 id=0x08E92F6D max=13 tags=-
+EN: Arm Band
+ID: 
+>>> GENERAL.bin #398 id=0x08F560EF max=33 tags=-
+EN: This Is Your School
+ID: 
+>>> GENERAL.bin #399 id=0x0903A1A5 max=24 tags=-
+EN: Return photos.
+ID: 
+>>> GENERAL.bin #400 id=0x0919B824 max=22 tags=-
+EN: Poor Handling
+ID: 
+>>> GENERAL.bin #401 id=0x0919B82E max=20 tags=-
+EN: Simple Forks
+ID: 
+>>> GENERAL.bin #402 id=0x0919B8A7 max=33 tags=-
+EN: Increased Stability
+ID: 
+>>> GENERAL.bin #403 id=0x0919B8B1 max=22 tags=-
+EN: Regular Forks
+ID: 
+>>> GENERAL.bin #404 id=0x09246CBE max=40 tags=-
+EN: Hah - take it you wimp!
+ID: 
+>>> GENERAL.bin #405 id=0x09269DD7 max=5 tags=-
+EN: JIM
+ID: 
+>>> GENERAL.bin #406 id=0x092D4216 max=33 tags=~i~
+EN: ~i~ Lockers Picked.
+ID: 
+>>> GENERAL.bin #407 id=0x092ED020 max=19 tags=-
+EN: KNOCKED OUT
+ID: 
+>>> GENERAL.bin #408 id=0x0934D824 max=13 tags=-
+EN: Courtney
+ID: 
+>>> GENERAL.bin #409 id=0x09511FCE max=12 tags=-
+EN: Eeeeek!
+ID: 
+>>> GENERAL.bin #410 id=0x09561B8E max=6 tags=-
+EN: Exit
+ID: 
+>>> GENERAL.bin #411 id=0x096967ED max=40 tags=-
+EN: Viking Helmet - Plastic
+ID: 
+>>> GENERAL.bin #412 id=0x097480B4 max=6 tags=-
+EN: Fish
+ID: 
+>>> GENERAL.bin #413 id=0x09990E7E max=27 tags=-
+EN: Preppy small tag
+ID: 
+>>> GENERAL.bin #414 id=0x09A6547B max=12 tags=-
+EN: Spikes!
+ID: 
+>>> GENERAL.bin #415 id=0x09BAAF30 max=6 tags=-
+EN: Hour
+ID: 
+>>> GENERAL.bin #416 id=0x09C599F2 max=17 tags=-
+EN: Total Cost
+ID: 
+>>> GENERAL.bin #417 id=0x09ED3B26 max=60 tags=-
+EN: Return to the Dropout for a Reward.
+ID: 
+>>> GENERAL.bin #418 id=0x09FA9262 max=19 tags=~i~
+EN: ~i~ Tickets
+ID: 
+>>> GENERAL.bin #419 id=0x09FE7398 max=29 tags=-
+EN: Greaser large tag
+ID: 
+>>> GENERAL.bin #420 id=0x0A347F8E max=52 tags=-
+EN: Drop the flowers on the grave.
+ID: 
+>>> GENERAL.bin #421 id=0x0A37A2EC max=10 tags=-
+EN: T-Bone
+ID: 
+>>> GENERAL.bin #422 id=0x0A3B7C90 max=26 tags=~x~
+EN: ~x~ to continue
+ID: 
+>>> GENERAL.bin #423 id=0x0A4DDFC4 max=19 tags=-
+EN: Trespassing
+ID: 
+>>> GENERAL.bin #424 id=0x0A4F7E3D max=36 tags=-
+EN: WORN IN USED CLOTHING
+ID: 
+>>> GENERAL.bin #425 id=0x0A5B0394 max=10 tags=~logo~
+EN: ~logo~
+ID: 
+>>> GENERAL.bin #426 id=0x0A6240A2 max=20 tags=-
+EN: Authority KO
+ID: 
+>>> GENERAL.bin #427 id=0x0A6D9AF8 max=12 tags=-
+EN: Fenwick
+ID: 
+>>> GENERAL.bin #428 id=0x0A709F55 max=40 tags=-
+EN: Get Eunices Chocolates.
+ID: 
+>>> GENERAL.bin #429 id=0x0A827088 max=19 tags=~t~
+EN: ~t~ to exit
+ID: 
+>>> GENERAL.bin #430 id=0x0A8CA7A6 max=3 tags=-
+EN: Bo
+ID: 
+>>> GENERAL.bin #431 id=0x0A8CD12D max=24 tags=-
+EN: Help! Police!!
+ID: 
+>>> GENERAL.bin #432 id=0x0A90F5D3 max=114 tags=~objective~
+EN: Remember - Follow the ~objective~ on the radar to reach your goal.
+ID: 
+>>> GENERAL.bin #433 id=0x0A95ABA4 max=26 tags=-
+EN: Jock Boss Fight
+ID: 
+>>> GENERAL.bin #434 id=0x0A965FCE max=12 tags=-
+EN: Sheldon
+ID: 
+>>> GENERAL.bin #435 id=0x0ACD18F0 max=6 tags=-
+EN: Pool
+ID: 
+>>> GENERAL.bin #436 id=0x0ACE7B20 max=130 tags=-
+EN: Class has started. Get to class before 9:30am or you will be become truant.
+ID: 
+>>> GENERAL.bin #437 id=0x0ACE7B21 max=130 tags=-
+EN: Class has started. Get to class before 1:30pm or you will be become truant.
+ID: 
+>>> GENERAL.bin #438 id=0x0AD33E54 max=22 tags=-
+EN: Untrustworthy
+ID: 
+>>> GENERAL.bin #439 id=0x0AD33E55 max=22 tags=-
+EN: Embarrassment
+ID: 
+>>> GENERAL.bin #440 id=0x0AD33E56 max=10 tags=-
+EN: Hacker
+ID: 
+>>> GENERAL.bin #441 id=0x0AD33E57 max=12 tags=-
+EN: Cheater
+ID: 
+>>> GENERAL.bin #442 id=0x0AD33E58 max=17 tags=-
+EN: Total Liar
+ID: 
+>>> GENERAL.bin #443 id=0x0AD91913 max=17 tags=~i~
+EN: Score: ~i~
+ID: 
+>>> GENERAL.bin #444 id=0x0ADBD382 max=31 tags=~i~
+EN: Make ~i~ delivery.
+ID: 
+>>> GENERAL.bin #445 id=0x0AEC2F2F max=27 tags=-
+EN: Halloween Pranks
+ID: 
+>>> GENERAL.bin #446 id=0x0AF04765 max=48 tags=-
+EN: Firefighter Helmet unlocked.
+ID: 
+>>> GENERAL.bin #447 id=0x0AFC4077 max=41 tags=-
+EN: Rich Area Clothing Store
+ID: 
+>>> GENERAL.bin #448 id=0x0B0B2BCA max=36 tags=-
+EN: Go to the boys' dorm.
+ID: 
+>>> GENERAL.bin #449 id=0x0B1BEA85 max=48 tags=-
+EN: Return to Ivan for a reward.
+ID: 
+>>> GENERAL.bin #450 id=0x0B2C1740 max=118 tags=-
+EN: Hmm... an incident where you made someone cry.  Have you no empathy?
+ID: 
+>>> GENERAL.bin #451 id=0x0B2C19D0 max=102 tags=-
+EN: You are to obey and respect our staff at all times Hopkins.
+ID: 
+>>> GENERAL.bin #452 id=0x0B2C1ADA max=74 tags=-
+EN: I put a costume in your closet.  Put it on.
+ID: 
+>>> GENERAL.bin #453 id=0x0B2C5CD5 max=128 tags=-
+EN: It seems you're not man enough to do well in Mr. Burton's wrestling class.
+ID: 
+>>> GENERAL.bin #454 id=0x0B2CE36A max=179 tags=-
+EN: Honest labor doesn't agree with you, it seems.  Otherwise you wouldn't be such a failure in shop class.
+ID: 
+>>> GENERAL.bin #455 id=0x0B2D2781 max=78 tags=-
+EN: All this fighting.  What is it?  Video games?
+ID: 
+>>> GENERAL.bin #456 id=0x0B2D66F1 max=139 tags=-
+EN: You were seen pushing someone into a trashcan Jimmy!  Care to explain yourself? 
+ID: 
+>>> GENERAL.bin #457 id=0x0B2D67F7 max=100 tags=-
+EN: You should treat officers of the law with all due respect.
+ID: 
+>>> GENERAL.bin #458 id=0x0B2D67FC max=80 tags=-
+EN: I'm starting to feel pretty good about myself.
+ID: 
+>>> GENERAL.bin #459 id=0x0B2D6984 max=154 tags=-
+EN: Would it be too much to ask you to embrace the spirit of Christmas and  be good for once?
+ID: 
+>>> GENERAL.bin #460 id=0x0B2DAAFC max=60 tags=-
+EN: Let's see what your rap sheet says.
+ID: 
+>>> GENERAL.bin #461 id=0x0B2DAC88 max=95 tags=-
+EN: Don't you get tired of coming here Hopkins?  Don't you?
+ID: 
+>>> GENERAL.bin #462 id=0x0B2DAD11 max=86 tags=-
+EN: He stole my bike man.  Can you get it back for me.
+ID: 
+>>> GENERAL.bin #463 id=0x0B2DAD8E max=104 tags=-
+EN: He can try, but he won't break down the door... muahahahaha!
+ID: 
+>>> GENERAL.bin #464 id=0x0B2DEC00 max=142 tags=-
+EN: Perhaps we should make you pay for all the things you break.  Would you like that?
+ID: 
+>>> GENERAL.bin #465 id=0x0B2DEE0B max=62 tags=-
+EN: Hey, Jim, I got some homework to do.
+ID: 
+>>> GENERAL.bin #466 id=0x0B2E331A max=55 tags=-
+EN: "He's a jerk, he humiliated me."
+ID: 
+>>> GENERAL.bin #467 id=0x0B322974 max=15 tags=-
+EN: Tall Ship
+ID: 
+>>> GENERAL.bin #468 id=0x0B3549CA max=6 tags=-
+EN: Star
+ID: 
+>>> GENERAL.bin #469 id=0x0B354A4E max=20 tags=-
+EN: Bikes Stolen
+ID: 
+>>> GENERAL.bin #470 id=0x0B355168 max=29 tags=-
+EN: Punches Connected
+ID: 
+>>> GENERAL.bin #471 id=0x0B355179 max=24 tags=-
+EN: Punches Thrown
+ID: 
+>>> GENERAL.bin #472 id=0x0B35CEFC max=66 tags=~i~ ~i~
+EN: ~i~ of ~i~ Radio Transistors Collected
+ID: 
+>>> GENERAL.bin #473 id=0x0B3FEEFC max=5 tags=-
+EN: N/A
+ID: 
+>>> GENERAL.bin #474 id=0x0B436C6C max=8 tags=-
+EN: Gnome
+ID: 
+>>> GENERAL.bin #475 id=0x0B52A354 max=38 tags=~t~
+EN: ~t~ Start Conversation
+ID: 
+>>> GENERAL.bin #476 id=0x0B5FD07B max=15 tags=~t~
+EN: ~t~ Slide
+ID: 
+>>> GENERAL.bin #477 id=0x0B6128F6 max=15 tags=-
+EN: Impudence
+ID: 
+>>> GENERAL.bin #478 id=0x0B6875F7 max=10 tags=-
+EN: Alfred
+ID: 
+>>> GENERAL.bin #479 id=0x0B6D2123 max=31 tags=-
+EN: Black Ninja Outfit
+ID: 
+>>> GENERAL.bin #480 id=0x0B714E17 max=27 tags=-
+EN: Red Ninja Outfit
+ID: 
+>>> GENERAL.bin #481 id=0x0B725057 max=20 tags=~x~
+EN: ~x~ to fire.
+ID: 
+>>> GENERAL.bin #482 id=0x0B729EDD max=31 tags=-
+EN: Green Ninja Outfit
+ID: 
+>>> GENERAL.bin #483 id=0x0B8E7ED8 max=62 tags=-
+EN: You failed to explore the shipwreck.
+ID: 
+>>> GENERAL.bin #484 id=0x0B98E2E6 max=57 tags=-
+EN: The Bullies are now your friends.
+ID: 
+>>> GENERAL.bin #485 id=0x0BA87A3E max=24 tags=-
+EN: Impromptu Mask
+ID: 
+>>> GENERAL.bin #486 id=0x0BAAE129 max=20 tags=-
+EN: Miss Peabody
+ID: 
+>>> GENERAL.bin #487 id=0x0BB1273C max=128 tags=-
+EN: Getting busted by the police will start you at the nearest police station.
+ID: 
+>>> GENERAL.bin #488 id=0x0BB1273D max=139 tags=-
+EN: Get busted during class time or curfew and the cops will drop you off at school.
+ID: 
+>>> GENERAL.bin #489 id=0x0BB7D425 max=22 tags=-
+EN: Win the race.
+ID: 
+>>> GENERAL.bin #490 id=0x0BBC9974 max=62 tags=~n~ ~i~
+EN: Egg the girls' dorm.~n~Hits: ~i~ / 3
+ID: 
+>>> GENERAL.bin #491 id=0x0BC7173A max=13 tags=-
+EN: You pig!
+ID: 
+>>> GENERAL.bin #492 id=0x0BFD5BC5 max=38 tags=~i~
+EN: ~i~ checkpoint remains
+ID: 
+>>> GENERAL.bin #493 id=0x0C182034 max=20 tags=-
+EN: Miss Danvers
+ID: 
+>>> GENERAL.bin #494 id=0x0C19ACE8 max=45 tags=-
+EN: Arcade games are now free.
+ID: 
+>>> GENERAL.bin #495 id=0x0C1F4CED max=6 tags=-
+EN: Set!
+ID: 
+>>> GENERAL.bin #496 id=0x0C26FE7A max=36 tags=-
+EN: You got Karen's bear.
+ID: 
+>>> GENERAL.bin #497 id=0x0C273BD6 max=55 tags=-
+EN: Oi! Get away from her you bully!
+ID: 
+>>> GENERAL.bin #498 id=0x0C60DAD2 max=109 tags=~vendetta~
+EN: The prep challenge is represented by a ~vendetta~ on the radar.
+ID: 
+>>> GENERAL.bin #499 id=0x0C60DAD3 max=106 tags=-
+EN: Complete the challenge and you will earn a new save location.
+ID: 
+>>> GENERAL.bin #500 id=0x0C687540 max=17 tags=-
+EN: Very Tired
+ID: 
+>>> GENERAL.bin #501 id=0x0C9675A7 max=27 tags=-
+EN: Character Sheets
+ID: 
+>>> GENERAL.bin #502 id=0x0C978BA2 max=46 tags=-
+EN: Egg the greaser's building.
+ID: 
+>>> GENERAL.bin #503 id=0x0C98C1A9 max=38 tags=-
+EN: Get the other patient.
+ID: 
+>>> GENERAL.bin #504 id=0x0C9C9730 max=29 tags=~t~
+EN: ~t~ Place flowers
+ID: 
+>>> GENERAL.bin #505 id=0x0CA34D73 max=36 tags=-
+EN: Collect some flowers.
+ID: 
+>>> GENERAL.bin #506 id=0x0CA4B49E max=88 tags=-
+EN: You can crawl through openings in walls and fences.
+ID: 
+>>> GENERAL.bin #507 id=0x0CA4B49F max=121 tags=~R3~
+EN: Crawl under the fence by pressing ~R3~ when you are close to the hole.
+ID: 
+>>> GENERAL.bin #508 id=0x0CA4B4A0 max=116 tags=-
+EN: Once you start crawling, you can use the left analog stick to move.
+ID: 
+>>> GENERAL.bin #509 id=0x0CA92E7E max=10 tags=-
+EN: Ready!
+ID: 
+>>> GENERAL.bin #510 id=0x0CAF2285 max=60 tags=-
+EN: Put out the fires in the tenements.
+ID: 
+>>> GENERAL.bin #511 id=0x0CB73677 max=60 tags=-
+EN: Take me someplace private... <wink>
+ID: 
+>>> GENERAL.bin #512 id=0x0CBBDFDD max=33 tags=-
+EN: In the beginning...
+ID: 
+>>> GENERAL.bin #513 id=0x0CE0C8CC max=73 tags=-
+EN: Jimmy:  I bet Tad's gonna like this shirt.
+ID: 
+>>> GENERAL.bin #514 id=0x0CE2649F max=45 tags=-
+EN: Rubber Band Ball unlocked.
+ID: 
+>>> GENERAL.bin #515 id=0x0D0968BC max=40 tags=-
+EN: Bring the bike to Otto.
+ID: 
+>>> GENERAL.bin #516 id=0x0D3BA44D max=15 tags=-
+EN: Violence 
+ID: 
+>>> GENERAL.bin #517 id=0x0D54CADD max=33 tags=-
+EN: Ivy League - Copper
+ID: 
+>>> GENERAL.bin #518 id=0x0D54CADE max=33 tags=-
+EN: Ivy League - Auburn
+ID: 
+>>> GENERAL.bin #519 id=0x0D54CADF max=36 tags=-
+EN: Ivy League - Chestnut
+ID: 
+>>> GENERAL.bin #520 id=0x0D54CAE0 max=38 tags=-
+EN: Ivy League - Chocolate
+ID: 
+>>> GENERAL.bin #521 id=0x0D5BA9F4 max=24 tags=-
+EN: Stupid T-Shirt
+ID: 
+>>> GENERAL.bin #522 id=0x0D77B80F max=114 tags=-
+EN: Apologize to students harassing you and they will leave you alone.
+ID: 
+>>> GENERAL.bin #523 id=0x0D77B810 max=95 tags=-
+EN: Get rid of would be bullies by using your shove taunts.
+ID: 
+>>> GENERAL.bin #524 id=0x0D77B811 max=120 tags=-
+EN: Apologize to prefects for small crimes and they will leave you alone.
+ID: 
+>>> GENERAL.bin #525 id=0x0D77B812 max=80 tags=-
+EN: You can now deal with bullies from a distance.
+ID: 
+>>> GENERAL.bin #526 id=0x0D77B813 max=116 tags=-
+EN: Apologize to police for small crimes and they will leave you alone.
+ID: 
+>>> GENERAL.bin #527 id=0x0D86BC48 max=34 tags=-
+EN: Steal a Nerd's book.
+ID: 
+>>> GENERAL.bin #528 id=0x0D8B7FA8 max=19 tags=-
+EN: Two Can Hat
+ID: 
+>>> GENERAL.bin #529 id=0x0DBBD74E max=20 tags=~x~
+EN: ~x~ Continue
+ID: 
+>>> GENERAL.bin #530 id=0x0DC1B505 max=8 tags=-
+EN: Ricky
+ID: 
+>>> GENERAL.bin #531 id=0x0DC73091 max=29 tags=-
+EN: Christmas Is Here
+ID: 
+>>> GENERAL.bin #532 id=0x0DC85420 max=73 tags=~L1~ ~n~ ~n~ ~R1~
+EN: ~L1~ - To target~n~ ~n~~R1~ - Throw weapon
+ID: 
+>>> GENERAL.bin #533 id=0x0DD3F79D max=24 tags=-
+EN: Super Spud Gun
+ID: 
+>>> GENERAL.bin #534 id=0x0E1A1D2A max=31 tags=-
+EN: Out Of Stock : ~$~
+ID: 
+>>> GENERAL.bin #535 id=0x0E223F8D max=20 tags=-
+EN: Beach Shorts
+ID: 
+>>> GENERAL.bin #536 id=0x0E223F8E max=27 tags=-
+EN: 3/4 Shorts - Tan
+ID: 
+>>> GENERAL.bin #537 id=0x0E223F8F max=20 tags=-
+EN: Cargo Shorts
+ID: 
+>>> GENERAL.bin #538 id=0x0E223F90 max=34 tags=-
+EN: Soccer Shorts - Snow
+ID: 
+>>> GENERAL.bin #539 id=0x0E223F91 max=40 tags=-
+EN: Soccer Shorts - Emerald
+ID: 
+>>> GENERAL.bin #540 id=0x0E223F92 max=31 tags=-
+EN: 3/4 Shorts - Brown
+ID: 
+>>> GENERAL.bin #541 id=0x0E223F93 max=31 tags=-
+EN: 3/4 Shorts - Black
+ID: 
+>>> GENERAL.bin #542 id=0x0E3CA6FA max=26 tags=-
+EN: Whatever, dude.
+ID: 
+>>> GENERAL.bin #543 id=0x0E68008C max=10 tags=-
+EN: RACER1
+ID: 
+>>> GENERAL.bin #544 id=0x0E860236 max=34 tags=-
+EN: Bullying Little Kids
+ID: 
+>>> GENERAL.bin #545 id=0x0E8B621D max=114 tags=~x~ ~n~ ~n~ ~n~ ~n~ ~s~
+EN: Hold ~x~ - Mow~n~ ~n~Left analog stick - Steer~n~ ~n~~s~ - Reverse
+ID: 
+>>> GENERAL.bin #546 id=0x0E8B621E max=24 tags=~s~
+EN: ~s~ - Reverse.
+ID: 
+>>> GENERAL.bin #547 id=0x0E8B621F max=29 tags=~t~
+EN: ~t~ - Finish job.
+ID: 
+>>> GENERAL.bin #548 id=0x0E8E5943 max=69 tags=-
+EN: Pleasure doing business with you, Jimmy!
+ID: 
+>>> GENERAL.bin #549 id=0x0E97EF1F max=29 tags=-
+EN: Poor Area Haircut
+ID: 
+>>> GENERAL.bin #550 id=0x0E9B9310 max=135 tags=~n~ ~n~ ~bike~
+EN: Purchased bikes are stored in garages.~n~ ~n~Look for the ~bike~ on the radar.
+ID: 
+>>> GENERAL.bin #551 id=0x0E9B9311 max=139 tags=~bike~
+EN: You can only store bikes that you have unlocked or bought in the ~bike~ garages.
+ID: 
+>>> GENERAL.bin #552 id=0x0EC133A8 max=116 tags=-
+EN: You are forced to attend class if you are busted during class time.
+ID: 
+>>> GENERAL.bin #553 id=0x0EC133A9 max=97 tags=-
+EN: Getting busted can earn you a trip to see the principal.
+ID: 
+>>> GENERAL.bin #554 id=0x0EC3A33F max=36 tags=-
+EN: No New Items Selected
+ID: 
+>>> GENERAL.bin #555 id=0x0ED1048D max=29 tags=-
+EN: Flat Top - Copper
+ID: 
+>>> GENERAL.bin #556 id=0x0ED1048E max=29 tags=-
+EN: Flat Top - Auburn
+ID: 
+>>> GENERAL.bin #557 id=0x0ED1048F max=33 tags=-
+EN: Flat Top - Chestnut
+ID: 
+>>> GENERAL.bin #558 id=0x0ED36290 max=20 tags=-
+EN: Funhouse Fun
+ID: 
+>>> GENERAL.bin #559 id=0x0EE3442A max=53 tags=~i~ ~i~
+EN: ~i~ of ~i~ Tombstones Destroyed
+ID: 
+>>> GENERAL.bin #560 id=0x0EF4E871 max=15 tags=-
+EN: Miss Abby
+ID: 
+>>> GENERAL.bin #561 id=0x0EFBC12B max=20 tags=~x~
+EN: ~x~ to start
+ID: 
+>>> GENERAL.bin #562 id=0x0F10FF96 max=15 tags=-
+EN: Purchased
+ID: 
+>>> GENERAL.bin #563 id=0x0F1C8F75 max=12 tags=-
+EN: Swallow
+ID: 
+>>> GENERAL.bin #564 id=0x0F20B2CF max=8 tags=-
+EN: clear
+ID: 
+>>> GENERAL.bin #565 id=0x0F3A14E8 max=33 tags=~t~
+EN: ~t~ Operate Reapers
+ID: 
+>>> GENERAL.bin #566 id=0x0F4475AB max=147 tags=~bike~
+EN: Bikes you unlock in shop class are stored in garages. Follow the ~bike~ on the radar.
+ID: 
+>>> GENERAL.bin #567 id=0x0F4475AC max=128 tags=-
+EN: A maximum of 2 bikes are stored in garages whether you buy or unlock them.
+ID: 
+>>> GENERAL.bin #568 id=0x0F45C5D0 max=33 tags=-
+EN: Eat this, it's good
+ID: 
+>>> GENERAL.bin #569 id=0x0F4AFE36 max=38 tags=-
+EN: Pumpkin Head unlocked.
+ID: 
+>>> GENERAL.bin #570 id=0x0F545038 max=19 tags=-
+EN: Barbed Wire
+ID: 
+>>> GENERAL.bin #571 id=0x0F79FBEF max=194 tags=~n~ ~n~ ~n~ ~n~ ~n~ ~n~ ~n~
+EN: Bulletin Board~n~ ~n~Important notices~n~are always posted~n~up here.~n~ ~n~Check back often~n~for new messages.
+ID: 
+>>> GENERAL.bin #572 id=0x0F79FBF0 max=168 tags=~n~ ~n~ ~n~ ~n~ ~n~
+EN: To New Students:~n~ ~n~The principal's~n~office is located on~n~the second floor of~n~the school.
+ID: 
+>>> GENERAL.bin #573 id=0x0F79FBF1 max=219 tags=~n~ ~n~ ~n~ ~n~ ~n~ ~n~
+EN: To all Students:~n~ ~n~Curfew is at 11pm.~n~ ~n~If you are caught after curfew, you will be~n~sent to your room~n~immediately.
+ID: 
+>>> GENERAL.bin #574 id=0x0F79FBF2 max=255 tags=~n~ ~n~ ~n~ ~n~ ~n~ ~n~ ~n~ ~n~
+EN: Class Schedule~n~ ~n~Morning classes start~n~at 9am sharp and end~n~at 11:30am.~n~ ~n~Afternoon classes~n~resume after lunch~n~at 1pm until 3:30pm.
+ID: 
+>>> GENERAL.bin #575 id=0x0F79FBF3 max=191 tags=~n~ ~n~ ~n~ ~n~ ~n~ ~n~
+EN: Not Funny~n~ ~n~Will whoever filled~n~my locker with water balloons please not~n~do it again?~n~ ~n~- Algernon
+ID: 
+>>> GENERAL.bin #576 id=0x0F79FBF4 max=220 tags=~n~ ~n~ ~n~ ~errand~ ~n~ ~n~ ~ambient~ ~n~ ~n~
+EN: Errands~n~ ~n~Some people will~n~offer you ~errand~ errands.~n~ ~n~Look for the ~ambient~ on~n~the mini-map and~n~talk to them.
+ID: 
+>>> GENERAL.bin #577 id=0x0F79FBF5 max=137 tags=~n~ ~n~ ~n~ ~n~ ~n~
+EN: Lost Popularity~n~ ~n~If found, please~n~return to Beatrice.~n~ ~n~Love - Mandy
+ID: 
+>>> GENERAL.bin #578 id=0x0F79FBF6 max=180 tags=~n~ ~n~ ~n~ ~n~ ~n~ ~n~ ~n~
+EN: Science Club~n~Homework Help~n~ ~n~We will help anyone~n~with their homework,~n~except Mandy.~n~ ~n~- B.
+ID: 
+>>> GENERAL.bin #579 id=0x0F79FBF7 max=153 tags=~n~ ~n~ ~n~ ~n~ ~n~ ~n~
+EN: Beware~n~ ~n~Crazy old man~n~behind the school.~n~May have rabies.~n~ ~n~Don't feed him!
+ID: 
+>>> GENERAL.bin #580 id=0x0F79FBF8 max=153 tags=~n~ ~n~ ~n~ ~n~ ~n~ ~n~
+EN: Cheerleading Tryouts~n~ ~n~Beatrice, you didn't make it.~n~ ~n~Again.~n~ ~n~Love - Mandy
+ID: 
+>>> GENERAL.bin #581 id=0x0F79FC72 max=206 tags=~n~ ~n~ ~n~ ~n~ ~n~
+EN: Problem Teachers?~n~ ~n~If you see any English teachers behaving inappropriately,~n~please see me.~n~ ~n~- Mr. Hattrick
+ID: 
+>>> GENERAL.bin #582 id=0x0F79FC73 max=179 tags=~n~ ~n~ ~n~ ~n~ ~n~ ~n~ ~n~ ~n~
+EN: Lost Pet Rat~n~ ~n~His name's George.~n~Last seen near~n~the cafeteria.~n~ ~n~I miss him.~n~ ~n~- Bucky
+ID: 
+>>> GENERAL.bin #583 id=0x0F79FC74 max=168 tags=~n~ ~n~ ~n~ ~n~ ~n~ ~n~
+EN: Roleplaying Guild~n~ ~n~Looking for new members.~n~ ~n~Especially girls.~n~ ~n~ - Contact Melvin.
+ID: 
+>>> GENERAL.bin #584 id=0x0F79FC75 max=170 tags=~n~ ~n~ ~n~ ~n~ ~n~ ~n~ ~n~ ~n~
+EN: Gym Class~n~ ~n~Tired of being a~n~wimp?~n~ ~n~Better get your butt~n~to gym class.~n~ ~n~- Burton
+ID: 
+>>> GENERAL.bin #585 id=0x0F79FC76 max=144 tags=~n~ ~n~ ~n~ ~n~ ~job~ ~n~
+EN: Jobs~n~ ~n~Want to make extra cash?~n~ ~n~Follow the ~job~ icon~n~on the world map.
+ID: 
+>>> GENERAL.bin #586 id=0x0F79FC77 max=180 tags=~n~ ~n~ ~n~ ~n~
+EN: Need Money?~n~ ~n~Harrington House employs poor students for menial work.~n~ ~n~Please see Chad or Gord.
+ID: 
+>>> GENERAL.bin #587 id=0x0F79FC78 max=113 tags=~n~ ~n~ ~n~ ~n~ ~n~
+EN: Pillow Fight~n~ ~n~Tonight.~n~Girls' dorm.~n~ ~n~No boys allowed.
+ID: 
+>>> GENERAL.bin #588 id=0x0F79FC79 max=208 tags=~n~ ~n~ ~n~ ~n~
+EN: Rubber Bands~n~ ~n~There are 75 rubber bands scattered throughout the world.~n~ ~n~Collect them all for a special prize.
+ID: 
+>>> GENERAL.bin #589 id=0x0F79FC7A max=177 tags=~n~ ~n~ ~n~ ~n~ ~n~
+EN: Wet Proof Sheets~n~ ~n~Now available!~n~ ~n~Algernon and others who may need them,~n~see Miss Peabody.
+ID: 
+>>> GENERAL.bin #590 id=0x0F79FC7B max=151 tags=~n~ ~n~ ~n~ ~n~ ~n~ ~n~
+EN: Lost Letter~n~ ~n~I lost a letter from~n~my mummy. Please~n~return it.~n~ ~n~- Algernon
+ID: 
+>>> GENERAL.bin #591 id=0x0F79FCF5 max=132 tags=~n~ ~n~ ~n~ ~n~ ~n~
+EN: Museum Trip~n~CANCELLED~n~ ~n~Money needed for football team.~n~ ~n~- Burton
+ID: 
+>>> GENERAL.bin #592 id=0x0F79FCF6 max=139 tags=~n~ ~n~ ~n~ ~n~
+EN: Harrington House Social Event~n~ ~n~Monday at 7:00 PM.~n~ ~n~By invitation only.
+ID: 
+>>> GENERAL.bin #593 id=0x0F79FCF7 max=106 tags=~n~ ~n~ ~n~
+EN: Astronomy Club~n~ ~n~Meeting postponed~n~due to jock attacks.
+ID: 
+>>> GENERAL.bin #594 id=0x0F79FCF8 max=156 tags=~n~ ~n~ ~n~ ~n~ ~n~ ~n~
+EN: Mascot Assaulted~n~ ~n~Beating up the~n~mascot is funny,~n~but not allowed.~n~ ~n~- Burton
+ID: 
+>>> GENERAL.bin #595 id=0x0F79FCF9 max=144 tags=~n~ ~n~ ~n~ ~n~ ~n~
+EN: Bad Math Grades?~n~ ~n~See me and we can~n~work something out.~n~ ~n~- Mr. Hattrick
+ID: 
+>>> GENERAL.bin #596 id=0x0F79FCFA max=205 tags=~n~ ~n~ ~n~ ~n~ ~n~ ~n~
+EN: Football Team~n~ ~n~If you miss practice, don't bother showing~n~up again. Broken~n~bones is no excuse.~n~ ~n~- Burton
+ID: 
+>>> GENERAL.bin #597 id=0x0F79FCFB max=180 tags=~n~ ~n~ ~n~ ~n~
+EN: Lost Cat~n~ ~n~Black Cat, answers to name of "Malevich".~n~ ~n~Please return to Ms. Philips in Art Room.
+ID: 
+>>> GENERAL.bin #598 id=0x0F79FCFC max=95 tags=~n~ ~n~ ~n~ ~n~
+EN: Sorry Russell~n~ ~n~Please don't hurt me.~n~ ~n~- Pedro
+ID: 
+>>> GENERAL.bin #599 id=0x0F79FCFD max=146 tags=~n~ ~n~ ~n~ ~n~ ~n~
+EN: Notice:~n~ ~n~Please DO NOT~n~pick the flowers~n~from in front of~n~the girls' dorm.
+ID: 
+>>> GENERAL.bin #600 id=0x0F79FCFE max=210 tags=~n~ ~n~
+EN: WARNING:~n~ ~n~If the prefects catch anyone hitting or teasing girls, they'll be sent straight to the principal's office.
+ID: 
+>>> GENERAL.bin #601 id=0x0F807B8F max=22 tags=-
+EN: You dumb cow!
+ID: 
+>>> GENERAL.bin #602 id=0x0F8BA894 max=125 tags=~x~ ~n~ ~n~ ~s~ ~n~ ~n~ ~o~ ~n~ ~n~ ~t~
+EN: ~x~ - Pedal~n~ ~n~~s~ - Brake~n~ ~n~~o~ - Bunny Hop~n~ ~n~~t~ - Dismount
+ID: 
+>>> GENERAL.bin #603 id=0x0F8BA895 max=60 tags=~x~
+EN: Tap ~x~ repeatedly to pedal faster.
+ID: 
+>>> GENERAL.bin #604 id=0x0F8BA896 max=83 tags=~t~
+EN: Press ~t~ when you're close to a bike to get on.
+ID: 
+>>> GENERAL.bin #605 id=0x0FC6AA2A max=113 tags=-
+EN: Afternoon class is about to start. It goes from 1pm until 3:30pm.
+ID: 
+>>> GENERAL.bin #606 id=0x0FD2A5C2 max=111 tags=~x~
+EN: Pull back on the left analog stick and tap ~x~ to pop a wheelie.
+ID: 
+>>> GENERAL.bin #607 id=0x0FD2A5C3 max=139 tags=~s~
+EN: Push forward on the left analog stick while holding down ~s~ to perform an endo.
+ID: 
+>>> GENERAL.bin #608 id=0x0FD2A5C4 max=123 tags=-
+EN: Pull the left analog stick back while in the air to perform a backflip.
+ID: 
+>>> GENERAL.bin #609 id=0x10183AB7 max=10 tags=-
+EN: Gurney
+ID: 
+>>> GENERAL.bin #610 id=0x102C5E22 max=99 tags=~x~ ~s_sorry~ ~n~ ~n~ ~o~ ~s_humil~
+EN: ~x~ - ~s_sorry~ Apologize~n~ ~n~~o~ - ~s_humil~ Humiliate
+ID: 
+>>> GENERAL.bin #611 id=0x102DE822 max=43 tags=~x~ ~s_sorry~
+EN: ~x~ - ~s_sorry~ Apologize
+ID: 
+>>> GENERAL.bin #612 id=0x1079FC4B max=201 tags=~mission~ ~n~ ~n~
+EN: The Big Prank ~mission~ is only available on halloween night.~n~~n~Sleep and you'll lose your chance to complete it.
+ID: 
+>>> GENERAL.bin #613 id=0x10996E87 max=48 tags=-
+EN: Use this to go skateboarding
+ID: 
+>>> GENERAL.bin #614 id=0x10B876CA max=22 tags=-
+EN: Tuxedo Jacket
+ID: 
+>>> GENERAL.bin #615 id=0x10B876CB max=19 tags=-
+EN: Duffel Coat
+ID: 
+>>> GENERAL.bin #616 id=0x10B876CE max=27 tags=-
+EN: LS Casual Jacket
+ID: 
+>>> GENERAL.bin #617 id=0x10BDD15A max=71 tags=-
+EN: Use this to fire all sorts of projectiles
+ID: 
+>>> GENERAL.bin #618 id=0x10C3BFBD max=121 tags=-
+EN: When your trouble meter fills, prefects will try to bust you on sight.
+ID: 
+>>> GENERAL.bin #619 id=0x10C3BFBE max=102 tags=-
+EN: Prefects are the red dots on the radar. Watch out for them.
+ID: 
+>>> GENERAL.bin #620 id=0x10C932C3 max=6 tags=-
+EN: Flag
+ID: 
+>>> GENERAL.bin #621 id=0x10CE224E max=19 tags=-
+EN: FERRISWHEEL
+ID: 
+>>> GENERAL.bin #622 id=0x10D68C2E max=95 tags=~L1~
+EN: Move close to Constantinos and hold ~L1~ to target him.
+ID: 
+>>> GENERAL.bin #623 id=0x10E1CE61 max=50 tags=-
+EN: Spandex Bike Shorts unlocked.
+ID: 
+>>> GENERAL.bin #624 id=0x10E8BEF3 max=90 tags=~n~
+EN: Fire Crackers are now~n~available from your chem set
+ID: 
+>>> GENERAL.bin #625 id=0x10E8BEF4 max=86 tags=~n~
+EN: Stink Bombs are now~n~available from your chem set
+ID: 
+>>> GENERAL.bin #626 id=0x10E8BEF5 max=90 tags=~n~
+EN: Itching Powder is now~n~available from your chem set
+ID: 
+>>> GENERAL.bin #627 id=0x10E8BEF6 max=81 tags=~n~
+EN: Full ammo is now~n~available from your chem set
+ID: 
+>>> GENERAL.bin #628 id=0x10E8BEF7 max=80 tags=~n~
+EN: Your chem set is now~n~ available all the time
+ID: 
+>>> GENERAL.bin #629 id=0x10FABBDB max=19 tags=-
+EN: Buy / Trade
+ID: 
+>>> GENERAL.bin #630 id=0x10FCFB1F max=33 tags=-
+EN: Spray greaser tags.
+ID: 
+>>> GENERAL.bin #631 id=0x110953EF max=118 tags=-
+EN: You've earned the ability to apologize to prefects for small crimes.
+ID: 
+>>> GENERAL.bin #632 id=0x110953F0 max=85 tags=~L1~ ~o~ ~s_shove~
+EN: Hold ~L1~ and press ~o~ to ~s_shove~ shove taunt.
+ID: 
+>>> GENERAL.bin #633 id=0x110953F1 max=81 tags=~L1~ ~x~ ~s_sorry~
+EN: Hold ~L1~ and press ~x~ to ~s_sorry~ apologize.
+ID: 
+>>> GENERAL.bin #634 id=0x110AB56F max=24 tags=~i~
+EN: Spray ~i~ tag.
+ID: 
+>>> GENERAL.bin #635 id=0x11279276 max=149 tags=~L1~ ~x~ ~n~ ~n~
+EN: ~L1~ + ~x~ - Do the Cow Dance~n~ ~n~Use the Cow Dance to get Jocks to leave you alone.
+ID: 
+>>> GENERAL.bin #636 id=0x113F23DA max=34 tags=-
+EN: Get a life you dork!
+ID: 
+>>> GENERAL.bin #637 id=0x1145B50B max=52 tags=-
+EN: A high power projectile weapon
+ID: 
+>>> GENERAL.bin #638 id=0x11580C57 max=71 tags=~dup~
+EN: Enter scope mode by pressing ~dup~ twice.
+ID: 
+>>> GENERAL.bin #639 id=0x117A4630 max=19 tags=-
+EN: Bully ko'd.
+ID: 
+>>> GENERAL.bin #640 id=0x117AE00F max=111 tags=-
+EN: Go to the alley next to the junkyard to race between 7PM and 7AM
+ID: 
+>>> GENERAL.bin #641 id=0x119B0072 max=100 tags=-
+EN: Hey kid, wanna help me find my lost medication?  I'll pay.
+ID: 
+>>> GENERAL.bin #642 id=0x119B42FD max=165 tags=-
+EN: Fighting?  Again?  I suppose when you hang out with those carnival types that's not surprising.
+ID: 
+>>> GENERAL.bin #643 id=0x119C51B1 max=120 tags=-
+EN: So nice of you to drop by my office on your way to prison, young man.
+ID: 
+>>> GENERAL.bin #644 id=0x119C9434 max=139 tags=-
+EN: You know we can't associate with you until you wear some proper clothes... hmmm?
+ID: 
+>>> GENERAL.bin #645 id=0x119CD534 max=123 tags=-
+EN: You've been disrespecting the prefects.  That is entirely unacceptable.
+ID: 
+>>> GENERAL.bin #646 id=0x119D5B41 max=125 tags=-
+EN: Jimmy Hopkins we're really getting to know each other.  Isn't that nice?
+ID: 
+>>> GENERAL.bin #647 id=0x11BD929C max=130 tags=-
+EN: We shall see, my friend.  I only give people what they have coming to them.
+ID: 
+>>> GENERAL.bin #648 id=0x11BDD52B max=179 tags=-
+EN: Those rats are driving me nuts!  One of them ate my smokes.  Kill 'em for me.  I'll pay ya' good money.
+ID: 
+>>> GENERAL.bin #649 id=0x11BE5CC2 max=57 tags=-
+EN: One moment, I'll get your record.
+ID: 
+>>> GENERAL.bin #650 id=0x11BE5D40 max=118 tags=-
+EN: Mouthing off to the police Jimmy?  It will land you in jail one day.
+ID: 
+>>> GENERAL.bin #651 id=0x11BE9D3C max=125 tags=-
+EN: Seems even something as reprehensible as photo journalism is beyond you.
+ID: 
+>>> GENERAL.bin #652 id=0x11BE9DC0 max=71 tags=-
+EN: Back so soon Hopkins?  Do you ever learn?
+ID: 
+>>> GENERAL.bin #653 id=0x11BEE24C max=180 tags=-
+EN: It would seem you suffer some sort of anxiety about sports?  Why else would you fight our star athletes?
+ID: 
+>>> GENERAL.bin #654 id=0x11BFA9E1 max=132 tags=-
+EN: Sliding down bannisters is not appropriate behavior for a Bullworth student.
+ID: 
+>>> GENERAL.bin #655 id=0x11C53D8C max=19 tags=-
+EN: Nerd insult
+ID: 
+>>> GENERAL.bin #656 id=0x11C8128F max=106 tags=-
+EN: Your new safehouse is located on the beach by the lighthouse.
+ID: 
+>>> GENERAL.bin #657 id=0x11CADDBE max=15 tags=-
+EN: Test Area
+ID: 
+>>> GENERAL.bin #658 id=0x11CB5577 max=29 tags=-
+EN: Person Ballooned.
+ID: 
+>>> GENERAL.bin #659 id=0x11D015C5 max=24 tags=-
+EN: Aquaberry Vest
+ID: 
+>>> GENERAL.bin #660 id=0x11D015C6 max=34 tags=-
+EN: Urban Parade Sweater
+ID: 
+>>> GENERAL.bin #661 id=0x11D015C7 max=41 tags=-
+EN: Lambswool V-Neck Sweater
+ID: 
+>>> GENERAL.bin #662 id=0x11D015C8 max=31 tags=-
+EN: LS Training Jacket
+ID: 
+>>> GENERAL.bin #663 id=0x11D015C9 max=29 tags=-
+EN: Aquaberry Sweater
+ID: 
+>>> GENERAL.bin #664 id=0x11D33660 max=8 tags=-
+EN: Karen
+ID: 
+>>> GENERAL.bin #665 id=0x11DF9DBA max=55 tags=-
+EN: "Jimmy can you help me, please?"
+ID: 
+>>> GENERAL.bin #666 id=0x11DF9FC1 max=43 tags=-
+EN: Can you help a buddy out?
+ID: 
+>>> GENERAL.bin #667 id=0x11E0244E max=203 tags=-
+EN: Picking on the nerds Jimmy?  I agree, they are loathsome but that doesn't justify beating them up without permission.
+ID: 
+>>> GENERAL.bin #668 id=0x11E0664D max=147 tags=-
+EN: Ah.  Breaking into lockers.  I see.  You are intent on becoming a criminal, it seems.
+ID: 
+>>> GENERAL.bin #669 id=0x11E0A9D7 max=66 tags=-
+EN: I think it all goes down at the motel.
+ID: 
+>>> GENERAL.bin #670 id=0x11E0F257 max=41 tags=-
+EN: Hey - You need any help?
+ID: 
+>>> GENERAL.bin #671 id=0x11E12F69 max=126 tags=-
+EN: I was a prefect once and I will not abide by you being obnoxious to them.
+ID: 
+>>> GENERAL.bin #672 id=0x11E130F3 max=86 tags=-
+EN: Finally, everything is sorted out... more or less.
+ID: 
+>>> GENERAL.bin #673 id=0x11E131FA max=78 tags=-
+EN: Trash cans are for garbage Jimmy, not people.
+ID: 
+>>> GENERAL.bin #674 id=0x11E172F0 max=160 tags=-
+EN: Keeping the nerds in line is perhaps acceptable, but you should not let yourself get caught.
+ID: 
+>>> GENERAL.bin #675 id=0x11E173F8 max=116 tags=-
+EN: Mr. Burton tells me that you've been doing abysmally in dodge ball.
+ID: 
+>>> GENERAL.bin #676 id=0x11E1FB0F max=83 tags=-
+EN: Much like real life, the strongest will prevail.
+ID: 
+>>> GENERAL.bin #677 id=0x11E74BD8 max=24 tags=-
+EN: Water Balloons
+ID: 
+>>> GENERAL.bin #678 id=0x11E8EE21 max=6 tags=-
+EN: Set!
+ID: 
+>>> GENERAL.bin #679 id=0x1201E8BD max=92 tags=-
+EN: Real scum.  And that old creep thinks he can tame me.
+ID: 
+>>> GENERAL.bin #680 id=0x1201E944 max=153 tags=-
+EN: I need to go to the motel but I don't want to go alone.  Would you please walk me there?
+ID: 
+>>> GENERAL.bin #681 id=0x12022DD2 max=92 tags=-
+EN: Go show those paupers what you think of them.  Go on.
+ID: 
+>>> GENERAL.bin #682 id=0x1202F4E3 max=81 tags=-
+EN: Hey, you wanna do my driveway when you're done?
+ID: 
+>>> GENERAL.bin #683 id=0x1202F981 max=69 tags=-
+EN: I have to get it back, will you help me?
+ID: 
+>>> GENERAL.bin #684 id=0x1203BF85 max=111 tags=-
+EN: Jimmy... the Bullworth bedtime is not a suggestion, it's a rule.
+ID: 
+>>> GENERAL.bin #685 id=0x121CADED max=17 tags=-
+EN: Hey there!
+ID: 
+>>> GENERAL.bin #686 id=0x1223506E max=13 tags=~t~
+EN: ~t~ Dunk
+ID: 
+>>> GENERAL.bin #687 id=0x122436DC max=45 tags=-
+EN: Hey... wanna delivery job?
+ID: 
+>>> GENERAL.bin #688 id=0x122436DF max=144 tags=-
+EN: Hey Jimmy... I need to get back to the girls' dorm.  Would you please walk me home?
+ID: 
+>>> GENERAL.bin #689 id=0x1224375E max=86 tags=-
+EN: Why do you have to break into lockers Jimmy?  Why?
+ID: 
+>>> GENERAL.bin #690 id=0x1224BE7D max=48 tags=-
+EN: Hey! Don't hit my customers.
+ID: 
+>>> GENERAL.bin #691 id=0x1224FF7B max=46 tags=-
+EN: Thanks kid. You're alright.
+ID: 
+>>> GENERAL.bin #692 id=0x1224FFFB max=107 tags=-
+EN: It's not an air compressor you dolt.  Don't you know ANYTHING?
+ID: 
+>>> GENERAL.bin #693 id=0x122500FF max=130 tags=-
+EN: Johnny Vincent is a bad influence Jimmy.  I want you to stay away from him.
+ID: 
+>>> GENERAL.bin #694 id=0x1225030B max=146 tags=-
+EN: Writing rude words on walls is naughty Jimmy.  Didn't you mother teach you anything?
+ID: 
+>>> GENERAL.bin #695 id=0x12254303 max=137 tags=-
+EN: Shoving people into the garbage!  Have you any idea of the health implications.
+ID: 
+>>> GENERAL.bin #696 id=0x12254488 max=62 tags=-
+EN: I used to have crabs in my bath tub.
+ID: 
+>>> GENERAL.bin #697 id=0x1225858C max=160 tags=-
+EN: If you have to beat up the nerds, could you at least have the decency to do it out of sight.
+ID: 
+>>> GENERAL.bin #698 id=0x1225C99C max=144 tags=-
+EN: Well... I don't suppose labor will really help the situation, but it's worth a try.
+ID: 
+>>> GENERAL.bin #699 id=0x12260C1E max=100 tags=-
+EN: No rest for the wicked certainly applies to you, it seems.
+ID: 
+>>> GENERAL.bin #700 id=0x12260DAC max=114 tags=-
+EN: Don't let him get the spud cannon.  It is the key to our defenses!
+ID: 
+>>> GENERAL.bin #701 id=0x12264EA3 max=128 tags=-
+EN: Problems with over developed pituitary glands and brains the size of peas.
+ID: 
+>>> GENERAL.bin #702 id=0x1230E751 max=24 tags=~t~
+EN: ~t~ Pull alarm
+ID: 
+>>> GENERAL.bin #703 id=0x1234B6C6 max=55 tags=-
+EN: Do the thing to get the Fake ID.
+ID: 
+>>> GENERAL.bin #704 id=0x12470EA4 max=83 tags=-
+EN: Hey Jimmy, I appreciate you doing my job for me.
+ID: 
+>>> GENERAL.bin #705 id=0x12474D15 max=41 tags=-
+EN: Hey! That's my customer!
+ID: 
+>>> GENERAL.bin #706 id=0x12474E19 max=156 tags=-
+EN: Looks like I'll have to confiscate some of YOUR stuff.  Maybe then you'll get the message.
+ID: 
+>>> GENERAL.bin #707 id=0x124751AB max=144 tags=-
+EN: If you injure anyone on the football team you will be in serious trouble young man.
+ID: 
+>>> GENERAL.bin #708 id=0x124751AE max=78 tags=-
+EN: Gambling for money Jimmy?  I'm not surprised.
+ID: 
+>>> GENERAL.bin #709 id=0x12479431 max=90 tags=-
+EN: Another fight?  How many this week Jimmy?  How many?
+ID: 
+>>> GENERAL.bin #710 id=0x1247D532 max=64 tags=-
+EN: Sometimes I miss that jerk, you know?
+ID: 
+>>> GENERAL.bin #711 id=0x12481631 max=55 tags=-
+EN: You shouldn't have these things.
+ID: 
+>>> GENERAL.bin #712 id=0x124819C2 max=102 tags=-
+EN: I can't beat that jerk up.  Will you do it for me?  Please?
+ID: 
+>>> GENERAL.bin #713 id=0x12481A45 max=130 tags=-
+EN: Carnival rides have always fascinated me you know.  Please take some pictur
+ID: 
+>>> GENERAL.bin #714 id=0x12489DC7 max=118 tags=-
+EN: Figthing with the carnival workers?  Trying to get their jobs hmmmm?
+ID: 
+>>> GENERAL.bin #715 id=0x1248DF46 max=31 tags=-
+EN: You are dismissed.
+ID: 
+>>> GENERAL.bin #716 id=0x1248E361 max=126 tags=-
+EN: You've gotten into a lot of trouble so soon Jimmy.  Is it a cry for help?
+ID: 
+>>> GENERAL.bin #717 id=0x124BF1F5 max=12 tags=-
+EN: Russell
+ID: 
+>>> GENERAL.bin #718 id=0x124C1657 max=71 tags=~t~ ~s~ ~x~ ~t~ ~s~ ~x~ ~t~ ~s~ ~x~ ~o~
+EN: (~t~ ~s~ ~x~ ~t~ ~s~ ~x~ ~t~ ~s~ ~x~ ~o~)
+ID: 
+>>> GENERAL.bin #719 id=0x1252E452 max=132 tags=-
+EN: Hit a girl and the prefects will bust you instantly if they get hold of you.
+ID: 
+>>> GENERAL.bin #720 id=0x1268D18E max=66 tags=-
+EN: All right you lazy bums... look alive!
+ID: 
+>>> GENERAL.bin #721 id=0x1268D525 max=38 tags=-
+EN: Great work, Jimmy boy.
+ID: 
+>>> GENERAL.bin #722 id=0x126917AD max=149 tags=-
+EN: Girls don't like you.  It's a fact.  I suppose that goes a long way to explain things.
+ID: 
+>>> GENERAL.bin #723 id=0x12695C43 max=212 tags=-
+EN: I've just taken control of two of the school's worst cliques, but I know there are bigger problems just around the corner.
+ID: 
+>>> GENERAL.bin #724 id=0x12699AAF max=40 tags=-
+EN: Hey, spare some change?
+ID: 
+>>> GENERAL.bin #725 id=0x12699EC8 max=104 tags=-
+EN: There is no call for being flippant with the prefects Jimmy.
+ID: 
+>>> GENERAL.bin #726 id=0x1269E1D0 max=104 tags=-
+EN: I'm beginning to get very tired of your shenanigans Hopkins.
+ID: 
+>>> GENERAL.bin #727 id=0x126A2245 max=93 tags=-
+EN: ... and that's the last I want to hear of you Hopkins.
+ID: 
+>>> GENERAL.bin #728 id=0x126A6654 max=182 tags=-
+EN: What should I do to improve your attitude young James?  You better pay a visit to the punishment prefect.
+ID: 
+>>> GENERAL.bin #729 id=0x126AA8DF max=59 tags=-
+EN: Who're you calling maggot, maggot?
+ID: 
+>>> GENERAL.bin #730 id=0x126AEE77 max=114 tags=-
+EN: Take out those satelite dishes.  They're cutting into my business.
+ID: 
+>>> GENERAL.bin #731 id=0x126B2D63 max=147 tags=-
+EN: Our curriculum does not include breaking things.  If it did, you'd be a star student.
+ID: 
+>>> GENERAL.bin #732 id=0x126B2FFA max=198 tags=-
+EN: I never meant for things to turn out this way. I just wanted to control a couple of psycho kids and be left alone.
+ID: 
+>>> GENERAL.bin #733 id=0x1287E17D max=24 tags=~t~
+EN: ~t~ Apply glue
+ID: 
+>>> GENERAL.bin #734 id=0x128B213C max=57 tags=-
+EN: Hey there junior, thanks a bunch.
+ID: 
+>>> GENERAL.bin #735 id=0x128B63C2 max=116 tags=-
+EN: Ah dodgeball... how I love the sound of boys crying in the morning.
+ID: 
+>>> GENERAL.bin #736 id=0x128B6651 max=144 tags=-
+EN: There will be no more complaints about you from our staff.  Do I make myself clear?
+ID: 
+>>> GENERAL.bin #737 id=0x128B6652 max=93 tags=-
+EN: You again Jimmy?  I'm disappointed, but not surprised.
+ID: 
+>>> GENERAL.bin #738 id=0x128C7066 max=90 tags=-
+EN: They stole it and I can't get it back.  Please help.
+ID: 
+>>> GENERAL.bin #739 id=0x128CF4EC max=69 tags=-
+EN: You remind me of him when we were young.
+ID: 
+>>> GENERAL.bin #740 id=0x128CF881 max=74 tags=-
+EN: You seem to be constantly in trouble Jimmy.
+ID: 
+>>> GENERAL.bin #741 id=0x129D78A7 max=151 tags=~mission~ ~n~ ~n~ ~dright~
+EN: Follow the ~mission~ to start a new task.~n~ ~n~Press ~dright~ to view available tasks.
+ID: 
+>>> GENERAL.bin #742 id=0x129D78A8 max=80 tags=~mission~
+EN: Notice that the ~mission~ on the radar blinks.
+ID: 
+>>> GENERAL.bin #743 id=0x129D78A9 max=116 tags=-
+EN: Remember - Once you start a task, you cannot access your save book.
+ID: 
+>>> GENERAL.bin #744 id=0x12A3FAE8 max=22 tags=-
+EN: Incognito Hat
+ID: 
+>>> GENERAL.bin #745 id=0x12A746A9 max=95 tags=~class~
+EN: The ~class~ on the radar is the location of your class.
+ID: 
+>>> GENERAL.bin #746 id=0x12A746AA max=95 tags=~nbsp~
+EN: Morning classes start at 9am and go~nbsp~until 11:30am.
+ID: 
+>>> GENERAL.bin #747 id=0x12A746AB max=126 tags=-
+EN: Use the clock in the top left corner of the screen to keep track of time.
+ID: 
+>>> GENERAL.bin #748 id=0x12A95D4A max=13 tags=~t~
+EN: ~t~ Hide
+ID: 
+>>> GENERAL.bin #749 id=0x12AD6CC8 max=116 tags=-
+EN: Billy Crane's circus has been complaining about you.  Imagine that!
+ID: 
+>>> GENERAL.bin #750 id=0x12AD6D4F max=64 tags=-
+EN: I see the police had to bring you in.
+ID: 
+>>> GENERAL.bin #751 id=0x12ADB0D7 max=205 tags=-
+EN: The police have been wasting their time on you it seems.  Perhaps we should just be done with you and put you in jail?
+ID: 
+>>> GENERAL.bin #752 id=0x12AE376C max=59 tags=-
+EN: Time to look at your record again.
+ID: 
+>>> GENERAL.bin #753 id=0x12AE38F2 max=114 tags=-
+EN: I need you to get this package to Spazz industries right away man.
+ID: 
+>>> GENERAL.bin #754 id=0x12AE7D02 max=55 tags=-
+EN: Hopkins!  That is the wrong way!
+ID: 
+>>> GENERAL.bin #755 id=0x12AEBBF2 max=130 tags=-
+EN: I see... Jimmy... the nice men from the asylum are just trying to help you.
+ID: 
+>>> GENERAL.bin #756 id=0x12AEFF03 max=31 tags=-
+EN: Wow. Thanks Jimmy.
+ID: 
+>>> GENERAL.bin #757 id=0x12AF020F max=62 tags=-
+EN: That'll be all Hopkins.  You may go.
+ID: 
+>>> GENERAL.bin #758 id=0x12AF430E max=22 tags=-
+EN: I love crabs.
+ID: 
+>>> GENERAL.bin #759 id=0x12AF4411 max=151 tags=-
+EN: The fire alarm is there for safety reasons, not so punks like you can amuse themselves.
+ID: 
+>>> GENERAL.bin #760 id=0x12BBCC10 max=27 tags=-
+EN: Bully Respect -5
+ID: 
+>>> GENERAL.bin #761 id=0x12BD1B3D max=31 tags=-
+EN: Greaser Respect -5
+ID: 
+>>> GENERAL.bin #762 id=0x12BD1CC6 max=31 tags=-
+EN: Greaser Respect +5
+ID: 
+>>> GENERAL.bin #763 id=0x12BDE458 max=26 tags=-
+EN: Jock Respect -5
+ID: 
+>>> GENERAL.bin #764 id=0x12BDE5E1 max=26 tags=-
+EN: Jock Respect +5
+ID: 
+>>> GENERAL.bin #765 id=0x12BEF07C max=26 tags=-
+EN: Nerd Respect -5
+ID: 
+>>> GENERAL.bin #766 id=0x12BEF205 max=26 tags=-
+EN: Nerd Respect +5
+ID: 
+>>> GENERAL.bin #767 id=0x12BF768E max=29 tags=-
+EN: Preppy Respect -5
+ID: 
+>>> GENERAL.bin #768 id=0x12BF7817 max=29 tags=-
+EN: Preppy Respect +5
+ID: 
+>>> GENERAL.bin #769 id=0x12E5A1BA max=8 tags=-
+EN: Kirby
+ID: 
+>>> GENERAL.bin #770 id=0x1315EE23 max=59 tags=-
+EN: The Greasers are now your friends.
+ID: 
+>>> GENERAL.bin #771 id=0x131B5243 max=22 tags=-
+EN: Baseball Toss
+ID: 
+>>> GENERAL.bin #772 id=0x133294CB max=13 tags=~t~
+EN: ~t~ Lift
+ID: 
+>>> GENERAL.bin #773 id=0x13342B93 max=13 tags=~t~
+EN: ~t~ Look
+ID: 
+>>> GENERAL.bin #774 id=0x134F7E67 max=15 tags=-
+EN: Slingshot
+ID: 
+>>> GENERAL.bin #775 id=0x135F7239 max=64 tags=-
+EN: You ran out of Eggs. Try again later.
+ID: 
+>>> GENERAL.bin #776 id=0x13653D78 max=24 tags=-
+EN: Don't hurt me!
+ID: 
+>>> GENERAL.bin #777 id=0x1379A61A max=81 tags=-
+EN: Go take a football from the Jocks at the field.
+ID: 
+>>> GENERAL.bin #778 id=0x139B5252 max=13 tags=~t~
+EN: ~t~ Open
+ID: 
+>>> GENERAL.bin #779 id=0x139F761E max=114 tags=~objective~
+EN: Remember - Follow the ~objective~ on the radar to reach your goal.
+ID: 
+>>> GENERAL.bin #780 id=0x13AE3BCC max=17 tags=-
+EN: Buy Outfit
+ID: 
+>>> GENERAL.bin #781 id=0x13BE2B1F max=12 tags=~t~
+EN: ~t~ Use
+ID: 
+>>> GENERAL.bin #782 id=0x13C17336 max=60 tags=~i~
+EN: Stuff ~i~ student into garbage can.
+ID: 
+>>> GENERAL.bin #783 id=0x13E2B895 max=33 tags=~i~
+EN: Kill ~i~ dock rats.
+ID: 
+>>> GENERAL.bin #784 id=0x14006558 max=13 tags=~t~
+EN: ~t~ Ride
+ID: 
+>>> GENERAL.bin #785 id=0x140832D6 max=19 tags=-
+EN: Mr.Hattrick
+ID: 
+>>> GENERAL.bin #786 id=0x141872CB max=8 tags=-
+EN: Smart
+ID: 
+>>> GENERAL.bin #787 id=0x142B1954 max=114 tags=-
+EN: Go to the alley behind the boxing ring to race between 7PM and 7AM
+ID: 
+>>> GENERAL.bin #788 id=0x142B1955 max=74 tags=-
+EN: Go to the beach to race between 7PM and 7AM
+ID: 
+>>> GENERAL.bin #789 id=0x1442EBDB max=13 tags=~t~
+EN: ~t~ Take
+ID: 
+>>> GENERAL.bin #790 id=0x144A7FE0 max=17 tags=-
+EN: Mr.Svenson
+ID: 
+>>> GENERAL.bin #791 id=0x144B034A max=50 tags=-
+EN: You dropped the Ball. Get it.
+ID: 
+>>> GENERAL.bin #792 id=0x1485E7F2 max=48 tags=-
+EN: You did not make it in time.
+ID: 
+>>> GENERAL.bin #793 id=0x148FA509 max=26 tags=~s~ ~s~ ~x~ ~o~
+EN: ~s~ ~s~ ~x~ ~o~
+ID: 
+>>> GENERAL.bin #794 id=0x14A3B734 max=22 tags=-
+EN: Poor Handling
+ID: 
+>>> GENERAL.bin #795 id=0x14A3B73E max=13 tags=-
+EN: EL Frame
+ID: 
+>>> GENERAL.bin #796 id=0x14A3B7B7 max=38 tags=-
+EN: Lighter and more agile
+ID: 
+>>> GENERAL.bin #797 id=0x14A3B7C1 max=13 tags=-
+EN: SS Frame
+ID: 
+>>> GENERAL.bin #798 id=0x14E1F59C max=5 tags=-
+EN: Go!
+ID: 
+>>> GENERAL.bin #799 id=0x14FBDC32 max=78 tags=~L1~
+EN: Remember - Hold ~L1~ to target your opponent.
+ID: 
+>>> GENERAL.bin #800 id=0x150C5971 max=22 tags=-
+EN: Grotto Master
+ID: 
+>>> GENERAL.bin #801 id=0x150C5E83 max=24 tags=-
+EN: None Available
+ID: 
+>>> GENERAL.bin #802 id=0x150C5F92 max=12 tags=-
+EN: Pajamas
+ID: 
+>>> GENERAL.bin #803 id=0x1514E46E max=59 tags=-
+EN: You already lockered that student.
+ID: 
+>>> GENERAL.bin #804 id=0x15295022 max=36 tags=-
+EN: Inventory Full : Free
+ID: 
+>>> GENERAL.bin #805 id=0x15390D90 max=27 tags=-
+EN: Burns and Shades
+ID: 
+>>> GENERAL.bin #806 id=0x15390D94 max=20 tags=-
+EN: Glamor Pants
+ID: 
+>>> GENERAL.bin #807 id=0x15390D9C max=22 tags=-
+EN: Glamor Jacket
+ID: 
+>>> GENERAL.bin #808 id=0x154027A3 max=29 tags=-
+EN: Get off the bike.
+ID: 
+>>> GENERAL.bin #809 id=0x155C8E4B max=50 tags=-
+EN: Welcome to the General store.
+ID: 
+>>> GENERAL.bin #810 id=0x1564BFB4 max=12 tags=~t~ ~a~
+EN: ~t~ ~a~
+ID: 
+>>> GENERAL.bin #811 id=0x156CE9D6 max=13 tags=-
+EN: Osbourne
+ID: 
+>>> GENERAL.bin #812 id=0x1573EAFC max=46 tags=-
+EN: Good luck.  You'll need it.
+ID: 
+>>> GENERAL.bin #813 id=0x1573EAFD max=71 tags=-
+EN: If you go camping, beware of evil intent.
+ID: 
+>>> GENERAL.bin #814 id=0x1573EAFE max=40 tags=-
+EN: Stay home, read a book.
+ID: 
+>>> GENERAL.bin #815 id=0x1573EAFF max=86 tags=-
+EN: Do not throw glasses if you live in a stone house.
+ID: 
+>>> GENERAL.bin #816 id=0x1573EB00 max=88 tags=-
+EN: You can't have everything.  Where would you put it?
+ID: 
+>>> GENERAL.bin #817 id=0x1573EB01 max=76 tags=-
+EN: If you need to get the point, sit on a tack.
+ID: 
+>>> GENERAL.bin #818 id=0x1573EB02 max=83 tags=-
+EN: The best marmalade is made from forbidden fruit.
+ID: 
+>>> GENERAL.bin #819 id=0x1573EB03 max=62 tags=-
+EN: A house without a toilet is uncanny.
+ID: 
+>>> GENERAL.bin #820 id=0x1573EB04 max=86 tags=-
+EN: If you're on high cliff, don't jump to conclusion.
+ID: 
+>>> GENERAL.bin #821 id=0x1573EB7E max=59 tags=-
+EN: Isn't it about time you got a job?
+ID: 
+>>> GENERAL.bin #822 id=0x1573EB7F max=43 tags=-
+EN: You're wasting your life.
+ID: 
+>>> GENERAL.bin #823 id=0x1573EB80 max=52 tags=-
+EN: Consider a career in politics.
+ID: 
+>>> GENERAL.bin #824 id=0x1573EB81 max=60 tags=-
+EN: Running behind a car is exhausting.
+ID: 
+>>> GENERAL.bin #825 id=0x1573EB82 max=92 tags=-
+EN: If you live in a glass house, change in the basement.
+ID: 
+>>> GENERAL.bin #826 id=0x1573EB83 max=81 tags=-
+EN: Two wrongs do not make a right, but 3 lefts do.
+ID: 
+>>> GENERAL.bin #827 id=0x1573EB84 max=90 tags=-
+EN: Do not argue with the person packing your parachute.
+ID: 
+>>> GENERAL.bin #828 id=0x1573EB85 max=71 tags=-
+EN: When things go wrong, don't follow along.
+ID: 
+>>> GENERAL.bin #829 id=0x1573EB86 max=59 tags=-
+EN: Don't forget to change your socks.
+ID: 
+>>> GENERAL.bin #830 id=0x1573EB87 max=104 tags=-
+EN: Confession is good for the soul but bad for your reputation.
+ID: 
+>>> GENERAL.bin #831 id=0x1573EC01 max=85 tags=-
+EN: Never test the depth of the water with both feet.
+ID: 
+>>> GENERAL.bin #832 id=0x1573EC02 max=109 tags=-
+EN: If you put your face in fruit drink, you may get punch in nose.
+ID: 
+>>> GENERAL.bin #833 id=0x1573EC03 max=93 tags=-
+EN: To make life interesting, believe everything you hear.
+ID: 
+>>> GENERAL.bin #834 id=0x1573EC04 max=45 tags=-
+EN: Consider trying less hard.
+ID: 
+>>> GENERAL.bin #835 id=0x1573EC05 max=66 tags=-
+EN: You're a winner.  No really.  You are.
+ID: 
+>>> GENERAL.bin #836 id=0x1573EC06 max=90 tags=-
+EN: Have you considered running away from your problems?
+ID: 
+>>> GENERAL.bin #837 id=0x1573EC07 max=123 tags=-
+EN: The smarter you think you are, the less likely it is that you're right.
+ID: 
+>>> GENERAL.bin #838 id=0x1573EC08 max=43 tags=-
+EN: Get over yourself.  Jerk.
+ID: 
+>>> GENERAL.bin #839 id=0x1573EC09 max=66 tags=-
+EN: The answer to your question is: maybe.
+ID: 
+>>> GENERAL.bin #840 id=0x1573EC0A max=45 tags=-
+EN: Don't be so self-centered.
+ID: 
+>>> GENERAL.bin #841 id=0x1573EC84 max=33 tags=-
+EN: You need a haircut.
+ID: 
+>>> GENERAL.bin #842 id=0x1573EC85 max=67 tags=-
+EN: Before you act, check with your mother.
+ID: 
+>>> GENERAL.bin #843 id=0x1573EC86 max=19 tags=-
+EN: Get a life.
+ID: 
+>>> GENERAL.bin #844 id=0x1573EC87 max=67 tags=-
+EN: Help!  I'm trapped inside this machine!
+ID: 
+>>> GENERAL.bin #845 id=0x1573EC88 max=52 tags=-
+EN: All signs point to: no chance.
+ID: 
+>>> GENERAL.bin #846 id=0x1573EC89 max=22 tags=-
+EN: Just give up.
+ID: 
+>>> GENERAL.bin #847 id=0x1573EC8A max=114 tags=-
+EN: You're smart and handsome, just like your mom always says you are.
+ID: 
+>>> GENERAL.bin #848 id=0x1573EC8B max=78 tags=-
+EN: If people flatter you they're probably lying.
+ID: 
+>>> GENERAL.bin #849 id=0x1573EC8C max=64 tags=-
+EN: Beware of angry men carrying weapons.
+ID: 
+>>> GENERAL.bin #850 id=0x1573EC8D max=102 tags=-
+EN: Consider this: no turkey ever voted for an early Christmas.
+ID: 
+>>> GENERAL.bin #851 id=0x1573ED07 max=40 tags=-
+EN: Bully is as bully does.
+ID: 
+>>> GENERAL.bin #852 id=0x1573ED08 max=38 tags=-
+EN: You're doomed.  Sorry.
+ID: 
+>>> GENERAL.bin #853 id=0x1573ED09 max=57 tags=-
+EN: Regular showers are a good thing.
+ID: 
+>>> GENERAL.bin #854 id=0x1573ED0A max=38 tags=-
+EN: No one likes a whiner.
+ID: 
+>>> GENERAL.bin #855 id=0x1573ED0B max=104 tags=-
+EN: Believe the best of everbody.  It saves you so much trouble.
+ID: 
+>>> GENERAL.bin #856 id=0x1573ED0C max=118 tags=-
+EN: By swallowing evil words unsaid, no one has ever harmed his stomach.
+ID: 
+>>> GENERAL.bin #857 id=0x1573ED0D max=132 tags=-
+EN: However beautiful the strategy, you should occasionally look at the results.
+ID: 
+>>> GENERAL.bin #858 id=0x1573ED0E max=139 tags=-
+EN: It is always wise to look ahead, but difficult to look further than you can see.
+ID: 
+>>> GENERAL.bin #859 id=0x1573ED0F max=50 tags=-
+EN: What exactly is your problem?
+ID: 
+>>> GENERAL.bin #860 id=0x1573ED10 max=34 tags=-
+EN: You're not all that.
+ID: 
+>>> GENERAL.bin #861 id=0x1573ED8A max=81 tags=-
+EN: Consider the possibility that no one likes you.
+ID: 
+>>> GENERAL.bin #862 id=0x1573ED8B max=107 tags=-
+EN: You might as well keep trying.  It might make you feel better.
+ID: 
+>>> GENERAL.bin #863 id=0x1573ED8C max=57 tags=-
+EN: If you don't try, you can't fail.
+ID: 
+>>> GENERAL.bin #864 id=0x1573ED8D max=97 tags=-
+EN: Travel broadens the mind, if you have one to begin with.
+ID: 
+>>> GENERAL.bin #865 id=0x1573ED8E max=50 tags=-
+EN: All signs point to: you suck.
+ID: 
+>>> GENERAL.bin #866 id=0x1573ED8F max=71 tags=-
+EN: Surprisingly, you may succeed in the end.
+ID: 
+>>> GENERAL.bin #867 id=0x1573ED90 max=83 tags=-
+EN: What you really need is some sort of medication.
+ID: 
+>>> GENERAL.bin #868 id=0x1573ED91 max=104 tags=-
+EN: Peeing your own pants only keeps you warm for a short while.
+ID: 
+>>> GENERAL.bin #869 id=0x1573ED92 max=73 tags=-
+EN: Bad advice causes mistakes, then laughter.
+ID: 
+>>> GENERAL.bin #870 id=0x1573ED93 max=104 tags=-
+EN: You can definitely fool some of the people some of the time.
+ID: 
+>>> GENERAL.bin #871 id=0x1573EE0D max=104 tags=-
+EN: If your house is burning you might as well try to stay warm.
+ID: 
+>>> GENERAL.bin #872 id=0x1573EE0E max=73 tags=-
+EN: Love is blind; friendship closes its eyes.
+ID: 
+>>> GENERAL.bin #873 id=0x1573EE0F max=99 tags=-
+EN: You won't get anywhere if you think you're already there.
+ID: 
+>>> GENERAL.bin #874 id=0x1573EE10 max=73 tags=-
+EN: It's a good time to stop waffling.  Maybe.
+ID: 
+>>> GENERAL.bin #875 id=0x1573EE11 max=74 tags=-
+EN: The weather pays no attention to criticism.
+ID: 
+>>> GENERAL.bin #876 id=0x1573EE12 max=85 tags=-
+EN: If you expect nothing, you won't be disappointed.
+ID: 
+>>> GENERAL.bin #877 id=0x1573EE13 max=123 tags=-
+EN: Whatever it is you're looking for, it'll be in the last place you look.
+ID: 
+>>> GENERAL.bin #878 id=0x1573EE14 max=128 tags=-
+EN: When in charge, think.  When in trouble, delegate.  When in doubt, mumble.
+ID: 
+>>> GENERAL.bin #879 id=0x1573EE15 max=114 tags=-
+EN: Nothing is impossible for a man who doesn't have to do it himself.
+ID: 
+>>> GENERAL.bin #880 id=0x1573EE16 max=90 tags=-
+EN: Don't mistake a short memory for a clear conscience.
+ID: 
+>>> GENERAL.bin #881 id=0x1573EE90 max=78 tags=-
+EN: Forgive your enemies - it really annoys them.
+ID: 
+>>> GENERAL.bin #882 id=0x1573EE91 max=121 tags=-
+EN: If you're on time, people will think you have nothing important to do.
+ID: 
+>>> GENERAL.bin #883 id=0x1573EE92 max=123 tags=-
+EN: Stand up to be seen.  Speak up to be heard.  Shut up to be appreciated.
+ID: 
+>>> GENERAL.bin #884 id=0x1573EE93 max=83 tags=-
+EN: 80% of people consider themselves above average.
+ID: 
+>>> GENERAL.bin #885 id=0x1573EE94 max=20 tags=-
+EN: Keep trying.
+ID: 
+>>> GENERAL.bin #886 id=0x1573EE95 max=83 tags=-
+EN: The greatest danger could be your own stupidity.
+ID: 
+>>> GENERAL.bin #887 id=0x1573EE96 max=120 tags=-
+EN: Avoid taking unnecessary gambles.  Lucky numbers: 12, 32, 28, 31, 44.
+ID: 
+>>> GENERAL.bin #888 id=0x1573EE97 max=92 tags=-
+EN: You may attend a party where strange customs prevail.
+ID: 
+>>> GENERAL.bin #889 id=0x1573EE98 max=36 tags=-
+EN: You are almost there.
+ID: 
+>>> GENERAL.bin #890 id=0x1573EE99 max=62 tags=-
+EN: Soon you will have some new clothes.
+ID: 
+>>> GENERAL.bin #891 id=0x1573EF13 max=48 tags=-
+EN: Don't trust fortune tellers.
+ID: 
+>>> GENERAL.bin #892 id=0x1573EF14 max=48 tags=-
+EN: Just imagine you'll succeed.
+ID: 
+>>> GENERAL.bin #893 id=0x1573EF15 max=46 tags=-
+EN: Everything is not yet lost.
+ID: 
+>>> GENERAL.bin #894 id=0x1573EF16 max=48 tags=-
+EN: Tomorrow will be a nice day.
+ID: 
+>>> GENERAL.bin #895 id=0x1573EF17 max=60 tags=-
+EN: You should go to bed early tonight.
+ID: 
+>>> GENERAL.bin #896 id=0x1573EF18 max=109 tags=-
+EN: Today is the first day of the rest of your life, such as it is.
+ID: 
+>>> GENERAL.bin #897 id=0x1573EF19 max=106 tags=-
+EN: Don't blow out another's candle to make yours shine brighter.
+ID: 
+>>> GENERAL.bin #898 id=0x1573EF1A max=126 tags=-
+EN: There's never time to do it right, but there's always time to do it over.
+ID: 
+>>> GENERAL.bin #899 id=0x1573EF1B max=95 tags=-
+EN: Facts don't stop existing just because they're ignored.
+ID: 
+>>> GENERAL.bin #900 id=0x1573EF1C max=90 tags=-
+EN: To err is human, to blame someone else even more so.
+ID: 
+>>> GENERAL.bin #901 id=0x1573EF96 max=83 tags=-
+EN: If life gives you lemons, give life a raspberry.
+ID: 
+>>> GENERAL.bin #902 id=0x1573EF97 max=113 tags=-
+EN: If life gives you lemons consider going into the citrus business.
+ID: 
+>>> GENERAL.bin #903 id=0x1573EF98 max=102 tags=-
+EN: Those who cannot change their minds cannot change anything.
+ID: 
+>>> GENERAL.bin #904 id=0x1573EF99 max=106 tags=-
+EN: To know nothing is bad.  To not wish to know anything, worse.
+ID: 
+>>> GENERAL.bin #905 id=0x1573EF9A max=191 tags=-
+EN: The pen is mightier than the sword, especially if properly sharpened and in the hands of a well trained ninja.
+ID: 
+>>> GENERAL.bin #906 id=0x1573EF9B max=106 tags=-
+EN: A man's home is his castle, only less resistant to catapults.
+ID: 
+>>> GENERAL.bin #907 id=0x1573EF9C max=99 tags=-
+EN: Big words prove nothing except that you have a big mouth.
+ID: 
+>>> GENERAL.bin #908 id=0x1573EF9D max=130 tags=-
+EN: If you're a real jerk all the time, people might not notice you're useless.
+ID: 
+>>> GENERAL.bin #909 id=0x1573EF9E max=102 tags=-
+EN: No plan survives contact with the enemy.  Plan accordingly.
+ID: 
+>>> GENERAL.bin #910 id=0x1573EF9F max=86 tags=-
+EN: If at first you don't succeed, consider giving up.
+ID: 
+>>> GENERAL.bin #911 id=0x15742E04 max=97 tags=-
+EN: Today, tell someone you love them.  You might get lucky.
+ID: 
+>>> GENERAL.bin #912 id=0x15742E05 max=50 tags=-
+EN: It's only going to get worse.
+ID: 
+>>> GENERAL.bin #913 id=0x15742E06 max=64 tags=-
+EN: You will be involved in a fight soon.
+ID: 
+>>> GENERAL.bin #914 id=0x15742E07 max=64 tags=-
+EN: Don't bring your wife to a bun fight.
+ID: 
+>>> GENERAL.bin #915 id=0x15742E08 max=76 tags=-
+EN: Being rude is no substitute for being right.
+ID: 
+>>> GENERAL.bin #916 id=0x15742E09 max=85 tags=-
+EN: The reality is: the customer is not always right.
+ID: 
+>>> GENERAL.bin #917 id=0x15742E0A max=86 tags=-
+EN: If you don't succeed, you run the risk of failure.
+ID: 
+>>> GENERAL.bin #918 id=0x15742E0B max=151 tags=-
+EN: A bird in the hand is better than a bird on the roof, unless it has really sharp claws.
+ID: 
+>>> GENERAL.bin #919 id=0x15742E0C max=114 tags=-
+EN: Right now, somewhere out there, someone is making out with a girl.
+ID: 
+>>> GENERAL.bin #920 id=0x15742E0D max=88 tags=-
+EN: It's hard to prophecy, especially about the future.
+ID: 
+>>> GENERAL.bin #921 id=0x15742E87 max=57 tags=-
+EN: Do you know who your friends are?
+ID: 
+>>> GENERAL.bin #922 id=0x15742E88 max=106 tags=-
+EN: Boxing is a gentleman's sport, but only if gentlemen play it.
+ID: 
+>>> GENERAL.bin #923 id=0x15742E89 max=90 tags=-
+EN: You're not paranoid - everyone really does hate you.
+ID: 
+>>> GENERAL.bin #924 id=0x15742E8A max=121 tags=-
+EN: They say they're your friends, but they laugh at you behind your back.
+ID: 
+>>> GENERAL.bin #925 id=0x15742E8B max=99 tags=-
+EN: You're not as dumb as you look. That would be impossible.
+ID: 
+>>> GENERAL.bin #926 id=0x15742E8C max=116 tags=-
+EN: In later life, you will find somewhere you fit in and belong. Jail.
+ID: 
+>>> GENERAL.bin #927 id=0x15742E8D max=97 tags=-
+EN: Have you considered getting plastic surgery? You should.
+ID: 
+>>> GENERAL.bin #928 id=0x15742E8E max=100 tags=-
+EN: One day you will be very famous, like many serial killers.
+ID: 
+>>> GENERAL.bin #929 id=0x15742E8F max=71 tags=-
+EN: Let's hope you will grow into your face.
+ID: 
+>>> GENERAL.bin #930 id=0x15742E90 max=114 tags=-
+EN: Your face is your fortune. You will live in poverty all your life.
+ID: 
+>>> GENERAL.bin #931 id=0x157C7A62 max=45 tags=-
+EN: What you looking at bitch!
+ID: 
+>>> GENERAL.bin #932 id=0x158713CB max=74 tags=-
+EN: It's a yard stick.  Use it to measure yards
+ID: 
+>>> GENERAL.bin #933 id=0x158713CC max=59 tags=-
+EN: It's a stick that requires 2 hands
+ID: 
+>>> GENERAL.bin #934 id=0x158713CD max=74 tags=-
+EN: It appears to be the lid from a garbage can
+ID: 
+>>> GENERAL.bin #935 id=0x158713CE max=26 tags=-
+EN: It's a brick.  
+ID: 
+>>> GENERAL.bin #936 id=0x158713CF max=123 tags=-
+EN: They're marbles.  I'll bet you could get into some mischief with those.
+ID: 
+>>> GENERAL.bin #937 id=0x158713D0 max=97 tags=-
+EN: These playful explosives are legal even for kids to own.
+ID: 
+>>> GENERAL.bin #938 id=0x158713D1 max=106 tags=-
+EN: This can of spuds would be perfect for anyone with a spudgun.
+ID: 
+>>> GENERAL.bin #939 id=0x158713D2 max=88 tags=-
+EN: Really useful if you have a bottle rocket launcher.
+ID: 
+>>> GENERAL.bin #940 id=0x158713D3 max=59 tags=-
+EN: Smells like the boys' locker room.
+ID: 
+>>> GENERAL.bin #941 id=0x15882E38 max=55 tags=~i~
+EN: ~i~ people stuffed into lockers.
+ID: 
+>>> GENERAL.bin #942 id=0x15A25417 max=50 tags=-
+EN: Return to Casey for a reward.
+ID: 
+>>> GENERAL.bin #943 id=0x15AAF59D max=48 tags=-
+EN: Escort Christy to the motel.
+ID: 
+>>> GENERAL.bin #944 id=0x15B67175 max=36 tags=-
+EN: Checkpoints complete.
+ID: 
+>>> GENERAL.bin #945 id=0x15D00442 max=109 tags=-
+EN: You didn't hit anyone with any Water Balloons. Try again later.
+ID: 
+>>> GENERAL.bin #946 id=0x1610740A max=5 tags=~s~
+EN: ~s~
+ID: 
+>>> GENERAL.bin #947 id=0x1615BB72 max=20 tags=-
+EN: Constantinos
+ID: 
+>>> GENERAL.bin #948 id=0x16196A54 max=29 tags=-
+EN: Bully Respect -10
+ID: 
+>>> GENERAL.bin #949 id=0x163511E0 max=19 tags=-
+EN: Whatever...
+ID: 
+>>> GENERAL.bin #950 id=0x163F3266 max=10 tags=-
+EN: Mascot
+ID: 
+>>> GENERAL.bin #951 id=0x1645AC10 max=20 tags=-
+EN: After School
+ID: 
+>>> GENERAL.bin #952 id=0x1645AC8B max=24 tags=-
+EN: Football Field
+ID: 
+>>> GENERAL.bin #953 id=0x1645AC93 max=22 tags=-
+EN: Before School
+ID: 
+>>> GENERAL.bin #954 id=0x1645AE90 max=6 tags=-
+EN: Food
+ID: 
+>>> GENERAL.bin #955 id=0x1645AEA0 max=8 tags=-
+EN: Fight
+ID: 
+>>> GENERAL.bin #956 id=0x1645B22F max=8 tags=-
+EN: Money
+ID: 
+>>> GENERAL.bin #957 id=0x1645B547 max=8 tags=-
+EN: Stunt
+ID: 
+>>> GENERAL.bin #958 id=0x16551B41 max=15 tags=-
+EN: Lightning
+ID: 
+>>> GENERAL.bin #959 id=0x165E0612 max=31 tags=-
+EN: Townie Respect -25
+ID: 
+>>> GENERAL.bin #960 id=0x165ECF2D max=31 tags=-
+EN: Townie Respect +25
+ID: 
+>>> GENERAL.bin #961 id=0x1668FDE9 max=22 tags=-
+EN: Mr.Carmichael
+ID: 
+>>> GENERAL.bin #962 id=0x16B583CC max=19 tags=-
+EN: Mrs.Lisburn
+ID: 
+>>> GENERAL.bin #963 id=0x16C4EE5B max=33 tags=-
+EN: Greaser Respect -10
+ID: 
+>>> GENERAL.bin #964 id=0x16C4EEDE max=33 tags=-
+EN: Greaser Respect -20
+ID: 
+>>> GENERAL.bin #965 id=0x16C4EEE3 max=33 tags=-
+EN: Greaser Respect -25
+ID: 
+>>> GENERAL.bin #966 id=0x16C4F172 max=33 tags=-
+EN: Greaser Respect -75
+ID: 
+>>> GENERAL.bin #967 id=0x16C5B7FE max=33 tags=-
+EN: Greaser Respect +25
+ID: 
+>>> GENERAL.bin #968 id=0x16C5B982 max=33 tags=-
+EN: Greaser Respect +50
+ID: 
+>>> GENERAL.bin #969 id=0x16F1F01A max=8 tags=-
+EN: Damon
+ID: 
+>>> GENERAL.bin #970 id=0x16F338AB max=8 tags=-
+EN: Derby
+ID: 
+>>> GENERAL.bin #971 id=0x16F4485E max=8 tags=-
+EN: Davis
+ID: 
+>>> GENERAL.bin #972 id=0x17044053 max=13 tags=-
+EN: Left arm
+ID: 
+>>> GENERAL.bin #973 id=0x17044365 max=15 tags=-
+EN: Right arm
+ID: 
+>>> GENERAL.bin #974 id=0x170444EF max=17 tags=-
+EN: Upper body
+ID: 
+>>> GENERAL.bin #975 id=0x170B4535 max=24 tags=-
+EN: Tags complete.
+ID: 
+>>> GENERAL.bin #976 id=0x172BD72C max=27 tags=-
+EN: Jock Respect -10
+ID: 
+>>> GENERAL.bin #977 id=0x172BD7AF max=27 tags=-
+EN: Jock Respect -20
+ID: 
+>>> GENERAL.bin #978 id=0x172BDA43 max=27 tags=-
+EN: Jock Respect -75
+ID: 
+>>> GENERAL.bin #979 id=0x172CA047 max=27 tags=-
+EN: Jock Respect +10
+ID: 
+>>> GENERAL.bin #980 id=0x172CA04C max=27 tags=-
+EN: Jock Respect +15
+ID: 
+>>> GENERAL.bin #981 id=0x172CA2D6 max=27 tags=-
+EN: Jock Respect +60
+ID: 
+>>> GENERAL.bin #982 id=0x173B22AD max=20 tags=-
+EN: Hey Geekboy!
+ID: 
+>>> GENERAL.bin #983 id=0x173BFF07 max=17 tags=~o~
+EN: ~o~ REAPER
+ID: 
+>>> GENERAL.bin #984 id=0x175241D6 max=27 tags=-
+EN: Clothing Article
+ID: 
+>>> GENERAL.bin #985 id=0x175C9FCC max=36 tags=-
+EN: Revenge on Mr. Burton
+ID: 
+>>> GENERAL.bin #986 id=0x1762F552 max=52 tags=-
+EN: "Burning Schoolhouse" firework
+ID: 
+>>> GENERAL.bin #987 id=0x177542F5 max=13 tags=-
+EN: Mr.Smith
+ID: 
+>>> GENERAL.bin #988 id=0x177B6917 max=8 tags=-
+EN: Denny
+ID: 
+>>> GENERAL.bin #989 id=0x178D1E91 max=26 tags=-
+EN: Spikes! - Blond
+ID: 
+>>> GENERAL.bin #990 id=0x178D1E92 max=26 tags=-
+EN: Spikes! - Green
+ID: 
+>>> GENERAL.bin #991 id=0x178D1E93 max=24 tags=-
+EN: Spikes! - Blue
+ID: 
+>>> GENERAL.bin #992 id=0x178D1E94 max=22 tags=-
+EN: Spikes! - Red
+ID: 
+>>> GENERAL.bin #993 id=0x17AAE539 max=64 tags=-
+EN: You failed to smash any grave stones.
+ID: 
+>>> GENERAL.bin #994 id=0x17AF4415 max=19 tags=-
+EN: High Scores
+ID: 
+>>> GENERAL.bin #995 id=0x17B510AF max=27 tags=-
+EN: Nerd Respect -75
+ID: 
+>>> GENERAL.bin #996 id=0x17B5D6B3 max=27 tags=-
+EN: Nerd Respect +10
+ID: 
+>>> GENERAL.bin #997 id=0x17B5D6B8 max=27 tags=-
+EN: Nerd Respect +15
+ID: 
+>>> GENERAL.bin #998 id=0x17B5D736 max=27 tags=-
+EN: Nerd Respect +20
+ID: 
+>>> GENERAL.bin #999 id=0x17B5D8BF max=27 tags=-
+EN: Nerd Respect +50
+ID: 
+>>> GENERAL.bin #1000 id=0x17B5D942 max=27 tags=-
+EN: Nerd Respect +60
+ID: 
+>>> GENERAL.bin #1001 id=0x17B6FF2D max=26 tags=~t~ ~a~
+EN: ~t~ Start "~a~"
+ID: 
+>>> GENERAL.bin #1002 id=0x17D1E1EA max=33 tags=-
+EN: Smash grave stones.
+ID: 
+>>> GENERAL.bin #1003 id=0x17F47555 max=12 tags=~i~ ~i~
+EN: ~i~/~i~
+ID: 
+>>> GENERAL.bin #1004 id=0x17F9A8CE max=31 tags=-
+EN: Preppy Respect -10
+ID: 
+>>> GENERAL.bin #1005 id=0x17F9A8D3 max=31 tags=-
+EN: Preppy Respect -15
+ID: 
+>>> GENERAL.bin #1006 id=0x17F9ABE5 max=31 tags=-
+EN: Preppy Respect -75
+ID: 
+>>> GENERAL.bin #1007 id=0x17FA71EE max=31 tags=-
+EN: Preppy Respect +15
+ID: 
+>>> GENERAL.bin #1008 id=0x17FA7478 max=31 tags=-
+EN: Preppy Respect +60
+ID: 
+>>> GENERAL.bin #1009 id=0x17FBD3B7 max=10 tags=-
+EN: Johnny
+ID: 
+>>> GENERAL.bin #1010 id=0x18065BF7 max=12 tags=-
+EN: Tagging
+ID: 
+>>> GENERAL.bin #1011 id=0x180B6853 max=86 tags=-
+EN: You didn't get the crabs in time. Try again later.
+ID: 
+>>> GENERAL.bin #1012 id=0x18167159 max=36 tags=-
+EN: Obstructing Authority
+ID: 
+>>> GENERAL.bin #1013 id=0x182938F3 max=33 tags=~t~
+EN: ~t~ Plant stinkbomb
+ID: 
+>>> GENERAL.bin #1014 id=0x1844E09C max=6 tags=-
+EN: Ally
+ID: 
+>>> GENERAL.bin #1015 id=0x184D7560 max=46 tags=-
+EN: A used photographic camera.
+ID: 
+>>> GENERAL.bin #1016 id=0x1868D1CB max=34 tags=-
+EN: Go See the Principal
+ID: 
+>>> GENERAL.bin #1017 id=0x18851D1E max=10 tags=-
+EN: Eunice
+ID: 
+>>> GENERAL.bin #1018 id=0x189162FA max=55 tags=~i~
+EN: Stuff ~i~ students into lockers.
+ID: 
+>>> GENERAL.bin #1019 id=0x1930462A max=34 tags=-
+EN: What you lookin' at?
+ID: 
+>>> GENERAL.bin #1020 id=0x193350DD max=8 tags=-
+EN: Taper
+ID: 
+>>> GENERAL.bin #1021 id=0x1936E60D max=34 tags=-
+EN: Greaser knocked out.
+ID: 
+>>> GENERAL.bin #1022 id=0x1941CBDD max=13 tags=-
+EN: Preppies
+ID: 
+>>> GENERAL.bin #1023 id=0x1953BD30 max=26 tags=-
+EN: School Hallways
+ID: 
+>>> GENERAL.bin #1024 id=0x1964BA6E max=26 tags=-
+EN: Orderly Uniform
+ID: 
+>>> GENERAL.bin #1025 id=0x197DFB5F max=50 tags=-
+EN: Black Ninja Costume unlocked.
+ID: 
+>>> GENERAL.bin #1026 id=0x198A51D1 max=10 tags=-
+EN: Asylum
+ID: 
+>>> GENERAL.bin #1027 id=0x19AAB1E6 max=55 tags=-
+EN: You already canned that student.
+ID: 
+>>> GENERAL.bin #1028 id=0x19C9A96F max=27 tags=-
+EN: Banana Seat Bike
+ID: 
+>>> GENERAL.bin #1029 id=0x19CDB70C max=46 tags=-
+EN: Rough 'n Rich Shirt - White
+ID: 
+>>> GENERAL.bin #1030 id=0x19CDB70D max=45 tags=-
+EN: Rough 'n Rich Shirt - Blue
+ID: 
+>>> GENERAL.bin #1031 id=0x19CDB70F max=38 tags=-
+EN: AB Casual Polo - Black
+ID: 
+>>> GENERAL.bin #1032 id=0x19CDB710 max=38 tags=-
+EN: AB Casual Polo - Brown
+ID: 
+>>> GENERAL.bin #1033 id=0x19CDB711 max=36 tags=-
+EN: AB Casual Polo - Blue
+ID: 
+>>> GENERAL.bin #1034 id=0x19D98BA1 max=55 tags=~copyr~
+EN: ~copyr~ 1995 all rights reserved
+ID: 
+>>> GENERAL.bin #1035 id=0x19DFBAF6 max=113 tags=-
+EN: Socializing with people is a good way to find out what they want.
+ID: 
+>>> GENERAL.bin #1036 id=0x19DFBAF8 max=81 tags=~L1~ ~x~ ~s_greet~
+EN: Hold ~L1~ and press ~x~ to ~s_greet~ greet her.
+ID: 
+>>> GENERAL.bin #1037 id=0x1A1DDD88 max=27 tags=-
+EN: CONGRATULATIONS!
+ID: 
+>>> GENERAL.bin #1038 id=0x1A1DDD89 max=144 tags=~n~ ~n~
+EN: get ready for~n~FUTURE Street Race 3245~n~coming next summer to an arcade near you!
+ID: 
+>>> GENERAL.bin #1039 id=0x1A2F4F7E max=20 tags=-
+EN: Accept Style
+ID: 
+>>> GENERAL.bin #1040 id=0x1A38218F max=50 tags=-
+EN: Return to Casey for a reward.
+ID: 
+>>> GENERAL.bin #1041 id=0x1A622C26 max=26 tags=-
+EN: Aquaberry Boots
+ID: 
+>>> GENERAL.bin #1042 id=0x1A622C27 max=22 tags=-
+EN: Country Boots
+ID: 
+>>> GENERAL.bin #1043 id=0x1A65956C max=27 tags=-
+EN: Locker perfumed.
+ID: 
+>>> GENERAL.bin #1044 id=0x1A79DC22 max=31 tags=-
+EN: Package delivered.
+ID: 
+>>> GENERAL.bin #1045 id=0x1A7D71AD max=15 tags=-
+EN: Vandalism
+ID: 
+>>> GENERAL.bin #1046 id=0x1AAC3BE9 max=71 tags=-
+EN: You failed to stuff anyone into a locker.
+ID: 
+>>> GENERAL.bin #1047 id=0x1ACC89A4 max=22 tags=-
+EN: The Candidate
+ID: 
+>>> GENERAL.bin #1048 id=0x1ADC20CB max=104 tags=-
+EN: Wearing your school uniform is a rule that prefects enforce.
+ID: 
+>>> GENERAL.bin #1049 id=0x1B0E4790 max=15 tags=-
+EN: YOU LOSE!
+ID: 
+>>> GENERAL.bin #1050 id=0x1B16E6BA max=67 tags=~dleft~ ~dup~ ~ddown~ ~dright~
+EN: ~dleft~ ~dup~ ~ddown~ ~dright~ to move.
+ID: 
+>>> GENERAL.bin #1051 id=0x1B21BB10 max=95 tags=-
+EN: Constantine: If you do it I'll give you my lunch money.
+ID: 
+>>> GENERAL.bin #1052 id=0x1B23085F max=33 tags=~x~ ~t~
+EN: ~x~ Accept ~t~ Exit
+ID: 
+>>> GENERAL.bin #1053 id=0x1B2C843B max=10 tags=-
+EN: Outfit
+ID: 
+>>> GENERAL.bin #1054 id=0x1B3A5C8C max=128 tags=~L2~ ~R2~
+EN: Scroll through your weapon wheel with ~L2~ or ~R2~ and select your camera.
+ID: 
+>>> GENERAL.bin #1055 id=0x1B3A5C8D max=102 tags=~dup~
+EN: With the camera equipped, press ~dup~ to enter aiming mode.
+ID: 
+>>> GENERAL.bin #1056 id=0x1B3A9F95 max=128 tags=~L2~ ~R2~
+EN: Scroll through your weapon wheel with ~L2~ or ~R2~ and select your camera.
+ID: 
+>>> GENERAL.bin #1057 id=0x1B3A9F96 max=80 tags=~L1~
+EN: Hold ~L1~ to target a student with the camera.
+ID: 
+>>> GENERAL.bin #1058 id=0x1B3A9F97 max=135 tags=~L1~ ~R1~
+EN: Make sure they're facing you. With ~L1~ held down, press ~R1~ to take a photo.
+ID: 
+>>> GENERAL.bin #1059 id=0x1B3A9F98 max=125 tags=~L1~
+EN: You are not targetting a student. Get close to a student and press ~L1~.
+ID: 
+>>> GENERAL.bin #1060 id=0x1B3B9741 max=20 tags=-
+EN: Nerd Hideout
+ID: 
+>>> GENERAL.bin #1061 id=0x1B401236 max=33 tags=-
+EN: All pictures taken.
+ID: 
+>>> GENERAL.bin #1062 id=0x1B52E349 max=48 tags=~copyr~
+EN: ~copyr~ 1995 Rockstar Arcade
+ID: 
+>>> GENERAL.bin #1063 id=0x1B676E7B max=33 tags=-
+EN: Rich Area Bike Shop
+ID: 
+>>> GENERAL.bin #1064 id=0x1B71C43C max=17 tags=-
+EN: OBJECTIVE:
+ID: 
+>>> GENERAL.bin #1065 id=0x1B71C43D max=83 tags=-
+EN: BEAT THE SPACE PIRATES IN ALL THREE RACES TO WIN
+ID: 
+>>> GENERAL.bin #1066 id=0x1B76FE83 max=15 tags=-
+EN: GAME OVER
+ID: 
+>>> GENERAL.bin #1067 id=0x1B9018FF max=46 tags=-
+EN: Hey loser, out of my space!
+ID: 
+>>> GENERAL.bin #1068 id=0x1BD8BBA3 max=19 tags=-
+EN: Tad's House
+ID: 
+>>> GENERAL.bin #1069 id=0x1BECF83D max=85 tags=-
+EN: You cannot hold any more. Your inventory is full.
+ID: 
+>>> GENERAL.bin #1070 id=0x1BEDEBE3 max=62 tags=-
+EN: A cleverly disguised trick football.
+ID: 
+>>> GENERAL.bin #1071 id=0x1BEDEBE4 max=78 tags=-
+EN: This package has to get where it needs to go.
+ID: 
+>>> GENERAL.bin #1072 id=0x1BEDEBE5 max=64 tags=-
+EN: A pass key to enter the Chem-Ex Silo.
+ID: 
+>>> GENERAL.bin #1073 id=0x1BEDEBE6 max=102 tags=-
+EN: A ticket to gain entry to Billy Crane's Traveling Carnival.
+ID: 
+>>> GENERAL.bin #1074 id=0x1BEDEBE8 max=43 tags=-
+EN: The daily Bullworth News.
+ID: 
+>>> GENERAL.bin #1075 id=0x1BEDEBE9 max=106 tags=-
+EN: A ball made from rubber bands.  What will they think of next?
+ID: 
+>>> GENERAL.bin #1076 id=0x1BEDEBEA max=266 tags=~bullet~ ~bullet~ ~bullet~ ~bullet~ ~bullet~ ~n~ ~bullet~ ~bullet~ ~bullet~ ~bullet~ ~bullet~ ~n~ ~bullet~ ~bullet~ ~bullet~ ~bullet~
+EN: Speed: ~bullet~ ~bullet~ ~bullet~ ~bullet~ ~bullet~~n~Accel: ~bullet~ ~bullet~ ~bullet~ ~bullet~ ~bullet~~n~Handling: ~bullet~ ~bullet~ ~bullet~ ~bullet~
+ID: 
+>>> GENERAL.bin #1077 id=0x1C0D3847 max=8 tags=-
+EN: Const
+ID: 
+>>> GENERAL.bin #1078 id=0x1C597999 max=26 tags=-
+EN: Escort Complete
+ID: 
+>>> GENERAL.bin #1079 id=0x1C879149 max=27 tags=~s~
+EN: ~s~ take picture
+ID: 
+>>> GENERAL.bin #1080 id=0x1CABA453 max=34 tags=-
+EN: Long T-Shirt - White
+ID: 
+>>> GENERAL.bin #1081 id=0x1CABA454 max=41 tags=-
+EN: Long T-Shirt - Dark Blue
+ID: 
+>>> GENERAL.bin #1082 id=0x1CABA455 max=43 tags=-
+EN: Long T-Shirt - Light Blue
+ID: 
+>>> GENERAL.bin #1083 id=0x1CABA456 max=31 tags=-
+EN: Long T-Shirt - Red
+ID: 
+>>> GENERAL.bin #1084 id=0x1CABA457 max=36 tags=-
+EN: Long T-Shirt - Yellow
+ID: 
+>>> GENERAL.bin #1085 id=0x1CABA458 max=34 tags=-
+EN: Long T-Shirt - Green
+ID: 
+>>> GENERAL.bin #1086 id=0x1CABA459 max=34 tags=-
+EN: Long T-Shirt - Black
+ID: 
+>>> GENERAL.bin #1087 id=0x1CABA45A max=33 tags=-
+EN: Long T-Shirt - Gray
+ID: 
+>>> GENERAL.bin #1088 id=0x1CABA45B max=29 tags=-
+EN: New Flannel Shirt
+ID: 
+>>> GENERAL.bin #1089 id=0x1CB1722A max=34 tags=-
+EN: Inventory Full : ~$~
+ID: 
+>>> GENERAL.bin #1090 id=0x1CD54D14 max=57 tags=~dup~
+EN: Press ~dup~ to enter aiming mode.
+ID: 
+>>> GENERAL.bin #1091 id=0x1CD656A8 max=97 tags=-
+EN: The jock clubhouse is located beside the football field.
+ID: 
+>>> GENERAL.bin #1092 id=0x1CD7EC73 max=93 tags=~save~
+EN: The current ~save~ on the radar is your new clubhouse.
+ID: 
+>>> GENERAL.bin #1093 id=0x1CD8B696 max=173 tags=~objective~ ~blipup~ ~blipdown~
+EN: If the ~objective~ is on a different floor, it will appear as a ~blipup~ or ~blipdown~ on the radar.
+ID: 
+>>> GENERAL.bin #1094 id=0x1CD8F791 max=97 tags=~dup~ ~n~ ~n~ ~R1~
+EN: ~dup~ - Enter aiming mode~n~ ~n~~R1~ - Toss toilet paper
+ID: 
+>>> GENERAL.bin #1095 id=0x1CD9C441 max=172 tags=~L2~ ~R2~ ~n~ ~n~ ~L2~ ~R2~
+EN: Tap ~L2~ or ~R2~ to scroll through your weapons.~n~~n~Press ~L2~ and ~R2~ together to unequip them.
+ID: 
+>>> GENERAL.bin #1096 id=0x1CD9C443 max=60 tags=~L1~
+EN: Hold ~L1~ to lock onto your target.
+ID: 
+>>> GENERAL.bin #1097 id=0x1CD9C444 max=113 tags=~R1~
+EN: Use the right analog stick to switch targets. Press ~R1~ to fire.
+ID: 
+>>> GENERAL.bin #1098 id=0x1CD9C445 max=168 tags=~n~ ~n~ ~R1~ ~n~ ~n~ ~R1~
+EN: Right analog stick - Aim your shot~n~ ~n~Hold ~R1~ - Charge your shot~n~ ~n~~R1~ - Fire slingshot
+ID: 
+>>> GENERAL.bin #1099 id=0x1CE4EDA2 max=24 tags=-
+EN: Jealous Johnny
+ID: 
+>>> GENERAL.bin #1100 id=0x1CF16C70 max=26 tags=-
+EN: Errand Complete
+ID: 
+>>> GENERAL.bin #1101 id=0x1CFF3E78 max=10 tags=-
+EN: Duncan
+ID: 
+>>> GENERAL.bin #1102 id=0x1D04C777 max=31 tags=-
+EN: Firefighter Helmet
+ID: 
+>>> GENERAL.bin #1103 id=0x1D114EC4 max=13 tags=~s~
+EN: Hold ~s~
+ID: 
+>>> GENERAL.bin #1104 id=0x1D1A7083 max=85 tags=-
+EN: Do you want to replace your current bike/scooter?
+ID: 
+>>> GENERAL.bin #1105 id=0x1D2F114F max=29 tags=-
+EN: Dropout large tag
+ID: 
+>>> GENERAL.bin #1106 id=0x1D35ED21 max=19 tags=-
+EN: Arcade Race
+ID: 
+>>> GENERAL.bin #1107 id=0x1D44AAAE max=34 tags=-
+EN: Heart Throb - Copper
+ID: 
+>>> GENERAL.bin #1108 id=0x1D44AAAF max=34 tags=-
+EN: Heart Throb - Auburn
+ID: 
+>>> GENERAL.bin #1109 id=0x1D44AAB0 max=38 tags=-
+EN: Heart Throb - Chestnut
+ID: 
+>>> GENERAL.bin #1110 id=0x1D44AAB1 max=40 tags=-
+EN: Heart Throb - Chocolate
+ID: 
+>>> GENERAL.bin #1111 id=0x1D55019A max=46 tags=-
+EN: Small Special Increase - $2
+ID: 
+>>> GENERAL.bin #1112 id=0x1D5587AC max=46 tags=-
+EN: Large Special Increase - $4
+ID: 
+>>> GENERAL.bin #1113 id=0x1D5A29CA max=50 tags=-
+EN: Return to Casey for a reward.
+ID: 
+>>> GENERAL.bin #1114 id=0x1D7F19CE max=38 tags=-
+EN: Return to the mailman.
+ID: 
+>>> GENERAL.bin #1115 id=0x1DA0441F max=15 tags=-
+EN: Toughness
+ID: 
+>>> GENERAL.bin #1116 id=0x1DA0F7A3 max=41 tags=-
+EN: You didn't get the Bike.
+ID: 
+>>> GENERAL.bin #1117 id=0x1DA3F1BD max=10 tags=-
+EN: Muscle
+ID: 
+>>> GENERAL.bin #1118 id=0x1DA434C0 max=22 tags=-
+EN: Player Stats:
+ID: 
+>>> GENERAL.bin #1119 id=0x1DA902D5 max=13 tags=-
+EN: Mr.Luntz
+ID: 
+>>> GENERAL.bin #1120 id=0x1DADD6F3 max=38 tags=-
+EN: Luxury Stud Hat - Gray
+ID: 
+>>> GENERAL.bin #1121 id=0x1DADD6F4 max=40 tags=-
+EN: Luxury Stud Hat - Brown
+ID: 
+>>> GENERAL.bin #1122 id=0x1DADD6F5 max=40 tags=-
+EN: Luxury Stud Hat - Black
+ID: 
+>>> GENERAL.bin #1123 id=0x1DADD6F6 max=17 tags=-
+EN: Panama Hat
+ID: 
+>>> GENERAL.bin #1124 id=0x1DADD6F7 max=19 tags=-
+EN: Porkpie Hat
+ID: 
+>>> GENERAL.bin #1125 id=0x1DADD6F8 max=12 tags=-
+EN: Top Hat
+ID: 
+>>> GENERAL.bin #1126 id=0x1DC40DD7 max=33 tags=~i~
+EN: Swirly ~i~ student.
+ID: 
+>>> GENERAL.bin #1127 id=0x1DCF9EA1 max=12 tags=-
+EN: You Win
+ID: 
+>>> GENERAL.bin #1128 id=0x1DCFA1B3 max=67 tags=-
+EN: You passed this Race! Congratulations! 
+ID: 
+>>> GENERAL.bin #1129 id=0x1DD20776 max=40 tags=~t~
+EN: ~t~ Straighten painting
+ID: 
+>>> GENERAL.bin #1130 id=0x1DE8752D max=19 tags=~i~
+EN: Damage:$~i~
+ID: 
+>>> GENERAL.bin #1131 id=0x1E0830D3 max=191 tags=~n~
+EN: Destroy the enemies on screen by shooting Nuts at them.~n~Avoid flying into the trees or you will lose a life.
+ID: 
+>>> GENERAL.bin #1132 id=0x1E0830D4 max=76 tags=-
+EN: Hornets - Destroy 10 Hornets to fight a Bat.
+ID: 
+>>> GENERAL.bin #1133 id=0x1E0830D5 max=69 tags=-
+EN: Bats - Destroy 3 Bats to fight an Eagle.
+ID: 
+>>> GENERAL.bin #1134 id=0x1E0830D6 max=45 tags=-
+EN: Eagle - Destroy the Eagle.
+ID: 
+>>> GENERAL.bin #1135 id=0x1E0830D7 max=71 tags=-
+EN: Salmon - Avoid the Eagle's Salmon Attack.
+ID: 
+>>> GENERAL.bin #1136 id=0x1E0AD3D3 max=27 tags=-
+EN: Egging Complete.
+ID: 
+>>> GENERAL.bin #1137 id=0x1E8C4A7D max=29 tags=~i~
+EN: Pick ~i~ lockers.
+ID: 
+>>> GENERAL.bin #1138 id=0x1EAE0846 max=52 tags=-
+EN: This is the first set of forks
+ID: 
+>>> GENERAL.bin #1139 id=0x1EAE0847 max=53 tags=-
+EN: This is the second set of forks
+ID: 
+>>> GENERAL.bin #1140 id=0x1EAEA923 max=74 tags=~i~
+EN: Times Up. You KO'd ~i~ White Shirt Bullies.
+ID: 
+>>> GENERAL.bin #1141 id=0x1EB3C2F1 max=33 tags=-
+EN: Edna Mask unlocked.
+ID: 
+>>> GENERAL.bin #1142 id=0x1EBA8DBA max=34 tags=~i~
+EN: Make ~i~ deliveries.
+ID: 
+>>> GENERAL.bin #1143 id=0x1EC8FEDA max=5 tags=-
+EN: Hi!
+ID: 
+>>> GENERAL.bin #1144 id=0x1F36999D max=31 tags=-
+EN: RnR Shorts - Black
+ID: 
+>>> GENERAL.bin #1145 id=0x1F36999E max=36 tags=-
+EN: RnR Shorts - Burgundy
+ID: 
+>>> GENERAL.bin #1146 id=0x1F36999F max=31 tags=-
+EN: RnR Shorts - Green
+ID: 
+>>> GENERAL.bin #1147 id=0x1F3699A0 max=27 tags=-
+EN: RnR Shorts - Tan
+ID: 
+>>> GENERAL.bin #1148 id=0x1F3699A1 max=29 tags=-
+EN: RnR Shorts - Blue
+ID: 
+>>> GENERAL.bin #1149 id=0x1F390EB8 max=46 tags=-
+EN: Fat Sneaks - Gray and White
+ID: 
+>>> GENERAL.bin #1150 id=0x1F390EB9 max=33 tags=-
+EN: Skate Shoes - Green
+ID: 
+>>> GENERAL.bin #1151 id=0x1F390EBA max=29 tags=-
+EN: Skate Shoes - Red
+ID: 
+>>> GENERAL.bin #1152 id=0x1F390EBB max=46 tags=-
+EN: Skate Shoes - Brown and Tan
+ID: 
+>>> GENERAL.bin #1153 id=0x1F390EBC max=29 tags=-
+EN: Fat Sneaks - Gray
+ID: 
+>>> GENERAL.bin #1154 id=0x1F390EBD max=43 tags=-
+EN: Fat Sneaks - Red and Gold
+ID: 
+>>> GENERAL.bin #1155 id=0x1F390EBE max=20 tags=-
+EN: Blue Runners
+ID: 
+>>> GENERAL.bin #1156 id=0x1F390EBF max=45 tags=-
+EN: Fat Sneaks - Black and Red
+ID: 
+>>> GENERAL.bin #1157 id=0x1F390EC0 max=22 tags=-
+EN: Brown Runners
+ID: 
+>>> GENERAL.bin #1158 id=0x1F390EC1 max=33 tags=-
+EN: Skate Shoes - Black
+ID: 
+>>> GENERAL.bin #1159 id=0x1F6B191B max=10 tags=-
+EN: Trevor
+ID: 
+>>> GENERAL.bin #1160 id=0x1F883FD5 max=156 tags=~s_humil~
+EN: Remember - When you see the ~s_humil~ on the social menu, you can humiliate your opponent.
+ID: 
+>>> GENERAL.bin #1161 id=0x1F887390 max=60 tags=-
+EN: You failed to get the bike to Otto.
+ID: 
+>>> GENERAL.bin #1162 id=0x20092E9A max=13 tags=~i~ ~a~
+EN: x~i~ ~a~
+ID: 
+>>> GENERAL.bin #1163 id=0x2009EC69 max=27 tags=-
+EN: Flowers smashed.
+ID: 
+>>> GENERAL.bin #1164 id=0x2018F298 max=92 tags=~x~ ~s_greet~ ~n~ ~n~ ~o~ ~s_humil~
+EN: ~x~ - ~s_greet~ Greet~n~ ~n~~o~ - ~s_humil~ Humiliate
+ID: 
+>>> GENERAL.bin #1165 id=0x201A7C98 max=126 tags=~x~ ~s_greet~ ~n~ ~n~ ~o~ ~s_humil~
+EN: ~x~ - ~s_greet~ Greet~n~ ~n~Get close and press ~o~ - ~s_humil~ Humiliate
+ID: 
+>>> GENERAL.bin #1166 id=0x20397809 max=33 tags=-
+EN: Start your engines!
+ID: 
+>>> GENERAL.bin #1167 id=0x203D61B8 max=48 tags=-
+EN: Deliver to Spazz Industries.
+ID: 
+>>> GENERAL.bin #1168 id=0x204631FD max=20 tags=-
+EN: Pumpkin Head
+ID: 
+>>> GENERAL.bin #1169 id=0x20609F2F max=92 tags=-
+EN: Pass out outside and you'll wake up in the same spot.
+ID: 
+>>> GENERAL.bin #1170 id=0x20609F30 max=123 tags=-
+EN: You are getting tired. Be in bed by 2am or you'll pass out on the spot.
+ID: 
+>>> GENERAL.bin #1171 id=0x20609F31 max=113 tags=-
+EN: Pass out indoors and you'll start at the nearest bed or hospital.
+ID: 
+>>> GENERAL.bin #1172 id=0x20765760 max=24 tags=-
+EN: Greaser egged.
+ID: 
+>>> GENERAL.bin #1173 id=0x20786E39 max=22 tags=-
+EN: Maria Theresa
+ID: 
+>>> GENERAL.bin #1174 id=0x207AEC46 max=10 tags=-
+EN: Shop 1
+ID: 
+>>> GENERAL.bin #1175 id=0x207AEC47 max=10 tags=-
+EN: Shop 2
+ID: 
+>>> GENERAL.bin #1176 id=0x207AEC48 max=10 tags=-
+EN: Shop 3
+ID: 
+>>> GENERAL.bin #1177 id=0x207AEC49 max=10 tags=-
+EN: Shop 4
+ID: 
+>>> GENERAL.bin #1178 id=0x207AEC4A max=10 tags=-
+EN: Shop 5
+ID: 
+>>> GENERAL.bin #1179 id=0x20803649 max=31 tags=-
+EN: Pocket Change: ~$~
+ID: 
+>>> GENERAL.bin #1180 id=0x208E0EF9 max=27 tags=-
+EN: THE HAPPY MULLET
+ID: 
+>>> GENERAL.bin #1181 id=0x20C766A7 max=31 tags=-
+EN: You've got a Book.
+ID: 
+>>> GENERAL.bin #1182 id=0x20CDCCE2 max=26 tags=~o~ ~s~ ~o~ ~s~
+EN: ~o~ ~s~ ~o~ ~s~
+ID: 
+>>> GENERAL.bin #1183 id=0x20DF2AD6 max=45 tags=-
+EN: You failed to do any tags.
+ID: 
+>>> GENERAL.bin #1184 id=0x20E2078F max=8 tags=-
+EN: Cards
+ID: 
+>>> GENERAL.bin #1185 id=0x20FD6498 max=38 tags=-
+EN: Collect all the crabs.
+ID: 
+>>> GENERAL.bin #1186 id=0x2103F3E3 max=27 tags=~x~ ~t~
+EN: ~x~ Buy ~t~ Exit
+ID: 
+>>> GENERAL.bin #1187 id=0x210641D3 max=22 tags=~t~
+EN: ~t~ Push book
+ID: 
+>>> GENERAL.bin #1188 id=0x2113ABC4 max=13 tags=-
+EN: Christy.
+ID: 
+>>> GENERAL.bin #1189 id=0x213C6B3C max=12 tags=-
+EN: Evening
+ID: 
+>>> GENERAL.bin #1190 id=0x2152DB77 max=60 tags=-
+EN: You're not supposed to be in here! 
+ID: 
+>>> GENERAL.bin #1191 id=0x2152DB78 max=22 tags=-
+EN: Uh... Well...
+ID: 
+>>> GENERAL.bin #1192 id=0x2152DB79 max=22 tags=-
+EN: Get out! NOW!
+ID: 
+>>> GENERAL.bin #1193 id=0x2175B675 max=41 tags=-
+EN: Poor Area Clothing Store
+ID: 
+>>> GENERAL.bin #1194 id=0x219FFC98 max=81 tags=-
+EN: Press the SELECT button to view your world map.
+ID: 
+>>> GENERAL.bin #1195 id=0x21A5F4F8 max=29 tags=-
+EN: Nerd Respect -100
+ID: 
+>>> GENERAL.bin #1196 id=0x21BB9001 max=26 tags=-
+EN: Harassing Girls
+ID: 
+>>> GENERAL.bin #1197 id=0x21CA1E28 max=27 tags=~i~
+EN: Pick ~i~ locker.
+ID: 
+>>> GENERAL.bin #1198 id=0x21EAF5F0 max=22 tags=~t~
+EN: ~t~ Buy drink
+ID: 
+>>> GENERAL.bin #1199 id=0x21F90599 max=71 tags=-
+EN: You didn't get the greasers off the roof.
+ID: 
+

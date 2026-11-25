@@ -1,0 +1,3022 @@
+; indonesian_batch_10 - 998 baris - file: DODGEBALLGAME.bin, E.bin, GOKART.bin, GOKARTRACES.bin, GOKART_SR1.bin, GOKART_SR2.bin, GOKART_SR3.bin, GRAFFITICLEANUP.bin, LAWNMOWING.bin, MGBASEBALLTOSS.bin, MGCARNISTRIKER.bin, MGDARTS.bin, MGDUNKTANK.bin, MGHACKY.bin, MGSHOOTINGGALLERY.bin, MGSOCPEN.bin, NT_DARES.bin, P_SNOW.bin, TESTMISSIONLOG.bin, WRESTLING1.bin, CREDITS.bin
+; Baca RULES.md dulu. Aturan lengkap: TRANSLATE.md.
+; Isi HANYA baris 'ID:'. '>>>' dan 'EN:' jangan diubah.
+; 'ID:' kosong = tetap teks Inggris. 'EN:' hanya acuan baca.
+; Tag ~n~ ~i~ ~t~ ~R1~ dan simbol tombol WAJIB dipertahankan.
+; Selesai: serahkan file ini apa adanya ke penggabung.
+
+>>> DODGEBALLGAME.bin #0 id=0x00F1AC4A max=8 tags=-
+EN: Kirby
+ID: 
+>>> DODGEBALLGAME.bin #1 id=0x04FDFAAA max=8 tags=-
+EN: Damon
+ID: 
+>>> DODGEBALLGAME.bin #2 id=0x07BA462B max=8 tags=-
+EN: Vance
+ID: 
+>>> DODGEBALLGAME.bin #3 id=0x0B768B1A max=10 tags=-
+EN: Justin
+ID: 
+>>> DODGEBALLGAME.bin #4 id=0x0C39FD57 max=45 tags=-
+EN: Accuracy Upgrade unlocked.
+ID: 
+>>> DODGEBALLGAME.bin #5 id=0x0D7A2806 max=76 tags=-
+EN: You are now more accurate with your weapons.
+ID: 
+>>> DODGEBALLGAME.bin #6 id=0x0D7A2807 max=76 tags=-
+EN: You are now more accurate with your weapons.
+ID: 
+>>> DODGEBALLGAME.bin #7 id=0x0D7A2808 max=76 tags=-
+EN: You are now more accurate with your weapons.
+ID: 
+>>> DODGEBALLGAME.bin #8 id=0x0DF63139 max=12 tags=-
+EN: Round 1
+ID: 
+>>> DODGEBALLGAME.bin #9 id=0x0DF6313A max=12 tags=-
+EN: Round 2
+ID: 
+>>> DODGEBALLGAME.bin #10 id=0x0DF6313B max=19 tags=-
+EN: Final Round
+ID: 
+>>> DODGEBALLGAME.bin #11 id=0x0E7D3448 max=10 tags=-
+EN: Norton
+ID: 
+>>> DODGEBALLGAME.bin #12 id=0x0F397275 max=5 tags=-
+EN: Hal
+ID: 
+>>> DODGEBALLGAME.bin #13 id=0x0FAC7F6C max=20 tags=-
+EN: Score: 0 - 0
+ID: 
+>>> DODGEBALLGAME.bin #14 id=0x0FAC7F6D max=20 tags=-
+EN: Score: 0 - 1
+ID: 
+>>> DODGEBALLGAME.bin #15 id=0x0FAC7FEF max=20 tags=-
+EN: Score: 1 - 0
+ID: 
+>>> DODGEBALLGAME.bin #16 id=0x0FAC7FF0 max=20 tags=-
+EN: Score: 1 - 1
+ID: 
+>>> DODGEBALLGAME.bin #17 id=0x11596684 max=10 tags=-
+EN: Parker
+ID: 
+>>> DODGEBALLGAME.bin #18 id=0x16C83B18 max=15 tags=~t~
+EN: ~t~  Back
+ID: 
+>>> DODGEBALLGAME.bin #19 id=0x17B3B856 max=3 tags=-
+EN: Bo
+ID: 
+>>> DODGEBALLGAME.bin #20 id=0x17DFE9C7 max=15 tags=~o~
+EN: ~o~  Jump
+ID: 
+>>> DODGEBALLGAME.bin #21 id=0x1883258F max=6 tags=-
+EN: Gord
+ID: 
+>>> DODGEBALLGAME.bin #22 id=0x18A881CA max=15 tags=~s~
+EN: ~s~  Pass
+ID: 
+>>> DODGEBALLGAME.bin #23 id=0x1936F54B max=73 tags=-
+EN: Defeat your opponents by hitting them with
+ID: 
+>>> DODGEBALLGAME.bin #24 id=0x1936F54C max=69 tags=-
+EN: the ball. Dodge or catch enemy throws to
+ID: 
+>>> DODGEBALLGAME.bin #25 id=0x1936F54D max=71 tags=-
+EN: gain possession. Use teamwork and execute
+ID: 
+>>> DODGEBALLGAME.bin #26 id=0x1936F54E max=71 tags=-
+EN: combination moves to gain the upper hand.
+ID: 
+>>> DODGEBALLGAME.bin #27 id=0x1936F54F max=17 tags=-
+EN: Good Luck!
+ID: 
+>>> DODGEBALLGAME.bin #28 id=0x1C9EAA6A max=13 tags=-
+EN: You lose
+ID: 
+>>> DODGEBALLGAME.bin #29 id=0x1EE2D891 max=126 tags=-
+EN: OK you feckless maggots.  We're playing dodgeball.  Here's how it's done.
+ID: 
+>>> DODGEBALLGAME.bin #30 id=0x1EE2D892 max=125 tags=~x~
+EN: Keep throwing the ball at the other team (~x~) until you knock them out.
+ID: 
+>>> DODGEBALLGAME.bin #31 id=0x1EE2D893 max=154 tags=-
+EN: The less fruity of you can combine this with running and jumping to get stronger throws. 
+ID: 
+>>> DODGEBALLGAME.bin #32 id=0x1EE2D894 max=161 tags=~n~
+EN: Stay on your side of the court.  Try and dodge the ball! ~n~ It's called dodgeball, you twit.
+ID: 
+>>> DODGEBALLGAME.bin #33 id=0x1EE2D895 max=147 tags=~x~
+EN: If you've got even a little skill, you can catch the ball when it comes to you (~x~).
+ID: 
+>>> DODGEBALLGAME.bin #34 id=0x1EE2D896 max=139 tags=-
+EN: When you're knocked out, go to the other side of the court and assist your team.
+ID: 
+>>> DODGEBALLGAME.bin #35 id=0x1EE2D897 max=133 tags=~o~
+EN: Don't hog the ball, especially if you suck.  Pass it (~o~) to your teammates.
+ID: 
+>>> DODGEBALLGAME.bin #36 id=0x1EE2D898 max=53 tags=-
+EN: Now, play ball!  And no crying!
+ID: 
+>>> DODGEBALLGAME.bin #37 id=0x1EE2D899 max=50 tags=-
+EN: Time to play some dodge ball.
+ID: 
+>>> DODGEBALLGAME.bin #38 id=0x1EE2D913 max=71 tags=-
+EN: Hopkins, you're with the other weaklings.
+ID: 
+>>> DODGEBALLGAME.bin #39 id=0x1EE2D914 max=50 tags=-
+EN: Try not to cry when you lose.
+ID: 
+>>> DODGEBALLGAME.bin #40 id=0x1EE2D915 max=71 tags=-
+EN: It's you against those lazy greaser bums.
+ID: 
+>>> DODGEBALLGAME.bin #41 id=0x1EE2D916 max=57 tags=-
+EN: It's too bad you both can't lose.
+ID: 
+>>> DODGEBALLGAME.bin #42 id=0x1EE2D917 max=78 tags=-
+EN: Alright, so you've played those other losers.
+ID: 
+>>> DODGEBALLGAME.bin #43 id=0x1EE2D918 max=76 tags=-
+EN: Now you'll have to face some real sportsmen.
+ID: 
+>>> DODGEBALLGAME.bin #44 id=0x1EE2D919 max=59 tags=-
+EN: We'll see how good you really are.
+ID: 
+>>> DODGEBALLGAME.bin #45 id=0x1EE2D91A max=73 tags=-
+EN: These guys are pretty nasty so be careful.
+ID: 
+>>> DODGEBALLGAME.bin #46 id=0x1EE2D91B max=93 tags=-
+EN: I can't believe it! You've beaten all the other teams.
+ID: 
+>>> DODGEBALLGAME.bin #47 id=0x1EE2D91C max=76 tags=-
+EN: There's no more matches right now, get lost!
+ID: 
+>>> DODGEBALLGAME.bin #48 id=0x20992D83 max=8 tags=-
+EN: Jerry
+ID: 
+>>> DODGEBALLGAME.bin #49 id=0x28C94B99 max=27 tags=-
+EN: Offense Controls
+ID: 
+>>> DODGEBALLGAME.bin #50 id=0x2A0BD40F max=1 tags=-
+EN:  
+ID: 
+>>> DODGEBALLGAME.bin #51 id=0x3A086362 max=17 tags=~x~
+EN: ~x~  Catch
+ID: 
+>>> DODGEBALLGAME.bin #52 id=0x42AC2710 max=12 tags=-
+EN: You win
+ID: 
+>>> DODGEBALLGAME.bin #53 id=0x4D7229A6 max=17 tags=~o~
+EN: ~o~  Dodge
+ID: 
+>>> DODGEBALLGAME.bin #54 id=0x5391FBB7 max=6 tags=-
+EN: Leon
+ID: 
+>>> DODGEBALLGAME.bin #55 id=0x53B3F59B max=10 tags=-
+EN: Peanut
+ID: 
+>>> DODGEBALLGAME.bin #56 id=0x54AFB6B9 max=10 tags=-
+EN: Gurney
+ID: 
+>>> DODGEBALLGAME.bin #57 id=0x56E0C40B max=13 tags=-
+EN: You Won!
+ID: 
+>>> DODGEBALLGAME.bin #58 id=0x5FA42653 max=6 tags=-
+EN: Juri
+ID: 
+>>> DODGEBALLGAME.bin #59 id=0x5FD8C4A4 max=8 tags=-
+EN: Algie
+ID: 
+>>> DODGEBALLGAME.bin #60 id=0x6196BA7A max=10 tags=-
+EN: Duncan
+ID: 
+>>> DODGEBALLGAME.bin #61 id=0x64FBC9EF max=15 tags=~L2~
+EN: ~L2~ Help
+ID: 
+>>> DODGEBALLGAME.bin #62 id=0x65611E21 max=17 tags=~x~
+EN: ~x~  Throw
+ID: 
+>>> DODGEBALLGAME.bin #63 id=0x6583F033 max=38 tags=-
+EN: Dodgeball Instructions
+ID: 
+>>> DODGEBALLGAME.bin #64 id=0x69984DD3 max=27 tags=-
+EN: Defense Controls
+ID: 
+>>> DODGEBALLGAME.bin #65 id=0x6B4858F5 max=19 tags=~s~
+EN: ~s~  Switch
+ID: 
+>>> DODGEBALLGAME.bin #66 id=0x6EE6FBD3 max=114 tags=-
+EN: If you hold on to the ball for too long, there will be a face-off.
+ID: 
+>>> DODGEBALLGAME.bin #67 id=0x729A2A5E max=8 tags=-
+EN: Bucky
+ID: 
+>>> DODGEBALLGAME.bin #68 id=0x737F7DD6 max=5 tags=-
+EN: Tad
+ID: 
+>>> DODGEBALLGAME.bin #69 id=0x738AFECC max=15 tags=-
+EN: You Lost!
+ID: 
+>>> DODGEBALLGAME.bin #70 id=0x7980A13B max=6 tags=-
+EN: Thad
+ID: 
+>>> DODGEBALLGAME.bin #71 id=0x7AA38A30 max=8 tags=-
+EN: Jimmy
+ID: 
+
+>>> E.bin #0 id=0x000E9D64 max=64 tags=-
+EN: Later Jimmy.  Don't miss me too much.
+ID: 
+>>> E.bin #1 id=0x00306260 max=69 tags=-
+EN: Did you ruin your life on purpose Jimmy?
+ID: 
+>>> E.bin #2 id=0x0030E979 max=40 tags=-
+EN: I know just what to do.
+ID: 
+>>> E.bin #3 id=0x00537998 max=55 tags=-
+EN: Did you see that?  What a moron.
+ID: 
+>>> E.bin #4 id=0x00544336 max=109 tags=-
+EN: You'll have better life if you learn to shut your stupid mouth.
+ID: 
+>>> E.bin #5 id=0x00768E49 max=57 tags=-
+EN: Hehehe, did you hear about Jimmy?
+ID: 
+>>> E.bin #6 id=0x0097D2CF max=46 tags=-
+EN: He's barely human you know.
+ID: 
+>>> E.bin #7 id=0x00981245 max=88 tags=-
+EN: You're ugly and stupid.  How do you deal with that?
+ID: 
+>>> E.bin #8 id=0x0142D03F max=156 tags=-
+EN: Well I don't know exactly what Jimmy was doing with those animals but... hehe... you know.
+ID: 
+>>> E.bin #9 id=0x01446273 max=26 tags=-
+EN: I have an idea.
+ID: 
+>>> E.bin #10 id=0x0B2C1B57 max=81 tags=-
+EN: "I agree completely with you, Jimmy's a moron."
+ID: 
+>>> E.bin #11 id=0x0B2CE3EF max=97 tags=-
+EN: Yeah, I'm not convinced by Jimmy's tough guy act either.
+ID: 
+>>> E.bin #12 id=0x119D1BCF max=109 tags=-
+EN: No wonder you mom sent you away.  She probably can't stand you.
+ID: 
+>>> E.bin #13 id=0x11BE1A3C max=29 tags=-
+EN: Haha look at him.
+ID: 
+>>> E.bin #14 id=0x11BEDFC0 max=40 tags=-
+EN: People are such morons!
+ID: 
+>>> E.bin #15 id=0x12040315 max=12 tags=-
+EN: By-bye.
+ID: 
+>>> E.bin #16 id=0x12489F4F max=81 tags=-
+EN: Jimmy's been saying the worst things about you.
+ID: 
+>>> E.bin #17 id=0x1268D4A7 max=59 tags=-
+EN: You know what Jimmy's really like.
+ID: 
+>>> E.bin #18 id=0x126A23D6 max=22 tags=-
+EN: What a loser.
+ID: 
+>>> E.bin #19 id=0x128D38FC max=57 tags=-
+EN: Say hi to your boyfriend from me.
+ID: 
+>>> E.bin #20 id=0x378FE885 max=45 tags=-
+EN: You're such a moron Jimmy.
+ID: 
+>>> E.bin #21 id=0x37B2BBB0 max=118 tags=-
+EN: Now you know why everyone's always laughing at you behind your back.
+ID: 
+>>> E.bin #22 id=0x37F68ED1 max=76 tags=-
+EN: Jimmy.  You suck.  That's all there's to it.
+ID: 
+>>> E.bin #23 id=0x381A26F9 max=95 tags=-
+EN: That's probably the most pathetic thing I've ever seen.
+ID: 
+>>> E.bin #24 id=0x38811366 max=107 tags=-
+EN: "You know, Jimmy's really 'confused' if you know what I mean?"
+ID: 
+>>> E.bin #25 id=0x38A295D6 max=43 tags=-
+EN: You should be embarassed.
+ID: 
+>>> E.bin #26 id=0x38A3A50A max=231 tags=-
+EN: While you were messing up your life at Bullworth your mom's off with her new husband... happy without you.  How's that make you feel?
+ID: 
+>>> E.bin #27 id=0x38A46DA0 max=26 tags=-
+EN: Hehehe.  Do it.
+ID: 
+>>> E.bin #28 id=0x6E80E693 max=43 tags=-
+EN: What are you waiting for?
+ID: 
+>>> E.bin #29 id=0x6E816C21 max=33 tags=-
+EN: You're so pathetic.
+ID: 
+>>> E.bin #30 id=0x6EA1E0ED max=50 tags=-
+EN: God the kids here are idiots.
+ID: 
+>>> E.bin #31 id=0x6EA3BAC6 max=100 tags=-
+EN: I'm sorry Jimmy, but you're not allowed in the staff room.
+ID: 
+>>> E.bin #32 id=0x6EA3FABD max=46 tags=-
+EN: "Come on, don't be a wimp."
+ID: 
+>>> E.bin #33 id=0x6EA43E47 max=29 tags=-
+EN: Just do it Jimmy.
+ID: 
+>>> E.bin #34 id=0x6EC53F40 max=118 tags=-
+EN: Could you be any more of an idiot than you already are?  I doubt it.
+ID: 
+>>> E.bin #35 id=0x6EC64858 max=55 tags=-
+EN: "It's obvious, you're an idiot."
+ID: 
+>>> E.bin #36 id=0x6EE811EF max=73 tags=-
+EN: "Oooh, I just had another brilliant idea."
+ID: 
+>>> E.bin #37 id=0x6F090D42 max=41 tags=-
+EN: Will you get on with it?
+ID: 
+>>> E.bin #38 id=0x6F2C6990 max=78 tags=-
+EN: "Oh there he is, pretend nothing's going on."
+ID: 
+>>> E.bin #39 id=0x6F4F3D45 max=24 tags=-
+EN: I have a plan.
+ID: 
+>>> E.bin #40 id=0x6F718955 max=67 tags=-
+EN: Did you hear what Jimmy said about you?
+ID: 
+>>> E.bin #41 id=0x6F93D562 max=107 tags=-
+EN: You know what Jimmy's problem is?  His momma doesn't love him.
+ID: 
+>>> E.bin #42 id=0x6FB5A18D max=67 tags=-
+EN: What's that cologne?  Essence of Idiot?
+ID: 
+
+>>> GOKART.bin #0 id=0x0C84553C max=31 tags=~a~
+EN: Your Time was: ~a~
+ID: 
+>>> GOKART.bin #1 id=0x2136821F max=10 tags=-
+EN: 7 Laps
+ID: 
+>>> GOKART.bin #2 id=0x33E5BA3D max=19 tags=-
+EN: Time Trial 
+ID: 
+>>> GOKART.bin #3 id=0x52913C15 max=48 tags=-
+EN: Up for some Go Kart Racing? 
+ID: 
+>>> GOKART.bin #4 id=0x52913C16 max=41 tags=-
+EN: What do you want to do? 
+ID: 
+>>> GOKART.bin #5 id=0x52913C17 max=13 tags=-
+EN: Have Fun
+ID: 
+>>> GOKART.bin #6 id=0x52913C18 max=15 tags=-
+EN: Good Luck
+ID: 
+>>> GOKART.bin #7 id=0x52913C19 max=59 tags=-
+EN: How many laps do you want to try? 
+ID: 
+>>> GOKART.bin #8 id=0x52913C1A max=31 tags=-
+EN: See you later, kid
+ID: 
+>>> GOKART.bin #9 id=0x5AFFA8DB max=10 tags=-
+EN: 3 Laps
+ID: 
+>>> GOKART.bin #10 id=0x61D0BF63 max=55 tags=~a~
+EN: Your Previous Best Time was: ~a~
+ID: 
+>>> GOKART.bin #11 id=0x6AC8287D max=22 tags=-
+EN: New Best Time
+ID: 
+>>> GOKART.bin #12 id=0x7E1B157D max=12 tags=-
+EN: 5 Laps 
+ID: 
+
+>>> GOKARTRACES.bin #0 id=0x0C84553C max=31 tags=~a~
+EN: Your Time was: ~a~
+ID: 
+>>> GOKARTRACES.bin #1 id=0x2136821F max=10 tags=-
+EN: 7 Laps
+ID: 
+>>> GOKARTRACES.bin #2 id=0x33E5BA3D max=19 tags=-
+EN: Time Trial 
+ID: 
+>>> GOKARTRACES.bin #3 id=0x43452C62 max=80 tags=~x~ ~n~ ~s~ ~n~ ~r2~
+EN: ~x~ Accelerate~n~~s~ Reverse~n~~r2~ Hand Brake
+ID: 
+>>> GOKARTRACES.bin #4 id=0x52913C15 max=48 tags=-
+EN: Up for some Go Kart Racing? 
+ID: 
+>>> GOKARTRACES.bin #5 id=0x52913C16 max=41 tags=-
+EN: What do you want to do? 
+ID: 
+>>> GOKARTRACES.bin #6 id=0x52913C17 max=13 tags=-
+EN: Have Fun
+ID: 
+>>> GOKARTRACES.bin #7 id=0x52913C18 max=15 tags=-
+EN: Good Luck
+ID: 
+>>> GOKARTRACES.bin #8 id=0x52913C19 max=59 tags=-
+EN: How many laps do you want to try? 
+ID: 
+>>> GOKARTRACES.bin #9 id=0x52913C1A max=31 tags=-
+EN: See you later, kid
+ID: 
+>>> GOKARTRACES.bin #10 id=0x5AFFA8DB max=10 tags=-
+EN: 3 Laps
+ID: 
+>>> GOKARTRACES.bin #11 id=0x61D0BF63 max=55 tags=~a~
+EN: Your Previous Best Time was: ~a~
+ID: 
+>>> GOKARTRACES.bin #12 id=0x6AC8287D max=22 tags=-
+EN: New Best Time
+ID: 
+>>> GOKARTRACES.bin #13 id=0x7E1B157D max=12 tags=-
+EN: 5 Laps 
+ID: 
+
+>>> GOKART_SR1.bin #0 id=0x0D801B98 max=48 tags=-
+EN: Hey, it's the chump again...
+ID: 
+>>> GOKART_SR1.bin #1 id=0x0D801B99 max=102 tags=-
+EN: I bet you can't make it to City Hall under my record time. 
+ID: 
+>>> GOKART_SR1.bin #2 id=0x0D801B9A max=109 tags=-
+EN: No sweat. You drive like my grandpa anyway- see you down there.
+ID: 
+>>> GOKART_SR1.bin #3 id=0x68588422 max=57 tags=-
+EN: Hey, I hear you're quite a racer.
+ID: 
+>>> GOKART_SR1.bin #4 id=0x68588423 max=41 tags=-
+EN: What's it to you, loser?
+ID: 
+>>> GOKART_SR1.bin #5 id=0x68588424 max=90 tags=-
+EN: Watch it, tough guy. We've got a challenge for you. 
+ID: 
+>>> GOKART_SR1.bin #6 id=0x68588425 max=88 tags=-
+EN: We've stolen some karts...we like to race at night.
+ID: 
+>>> GOKART_SR1.bin #7 id=0x68588426 max=86 tags=-
+EN: Me and my friends will be waiting for you, chump. 
+ID: 
+
+>>> GOKART_SR2.bin #0 id=0x0D805EA1 max=43 tags=-
+EN: What are you staring at? 
+ID: 
+>>> GOKART_SR2.bin #1 id=0x0D805EA2 max=81 tags=-
+EN: You, slowpoke. Have a racing challenge for me? 
+ID: 
+>>> GOKART_SR2.bin #2 id=0x0D805EA3 max=121 tags=-
+EN: Very funny. Yeah- the one's pretty technical. Think you can handle it?
+ID: 
+>>> GOKART_SR2.bin #3 id=0x0D805EA4 max=88 tags=-
+EN: Uh huh. Better stand back or you'll be run over... 
+ID: 
+
+>>> GOKART_SR3.bin #0 id=0x0D80A1AA max=41 tags=-
+EN: Racing time school boy. 
+ID: 
+>>> GOKART_SR3.bin #1 id=0x0D80A1AB max=118 tags=-
+EN: This course will break you. I don't think you've got what it takes. 
+ID: 
+>>> GOKART_SR3.bin #2 id=0x0D80A1AC max=60 tags=-
+EN: Not another comedian...Bring it on!
+ID: 
+
+>>> GRAFFITICLEANUP.bin #0 id=0x1B9BD37F max=78 tags=-
+EN: "Dude: Why are you cleaning our tag jerkoff!"
+ID: 
+>>> GRAFFITICLEANUP.bin #1 id=0x231BBF23 max=19 tags=-
+EN: Tag Cleaned
+ID: 
+>>> GRAFFITICLEANUP.bin #2 id=0x27D14644 max=59 tags=~t~
+EN: Walk up to a tag and press ~t~ ...
+ID: 
+>>> GRAFFITICLEANUP.bin #3 id=0x27D14645 max=104 tags=-
+EN: Then rotate the Left Stick clockwise until the tag is clean.
+ID: 
+>>> GRAFFITICLEANUP.bin #4 id=0x27D14646 max=73 tags=-
+EN: Clean all the tags before your time is up.
+ID: 
+>>> GRAFFITICLEANUP.bin #5 id=0x4228C43F max=34 tags=~n~ ~i~ ~i~
+EN: Cleaned:~n~~i~ / ~i~
+ID: 
+>>> GRAFFITICLEANUP.bin #6 id=0x439D3E42 max=60 tags=-
+EN: Seth: Well James, screwed up again!
+ID: 
+>>> GRAFFITICLEANUP.bin #7 id=0x439D3E43 max=113 tags=-
+EN: Seth: Looks like local miscreants have messed up the School Wall.
+ID: 
+>>> GRAFFITICLEANUP.bin #8 id=0x439D3E44 max=109 tags=-
+EN: Seth: You need to clean the Graffiti up and be prompt about it.
+ID: 
+>>> GRAFFITICLEANUP.bin #9 id=0x439D3E45 max=99 tags=-
+EN: Seth: Seems the Business District needs some cleaning up.
+ID: 
+>>> GRAFFITICLEANUP.bin #10 id=0x439D3E46 max=128 tags=-
+EN: Seth: The Poor District is no better off, there is tons of Graffiti about.
+ID: 
+>>> GRAFFITICLEANUP.bin #11 id=0x4B7A2E25 max=64 tags=-
+EN: Clean all the tags on School grounds.
+ID: 
+>>> GRAFFITICLEANUP.bin #12 id=0x4B7A2E26 max=36 tags=-
+EN: Clean 7 tags Downtown
+ID: 
+>>> GRAFFITICLEANUP.bin #13 id=0x4B7A2E27 max=52 tags=-
+EN: Clean 10 tags in the Poor Area
+ID: 
+>>> GRAFFITICLEANUP.bin #14 id=0x5086E675 max=53 tags=-
+EN: Leaving Graffiti Cleaning area 
+ID: 
+>>> GRAFFITICLEANUP.bin #15 id=0x5086E676 max=31 tags=~i~ ~a~
+EN: Clean ~i~ tags ~a~
+ID: 
+>>> GRAFFITICLEANUP.bin #16 id=0x66F11219 max=62 tags=-
+EN: You failed to clean the tags in time
+ID: 
+>>> GRAFFITICLEANUP.bin #17 id=0x68481F4C max=43 tags=-
+EN: You cleaned all the tags!
+ID: 
+>>> GRAFFITICLEANUP.bin #18 id=0x688F5653 max=85 tags=-
+EN: Seth: "Here's your brush.  Get to work you peon."
+ID: 
+>>> GRAFFITICLEANUP.bin #19 id=0x688F5654 max=100 tags=-
+EN: "You'll be up against the wall when the revolution comes."
+ID: 
+>>> GRAFFITICLEANUP.bin #20 id=0x68B1A3EE max=93 tags=-
+EN: Seth: "You better run along and make yourself useful."
+ID: 
+>>> GRAFFITICLEANUP.bin #21 id=0x68B1A3EF max=69 tags=-
+EN: "You mean unlike you, you pompous jerk?"
+ID: 
+>>> GRAFFITICLEANUP.bin #22 id=0x68D3F189 max=59 tags=-
+EN: Seth: "Time to clean up the city."
+ID: 
+>>> GRAFFITICLEANUP.bin #23 id=0x68D3F18A max=88 tags=-
+EN: "I'd like to clean up your face, you smug bastard."
+ID: 
+
+>>> LAWNMOWING.bin #0 id=0x1916164E max=10 tags=-
+EN: Failed
+ID: 
+>>> LAWNMOWING.bin #1 id=0x277B06DC max=22 tags=-
+EN: Job Complete.
+ID: 
+>>> LAWNMOWING.bin #2 id=0x277B06DF max=48 tags=-
+EN: Damage another and you fail.
+ID: 
+>>> LAWNMOWING.bin #3 id=0x277B06E0 max=31 tags=-
+EN: Only mow the lawn.
+ID: 
+>>> LAWNMOWING.bin #4 id=0x277B06E1 max=107 tags=-
+EN: Job Complete.  Cut 100% of the grass for an additional reward.
+ID: 
+>>> LAWNMOWING.bin #5 id=0x277B06E3 max=45 tags=~i~
+EN: Get back on the mower: ~i~
+ID: 
+>>> LAWNMOWING.bin #6 id=0x277B075F max=64 tags=-
+EN: Last warning. Don't destroy property.
+ID: 
+>>> LAWNMOWING.bin #7 id=0x277B0760 max=17 tags=-
+EN: Vandalism.
+ID: 
+>>> LAWNMOWING.bin #8 id=0x277B0761 max=41 tags=-
+EN: You abandoned your task.
+ID: 
+>>> LAWNMOWING.bin #9 id=0x277B0762 max=43 tags=-
+EN: You attacked the prefect.
+ID: 
+>>> LAWNMOWING.bin #10 id=0x277B0763 max=27 tags=-
+EN: You were busted.
+ID: 
+>>> LAWNMOWING.bin #11 id=0x277B0764 max=34 tags=-
+EN: You ran out of time.
+ID: 
+>>> LAWNMOWING.bin #12 id=0x277B0765 max=46 tags=-
+EN: You attacked your employer.
+ID: 
+>>> LAWNMOWING.bin #13 id=0x277B173D max=33 tags=-
+EN: Punishment cleared.
+ID: 
+>>> LAWNMOWING.bin #14 id=0x33FCAA2B max=83 tags=~i~
+EN: Cut ~i~% of the grass before the timer runs out.
+ID: 
+>>> LAWNMOWING.bin #15 id=0x4AF7B518 max=55 tags=-
+EN: You've earned the Prison Outfit.
+ID: 
+
+>>> MGBASEBALLTOSS.bin #0 id=0x12554529 max=95 tags=~special1~ ~n~ ~n~ ~n~ ~x~ ~n~ ~t~
+EN: Hit 3 ~special1~ to win.~n~ ~n~ ~n~~x~ Start~n~~t~ Exit
+ID: 
+>>> MGBASEBALLTOSS.bin #1 id=0x2D4D4010 max=5 tags=~i~
+EN: ~i~
+ID: 
+>>> MGBASEBALLTOSS.bin #2 id=0x2D4D4011 max=20 tags=-
+EN: Extra ticket
+ID: 
+>>> MGBASEBALLTOSS.bin #3 id=0x41A67FC5 max=92 tags=~B~ ~lstick~ ~rstick~ ~R1~
+EN: ~B~~lstick~ or ~rstick~ - Aim       ~R1~ - Throw ball
+ID: 
+
+>>> MGCARNISTRIKER.bin #0 id=0x02DF609A max=109 tags=~n~ ~n~ ~x~ ~n~ ~t~
+EN: Swing the mallet as hard as you can.~n~ ~n~~x~ Start~n~~t~ Exit
+ID: 
+>>> MGCARNISTRIKER.bin #1 id=0x0AB49564 max=5 tags=~x~
+EN: ~x~
+ID: 
+
+>>> MGDARTS.bin #0 id=0x00E90149 max=8 tags=-
+EN: Games
+ID: 
+>>> MGDARTS.bin #1 id=0x1037371F max=27 tags=~n~ ~i~ ~i~
+EN: Dart~n~~i~ / ~i~
+ID: 
+>>> MGDARTS.bin #2 id=0x36EB26E1 max=6 tags=~i~
+EN: -~i~
+ID: 
+>>> MGDARTS.bin #3 id=0x4DDCE821 max=15 tags=~x~
+EN: ~x~ Start
+ID: 
+>>> MGDARTS.bin #4 id=0x4DDCE822 max=53 tags=~n~ ~x~
+EN: Move dart to aim~n~~x~ to throw
+ID: 
+>>> MGDARTS.bin #5 id=0x4DDCE823 max=113 tags=-
+EN: Substract your points to the total until you reach a perfect zero
+ID: 
+>>> MGDARTS.bin #6 id=0x4DDCE824 max=74 tags=~x~ ~n~ ~t~
+EN: ~x~ to keep playing~n~~t~ to leave the game
+ID: 
+>>> MGDARTS.bin #7 id=0x4DDCE825 max=48 tags=-
+EN: Sorry, better luck next time
+ID: 
+>>> MGDARTS.bin #8 id=0x4DDCE826 max=40 tags=~i~ ~n~ ~i~
+EN: Score: ~i~~n~Darts: ~i~
+ID: 
+>>> MGDARTS.bin #9 id=0x4DDCE827 max=19 tags=~i~
+EN: Points: ~i~
+ID: 
+>>> MGDARTS.bin #10 id=0x4DDCE828 max=17 tags=~i~
+EN: Darts: ~i~
+ID: 
+>>> MGDARTS.bin #11 id=0x4DDCE829 max=66 tags=~i~
+EN: Excellent Job. Now try with ~i~ darts.
+ID: 
+>>> MGDARTS.bin #12 id=0x4DDCE8A3 max=22 tags=-
+EN: Excellent Job
+ID: 
+>>> MGDARTS.bin #13 id=0x4DDCE8A4 max=13 tags=-
+EN: Time Out
+ID: 
+>>> MGDARTS.bin #14 id=0x53D2B4F6 max=8 tags=-
+EN: Score
+ID: 
+
+>>> MGDUNKTANK.bin #0 id=0x0F4FAB17 max=92 tags=~B~ ~lstick~ ~rstick~ ~R1~
+EN: ~B~~lstick~ or ~rstick~ - Aim       ~R1~ - Throw ball
+ID: 
+>>> MGDUNKTANK.bin #1 id=0x4477D06B max=88 tags=~n~ ~n~ ~x~ ~n~ ~t~
+EN: Hit the Bullseye to win.~n~ ~n~~x~ Start~n~~t~ Exit
+ID: 
+>>> MGDUNKTANK.bin #2 id=0x5068AAA2 max=69 tags=~n~ ~x~
+EN: Dunk Tank~n~Press ~x~ to start the throw
+ID: 
+>>> MGDUNKTANK.bin #3 id=0x5068AAA3 max=113 tags=~n~ ~x~
+EN: Dunk Tank~n~As the meter fills press ~x~ again to get more power.
+ID: 
+>>> MGDUNKTANK.bin #4 id=0x5068AAA4 max=116 tags=~n~ ~x~
+EN: Dunk Tank~n~When meter reaches yellow bar press ~x~ again to throw.
+ID: 
+>>> MGDUNKTANK.bin #5 id=0x5068AAA5 max=135 tags=-
+EN: The closer the bar to matching the fill level, the better your chances to hit.
+ID: 
+>>> MGDUNKTANK.bin #6 id=0x5068AAA6 max=83 tags=-
+EN: Carnie: Hey boy, have you tried throwing a ball?
+ID: 
+>>> MGDUNKTANK.bin #7 id=0x5068AAA7 max=62 tags=-
+EN: Carnie: I bet you do it like a girl!
+ID: 
+>>> MGDUNKTANK.bin #8 id=0x5068AAA8 max=76 tags=-
+EN: Player: Oh yeah? I hope you enjoy your bath!
+ID: 
+>>> MGDUNKTANK.bin #9 id=0x5068AAA9 max=85 tags=~o~ ~x~
+EN: Press ~o~ for instructions, ~x~ to start the game
+ID: 
+>>> MGDUNKTANK.bin #10 id=0x5068AAAA max=52 tags=-
+EN: Carnie: Come on Kid! Bring IT!
+ID: 
+>>> MGDUNKTANK.bin #11 id=0x5068AB24 max=48 tags=-
+EN: Carnie: You make me laugh...
+ID: 
+>>> MGDUNKTANK.bin #12 id=0x5068AB25 max=88 tags=-
+EN: Carnie: Ooo, look at the big boy... I am so scared.
+ID: 
+>>> MGDUNKTANK.bin #13 id=0x5068AB26 max=53 tags=-
+EN: Carnie: Bah, I'm getting bored.
+ID: 
+>>> MGDUNKTANK.bin #14 id=0x5068AB27 max=33 tags=-
+EN: Carnie: Whaaaaaa!!!
+ID: 
+>>> MGDUNKTANK.bin #15 id=0x5068AB28 max=57 tags=-
+EN: Carnie: Bah! Take your ticket... 
+ID: 
+>>> MGDUNKTANK.bin #16 id=0x5068AB29 max=57 tags=-
+EN: Carnie: Haahahaha, see? You suck!
+ID: 
+>>> MGDUNKTANK.bin #17 id=0x5068AB2A max=102 tags=-
+EN: Jimmy: How does it feel to finally take a well needed bath?
+ID: 
+>>> MGDUNKTANK.bin #18 id=0x5068AB2B max=74 tags=-
+EN: Carnie: Whoooo boy, you throw like a sissy.
+ID: 
+>>> MGDUNKTANK.bin #19 id=0x5068AB2C max=109 tags=-
+EN: Carnie: That just does it, Everyone come see this pathetic kid.
+ID: 
+>>> MGDUNKTANK.bin #20 id=0x5068AB2D max=73 tags=-
+EN: Carnie: Close is not good enough ya know ?
+ID: 
+>>> MGDUNKTANK.bin #21 id=0x5068ABA7 max=111 tags=-
+EN: Carnie: You should just quit and stop making a fool of yourself.
+ID: 
+>>> MGDUNKTANK.bin #22 id=0x5068ABAA max=133 tags=~x~ ~n~ ~n~
+EN: ~x~ throw ball~n~ ~n~Try to hit as near the center of the target as possible.
+ID: 
+
+>>> MGHACKY.bin #0 id=0x56819F70 max=34 tags=~x~ ~n~ ~t~
+EN: ~x~ Start~n~~t~ Exit
+ID: 
+>>> MGHACKY.bin #1 id=0x56819F71 max=193 tags=-
+EN: Move the left analog stick or the right analog stick in the direction of the arrow to keep the ball in the air.
+ID: 
+>>> MGHACKY.bin #2 id=0x56819F72 max=93 tags=-
+EN: The closer it is, the better your performance will be.
+ID: 
+>>> MGHACKY.bin #3 id=0x56819F78 max=15 tags=-
+EN: Get Ready
+ID: 
+>>> MGHACKY.bin #4 id=0x56819F79 max=8 tags=-
+EN: Begin
+ID: 
+>>> MGHACKY.bin #5 id=0x56819FF3 max=12 tags=-
+EN: Bet:~$~
+ID: 
+>>> MGHACKY.bin #6 id=0x56819FF4 max=107 tags=~dup~ ~n~ ~ddown~ ~n~ ~x~ ~n~ ~t~
+EN: ~dup~ Increase Bet~n~~ddown~ Decrease Bet~n~~x~Start~n~~t~Exit
+ID: 
+
+>>> MGSHOOTINGGALLERY.bin #0 id=0x09D80ACB max=6 tags=~i~
+EN: +~i~
+ID: 
+>>> MGSHOOTINGGALLERY.bin #1 id=0x0C770987 max=83 tags=~B~ ~lstick~ ~rstick~ ~R1~
+EN: ~B~~lstick~ or ~rstick~ - Aim       ~R1~ - Shoot
+ID: 
+>>> MGSHOOTINGGALLERY.bin #2 id=0x2C50244B max=175 tags=~n~ ~n~ ~special3~ ~special1~ ~n~ ~n~ ~n~ ~n~ ~n~ ~special2~ ~n~ ~n~ ~n~ ~x~ ~n~ ~t~
+EN: Shoot:~n~ ~n~~special3~   ~special1~~n~ ~n~ ~n~Avoid:~n~ ~n~~special2~~n~ ~n~ ~n~~x~ Start~n~~t~ Exit
+ID: 
+>>> MGSHOOTINGGALLERY.bin #3 id=0x55F8698A max=34 tags=-
+EN: Your final score is:
+ID: 
+>>> MGSHOOTINGGALLERY.bin #4 id=0x55F8698D max=88 tags=-
+EN: Do you think I'm a charity case? No dough no throw!
+ID: 
+>>> MGSHOOTINGGALLERY.bin #5 id=0x55F8698E max=113 tags=-
+EN: Now get the 'ell outta my face. Let the paying customers come in.
+ID: 
+>>> MGSHOOTINGGALLERY.bin #6 id=0x55F86A0B max=17 tags=~i~
+EN: Score: ~i~
+ID: 
+>>> MGSHOOTINGGALLERY.bin #7 id=0x55F86A0C max=17 tags=-
+EN: Damsel -10
+ID: 
+>>> MGSHOOTINGGALLERY.bin #8 id=0x55F86A0D max=137 tags=~x~ ~n~ ~n~ ~n~ ~n~
+EN: ~x~ shoot~n~ ~n~Shoot targets for points.~n~ ~n~Lose points for hitting damsels
+ID: 
+>>> MGSHOOTINGGALLERY.bin #9 id=0x55F86A0E max=31 tags=~i~
+EN: Your score was ~i~
+ID: 
+>>> MGSHOOTINGGALLERY.bin #10 id=0x55F86A0F max=46 tags=-
+EN: Carnie: Here's your ticket.
+ID: 
+>>> MGSHOOTINGGALLERY.bin #11 id=0x55F86A10 max=45 tags=~i~
+EN: Here are your ~i~ tickets.
+ID: 
+>>> MGSHOOTINGGALLERY.bin #12 id=0x55F86A13 max=27 tags=~i~
+EN: Final Score: ~i~
+ID: 
+>>> MGSHOOTINGGALLERY.bin #13 id=0x61AAB177 max=6 tags=~i~
+EN: -~i~
+ID: 
+>>> MGSHOOTINGGALLERY.bin #14 id=0x7B50BB92 max=5 tags=~i~
+EN: ~i~
+ID: 
+
+>>> MGSOCPEN.bin #0 id=0x1C1DA491 max=36 tags=~n~
+EN: Place your bet:~n~~$~
+ID: 
+>>> MGSOCPEN.bin #1 id=0x2DE47BF5 max=6 tags=~i~
+EN: +~i~
+ID: 
+>>> MGSOCPEN.bin #2 id=0x5201E5BF max=17 tags=~i~
+EN: Balls: ~i~
+ID: 
+>>> MGSOCPEN.bin #3 id=0x572D22F5 max=74 tags=~o~ ~x~
+EN: Press ~o~ for instructions, ~x~ to continue
+ID: 
+>>> MGSOCPEN.bin #4 id=0x572D22F6 max=50 tags=-
+EN: Let's see your soccer skills.
+ID: 
+>>> MGSOCPEN.bin #5 id=0x572D22F7 max=86 tags=-
+EN: Power up your kick, aim your shot and let 'er rip.
+ID: 
+>>> MGSOCPEN.bin #6 id=0x572D22F8 max=137 tags=-
+EN: Hit all 6 red squares before you run out of balls to advance to the next stage.
+ID: 
+>>> MGSOCPEN.bin #7 id=0x572D2E37 max=13 tags=-
+EN: You Lose
+ID: 
+>>> MGSOCPEN.bin #8 id=0x572D36EA max=59 tags=-
+EN: You've advanced to the next level.
+ID: 
+>>> MGSOCPEN.bin #9 id=0x572D36EB max=12 tags=-
+EN: You Win
+ID: 
+>>> MGSOCPEN.bin #10 id=0x60E9F7F8 max=20 tags=-
+EN: Constantinos
+ID: 
+>>> MGSOCPEN.bin #11 id=0x632F2491 max=107 tags=~dup~ ~n~ ~ddown~ ~n~ ~x~ ~n~ ~t~
+EN: ~dup~ Increase Bet~n~~ddown~ Decrease Bet~n~~x~Start~n~~t~Exit
+ID: 
+>>> MGSOCPEN.bin #12 id=0x63971362 max=13 tags=~t~
+EN: ~t~ Exit
+ID: 
+>>> MGSOCPEN.bin #13 id=0x641DB092 max=99 tags=-
+EN: Try to hit the kid with the ball until he is knocked out.
+ID: 
+>>> MGSOCPEN.bin #14 id=0x6460F462 max=50 tags=~x~
+EN: Hold and release ~x~ to kick.
+ID: 
+>>> MGSOCPEN.bin #15 id=0x6595B3ED max=24 tags=~i~ ~z~
+EN: Time:  ~i~:~z~
+ID: 
+>>> MGSOCPEN.bin #16 id=0x7C6AB768 max=27 tags=~i~
+EN: Total Score: ~i~
+ID: 
+
+>>> NT_DARES.bin #0 id=0x6E0465E1 max=92 tags=~left~ ~right~ ~x~
+EN: Press ~left~ or ~right~ to scroll, press ~x~ to start
+ID: 
+
+>>> P_SNOW.bin #0 id=0x0A64A258 max=36 tags=-
+EN: You damaged the cars.
+ID: 
+>>> P_SNOW.bin #1 id=0x0ACB8687 max=10 tags=-
+EN: Failed
+ID: 
+>>> P_SNOW.bin #2 id=0x0C2293BA max=31 tags=-
+EN: Punishment served.
+ID: 
+>>> P_SNOW.bin #3 id=0x52DC2693 max=69 tags=-
+EN: Damage the cars again and you will fail.
+ID: 
+>>> P_SNOW.bin #4 id=0x52DC31D0 max=15 tags=-
+EN: Vandalism
+ID: 
+>>> P_SNOW.bin #5 id=0x52DC31D1 max=41 tags=-
+EN: You abandoned your task.
+ID: 
+>>> P_SNOW.bin #6 id=0x52DC31D2 max=43 tags=-
+EN: You attacked the prefect.
+ID: 
+>>> P_SNOW.bin #7 id=0x52DC31D3 max=27 tags=-
+EN: You were busted.
+ID: 
+>>> P_SNOW.bin #8 id=0x52DC31D4 max=34 tags=-
+EN: You ran out of time.
+ID: 
+>>> P_SNOW.bin #9 id=0x52DC36EE max=53 tags=-
+EN: Your detention has been served.
+ID: 
+>>> P_SNOW.bin #10 id=0x53601862 max=5 tags=~i~
+EN: ~i~
+ID: 
+>>> P_SNOW.bin #11 id=0x55B1D3A1 max=86 tags=-
+EN: Clear all piles of snow before the timer runs out.
+ID: 
+
+>>> TESTMISSIONLOG.bin #0 id=0x1960E708 max=3 tags=-
+EN: P1
+ID: 
+>>> TESTMISSIONLOG.bin #1 id=0x4BD4A473 max=41 tags=~a~ ~a~
+EN: MO1: S1: '~a~' S2: '~a~'
+ID: 
+>>> TESTMISSIONLOG.bin #2 id=0x4BD4A474 max=41 tags=~i~ ~i~
+EN: MO2: I1: '~i~' I2: '~i~'
+ID: 
+>>> TESTMISSIONLOG.bin #3 id=0x4BD4A475 max=38 tags=~f~ ~f~
+EN: MO3: F1 '~f~' F2 '~f~'
+ID: 
+>>> TESTMISSIONLOG.bin #4 id=0x4BD4A476 max=5 tags=-
+EN: MO4
+ID: 
+>>> TESTMISSIONLOG.bin #5 id=0x4BD4A477 max=5 tags=-
+EN: MO5
+ID: 
+>>> TESTMISSIONLOG.bin #6 id=0x4BD4A478 max=5 tags=-
+EN: MO6
+ID: 
+>>> TESTMISSIONLOG.bin #7 id=0x4BD4A479 max=5 tags=-
+EN: MO7
+ID: 
+>>> TESTMISSIONLOG.bin #8 id=0x4BD4A47A max=5 tags=-
+EN: MO8
+ID: 
+>>> TESTMISSIONLOG.bin #9 id=0x4BD4A47B max=5 tags=-
+EN: MO9
+ID: 
+>>> TESTMISSIONLOG.bin #10 id=0x4CE529A0 max=41 tags=-
+EN: Mission Test Mission Log
+ID: 
+
+>>> WRESTLING1.bin #0 id=0x007475F8 max=34 tags=-
+EN: Not too bad Hopkins.
+ID: 
+>>> WRESTLING1.bin #1 id=0x00DCAE7C max=86 tags=-
+EN: This is going to separate the boys from the girls.
+ID: 
+>>> WRESTLING1.bin #2 id=0x0143DB5A max=170 tags=-
+EN: Good morning ladies... today's a test.  Show me what you got.  Luis, you and Hopkins are up first.
+ID: 
+>>> WRESTLING1.bin #3 id=0x043081B1 max=27 tags=-
+EN: Directional Toss
+ID: 
+>>> WRESTLING1.bin #4 id=0x043081B2 max=13 tags=-
+EN: Headbutt
+ID: 
+>>> WRESTLING1.bin #5 id=0x043081B4 max=31 tags=-
+EN: 3 Hit Charge Combo
+ID: 
+>>> WRESTLING1.bin #6 id=0x043081B5 max=19 tags=-
+EN: Double Knee
+ID: 
+>>> WRESTLING1.bin #7 id=0x043081B6 max=13 tags=-
+EN: Takedown
+ID: 
+>>> WRESTLING1.bin #8 id=0x043081B7 max=27 tags=-
+EN: Running Takedown
+ID: 
+>>> WRESTLING1.bin #9 id=0x043081B8 max=13 tags=-
+EN: Dismount
+ID: 
+>>> WRESTLING1.bin #10 id=0x043081B9 max=12 tags=-
+EN: Pull Up
+ID: 
+>>> WRESTLING1.bin #11 id=0x04308233 max=15 tags=-
+EN: Knee Drop
+ID: 
+>>> WRESTLING1.bin #12 id=0x04308234 max=19 tags=-
+EN: 3 Hit Combo
+ID: 
+>>> WRESTLING1.bin #13 id=0x119B006F max=78 tags=-
+EN: Maybe you're not completely useless, Hopkins.
+ID: 
+>>> WRESTLING1.bin #14 id=0x119B880D max=104 tags=-
+EN: All right, wimps.  It's time for some wrestling instruction.
+ID: 
+>>> WRESTLING1.bin #15 id=0x11BFAA65 max=123 tags=-
+EN: Wipe that grin off your face Hopkins.  You're not as good as you think.
+ID: 
+>>> WRESTLING1.bin #16 id=0x12044491 max=60 tags=-
+EN: Come on boys, show me what you got.
+ID: 
+>>> WRESTLING1.bin #17 id=0x12479126 max=113 tags=-
+EN: This will require physical contact between you and your opponent.
+ID: 
+>>> WRESTLING1.bin #18 id=0x128BA6CB max=64 tags=-
+EN: OK boys, no messing around this time.
+ID: 
+>>> WRESTLING1.bin #19 id=0x12AF4620 max=109 tags=-
+EN: Good to see you back ladies... today we're in for a real treat.
+ID: 
+>>> WRESTLING1.bin #20 id=0x37B1F398 max=73 tags=-
+EN: All right boys, I want you to concentrate.
+ID: 
+>>> WRESTLING1.bin #21 id=0x37D58FE1 max=88 tags=-
+EN: Hehehe... I've got some real fun for today's class.
+ID: 
+>>> WRESTLING1.bin #22 id=0x37F757EC max=66 tags=-
+EN: All right... let's try something else.
+ID: 
+>>> WRESTLING1.bin #23 id=0x37F8A717 max=144 tags=-
+EN: Hopkins... I was wrong about you.  Maybe you are really a... really strong... girl.
+ID: 
+>>> WRESTLING1.bin #24 id=0x38808C4E max=45 tags=-
+EN: Don't any of you enjoy it.
+ID: 
+>>> WRESTLING1.bin #25 id=0x38A35E69 max=69 tags=-
+EN: All right boys, I want to see you sweat.
+ID: 
+>>> WRESTLING1.bin #26 id=0x3D121D90 max=76 tags=~n~ ~n~ ~t~
+EN: ~n~Directional Toss~n~Grapple - ~t~ unlocked
+ID: 
+>>> WRESTLING1.bin #27 id=0x3D121D91 max=53 tags=~n~ ~s~
+EN: ~n~Headbutt - Hold ~s~ unlocked
+ID: 
+>>> WRESTLING1.bin #28 id=0x3D121D93 max=86 tags=~n~ ~n~ ~s~ ~s~ ~s~
+EN: ~n~3 Hit Charge Combo~n~~s~,~s~, Hold ~s~ unlocked
+ID: 
+>>> WRESTLING1.bin #29 id=0x3D121D94 max=57 tags=~n~ ~n~ ~x~ ~x~
+EN: ~n~Double Knee~n~~x~,~x~ unlocked
+ID: 
+>>> WRESTLING1.bin #30 id=0x3D121D95 max=52 tags=~n~ ~t~ ~o~
+EN: ~n~Takedown - ~t~,~o~ unlocked
+ID: 
+>>> WRESTLING1.bin #31 id=0x3D121D96 max=67 tags=~n~ ~n~ ~L1~ ~t~
+EN: ~n~Running Takedown~n~~L1~,~t~ unlocked
+ID: 
+>>> WRESTLING1.bin #32 id=0x3D121E12 max=64 tags=~n~ ~n~ ~o~
+EN: ~n~Knee Drop~n~Takedown, ~o~ unlocked
+ID: 
+>>> WRESTLING1.bin #33 id=0x3D121E13 max=81 tags=~n~ ~n~ ~s~ ~s~ ~s~
+EN: ~n~3 Hit Combo~n~Takedown, ~s~,~s~,~s~ unlocked
+ID: 
+>>> WRESTLING1.bin #34 id=0x3D121E14 max=67 tags=~n~ ~n~ ~L1~ ~t~
+EN: ~n~Running Takedown~n~~L1~,~t~ unlocked
+ID: 
+>>> WRESTLING1.bin #35 id=0x3D121E15 max=6 tags=-
+EN: None
+ID: 
+>>> WRESTLING1.bin #36 id=0x668A51BE max=111 tags=-
+EN: Match the button that displays on screen to reverse the grapple.
+ID: 
+>>> WRESTLING1.bin #37 id=0x668A52C5 max=69 tags=-
+EN: Defeat Fatty using your wrestling moves.
+ID: 
+>>> WRESTLING1.bin #38 id=0x668A52C6 max=78 tags=-
+EN: Reverse three grapples to continue the class.
+ID: 
+>>> WRESTLING1.bin #39 id=0x668A52C7 max=100 tags=-
+EN: Use all the skills you've learned to defeat your opponent.
+ID: 
+>>> WRESTLING1.bin #40 id=0x668A52C8 max=55 tags=-
+EN: Lets see if you can defeat Luis.
+ID: 
+>>> WRESTLING1.bin #41 id=0x668A52C9 max=86 tags=-
+EN: Get back on the mat or you will forefit the match.
+ID: 
+>>> WRESTLING1.bin #42 id=0x668A52CA max=36 tags=-
+EN: You Passed This Class
+ID: 
+>>> WRESTLING1.bin #43 id=0x668A5344 max=74 tags=-
+EN: Follow the instructions to learn new moves.
+ID: 
+>>> WRESTLING1.bin #44 id=0x668A5345 max=26 tags=-
+EN: Stay on the mat
+ID: 
+>>> WRESTLING1.bin #45 id=0x6C116910 max=12 tags=-
+EN: Grapple
+ID: 
+>>> WRESTLING1.bin #46 id=0x6EC53DBA max=95 tags=-
+EN: Don't be so damn smug, Hopkins.  I'll get you down yet.
+ID: 
+>>> WRESTLING1.bin #47 id=0x6F0AA103 max=208 tags=-
+EN: All right, Hopkins, you're quite the wrestler.  I want to focus on the beginners but you can come back anytime you want.
+ID: 
+>>> WRESTLING1.bin #48 id=0x6F2B1A6A max=74 tags=-
+EN: I've been looking forward to this all week.
+ID: 
+>>> WRESTLING1.bin #49 id=0x6F7187CD max=186 tags=-
+EN: Good morning ladies.  Today we'll be doing submissions.  Hopkins!   Drop the nailpolish and get on the mat.
+ID: 
+>>> WRESTLING1.bin #50 id=0x6FB6240B max=85 tags=-
+EN: Boys... I want you to give everything you've got.
+ID: 
+
+>>> CREDITS.bin #0 id=0x006BA0FD max=24 tags=-
+EN: Shae Archibald
+ID: 
+>>> CREDITS.bin #1 id=0x006BA0FE max=19 tags=-
+EN: Tom Schulz\n
+ID: 
+>>> CREDITS.bin #2 id=0x015449BB max=1 tags=-
+EN: 1
+ID: 
+>>> CREDITS.bin #3 id=0x023E5E07 max=22 tags=-
+EN: Tony LaBorie\n
+ID: 
+>>> CREDITS.bin #4 id=0x037B3608 max=1 tags=-
+EN: 1
+ID: 
+>>> CREDITS.bin #5 id=0x056D7249 max=1 tags=-
+EN: 2
+ID: 
+>>> CREDITS.bin #6 id=0x05D06592 max=1 tags=-
+EN: 7
+ID: 
+>>> CREDITS.bin #7 id=0x07E8AC3A max=1 tags=-
+EN: \n
+ID: 
+>>> CREDITS.bin #8 id=0x07F751DF max=1 tags=-
+EN: 1
+ID: 
+>>> CREDITS.bin #9 id=0x0905E0F2 max=26 tags=-
+EN: Liberty Walker\n
+ID: 
+>>> CREDITS.bin #10 id=0x09A8AC19 max=1 tags=-
+EN: 1
+ID: 
+>>> CREDITS.bin #11 id=0x09E98E20 max=1 tags=-
+EN: 2
+ID: 
+>>> CREDITS.bin #12 id=0x0B5A0653 max=1 tags=-
+EN: 1
+ID: 
+>>> CREDITS.bin #13 id=0x0C31BFE6 max=27 tags=-
+EN: Charlie Kinloch\n
+ID: 
+>>> CREDITS.bin #14 id=0x0D4EF49E max=34 tags=-
+EN: Perspective Studios\n
+ID: 
+>>> CREDITS.bin #15 id=0x0E24C7F0 max=5 tags=-
+EN: 288
+ID: 
+>>> CREDITS.bin #16 id=0x0E65A9F7 max=1 tags=-
+EN: 1
+ID: 
+>>> CREDITS.bin #17 id=0x0FD6222A max=1 tags=-
+EN: 2
+ID: 
+>>> CREDITS.bin #18 id=0x1082EC2F max=22 tags=-
+EN: Mark Tennant\n
+ID: 
+>>> CREDITS.bin #19 id=0x115C1B18 max=20 tags=-
+EN: Steven Olds\n
+ID: 
+>>> CREDITS.bin #20 id=0x12B53D02 max=26 tags=-
+EN: André Mountain
+ID: 
+>>> CREDITS.bin #21 id=0x12B53D03 max=17 tags=-
+EN: Andy Mason
+ID: 
+>>> CREDITS.bin #22 id=0x12B53D04 max=17 tags=-
+EN: Carl Young
+ID: 
+>>> CREDITS.bin #23 id=0x12B53D05 max=19 tags=-
+EN: Chris Welsh
+ID: 
+>>> CREDITS.bin #24 id=0x12B53D06 max=19 tags=-
+EN: Dan Goddard
+ID: 
+>>> CREDITS.bin #25 id=0x12B53D07 max=22 tags=-
+EN: Dave Lawrence
+ID: 
+>>> CREDITS.bin #26 id=0x12B53D08 max=15 tags=-
+EN: Dave Fahy
+ID: 
+>>> CREDITS.bin #27 id=0x12B53D09 max=24 tags=-
+EN: Jason Trindall
+ID: 
+>>> CREDITS.bin #28 id=0x12B53D0A max=17 tags=-
+EN: James Cree
+ID: 
+>>> CREDITS.bin #29 id=0x12B53D0B max=20 tags=-
+EN: Joby Luckett
+ID: 
+>>> CREDITS.bin #30 id=0x12BE38B9 max=17 tags=-
+EN: Jon Gittus
+ID: 
+>>> CREDITS.bin #31 id=0x12BE38BA max=26 tags=-
+EN: Jonathan Stones
+ID: 
+>>> CREDITS.bin #32 id=0x12BE38BB max=19 tags=-
+EN: Lee Johnson
+ID: 
+>>> CREDITS.bin #33 id=0x12BE38BC max=20 tags=-
+EN: Matt Hewitt\n
+ID: 
+>>> CREDITS.bin #34 id=0x12BE38BD max=24 tags=-
+EN: Matthew Lunnon
+ID: 
+>>> CREDITS.bin #35 id=0x12BE38BE max=20 tags=-
+EN: Mike Bennett
+ID: 
+>>> CREDITS.bin #36 id=0x12BE38BF max=24 tags=-
+EN: Mike Blackburn
+ID: 
+>>> CREDITS.bin #37 id=0x12BE38C0 max=17 tags=-
+EN: Mike Emeny
+ID: 
+>>> CREDITS.bin #38 id=0x12BE38C1 max=26 tags=-
+EN: Nathan Buchanan
+ID: 
+>>> CREDITS.bin #39 id=0x12BE38C2 max=24 tags=-
+EN: Pete Broughton
+ID: 
+>>> CREDITS.bin #40 id=0x12BE393C max=24 tags=-
+EN: Phil Alexander
+ID: 
+>>> CREDITS.bin #41 id=0x12BE393D max=17 tags=-
+EN: Rob Dunkin
+ID: 
+>>> CREDITS.bin #42 id=0x12BE393E max=20 tags=-
+EN: Sergio Russo
+ID: 
+>>> CREDITS.bin #43 id=0x12BE393F max=24 tags=-
+EN: Simon Lawrence
+ID: 
+>>> CREDITS.bin #44 id=0x12BE3940 max=17 tags=-
+EN: Steve Bell
+ID: 
+>>> CREDITS.bin #45 id=0x12BE3941 max=22 tags=-
+EN: Will Riggott\n
+ID: 
+>>> CREDITS.bin #46 id=0x13AE68B1 max=1 tags=-
+EN: 1
+ID: 
+>>> CREDITS.bin #47 id=0x14273FDC max=33 tags=-
+EN: ROCKSTAR VANCOUVER\n
+ID: 
+>>> CREDITS.bin #48 id=0x14273FDD max=19 tags=-
+EN: Production\n
+ID: 
+>>> CREDITS.bin #49 id=0x14273FDE max=24 tags=-
+EN: Art Direction\n
+ID: 
+>>> CREDITS.bin #50 id=0x14273FDF max=29 tags=-
+EN: Design Direction\n
+ID: 
+>>> CREDITS.bin #51 id=0x14273FE0 max=34 tags=-
+EN: Technical Direction\n
+ID: 
+>>> CREDITS.bin #52 id=0x14273FE1 max=19 tags=-
+EN: Written By\n
+ID: 
+>>> CREDITS.bin #53 id=0x14273FE2 max=33 tags=-
+EN: Assistant Producer\n
+ID: 
+>>> CREDITS.bin #54 id=0x14273FE3 max=12 tags=-
+EN: Design\n
+ID: 
+>>> CREDITS.bin #55 id=0x14273FE4 max=5 tags=-
+EN: AI\n
+ID: 
+>>> CREDITS.bin #56 id=0x14273FE5 max=22 tags=-
+EN: AI Scripting\n
+ID: 
+>>> CREDITS.bin #57 id=0x14523E01 max=1 tags=-
+EN: 1
+ID: 
+>>> CREDITS.bin #58 id=0x14CBFFDB max=24 tags=-
+EN: Pierre Duplan\n
+ID: 
+>>> CREDITS.bin #59 id=0x15E93493 max=22 tags=-
+EN: Gene Overton\n
+ID: 
+>>> CREDITS.bin #60 id=0x182A8488 max=1 tags=-
+EN: 1
+ID: 
+>>> CREDITS.bin #61 id=0x18D92655 max=22 tags=-
+EN: Chris Stimson
+ID: 
+>>> CREDITS.bin #62 id=0x18D92656 max=26 tags=-
+EN: Josh Needleman\n
+ID: 
+>>> CREDITS.bin #63 id=0x1B4F7CF7 max=27 tags=-
+EN: Michol Thompson\n
+ID: 
+>>> CREDITS.bin #64 id=0x1C87280D max=17 tags=-
+EN: Ian Stynes
+ID: 
+>>> CREDITS.bin #65 id=0x1C87280E max=27 tags=-
+EN: Brian Scibinico\n
+ID: 
+>>> CREDITS.bin #66 id=0x1C87280F max=31 tags=-
+EN: Johnathan Endicott
+ID: 
+>>> CREDITS.bin #67 id=0x1C872810 max=17 tags=-
+EN: Kerry Shaw
+ID: 
+>>> CREDITS.bin #68 id=0x1C872811 max=26 tags=-
+EN: John Zurhellen\n
+ID: 
+>>> CREDITS.bin #69 id=0x1CA6A05F max=1 tags=-
+EN: 1
+ID: 
+>>> CREDITS.bin #70 id=0x1D663FD0 max=34 tags=-
+EN: Nicholas Montgomery\n
+ID: 
+>>> CREDITS.bin #71 id=0x1E57FA99 max=3 tags=-
+EN: 15
+ID: 
+>>> CREDITS.bin #72 id=0x1E837488 max=19 tags=-
+EN: Carlo Audia
+ID: 
+>>> CREDITS.bin #73 id=0x1E837489 max=20 tags=-
+EN: Kelly Grimes
+ID: 
+>>> CREDITS.bin #74 id=0x1E83748A max=12 tags=-
+EN: Ken Chu
+ID: 
+>>> CREDITS.bin #75 id=0x1E83748B max=33 tags=-
+EN: Norm "Tubbz" Brown\n
+ID: 
+>>> CREDITS.bin #76 id=0x2122BC36 max=1 tags=-
+EN: 1
+ID: 
+>>> CREDITS.bin #77 id=0x22CC8834 max=19 tags=-
+EN: Mark Lloyd\n
+ID: 
+>>> CREDITS.bin #78 id=0x22D41670 max=1 tags=-
+EN: 1
+ID: 
+>>> CREDITS.bin #79 id=0x23E9BCEC max=20 tags=-
+EN: Jacob Krarup
+ID: 
+>>> CREDITS.bin #80 id=0x23E9BCED max=22 tags=-
+EN: Hugh Michaels
+ID: 
+>>> CREDITS.bin #81 id=0x23E9BCEE max=24 tags=-
+EN: John Zurhellen
+ID: 
+>>> CREDITS.bin #82 id=0x23E9BCEF max=26 tags=-
+EN: Gregory Johnson
+ID: 
+>>> CREDITS.bin #83 id=0x23E9BCF0 max=19 tags=-
+EN: Ayana Osada
+ID: 
+>>> CREDITS.bin #84 id=0x23E9BCF1 max=27 tags=-
+EN: Nick Giovannetti
+ID: 
+>>> CREDITS.bin #85 id=0x23E9BCF2 max=26 tags=-
+EN: Daniel Van Zant
+ID: 
+>>> CREDITS.bin #86 id=0x23E9BCF3 max=26 tags=-
+EN: Michael Zoccano
+ID: 
+>>> CREDITS.bin #87 id=0x23E9BCF4 max=33 tags=-
+EN: Sanford Santacroce\n
+ID: 
+>>> CREDITS.bin #88 id=0x248570AA max=1 tags=-
+EN: 3
+ID: 
+>>> CREDITS.bin #89 id=0x26007FC5 max=20 tags=-
+EN: Alex Horton\n
+ID: 
+>>> CREDITS.bin #90 id=0x271DB47D max=19 tags=-
+EN: Andrew Wood
+ID: 
+>>> CREDITS.bin #91 id=0x271DB47E max=24 tags=-
+EN: Jae Young Lee\n
+ID: 
+>>> CREDITS.bin #92 id=0x27503247 max=1 tags=-
+EN: 1
+ID: 
+>>> CREDITS.bin #93 id=0x27F6E366 max=1 tags=-
+EN: \n
+ID: 
+>>> CREDITS.bin #94 id=0x29018C81 max=1 tags=-
+EN: 4
+ID: 
+>>> CREDITS.bin #95 id=0x29500550 max=22 tags=-
+EN: Steve McGagh\n
+ID: 
+>>> CREDITS.bin #96 id=0x2B2878CE max=1 tags=-
+EN: 1
+ID: 
+>>> CREDITS.bin #97 id=0x2C83FCE1 max=22 tags=-
+EN: Lee Cummings\n
+ID: 
+>>> CREDITS.bin #98 id=0x2CD9D308 max=1 tags=-
+EN: 1
+ID: 
+>>> CREDITS.bin #99 id=0x2D7DA858 max=1 tags=-
+EN: 8
+ID: 
+>>> CREDITS.bin #100 id=0x2DBBA7F7 max=22 tags=-
+EN: Adam Tetzloff
+ID: 
+>>> CREDITS.bin #101 id=0x2DBBA7F8 max=24 tags=-
+EN: Chris Plummer\n
+ID: 
+>>> CREDITS.bin #102 id=0x2DBBA7F9 max=20 tags=-
+EN: Gene Overton
+ID: 
+>>> CREDITS.bin #103 id=0x2DBBA7FA max=19 tags=-
+EN: Jameel Vega
+ID: 
+>>> CREDITS.bin #104 id=0x2DBBA7FB max=15 tags=-
+EN: Mike Hong
+ID: 
+>>> CREDITS.bin #105 id=0x2DBBA7FC max=22 tags=-
+EN: Devin Smither
+ID: 
+>>> CREDITS.bin #106 id=0x2DBBA7FD max=20 tags=-
+EN: Ethan Abeles
+ID: 
+>>> CREDITS.bin #107 id=0x2DBBA7FE max=22 tags=-
+EN: Jay Capozello
+ID: 
+>>> CREDITS.bin #108 id=0x2DBBA7FF max=24 tags=-
+EN: Marc Rodriguez
+ID: 
+>>> CREDITS.bin #109 id=0x2DBBA800 max=19 tags=-
+EN: Mike Nathan
+ID: 
+>>> CREDITS.bin #110 id=0x2DBBA87A max=26 tags=-
+EN: Tamara Carrion\n
+ID: 
+>>> CREDITS.bin #111 id=0x2E9ABFBA max=17 tags=-
+EN: Dave Byun\n
+ID: 
+>>> CREDITS.bin #112 id=0x2F73EEA3 max=17 tags=-
+EN: Dan Houser
+ID: 
+>>> CREDITS.bin #113 id=0x2F73EEA4 max=22 tags=-
+EN: Jacob Krarup\n
+ID: 
+>>> CREDITS.bin #114 id=0x2FA494A5 max=3 tags=-
+EN: 26
+ID: 
+>>> CREDITS.bin #115 id=0x30CD108D max=17 tags=-
+EN: Nick McVey
+ID: 
+>>> CREDITS.bin #116 id=0x3155EEDF max=1 tags=-
+EN: 1
+ID: 
+>>> CREDITS.bin #117 id=0x3196D0E6 max=1 tags=-
+EN: 2
+ID: 
+>>> CREDITS.bin #118 id=0x31EA4545 max=17 tags=-
+EN: Andy Ross\n
+ID: 
+>>> CREDITS.bin #119 id=0x3401081E max=13 tags=-
+EN: Rod Edge
+ID: 
+>>> CREDITS.bin #120 id=0x3401081F max=20 tags=-
+EN: Eli Weissman
+ID: 
+>>> CREDITS.bin #121 id=0x34010820 max=29 tags=-
+EN: Franceska Clemens
+ID: 
+>>> CREDITS.bin #122 id=0x34010821 max=15 tags=-
+EN: Phil Poli
+ID: 
+>>> CREDITS.bin #123 id=0x34010822 max=24 tags=-
+EN: Jaesun Celebre
+ID: 
+>>> CREDITS.bin #124 id=0x34010823 max=27 tags=-
+EN: Anthony Carvalho
+ID: 
+>>> CREDITS.bin #125 id=0x34010824 max=19 tags=-
+EN: Peter Adler
+ID: 
+>>> CREDITS.bin #126 id=0x34010825 max=22 tags=-
+EN: Caleb Oglesby
+ID: 
+>>> CREDITS.bin #127 id=0x34010826 max=20 tags=-
+EN: Robert Karol
+ID: 
+>>> CREDITS.bin #128 id=0x34010827 max=24 tags=-
+EN: Anthony Litton
+ID: 
+>>> CREDITS.bin #129 id=0x351E3CD6 max=26 tags=-
+EN: John McCulloch\n
+ID: 
+>>> CREDITS.bin #130 id=0x35D20AB6 max=3 tags=-
+EN: 31
+ID: 
+>>> CREDITS.bin #131 id=0x3612ECBD max=1 tags=-
+EN: 2
+ID: 
+>>> CREDITS.bin #132 id=0x378364F0 max=1 tags=-
+EN: 1
+ID: 
+>>> CREDITS.bin #133 id=0x39675082 max=1 tags=-
+EN: \n
+ID: 
+>>> CREDITS.bin #134 id=0x39675083 max=20 tags=-
+EN: Neil Stephen
+ID: 
+>>> CREDITS.bin #135 id=0x39675084 max=22 tags=-
+EN: Nijiko Walker
+ID: 
+>>> CREDITS.bin #136 id=0x39675085 max=19 tags=-
+EN: Lucien King
+ID: 
+>>> CREDITS.bin #137 id=0x39675086 max=15 tags=-
+EN: Alan Jack
+ID: 
+>>> CREDITS.bin #138 id=0x39675087 max=24 tags=-
+EN: Andrew Forrest
+ID: 
+>>> CREDITS.bin #139 id=0x39675088 max=22 tags=-
+EN: Ben Sutcliffe
+ID: 
+>>> CREDITS.bin #140 id=0x39675089 max=24 tags=-
+EN: Chris Madgwick
+ID: 
+>>> CREDITS.bin #141 id=0x3967508A max=17 tags=-
+EN: Chris Wood
+ID: 
+>>> CREDITS.bin #142 id=0x3967508B max=15 tags=-
+EN: CJ Gibson
+ID: 
+>>> CREDITS.bin #143 id=0x3A4E268D max=1 tags=-
+EN: 1
+ID: 
+>>> CREDITS.bin #144 id=0x3A84853A max=27 tags=-
+EN: William DeVizia\n
+ID: 
+>>> CREDITS.bin #145 id=0x3A8F0894 max=1 tags=-
+EN: 2
+ID: 
+>>> CREDITS.bin #146 id=0x3BFF80C7 max=1 tags=-
+EN: 4
+ID: 
+>>> CREDITS.bin #147 id=0x3C9B4813 max=19 tags=-
+EN: Sam Houser\n
+ID: 
+>>> CREDITS.bin #148 id=0x3DB87CCB max=13 tags=-
+EN: Jason Au
+ID: 
+>>> CREDITS.bin #149 id=0x3DB87CCC max=22 tags=-
+EN: Mark McIntyre
+ID: 
+>>> CREDITS.bin #150 id=0x3DB87CCD max=19 tags=-
+EN: Matt Norman
+ID: 
+>>> CREDITS.bin #151 id=0x3DB87CCE max=29 tags=-
+EN: Roberto Alcantara
+ID: 
+>>> CREDITS.bin #152 id=0x3DB87CCF max=31 tags=-
+EN: Raul Figueroa Cruz
+ID: 
+>>> CREDITS.bin #153 id=0x3DB87CD0 max=17 tags=-
+EN: Rui Campos
+ID: 
+>>> CREDITS.bin #154 id=0x3DB87CD1 max=24 tags=-
+EN: Terry Litrenta
+ID: 
+>>> CREDITS.bin #155 id=0x3DB87CD2 max=22 tags=-
+EN: Scott Penman\n
+ID: 
+>>> CREDITS.bin #156 id=0x3FD7C74E max=1 tags=-
+EN: 1
+ID: 
+>>> CREDITS.bin #157 id=0x407B9C9E max=1 tags=-
+EN: 2
+ID: 
+>>> CREDITS.bin #158 id=0x42019077 max=29 tags=-
+EN: Telsey & Company\n
+ID: 
+>>> CREDITS.bin #159 id=0x431EC52F max=20 tags=-
+EN: Steven Olds\n
+ID: 
+>>> CREDITS.bin #160 id=0x4453E325 max=3 tags=-
+EN: 29
+ID: 
+>>> CREDITS.bin #161 id=0x45358808 max=19 tags=-
+EN: JJ Gonzales
+ID: 
+>>> CREDITS.bin #162 id=0x45358809 max=22 tags=-
+EN: Ryan Schacter
+ID: 
+>>> CREDITS.bin #163 id=0x4535880A max=20 tags=-
+EN: Steven Kong\n
+ID: 
+>>> CREDITS.bin #164 id=0x46053D5F max=1 tags=-
+EN: 1
+ID: 
+>>> CREDITS.bin #165 id=0x460EB6F1 max=17 tags=-
+EN: Mike Skupa
+ID: 
+>>> CREDITS.bin #166 id=0x460EB6F2 max=31 tags=-
+EN: Sergei Kuprejanov\n
+ID: 
+>>> CREDITS.bin #167 id=0x4767D8DB max=26 tags=-
+EN: Antoine Cabrol\n
+ID: 
+>>> CREDITS.bin #168 id=0x48CFFEFC max=1 tags=-
+EN: 1
+ID: 
+>>> CREDITS.bin #169 id=0x4A815936 max=1 tags=-
+EN: 1
+ID: 
+>>> CREDITS.bin #170 id=0x4A9BD06C max=22 tags=-
+EN: Brian Alcazar
+ID: 
+>>> CREDITS.bin #171 id=0x4A9BD06D max=17 tags=-
+EN: Chris Choi
+ID: 
+>>> CREDITS.bin #172 id=0x4A9BD06E max=17 tags=-
+EN: James Dima
+ID: 
+>>> CREDITS.bin #173 id=0x4A9BD06F max=22 tags=-
+EN: Sean Flaherty
+ID: 
+>>> CREDITS.bin #174 id=0x4A9BD070 max=27 tags=-
+EN: Michael Fleizach
+ID: 
+>>> CREDITS.bin #175 id=0x4A9BD071 max=15 tags=-
+EN: Rich Huie
+ID: 
+>>> CREDITS.bin #176 id=0x4A9BD072 max=36 tags=-
+EN: Christopher Mansfield
+ID: 
+>>> CREDITS.bin #177 id=0x4A9BD073 max=20 tags=-
+EN: Brian Planer
+ID: 
+>>> CREDITS.bin #178 id=0x4A9BD074 max=22 tags=-
+EN: William Rompf
+ID: 
+>>> CREDITS.bin #179 id=0x4A9BD075 max=20 tags=-
+EN: Adam Stennet
+ID: 
+>>> CREDITS.bin #180 id=0x4BB90524 max=22 tags=-
+EN: Ken Nicholls\n
+ID: 
+>>> CREDITS.bin #181 id=0x4D8BC22E max=19 tags=-
+EN: Scot Fraser
+ID: 
+>>> CREDITS.bin #182 id=0x4D8BC22F max=26 tags=-
+EN: Warren Johnson\n
+ID: 
+>>> CREDITS.bin #183 id=0x4EFD750D max=1 tags=-
+EN: 1
+ID: 
+>>> CREDITS.bin #184 id=0x500218D0 max=53 tags=-
+EN: Ivan Pavlovich and Andi Hanley\n
+ID: 
+>>> CREDITS.bin #185 id=0x5015AE47 max=36 tags=-
+EN: Gameplay Programming\n
+ID: 
+>>> CREDITS.bin #186 id=0x5015AE48 max=26 tags=-
+EN: Animation Code\n
+ID: 
+>>> CREDITS.bin #187 id=0x5015AE49 max=33 tags=-
+EN: Gameplay Scripting\n
+ID: 
+>>> CREDITS.bin #188 id=0x5015AE4A max=29 tags=-
+EN: Technical Artist\n
+ID: 
+>>> CREDITS.bin #189 id=0x5015AE4B max=27 tags=-
+EN: Environment Art\n
+ID: 
+>>> CREDITS.bin #190 id=0x5015AE4C max=24 tags=-
+EN: Character Art\n
+ID: 
+>>> CREDITS.bin #191 id=0x5015AE4D max=29 tags=-
+EN: Animation Design\n
+ID: 
+>>> CREDITS.bin #192 id=0x5015AE4E max=17 tags=-
+EN: Animation\n
+ID: 
+>>> CREDITS.bin #193 id=0x5015AE4F max=33 tags=-
+EN: Cutscene Animation\n
+ID: 
+>>> CREDITS.bin #194 id=0x5015AE50 max=20 tags=-
+EN: Graphic Art\n
+ID: 
+>>> CREDITS.bin #195 id=0x5015AECA max=20 tags=-
+EN: Concept Art\n
+ID: 
+>>> CREDITS.bin #196 id=0x5015AECB max=19 tags=-
+EN: Audio Code\n
+ID: 
+>>> CREDITS.bin #197 id=0x5015AECC max=22 tags=-
+EN: Sound Design\n
+ID: 
+>>> CREDITS.bin #198 id=0x5015AECD max=19 tags=-
+EN: QA Manager\n
+ID: 
+>>> CREDITS.bin #199 id=0x5015AECE max=5 tags=-
+EN: QA\n
+ID: 
+>>> CREDITS.bin #200 id=0x5015AECF max=13 tags=-
+EN: Support\n
+ID: 
+>>> CREDITS.bin #201 id=0x5015AED0 max=33 tags=-
+EN: ROCKSTAR GAMES NYC\n
+ID: 
+>>> CREDITS.bin #202 id=0x5015AED1 max=33 tags=-
+EN: Executive Producer\n
+ID: 
+>>> CREDITS.bin #203 id=0x5015AED2 max=26 tags=-
+EN: VP of Creative\n
+ID: 
+>>> CREDITS.bin #204 id=0x5015AED3 max=22 tags=-
+EN: Art Director\n
+ID: 
+>>> CREDITS.bin #205 id=0x5015AF4D max=40 tags=-
+EN: Visualization Director\n
+ID: 
+>>> CREDITS.bin #206 id=0x5015AF4E max=52 tags=-
+EN: Director of Quality Assurance\n
+ID: 
+>>> CREDITS.bin #207 id=0x5015AF4F max=33 tags=-
+EN: Associate Producer\n
+ID: 
+>>> CREDITS.bin #208 id=0x5015AF50 max=34 tags=-
+EN: Senior Lead Analyst\n
+ID: 
+>>> CREDITS.bin #209 id=0x5015AF51 max=22 tags=-
+EN: Lead Analyst\n
+ID: 
+>>> CREDITS.bin #210 id=0x5015AF52 max=33 tags=-
+EN: Rockstar Test Team\n
+ID: 
+>>> CREDITS.bin #211 id=0x5015AF53 max=52 tags=-
+EN: Business Development Director\n
+ID: 
+>>> CREDITS.bin #212 id=0x5015AF54 max=43 tags=-
+EN: Rockstar Production Team\n
+ID: 
+>>> CREDITS.bin #213 id=0x5015AF55 max=27 tags=-
+EN: Motion Graphics\n
+ID: 
+>>> CREDITS.bin #214 id=0x5015AF56 max=43 tags=-
+EN: Supervising Sound Editor\n
+ID: 
+>>> CREDITS.bin #215 id=0x5015AFD0 max=33 tags=-
+EN: Voiceover Director\n
+ID: 
+>>> CREDITS.bin #216 id=0x5015AFD1 max=12 tags=-
+EN: Voices\n
+ID: 
+>>> CREDITS.bin #217 id=0x5015AFD2 max=40 tags=-
+EN: Additional Dialogue by\n
+ID: 
+>>> CREDITS.bin #218 id=0x5015AFD3 max=48 tags=-
+EN: Motion Capture Performed by\n
+ID: 
+>>> CREDITS.bin #219 id=0x5015AFD4 max=48 tags=-
+EN: Motion Capture Recording at\n
+ID: 
+>>> CREDITS.bin #220 id=0x5015AFD5 max=19 tags=-
+EN: Casting by\n
+ID: 
+>>> CREDITS.bin #221 id=0x5015AFD6 max=10 tags=-
+EN: MUSIC\n
+ID: 
+>>> CREDITS.bin #222 id=0x5015AFD7 max=41 tags=-
+EN: Original musical score \n
+ID: 
+>>> CREDITS.bin #223 id=0x5015AFD8 max=43 tags=-
+EN: written and performed by\n
+ID: 
+>>> CREDITS.bin #224 id=0x5015AFD9 max=24 tags=-
+EN: Engineered by\n
+ID: 
+>>> CREDITS.bin #225 id=0x5015B053 max=29 tags=-
+EN: Flute and Sax by\n
+ID: 
+>>> CREDITS.bin #226 id=0x5015B054 max=19 tags=-
+EN: Trumpet by\n
+ID: 
+>>> CREDITS.bin #227 id=0x5015B055 max=20 tags=-
+EN: Trombone by\n
+ID: 
+>>> CREDITS.bin #228 id=0x5015B056 max=31 tags=-
+EN: Music Supervisors\n
+ID: 
+>>> CREDITS.bin #229 id=0x5015B057 max=41 tags=-
+EN: ROCKSTAR LONDON PRODUCT\n
+ID: 
+>>> CREDITS.bin #230 id=0x5015B058 max=46 tags=-
+EN: DEVELOPMENT AND PUBLISHING\n
+ID: 
+>>> CREDITS.bin #231 id=0x5015B059 max=34 tags=-
+EN: ROCKSTAR LINCOLN QA\n
+ID: 
+>>> CREDITS.bin #232 id=0x5015B05A max=19 tags=-
+EN: QA Manager\n
+ID: 
+>>> CREDITS.bin #233 id=0x5015B05B max=31 tags=-
+EN: Deputy QA Manager\n
+ID: 
+>>> CREDITS.bin #234 id=0x5015B05C max=24 tags=-
+EN: QA Supervisor\n
+ID: 
+>>> CREDITS.bin #235 id=0x5015B0D6 max=20 tags=-
+EN: Lead Tester\n
+ID: 
+>>> CREDITS.bin #236 id=0x5015B0D7 max=38 tags=-
+EN: Secondary Lead Tester\n
+ID: 
+>>> CREDITS.bin #237 id=0x5015B0D8 max=13 tags=-
+EN: Testers\n
+ID: 
+>>> CREDITS.bin #238 id=0x5015B0D9 max=41 tags=-
+EN: Localisation Supervisor\n
+ID: 
+>>> CREDITS.bin #239 id=0x5015B0DA max=31 tags=-
+EN: Localisation Team\n
+ID: 
+>>> CREDITS.bin #240 id=0x5015B0DB max=19 tags=-
+EN: IT Support\n
+ID: 
+>>> CREDITS.bin #241 id=0x50AECF47 max=1 tags=-
+EN: 3
+ID: 
+>>> CREDITS.bin #242 id=0x53361061 max=17 tags=-
+EN: Dave Toews
+ID: 
+>>> CREDITS.bin #243 id=0x53361062 max=22 tags=-
+EN: Kelly Gibson\n
+ID: 
+>>> CREDITS.bin #244 id=0x537990E4 max=1 tags=-
+EN: 1
+ID: 
+>>> CREDITS.bin #245 id=0x54534519 max=20 tags=-
+EN: Mike Waltman
+ID: 
+>>> CREDITS.bin #246 id=0x5453451A max=20 tags=-
+EN: Alex Hadjadj
+ID: 
+>>> CREDITS.bin #247 id=0x5453451B max=19 tags=-
+EN: Mike Morace
+ID: 
+>>> CREDITS.bin #248 id=0x5453451C max=15 tags=-
+EN: Pete Veys
+ID: 
+>>> CREDITS.bin #249 id=0x5453451D max=26 tags=-
+EN: Stephen Johnson
+ID: 
+>>> CREDITS.bin #250 id=0x5453451E max=19 tags=-
+EN: Troels Gram
+ID: 
+>>> CREDITS.bin #251 id=0x5453451F max=24 tags=-
+EN: Elliot Potter\n
+ID: 
+>>> CREDITS.bin #252 id=0x552AEB1E max=1 tags=-
+EN: 2
+ID: 
+>>> CREDITS.bin #253 id=0x56987E74 max=15 tags=-
+EN: Sheldon:\n
+ID: 
+>>> CREDITS.bin #254 id=0x56987E75 max=20 tags=-
+EN: John Magaro\n
+ID: 
+>>> CREDITS.bin #255 id=0x56987E76 max=13 tags=-
+EN: Melody:\n
+ID: 
+>>> CREDITS.bin #256 id=0x56987E77 max=27 tags=-
+EN: Shannon Amabile\n
+ID: 
+>>> CREDITS.bin #257 id=0x56987E78 max=10 tags=-
+EN: Ivan:\n
+ID: 
+>>> CREDITS.bin #258 id=0x56987E79 max=26 tags=-
+EN: Cohile Brocato\n
+ID: 
+>>> CREDITS.bin #259 id=0x56987E7A max=8 tags=-
+EN: Dan:\n
+ID: 
+>>> CREDITS.bin #260 id=0x56987E7B max=26 tags=-
+EN: Matt Sauerhoff\n
+ID: 
+>>> CREDITS.bin #261 id=0x56987E7C max=24 tags=-
+EN: Mrs. Peabody:\n
+ID: 
+>>> CREDITS.bin #262 id=0x56987E7D max=19 tags=-
+EN: Flo Salant\n
+ID: 
+>>> CREDITS.bin #263 id=0x56987EF7 max=19 tags=-
+EN: Mr. Luntz:\n
+ID: 
+>>> CREDITS.bin #264 id=0x56987EF8 max=17 tags=-
+EN: Sean Eden\n
+ID: 
+>>> CREDITS.bin #265 id=0x56987EF9 max=20 tags=-
+EN: Mrs. McRae:\n
+ID: 
+>>> CREDITS.bin #266 id=0x56987EFA max=27 tags=-
+EN: Susan Blommaert\n
+ID: 
+>>> CREDITS.bin #267 id=0x56987EFB max=13 tags=-
+EN: Gurney:\n
+ID: 
+>>> CREDITS.bin #268 id=0x56987EFC max=20 tags=-
+EN: Dave Isaacs\n
+ID: 
+>>> CREDITS.bin #269 id=0x56987EFD max=22 tags=-
+EN: Mrs. Carvin:\n
+ID: 
+>>> CREDITS.bin #270 id=0x56987EFE max=33 tags=-
+EN: Patricia Kilgoriff\n
+ID: 
+>>> CREDITS.bin #271 id=0x56987EFF max=12 tags=-
+EN: Kirby:\n
+ID: 
+>>> CREDITS.bin #272 id=0x56987F00 max=22 tags=-
+EN: Chris Kromer\n
+ID: 
+>>> CREDITS.bin #273 id=0x56987F7A max=27 tags=-
+EN: Officer Monson:\n
+ID: 
+>>> CREDITS.bin #274 id=0x56987F7B max=19 tags=-
+EN: Mike Plant\n
+ID: 
+>>> CREDITS.bin #275 id=0x56987F7C max=12 tags=-
+EN: Trent:\n
+ID: 
+>>> CREDITS.bin #276 id=0x56987F7D max=24 tags=-
+EN: Jaime McAdams\n
+ID: 
+>>> CREDITS.bin #277 id=0x56987F7E max=8 tags=-
+EN: Tom:\n
+ID: 
+>>> CREDITS.bin #278 id=0x56987F7F max=20 tags=-
+EN: Conor Paolo\n
+ID: 
+>>> CREDITS.bin #279 id=0x56987F80 max=13 tags=-
+EN: Edward:\n
+ID: 
+>>> CREDITS.bin #280 id=0x56987F81 max=17 tags=-
+EN: Ryan King\n
+ID: 
+>>> CREDITS.bin #281 id=0x56987F82 max=13 tags=-
+EN: Gloria:\n
+ID: 
+>>> CREDITS.bin #282 id=0x56987F83 max=19 tags=-
+EN: Lea Ostner\n
+ID: 
+>>> CREDITS.bin #283 id=0x56987FFD max=12 tags=-
+EN: Lance:\n
+ID: 
+>>> CREDITS.bin #284 id=0x56987FFE max=27 tags=-
+EN: Dylan Schneider\n
+ID: 
+>>> CREDITS.bin #285 id=0x56987FFF max=12 tags=-
+EN: Bryce:\n
+ID: 
+>>> CREDITS.bin #286 id=0x56988000 max=17 tags=-
+EN: Ben Levin\n
+ID: 
+>>> CREDITS.bin #287 id=0x56988001 max=12 tags=-
+EN: Denny:\n
+ID: 
+>>> CREDITS.bin #288 id=0x56988002 max=29 tags=-
+EN: Vincent Lombardi\n
+ID: 
+>>> CREDITS.bin #289 id=0x56988003 max=10 tags=-
+EN: Troy:\n
+ID: 
+>>> CREDITS.bin #290 id=0x56988004 max=26 tags=-
+EN: Evan Weinstein\n
+ID: 
+>>> CREDITS.bin #291 id=0x56988005 max=15 tags=-
+EN: Christy:\n
+ID: 
+>>> CREDITS.bin #292 id=0x56988006 max=22 tags=-
+EN: Maine Anders\n
+ID: 
+>>> CREDITS.bin #293 id=0x56988080 max=26 tags=-
+EN: Maria Theresa:\n
+ID: 
+>>> CREDITS.bin #294 id=0x56988081 max=22 tags=-
+EN: Kanika Looby\n
+ID: 
+>>> CREDITS.bin #295 id=0x56988082 max=13 tags=-
+EN: Donald:\n
+ID: 
+>>> CREDITS.bin #296 id=0x56988083 max=20 tags=-
+EN: Jimmy Walsh\n
+ID: 
+>>> CREDITS.bin #297 id=0x56988084 max=20 tags=-
+EN: Ms. Isaacs:\n
+ID: 
+>>> CREDITS.bin #298 id=0x56988085 max=41 tags=-
+EN: Tiffany Little-Canfield\n
+ID: 
+>>> CREDITS.bin #299 id=0x56988086 max=26 tags=-
+EN: Karl Branting:\n
+ID: 
+>>> CREDITS.bin #300 id=0x56988087 max=24 tags=-
+EN: Wilhelm Lewis\n
+ID: 
+>>> CREDITS.bin #301 id=0x56988088 max=12 tags=-
+EN: Pedro:\n
+ID: 
+>>> CREDITS.bin #302 id=0x56988089 max=19 tags=-
+EN: Daniel Tay\n
+ID: 
+>>> CREDITS.bin #303 id=0x56988103 max=12 tags=-
+EN: Fatty:\n
+ID: 
+>>> CREDITS.bin #304 id=0x56988104 max=20 tags=-
+EN: Ryan Cotler\n
+ID: 
+>>> CREDITS.bin #305 id=0x56988105 max=10 tags=-
+EN: Neil:\n
+ID: 
+>>> CREDITS.bin #306 id=0x56988106 max=20 tags=-
+EN: Jesse Lenat\n
+ID: 
+>>> CREDITS.bin #307 id=0x56988107 max=24 tags=-
+EN: Mrs. Lisburn:\n
+ID: 
+>>> CREDITS.bin #308 id=0x56988108 max=22 tags=-
+EN: Dody Goodman\n
+ID: 
+>>> CREDITS.bin #309 id=0x56988109 max=13 tags=-
+EN: Eunice:\n
+ID: 
+>>> CREDITS.bin #310 id=0x5698810A max=17 tags=-
+EN: Cody Rose\n
+ID: 
+>>> CREDITS.bin #311 id=0x5698810B max=22 tags=-
+EN: Omar Romero:\n
+ID: 
+>>> CREDITS.bin #312 id=0x5698810C max=24 tags=-
+EN: James Kennedy\n
+ID: 
+>>> CREDITS.bin #313 id=0x56988186 max=19 tags=-
+EN: Miss Abby:\n
+ID: 
+>>> CREDITS.bin #314 id=0x56988187 max=31 tags=-
+EN: Stephanie Hepburn\n
+ID: 
+>>> CREDITS.bin #315 id=0x56988188 max=22 tags=-
+EN: Mihailovich:\n
+ID: 
+>>> CREDITS.bin #316 id=0x56988189 max=40 tags=-
+EN: Gregory Korostishevsky\n
+ID: 
+>>> CREDITS.bin #317 id=0x5698818A max=8 tags=-
+EN: Ray:\n
+ID: 
+>>> CREDITS.bin #318 id=0x5698818B max=20 tags=-
+EN: John Walker\n
+ID: 
+>>> CREDITS.bin #319 id=0x5698818C max=12 tags=-
+EN: Bucky:\n
+ID: 
+>>> CREDITS.bin #320 id=0x5698818D max=19 tags=-
+EN: Tim Wersan\n
+ID: 
+>>> CREDITS.bin #321 id=0x5698818E max=10 tags=-
+EN: Luis:\n
+ID: 
+>>> CREDITS.bin #322 id=0x5698818F max=27 tags=-
+EN: Adam Scarimbolo\n
+ID: 
+>>> CREDITS.bin #323 id=0x56988209 max=12 tags=-
+EN: Betty:\n
+ID: 
+>>> CREDITS.bin #324 id=0x5698820A max=22 tags=-
+EN: Saetha Ebans\n
+ID: 
+>>> CREDITS.bin #325 id=0x5698820B max=22 tags=-
+EN: Mr. Moratti:\n
+ID: 
+>>> CREDITS.bin #326 id=0x5698820C max=34 tags=-
+EN: Vincenzo Sanseviero\n
+ID: 
+>>> CREDITS.bin #327 id=0x5698820D max=20 tags=-
+EN: Mr. Doolin:\n
+ID: 
+>>> CREDITS.bin #328 id=0x5698820E max=20 tags=-
+EN: Howard Ross\n
+ID: 
+>>> CREDITS.bin #329 id=0x5698820F max=19 tags=-
+EN: Mr. Smith:\n
+ID: 
+>>> CREDITS.bin #330 id=0x56988210 max=27 tags=-
+EN: Tom Mardirosian\n
+ID: 
+>>> CREDITS.bin #331 id=0x56988211 max=27 tags=-
+EN: Mr. Huntingdon:\n
+ID: 
+>>> CREDITS.bin #332 id=0x56988212 max=20 tags=-
+EN: David White\n
+ID: 
+>>> CREDITS.bin #333 id=0x5698828C max=15 tags=-
+EN: Fenwick:\n
+ID: 
+>>> CREDITS.bin #334 id=0x5698828D max=24 tags=-
+EN: Robert Whaley\n
+ID: 
+>>> CREDITS.bin #335 id=0x5698828E max=20 tags=-
+EN: Mr. Gordon:\n
+ID: 
+>>> CREDITS.bin #336 id=0x5698828F max=20 tags=-
+EN: Todd Susman\n
+ID: 
+>>> CREDITS.bin #337 id=0x56988290 max=10 tags=-
+EN: Nate:\n
+ID: 
+>>> CREDITS.bin #338 id=0x56988291 max=20 tags=-
+EN: Sean Morgan\n
+ID: 
+>>> CREDITS.bin #339 id=0x56988292 max=19 tags=-
+EN: Mr. Bubas:\n
+ID: 
+>>> CREDITS.bin #340 id=0x56988293 max=17 tags=-
+EN: Tony Call\n
+ID: 
+>>> CREDITS.bin #341 id=0x56988294 max=13 tags=-
+EN: Trevor:\n
+ID: 
+>>> CREDITS.bin #342 id=0x56988295 max=20 tags=-
+EN: Adam Serwer\n
+ID: 
+>>> CREDITS.bin #343 id=0x5698830F max=12 tags=-
+EN: Handy:\n
+ID: 
+>>> CREDITS.bin #344 id=0x56988310 max=22 tags=-
+EN: Paul Diomede\n
+ID: 
+>>> CREDITS.bin #345 id=0x56988311 max=8 tags=-
+EN: Mom:\n
+ID: 
+>>> CREDITS.bin #346 id=0x56988312 max=20 tags=-
+EN: Geneva Carr\n
+ID: 
+>>> CREDITS.bin #347 id=0x56988313 max=20 tags=-
+EN: Stepfather:\n
+ID: 
+>>> CREDITS.bin #348 id=0x56988314 max=26 tags=-
+EN: Michael Cullen\n
+ID: 
+>>> CREDITS.bin #349 id=0x56988315 max=22 tags=-
+EN: Mr. Johnson:\n
+ID: 
+>>> CREDITS.bin #350 id=0x56988316 max=22 tags=-
+EN: Todd Pistone\n
+ID: 
+>>> CREDITS.bin #351 id=0x56988317 max=8 tags=-
+EN: Bob:\n
+ID: 
+>>> CREDITS.bin #352 id=0x56988318 max=19 tags=-
+EN: Tom Vergow\n
+ID: 
+>>> CREDITS.bin #353 id=0x5698C17D max=10 tags=-
+EN: Theo:\n
+ID: 
+>>> CREDITS.bin #354 id=0x5698C17E max=20 tags=-
+EN: Scott Smith\n
+ID: 
+>>> CREDITS.bin #355 id=0x5698C17F max=27 tags=-
+EN: Mr. Carmichael:\n
+ID: 
+>>> CREDITS.bin #356 id=0x5698C180 max=24 tags=-
+EN: Douglas Keeve\n
+ID: 
+>>> CREDITS.bin #357 id=0x5698C181 max=19 tags=-
+EN: ORourke:\n
+ID: 
+>>> CREDITS.bin #358 id=0x5698C182 max=24 tags=-
+EN: Tom Zurhellen\n
+ID: 
+>>> CREDITS.bin #359 id=0x5698C183 max=12 tags=-
+EN: Paris:\n
+ID: 
+>>> CREDITS.bin #360 id=0x5698C184 max=22 tags=-
+EN: Gaylord Rice\n
+ID: 
+>>> CREDITS.bin #361 id=0x5698C185 max=24 tags=-
+EN: Dr. Bambillo:\n
+ID: 
+>>> CREDITS.bin #362 id=0x5698C186 max=26 tags=-
+EN: Bryan Doerries\n
+ID: 
+>>> CREDITS.bin #363 id=0x5698C200 max=17 tags=-
+EN: Krakauer:\n
+ID: 
+>>> CREDITS.bin #364 id=0x5698C201 max=26 tags=-
+EN: Walter Mueller\n
+ID: 
+>>> CREDITS.bin #365 id=0x5698C202 max=33 tags=-
+EN: Officer Ivanovich:\n
+ID: 
+>>> CREDITS.bin #366 id=0x5698C203 max=17 tags=-
+EN: Ron Reeve\n
+ID: 
+>>> CREDITS.bin #367 id=0x5698C204 max=31 tags=-
+EN: Officer Morrison:\n
+ID: 
+>>> CREDITS.bin #368 id=0x5698C205 max=22 tags=-
+EN: James Norton\n
+ID: 
+>>> CREDITS.bin #369 id=0x5698C206 max=27 tags=-
+EN: Mr. Buckingham:\n
+ID: 
+>>> CREDITS.bin #370 id=0x5698C207 max=24 tags=-
+EN: Michael Bower\n
+ID: 
+>>> CREDITS.bin #371 id=0x5698C208 max=26 tags=-
+EN: Mr. Salvatore:\n
+ID: 
+>>> CREDITS.bin #372 id=0x5698C209 max=24 tags=-
+EN: Steve Carlesi\n
+ID: 
+>>> CREDITS.bin #373 id=0x5698C283 max=12 tags=-
+EN: Angie:\n
+ID: 
+>>> CREDITS.bin #374 id=0x5698C284 max=22 tags=-
+EN: Sue Jean Kim\n
+ID: 
+>>> CREDITS.bin #375 id=0x5698C285 max=13 tags=-
+EN: Mr. Oh:\n
+ID: 
+>>> CREDITS.bin #376 id=0x5698C286 max=20 tags=-
+EN: Andrew Pang\n
+ID: 
+>>> CREDITS.bin #377 id=0x5698C287 max=15 tags=-
+EN: Crystal:\n
+ID: 
+>>> CREDITS.bin #378 id=0x5698C288 max=10 tags=-
+EN: Mikki\n
+ID: 
+>>> CREDITS.bin #379 id=0x5698C289 max=31 tags=-
+EN: Officer Williams:\n
+ID: 
+>>> CREDITS.bin #380 id=0x5698C28A max=22 tags=-
+EN: Chad Coleman\n
+ID: 
+>>> CREDITS.bin #381 id=0x5698C28B max=10 tags=-
+EN: Wade:\n
+ID: 
+>>> CREDITS.bin #382 id=0x5698C28C max=20 tags=-
+EN: Matt Monroe\n
+ID: 
+>>> CREDITS.bin #383 id=0x5698C306 max=26 tags=-
+EN: Nicky Charles:\n
+ID: 
+>>> CREDITS.bin #384 id=0x5698C307 max=33 tags=-
+EN: Roderick Covington\n
+ID: 
+>>> CREDITS.bin #385 id=0x5698C308 max=12 tags=-
+EN: Lefty:\n
+ID: 
+>>> CREDITS.bin #386 id=0x5698C309 max=27 tags=-
+EN: Louie Torrellas\n
+ID: 
+>>> CREDITS.bin #387 id=0x5698C30A max=33 tags=-
+EN: Delilah & Jezebel:\n
+ID: 
+>>> CREDITS.bin #388 id=0x5698C30B max=26 tags=-
+EN: Madena Parwana\n
+ID: 
+>>> CREDITS.bin #389 id=0x5698C30C max=20 tags=-
+EN: Otto Tyler:\n
+ID: 
+>>> CREDITS.bin #390 id=0x5698C30D max=19 tags=-
+EN: Ian Stynes\n
+ID: 
+>>> CREDITS.bin #391 id=0x5698C30E max=15 tags=-
+EN: Freeley:\n
+ID: 
+>>> CREDITS.bin #392 id=0x5698C30F max=27 tags=-
+EN: Anthony Macbain\n
+ID: 
+>>> CREDITS.bin #393 id=0x5698C389 max=13 tags=-
+EN: Hector:\n
+ID: 
+>>> CREDITS.bin #394 id=0x5698C38A max=24 tags=-
+EN: Jay Capozello\n
+ID: 
+>>> CREDITS.bin #395 id=0x5698C38B max=13 tags=-
+EN: Duncan:\n
+ID: 
+>>> CREDITS.bin #396 id=0x5698C38C max=24 tags=-
+EN: Adam Tetzloff\n
+ID: 
+>>> CREDITS.bin #397 id=0x5698C38D max=12 tags=-
+EN: Lucky:\n
+ID: 
+>>> CREDITS.bin #398 id=0x5698C38E max=20 tags=-
+EN: Mike Nathan\n
+ID: 
+>>> CREDITS.bin #399 id=0x5698C38F max=12 tags=-
+EN: Vance:\n
+ID: 
+>>> CREDITS.bin #400 id=0x5698C390 max=27 tags=-
+EN: William DeVizia\n
+ID: 
+>>> CREDITS.bin #401 id=0x5698C391 max=26 tags=-
+EN: Ms. Rushinski:\n
+ID: 
+>>> CREDITS.bin #402 id=0x5698C392 max=31 tags=-
+EN: Franceska Clemens\n
+ID: 
+>>> CREDITS.bin #403 id=0x5698C40C max=13 tags=-
+EN: Justin:\n
+ID: 
+>>> CREDITS.bin #404 id=0x5698C40D max=26 tags=-
+EN: Jaesun Celebre\n
+ID: 
+>>> CREDITS.bin #405 id=0x5698C40E max=10 tags=-
+EN: Stan:\n
+ID: 
+>>> CREDITS.bin #406 id=0x5698C40F max=17 tags=-
+EN: Jon Young\n
+ID: 
+>>> CREDITS.bin #407 id=0x5698C410 max=24 tags=-
+EN: Mr. Castillo:\n
+ID: 
+>>> CREDITS.bin #408 id=0x5698C411 max=26 tags=-
+EN: Marc Rodriguez\n
+ID: 
+>>> CREDITS.bin #409 id=0x5698C412 max=12 tags=-
+EN: Chuck:\n
+ID: 
+>>> CREDITS.bin #410 id=0x5698C413 max=26 tags=-
+EN: Anthony Litton\n
+ID: 
+>>> CREDITS.bin #411 id=0x5698C414 max=20 tags=-
+EN: Miss Kopke:\n
+ID: 
+>>> CREDITS.bin #412 id=0x5698C415 max=19 tags=-
+EN: Kerry Shaw\n
+ID: 
+>>> CREDITS.bin #413 id=0x5698C48F max=22 tags=-
+EN: Mr. Ramirez:\n
+ID: 
+>>> CREDITS.bin #414 id=0x5698C490 max=27 tags=-
+EN: Gregory Johnson\n
+ID: 
+>>> CREDITS.bin #415 id=0x5698C491 max=22 tags=-
+EN: Mr. Svenson:\n
+ID: 
+>>> CREDITS.bin #416 id=0x5698C492 max=19 tags=-
+EN: Pete Adler\n
+ID: 
+>>> CREDITS.bin #417 id=0x5698C493 max=13 tags=-
+EN: Dorsey:\n
+ID: 
+>>> CREDITS.bin #418 id=0x5698C494 max=29 tags=-
+EN: Anthony Carvalho\n
+ID: 
+>>> CREDITS.bin #419 id=0x5698C495 max=10 tags=-
+EN: Leon:\n
+ID: 
+>>> CREDITS.bin #420 id=0x5698C496 max=26 tags=-
+EN: Lance Williams\n
+ID: 
+>>> CREDITS.bin #421 id=0x5698C497 max=8 tags=-
+EN: Max:\n
+ID: 
+>>> CREDITS.bin #422 id=0x5698C498 max=22 tags=-
+EN: Lenny Grossi\n
+ID: 
+>>> CREDITS.bin #423 id=0x5698C512 max=24 tags=-
+EN: Mr. Sullivan:\n
+ID: 
+>>> CREDITS.bin #424 id=0x5698C513 max=33 tags=-
+EN: Sanford Santacroce\n
+ID: 
+>>> CREDITS.bin #425 id=0x5698C514 max=13 tags=-
+EN: Alfred:\n
+ID: 
+>>> CREDITS.bin #426 id=0x5698C515 max=20 tags=-
+EN: Andy Hanley\n
+ID: 
+>>> CREDITS.bin #427 id=0x5698C516 max=15 tags=-
+EN: Gregory:\n
+ID: 
+>>> CREDITS.bin #428 id=0x5698C517 max=17 tags=-
+EN: Rob Karol\n
+ID: 
+>>> CREDITS.bin #429 id=0x5698C518 max=34 tags=-
+EN: Asylum PA & Inmate:\n
+ID: 
+>>> CREDITS.bin #430 id=0x5698C519 max=19 tags=-
+EN: Kerry Shaw\n
+ID: 
+>>> CREDITS.bin #431 id=0x5698C51A max=26 tags=-
+EN: Asylum Inmate:\n
+ID: 
+>>> CREDITS.bin #432 id=0x5698C51B max=26 tags=-
+EN: Anthony Litton\n
+ID: 
+>>> CREDITS.bin #433 id=0x5698C595 max=26 tags=-
+EN: Asylum Inmate:\n
+ID: 
+>>> CREDITS.bin #434 id=0x5698C596 max=31 tags=-
+EN: Franceska Clemens\n
+ID: 
+>>> CREDITS.bin #435 id=0x5698C597 max=26 tags=-
+EN: Asylum Inmate:\n
+ID: 
+>>> CREDITS.bin #436 id=0x5698C598 max=19 tags=-
+EN: Ian Stynes\n
+ID: 
+>>> CREDITS.bin #437 id=0x5698C599 max=26 tags=-
+EN: Asylum Inmate:\n
+ID: 
+>>> CREDITS.bin #438 id=0x5698C59A max=26 tags=-
+EN: Jaesun Celebre\n
+ID: 
+>>> CREDITS.bin #439 id=0x5698C59B max=26 tags=-
+EN: Asylum Inmate:\n
+ID: 
+>>> CREDITS.bin #440 id=0x5698C59C max=27 tags=-
+EN: William DeVizia\n
+ID: 
+>>> CREDITS.bin #441 id=0x5751D76B max=1 tags=-
+EN: 6
+ID: 
+>>> CREDITS.bin #442 id=0x577F240D max=17 tags=-
+EN: Tim Bates\n
+ID: 
+>>> CREDITS.bin #443 id=0x58016D82 max=15 tags=-
+EN: Lori Funk
+ID: 
+>>> CREDITS.bin #444 id=0x58016D83 max=20 tags=-
+EN: Kurt Rhoads\n
+ID: 
+>>> CREDITS.bin #445 id=0x58016D84 max=24 tags=-
+EN: William McCall
+ID: 
+>>> CREDITS.bin #446 id=0x58016D85 max=15 tags=-
+EN: Matt Bush
+ID: 
+>>> CREDITS.bin #447 id=0x58016D86 max=20 tags=-
+EN: Brian Podnos
+ID: 
+>>> CREDITS.bin #448 id=0x58016D87 max=22 tags=-
+EN: Robert Lenzie
+ID: 
+>>> CREDITS.bin #449 id=0x58016D88 max=24 tags=-
+EN: Charlie Saxton
+ID: 
+>>> CREDITS.bin #450 id=0x58016D89 max=17 tags=-
+EN: Mike Boyle
+ID: 
+>>> CREDITS.bin #451 id=0x58016D8A max=20 tags=-
+EN: Linda Nelson
+ID: 
+>>> CREDITS.bin #452 id=0x58016D8B max=17 tags=-
+EN: Blair Ross
+ID: 
+>>> CREDITS.bin #453 id=0x58016E05 max=20 tags=-
+EN: Alex Cendese
+ID: 
+>>> CREDITS.bin #454 id=0x58016E06 max=20 tags=-
+EN: A.J. Shively
+ID: 
+>>> CREDITS.bin #455 id=0x58016E07 max=22 tags=-
+EN: Brandon Gill\n
+ID: 
+>>> CREDITS.bin #456 id=0x58016E08 max=22 tags=-
+EN: Jarel Davidow
+ID: 
+>>> CREDITS.bin #457 id=0x58016E09 max=19 tags=-
+EN: Cody Melton
+ID: 
+>>> CREDITS.bin #458 id=0x58016E0A max=17 tags=-
+EN: Emire Lena
+ID: 
+>>> CREDITS.bin #459 id=0x58016E0B max=19 tags=-
+EN: Jamar Cargo
+ID: 
+>>> CREDITS.bin #460 id=0x58016E0C max=24 tags=-
+EN: Timothy Kubart
+ID: 
+>>> CREDITS.bin #461 id=0x58016E0D max=17 tags=-
+EN: Josh Tyson
+ID: 
+>>> CREDITS.bin #462 id=0x58016E0E max=33 tags=-
+EN: Adam Chandler Berat
+ID: 
+>>> CREDITS.bin #463 id=0x58016E88 max=26 tags=-
+EN: Amanda Goodman\n
+ID: 
+>>> CREDITS.bin #464 id=0x589C58C5 max=26 tags=-
+EN: Daniel Zaitchik
+ID: 
+>>> CREDITS.bin #465 id=0x589C58C6 max=17 tags=-
+EN: Peter Vack
+ID: 
+>>> CREDITS.bin #466 id=0x589C58C7 max=22 tags=-
+EN: Darrin Malone
+ID: 
+>>> CREDITS.bin #467 id=0x589C58C8 max=29 tags=-
+EN: Justin Mortelliti
+ID: 
+>>> CREDITS.bin #468 id=0x589C58C9 max=22 tags=-
+EN: Jesse Tendler
+ID: 
+>>> CREDITS.bin #469 id=0x589C58CA max=22 tags=-
+EN: Brett Tabisel
+ID: 
+>>> CREDITS.bin #470 id=0x589C58CB max=22 tags=-
+EN: Caitlin Greer
+ID: 
+>>> CREDITS.bin #471 id=0x589C58CC max=22 tags=-
+EN: Phoebe Strole
+ID: 
+>>> CREDITS.bin #472 id=0x589C58CD max=24 tags=-
+EN: Elena Franklin
+ID: 
+>>> CREDITS.bin #473 id=0x589C58CE max=15 tags=-
+EN: Molly Fox
+ID: 
+>>> CREDITS.bin #474 id=0x590331A5 max=1 tags=-
+EN: 1
+ID: 
+>>> CREDITS.bin #475 id=0x594413AC max=1 tags=-
+EN: 1
+ID: 
+>>> CREDITS.bin #476 id=0x59A706F5 max=1 tags=-
+EN: 1
+ID: 
+>>> CREDITS.bin #477 id=0x5BCDF342 max=1 tags=-
+EN: 1
+ID: 
+>>> CREDITS.bin #478 id=0x5BD05056 max=15 tags=-
+EN: Jared Fry
+ID: 
+>>> CREDITS.bin #479 id=0x5BD05057 max=19 tags=-
+EN: Amy Dolphin
+ID: 
+>>> CREDITS.bin #480 id=0x5BD05058 max=19 tags=-
+EN: Loksoon Lim
+ID: 
+>>> CREDITS.bin #481 id=0x5BD05059 max=20 tags=-
+EN: Mike Gillen\n
+ID: 
+>>> CREDITS.bin #482 id=0x5CA97F3F max=27 tags=-
+EN: Jeronimo Barrera
+ID: 
+>>> CREDITS.bin #483 id=0x5CA97F40 max=22 tags=-
+EN: Steve Martin\n
+ID: 
+>>> CREDITS.bin #484 id=0x5D7F4D7C max=1 tags=-
+EN: 1
+ID: 
+>>> CREDITS.bin #485 id=0x5DC02F83 max=1 tags=-
+EN: 1
+ID: 
+>>> CREDITS.bin #486 id=0x5E02A129 max=22 tags=-
+EN: Philip Deane\n
+ID: 
+>>> CREDITS.bin #487 id=0x5F30A7B6 max=1 tags=-
+EN: 1
+ID: 
+>>> CREDITS.bin #488 id=0x5FDE3339 max=20 tags=-
+EN: David Manley
+ID: 
+>>> CREDITS.bin #489 id=0x5FDE333A max=24 tags=-
+EN: Graham Ainsley
+ID: 
+>>> CREDITS.bin #490 id=0x5FDE333B max=20 tags=-
+EN: Hamish Brown
+ID: 
+>>> CREDITS.bin #491 id=0x5FDE333C max=29 tags=-
+EN: Heloise Williams\n
+ID: 
+>>> CREDITS.bin #492 id=0x5FDE333D max=22 tags=-
+EN: Hugh Michaels
+ID: 
+>>> CREDITS.bin #493 id=0x5FDE333E max=22 tags=-
+EN: James Crocker
+ID: 
+>>> CREDITS.bin #494 id=0x5FDE333F max=22 tags=-
+EN: Jordan Fisher
+ID: 
+>>> CREDITS.bin #495 id=0x5FDE3340 max=19 tags=-
+EN: Jürgen Mol
+ID: 
+>>> CREDITS.bin #496 id=0x5FDE3341 max=29 tags=-
+EN: Laura Battistuzzi
+ID: 
+>>> CREDITS.bin #497 id=0x5FDE3342 max=22 tags=-
+EN: Maike Köhler
+ID: 
+>>> CREDITS.bin #498 id=0x5FDE33BC max=20 tags=-
+EN: Marie Bailey
+ID: 
+>>> CREDITS.bin #499 id=0x5FDE33BD max=22 tags=-
+EN: Melanie Clark
+ID: 
+>>> CREDITS.bin #500 id=0x5FDE33BE max=19 tags=-
+EN: Nick Walker
+ID: 
+>>> CREDITS.bin #501 id=0x5FDE33BF max=22 tags=-
+EN: Paul Nicholls
+ID: 
+>>> CREDITS.bin #502 id=0x5FDE33C0 max=19 tags=-
+EN: Peter Field
+ID: 
+>>> CREDITS.bin #503 id=0x5FDE33C1 max=10 tags=-
+EN: PJ Sim
+ID: 
+>>> CREDITS.bin #504 id=0x5FDE33C2 max=26 tags=-
+EN: Richard Barnes\n
+ID: 
+>>> CREDITS.bin #505 id=0x5FDE33C3 max=17 tags=-
+EN: Shino Hori
+ID: 
+>>> CREDITS.bin #506 id=0x5FDE33C4 max=31 tags=-
+EN: Tuukka Taipalvesi\n
+ID: 
+>>> CREDITS.bin #507 id=0x60196402 max=17 tags=-
+EN: Shawn Lee\n
+ID: 
+>>> CREDITS.bin #508 id=0x613698BA max=26 tags=-
+EN: Lance Williams\n
+ID: 
+>>> CREDITS.bin #509 id=0x61FB6953 max=1 tags=-
+EN: 9
+ID: 
+>>> CREDITS.bin #510 id=0x623C4B5A max=1 tags=-
+EN: 2
+ID: 
+>>> CREDITS.bin #511 id=0x63ACC38D max=1 tags=-
+EN: 1
+ID: 
+>>> CREDITS.bin #512 id=0x64268A7C max=15 tags=-
+EN: Mike Lee\n
+ID: 
+>>> CREDITS.bin #513 id=0x669CE11E max=26 tags=-
+EN: Dominic Glover\n
+ID: 
+>>> CREDITS.bin #514 id=0x66B86731 max=1 tags=-
+EN: 1
+ID: 
+>>> CREDITS.bin #515 id=0x6828DF64 max=1 tags=-
+EN: 1
+ID: 
+>>> CREDITS.bin #516 id=0x68B3A3F7 max=26 tags=-
+EN: Maryam Parwana\n
+ID: 
+>>> CREDITS.bin #517 id=0x6935ED6C max=31 tags=-
+EN: Russell Northrop:\n
+ID: 
+>>> CREDITS.bin #518 id=0x6935ED6D max=20 tags=-
+EN: Cody Melton\n
+ID: 
+>>> CREDITS.bin #519 id=0x6935ED6E max=15 tags=-
+EN: Earnest:\n
+ID: 
+>>> CREDITS.bin #520 id=0x6935ED6F max=24 tags=-
+EN: Jesse Tendler\n
+ID: 
+>>> CREDITS.bin #521 id=0x6935ED70 max=12 tags=-
+EN: Algie:\n
+ID: 
+>>> CREDITS.bin #522 id=0x6935ED71 max=24 tags=-
+EN: Brett Tabisel\n
+ID: 
+>>> CREDITS.bin #523 id=0x6935ED72 max=10 tags=-
+EN: Lola:\n
+ID: 
+>>> CREDITS.bin #524 id=0x6935ED73 max=24 tags=-
+EN: Phoebe Strole\n
+ID: 
+>>> CREDITS.bin #525 id=0x6935ED74 max=17 tags=-
+EN: Beatrice:\n
+ID: 
+>>> CREDITS.bin #526 id=0x6935ED75 max=24 tags=-
+EN: Caitlin Greer\n
+ID: 
+>>> CREDITS.bin #527 id=0x6935EDEF max=12 tags=-
+EN: Mandy:\n
+ID: 
+>>> CREDITS.bin #528 id=0x6935EDF0 max=26 tags=-
+EN: Elena Franklin\n
+ID: 
+>>> CREDITS.bin #529 id=0x6935EDF1 max=8 tags=-
+EN: Zoe:\n
+ID: 
+>>> CREDITS.bin #530 id=0x6935EDF2 max=17 tags=-
+EN: Molly Fox\n
+ID: 
+>>> CREDITS.bin #531 id=0x6935EDF3 max=13 tags=-
+EN: Melvin:\n
+ID: 
+>>> CREDITS.bin #532 id=0x6935EDF4 max=26 tags=-
+EN: Charlie Saxton\n
+ID: 
+>>> CREDITS.bin #533 id=0x6935EDF5 max=12 tags=-
+EN: Pinky:\n
+ID: 
+>>> CREDITS.bin #534 id=0x6935EDF6 max=22 tags=-
+EN: Kaija Matiss\n
+ID: 
+>>> CREDITS.bin #535 id=0x6935EDF7 max=8 tags=-
+EN: Tad:\n
+ID: 
+>>> CREDITS.bin #536 id=0x6935EDF8 max=22 tags=-
+EN: Baron Vaughn\n
+ID: 
+>>> CREDITS.bin #537 id=0x6935EE72 max=33 tags=-
+EN: Clint (AKA Henry):\n
+ID: 
+>>> CREDITS.bin #538 id=0x6935EE73 max=31 tags=-
+EN: Justin Mortelliti\n
+ID: 
+>>> CREDITS.bin #539 id=0x6935EE74 max=33 tags=-
+EN: Dr. Crabblesnitch:\n
+ID: 
+>>> CREDITS.bin #540 id=0x6935EE75 max=27 tags=-
+EN: Ralph Gunderman\n
+ID: 
+>>> CREDITS.bin #541 id=0x6935EE76 max=22 tags=-
+EN: Dr. Slawter:\n
+ID: 
+>>> CREDITS.bin #542 id=0x6935EE77 max=20 tags=-
+EN: Kurt Rhodes\n
+ID: 
+>>> CREDITS.bin #543 id=0x6935EE78 max=24 tags=-
+EN: Mr. Hattrick:\n
+ID: 
+>>> CREDITS.bin #544 id=0x6935EE79 max=26 tags=-
+EN: Charles Turner\n
+ID: 
+>>> CREDITS.bin #545 id=0x6935EE7A max=24 tags=-
+EN: Mr. Galloway:\n
+ID: 
+>>> CREDITS.bin #546 id=0x6935EE7B max=26 tags=-
+EN: Robert Stanton\n
+ID: 
+>>> CREDITS.bin #547 id=0x6935EEF5 max=20 tags=-
+EN: Mr. Burton:\n
+ID: 
+>>> CREDITS.bin #548 id=0x6935EEF6 max=24 tags=-
+EN: Michael Boyle\n
+ID: 
+>>> CREDITS.bin #549 id=0x6935EEF7 max=19 tags=-
+EN: Dr. Watts:\n
+ID: 
+>>> CREDITS.bin #550 id=0x6935EEF8 max=24 tags=-
+EN: Jarel Davidow\n
+ID: 
+>>> CREDITS.bin #551 id=0x6935EEF9 max=24 tags=-
+EN: Miss Danvers:\n
+ID: 
+>>> CREDITS.bin #552 id=0x6935EEFA max=17 tags=-
+EN: Lori Funk\n
+ID: 
+>>> CREDITS.bin #553 id=0x6935EEFB max=10 tags=-
+EN: Edna:\n
+ID: 
+>>> CREDITS.bin #554 id=0x6935EEFC max=27 tags=-
+EN: Kathy Rossetter\n
+ID: 
+>>> CREDITS.bin #555 id=0x6935EEFD max=10 tags=-
+EN: Hobo:\n
+ID: 
+>>> CREDITS.bin #556 id=0x6935EEFE max=24 tags=-
+EN: Angus Hepburn\n
+ID: 
+>>> CREDITS.bin #557 id=0x6935EF78 max=22 tags=-
+EN: Ms. Philips:\n
+ID: 
+>>> CREDITS.bin #558 id=0x6935EF79 max=19 tags=-
+EN: Blair Ross\n
+ID: 
+>>> CREDITS.bin #559 id=0x6935EF7A max=13 tags=-
+EN: Brandy:\n
+ID: 
+>>> CREDITS.bin #560 id=0x6935EF7B max=19 tags=-
+EN: Emire Lena\n
+ID: 
+>>> CREDITS.bin #561 id=0x6935EF7C max=10 tags=-
+EN: Chad:\n
+ID: 
+>>> CREDITS.bin #562 id=0x6935EF7D max=22 tags=-
+EN: Brandon Gill\n
+ID: 
+>>> CREDITS.bin #563 id=0x6935EF7E max=12 tags=-
+EN: Ricky:\n
+ID: 
+>>> CREDITS.bin #564 id=0x6935EF7F max=20 tags=-
+EN: TJ Del Reno\n
+ID: 
+>>> CREDITS.bin #565 id=0x6935EF80 max=12 tags=-
+EN: Damon:\n
+ID: 
+>>> CREDITS.bin #566 id=0x6935EF81 max=19 tags=-
+EN: Ben Curtis\n
+ID: 
+>>> CREDITS.bin #567 id=0x6935EFFB max=10 tags=-
+EN: Thad:\n
+ID: 
+>>> CREDITS.bin #568 id=0x6935EFFC max=22 tags=-
+EN: Kevin Cahoon\n
+ID: 
+>>> CREDITS.bin #569 id=0x6935EFFD max=6 tags=-
+EN: Bo:\n
+ID: 
+>>> CREDITS.bin #570 id=0x6935EFFE max=20 tags=-
+EN: Jason Fuchs\n
+ID: 
+>>> CREDITS.bin #571 id=0x6935EFFF max=12 tags=-
+EN: Casey:\n
+ID: 
+>>> CREDITS.bin #572 id=0x6935F000 max=27 tags=-
+EN: Dimitri Michann\n
+ID: 
+>>> CREDITS.bin #573 id=0x6935F001 max=13 tags=-
+EN: Peanut:\n
+ID: 
+>>> CREDITS.bin #574 id=0x6935F002 max=13 tags=-
+EN: Joe Aro\n
+ID: 
+>>> CREDITS.bin #575 id=0x6935F003 max=24 tags=-
+EN: Tobias Mason:\n
+ID: 
+>>> CREDITS.bin #576 id=0x6935F004 max=31 tags=-
+EN: Dennis Ostermaier\n
+ID: 
+>>> CREDITS.bin #577 id=0x6935F07E max=24 tags=-
+EN: Edgar Munsen:\n
+ID: 
+>>> CREDITS.bin #578 id=0x6935F07F max=22 tags=-
+EN: Jan Milewicz\n
+ID: 
+>>> CREDITS.bin #579 id=0x6935F080 max=13 tags=-
+EN: Norton:\n
+ID: 
+>>> CREDITS.bin #580 id=0x6935F081 max=34 tags=-
+EN: Adam Chandler-Berat\n
+ID: 
+>>> CREDITS.bin #581 id=0x6935F082 max=12 tags=-
+EN: Davis:\n
+ID: 
+>>> CREDITS.bin #582 id=0x6935F083 max=22 tags=-
+EN: Geoff Wigdor\n
+ID: 
+>>> CREDITS.bin #583 id=0x6935F084 max=10 tags=-
+EN: Gord:\n
+ID: 
+>>> CREDITS.bin #584 id=0x6935F085 max=26 tags=-
+EN: Andrew Gehling\n
+ID: 
+>>> CREDITS.bin #585 id=0x6935F086 max=20 tags=-
+EN: Bif Taylor:\n
+ID: 
+>>> CREDITS.bin #586 id=0x6935F087 max=27 tags=-
+EN: Andrew Rannells\n
+ID: 
+>>> CREDITS.bin #587 id=0x6935F101 max=10 tags=-
+EN: Juri:\n
+ID: 
+>>> CREDITS.bin #588 id=0x6935F102 max=20 tags=-
+EN: Lloyd Floyd\n
+ID: 
+>>> CREDITS.bin #589 id=0x6935F103 max=40 tags=-
+EN: Constantinos & Mascot:\n
+ID: 
+>>> CREDITS.bin #590 id=0x6935F104 max=29 tags=-
+EN: Mathew Stadelman\n
+ID: 
+>>> CREDITS.bin #591 id=0x6935F105 max=13 tags=-
+EN: Parker:\n
+ID: 
+>>> CREDITS.bin #592 id=0x6935F106 max=19 tags=-
+EN: Cory Anker\n
+ID: 
+>>> CREDITS.bin #593 id=0x6935F107 max=24 tags=-
+EN: Ted Thompson:\n
+ID: 
+>>> CREDITS.bin #594 id=0x6935F108 max=22 tags=-
+EN: Alex Cendese\n
+ID: 
+>>> CREDITS.bin #595 id=0x6935F109 max=20 tags=-
+EN: Zack Owens:\n
+ID: 
+>>> CREDITS.bin #596 id=0x6935F10A max=19 tags=-
+EN: Adam Sietz\n
+ID: 
+>>> CREDITS.bin #597 id=0x6935F184 max=12 tags=-
+EN: Karen:\n
+ID: 
+>>> CREDITS.bin #598 id=0x6935F185 max=20 tags=-
+EN: Cai Oglesby\n
+ID: 
+>>> CREDITS.bin #599 id=0x6935F186 max=8 tags=-
+EN: Hal:\n
+ID: 
+>>> CREDITS.bin #600 id=0x6935F187 max=29 tags=-
+EN: Leonard Spinelli\n
+ID: 
+>>> CREDITS.bin #601 id=0x6935F188 max=19 tags=-
+EN: Cornelius:\n
+ID: 
+>>> CREDITS.bin #602 id=0x6935F189 max=22 tags=-
+EN: Chaz Stevens\n
+ID: 
+>>> CREDITS.bin #603 id=0x6935F18A max=22 tags=-
+EN: Mr. Wiggins:\n
+ID: 
+>>> CREDITS.bin #604 id=0x6935F18B max=20 tags=-
+EN: Gary Yudman\n
+ID: 
+>>> CREDITS.bin #605 id=0x6935F18C max=26 tags=-
+EN: Bethany Jones:\n
+ID: 
+>>> CREDITS.bin #606 id=0x6935F18D max=20 tags=-
+EN: Lane Keough\n
+ID: 
+>>> CREDITS.bin #607 id=0x69D0D8AF max=15 tags=-
+EN: Anim Ali\n
+ID: 
+>>> CREDITS.bin #608 id=0x6C0125EB max=1 tags=-
+EN: 1
+ID: 
+>>> CREDITS.bin #609 id=0x6CA4FB3B max=1 tags=-
+EN: 1
+ID: 
+>>> CREDITS.bin #610 id=0x6E19EC5B max=1 tags=-
+EN: \n
+ID: 
+>>> CREDITS.bin #611 id=0x6F372113 max=26 tags=-
+EN: Jimmy Hopkins:\n
+ID: 
+>>> CREDITS.bin #612 id=0x6F372114 max=27 tags=-
+EN: Gerry Rosenthal\n
+ID: 
+>>> CREDITS.bin #613 id=0x6F372115 max=20 tags=-
+EN: Gary Smith:\n
+ID: 
+>>> CREDITS.bin #614 id=0x6F372116 max=19 tags=-
+EN: Peter Vack\n
+ID: 
+>>> CREDITS.bin #615 id=0x6F372117 max=26 tags=-
+EN: Pete Kowalski:\n
+ID: 
+>>> CREDITS.bin #616 id=0x6F372118 max=17 tags=-
+EN: Matt Bush\n
+ID: 
+>>> CREDITS.bin #617 id=0x6F372119 max=31 tags=-
+EN: Derby Harrington:\n
+ID: 
+>>> CREDITS.bin #618 id=0x6F37211A max=22 tags=-
+EN: John LaVelle\n
+ID: 
+>>> CREDITS.bin #619 id=0x6F37211B max=27 tags=-
+EN: Johnny Vincent:\n
+ID: 
+>>> CREDITS.bin #620 id=0x6F37211C max=24 tags=-
+EN: Rocco Rosanio\n
+ID: 
+>>> CREDITS.bin #621 id=0x714DE3EC max=19 tags=-
+EN: Dan Houser\n
+ID: 
+>>> CREDITS.bin #622 id=0x722E9BFC max=1 tags=-
+EN: 1
+ID: 
+>>> CREDITS.bin #623 id=0x726B18A4 max=17 tags=-
+EN: Cory Lake\n
+ID: 
+>>> CREDITS.bin #624 id=0x74F95D99 max=1 tags=-
+EN: 1
+ID: 
+>>> CREDITS.bin #625 id=0x76AAB7D3 max=3 tags=-
+EN: 21
+ID: 
+>>> CREDITS.bin #626 id=0x76B42C50 max=1 tags=-
+EN: \n
+ID: 
+>>> CREDITS.bin #627 id=0x77D16108 max=17 tags=-
+EN: Jeff Rosa\n
+ID: 
+>>> CREDITS.bin #628 id=0x785C120D max=1 tags=-
+EN: 1
+ID: 
+>>> CREDITS.bin #629 id=0x79E823E1 max=24 tags=-
+EN: Duncan Shields
+ID: 
+>>> CREDITS.bin #630 id=0x79E823E2 max=27 tags=-
+EN: Joseph Nasrallah
+ID: 
+>>> CREDITS.bin #631 id=0x79E823E3 max=26 tags=-
+EN: Justin Bullard\n
+ID: 
+>>> CREDITS.bin #632 id=0x7AC152CA max=17 tags=-
+EN: Mike Slett
+ID: 
+>>> CREDITS.bin #633 id=0x7AC152CB max=20 tags=-
+EN: Peter Grant\n
+ID: 
+>>> CREDITS.bin #634 id=0x7B26D3AA max=1 tags=-
+EN: 1
+ID: 
+>>> CREDITS.bin #635 id=0x7C1A74B4 max=38 tags=-
+EN: Breogán Zazpe Tejedor
+ID: 
+>>> CREDITS.bin #636 id=0x7C1A74B5 max=22 tags=-
+EN: Carola Berens
+ID: 
+>>> CREDITS.bin #637 id=0x7C1A74B6 max=36 tags=-
+EN: Christopher M Bengner
+ID: 
+>>> CREDITS.bin #638 id=0x7C1A74B7 max=34 tags=-
+EN: Ferruccio Cinquemani
+ID: 
+>>> CREDITS.bin #639 id=0x7C1A74B8 max=43 tags=-
+EN: Gabriel Bienzobas Mauraza
+ID: 
+>>> CREDITS.bin #640 id=0x7C1A74B9 max=27 tags=-
+EN: Nicolas Klimoff\n
+ID: 
+>>> CREDITS.bin #641 id=0x7CD82DE4 max=1 tags=-
+EN: 1
+ID: 
+>>> CREDITS.bin #642 id=0x7F4E6C45 max=24 tags=-
+EN: Sean Macaluso\n
+ID: 
+

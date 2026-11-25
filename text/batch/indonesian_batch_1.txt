@@ -1,0 +1,2183 @@
+; indonesian_batch_1 - 725 baris - file: FRONTEND.bin
+; Baca RULES.md dulu. Aturan lengkap: TRANSLATE.md.
+; Isi HANYA baris 'ID:'. '>>>' dan 'EN:' jangan diubah.
+; 'ID:' kosong = tetap teks Inggris. 'EN:' hanya acuan baca.
+; Tag ~n~ ~i~ ~t~ ~R1~ dan simbol tombol WAJIB dipertahankan.
+; Selesai: serahkan file ini apa adanya ke penggabung.
+
+>>> FRONTEND.bin #0 id=0x00002190 max=3 tags=-
+EN: AM
+ID: 
+>>> FRONTEND.bin #1 id=0x00002486 max=12 tags=-
+EN: general
+ID: 
+>>> FRONTEND.bin #2 id=0x00002487 max=8 tags=-
+EN: fight
+ID: 
+>>> FRONTEND.bin #3 id=0x00002488 max=10 tags=-
+EN: social
+ID: 
+>>> FRONTEND.bin #4 id=0x00002489 max=17 tags=-
+EN: activities
+ID: 
+>>> FRONTEND.bin #5 id=0x0000248A max=8 tags=-
+EN: games
+ID: 
+>>> FRONTEND.bin #6 id=0x0000293D max=3 tags=-
+EN: PM
+ID: 
+>>> FRONTEND.bin #7 id=0x00710629 max=20 tags=-
+EN: Audio Output
+ID: 
+>>> FRONTEND.bin #8 id=0x01335A59 max=19 tags=-
+EN: Load failed
+ID: 
+>>> FRONTEND.bin #9 id=0x01D89B61 max=179 tags=~a~ ~n~ ~rtm~
+EN: ~a~!~n~Not all files on memory card (8MB)(for PlayStation~rtm~2) in MEMORY CARD slot 1 could be deleted
+ID: 
+>>> FRONTEND.bin #10 id=0x01FA5084 max=12 tags=~i~ ~i~
+EN: ~i~/~i~
+ID: 
+>>> FRONTEND.bin #11 id=0x01FBDDC4 max=17 tags=-
+EN: Accelerate
+ID: 
+>>> FRONTEND.bin #12 id=0x0286A881 max=10 tags=-
+EN: Sprint
+ID: 
+>>> FRONTEND.bin #13 id=0x0353871B max=36 tags=-
+EN: No Pictures Available
+ID: 
+>>> FRONTEND.bin #14 id=0x0353872D max=29 tags=-
+EN: No Pictures Saved
+ID: 
+>>> FRONTEND.bin #15 id=0x04B5F882 max=26 tags=-
+EN: mission objects
+ID: 
+>>> FRONTEND.bin #16 id=0x058DB78C max=13 tags=-
+EN: Dismount
+ID: 
+>>> FRONTEND.bin #17 id=0x059C5A0D max=29 tags=~i~ ~z~ ~z~ ~z~
+EN: ~i~ d ~z~:~z~:~z~
+ID: 
+>>> FRONTEND.bin #18 id=0x05E868FD max=10 tags=-
+EN: Winter
+ID: 
+>>> FRONTEND.bin #19 id=0x063FD38D max=22 tags=-
+EN: Format failed
+ID: 
+>>> FRONTEND.bin #20 id=0x06EB9BE1 max=6 tags=-
+EN: Back
+ID: 
+>>> FRONTEND.bin #21 id=0x073F5AA1 max=10 tags=-
+EN: Unused
+ID: 
+>>> FRONTEND.bin #22 id=0x0791E21D max=43 tags=~n~
+EN: Show Tasks /~n~Objectives
+ID: 
+>>> FRONTEND.bin #23 id=0x07EE6A16 max=5 tags=-
+EN: OFF
+ID: 
+>>> FRONTEND.bin #24 id=0x07EF7937 max=19 tags=-
+EN: Save File 1
+ID: 
+>>> FRONTEND.bin #25 id=0x07EF7938 max=19 tags=-
+EN: Save File 2
+ID: 
+>>> FRONTEND.bin #26 id=0x07EF7939 max=19 tags=-
+EN: Save File 3
+ID: 
+>>> FRONTEND.bin #27 id=0x07EF793A max=19 tags=-
+EN: Save File 4
+ID: 
+>>> FRONTEND.bin #28 id=0x07EF793B max=19 tags=-
+EN: Save File 5
+ID: 
+>>> FRONTEND.bin #29 id=0x07EF793C max=19 tags=-
+EN: Save File 6
+ID: 
+>>> FRONTEND.bin #30 id=0x07EF793D max=19 tags=-
+EN: Save File 7
+ID: 
+>>> FRONTEND.bin #31 id=0x07EF793E max=19 tags=-
+EN: Save File 8
+ID: 
+>>> FRONTEND.bin #32 id=0x07F107FA max=5 tags=-
+EN: Yes
+ID: 
+>>> FRONTEND.bin #33 id=0x081CACDA max=43 tags=~n~
+EN: Show Tasks /~n~Objectives
+ID: 
+>>> FRONTEND.bin #34 id=0x08CC1971 max=6 tags=-
+EN: Mono
+ID: 
+>>> FRONTEND.bin #35 id=0x08CC1977 max=10 tags=-
+EN: Stereo
+ID: 
+>>> FRONTEND.bin #36 id=0x0912E1A7 max=10 tags=-
+EN: Unused
+ID: 
+>>> FRONTEND.bin #37 id=0x097264DB max=6 tags=-
+EN: Fall
+ID: 
+>>> FRONTEND.bin #38 id=0x099DAC64 max=19 tags=~R3~
+EN: ~R3~ Crouch
+ID: 
+>>> FRONTEND.bin #39 id=0x09B2BF88 max=12 tags=-
+EN: General
+ID: 
+>>> FRONTEND.bin #40 id=0x09B2BF89 max=15 tags=-
+EN: Vandalism
+ID: 
+>>> FRONTEND.bin #41 id=0x09B2BF8A max=8 tags=-
+EN: Props
+ID: 
+>>> FRONTEND.bin #42 id=0x09B2BF8B max=20 tags=-
+EN: Collectibles
+ID: 
+>>> FRONTEND.bin #43 id=0x09B2BF8C max=26 tags=-
+EN: Objects & Items
+ID: 
+>>> FRONTEND.bin #44 id=0x09B2BF8D max=8 tags=-
+EN: Bikes
+ID: 
+>>> FRONTEND.bin #45 id=0x09B2BF8E max=22 tags=-
+EN: Go-Kart Races
+ID: 
+>>> FRONTEND.bin #46 id=0x09B2BF8F max=8 tags=-
+EN: Shops
+ID: 
+>>> FRONTEND.bin #47 id=0x09B2BF90 max=10 tags=-
+EN: Pranks
+ID: 
+>>> FRONTEND.bin #48 id=0x09B2BF91 max=22 tags=-
+EN: Neighborhoods
+ID: 
+>>> FRONTEND.bin #49 id=0x09B30291 max=27 tags=-
+EN: General Fighting
+ID: 
+>>> FRONTEND.bin #50 id=0x09B30292 max=27 tags=-
+EN: Unarmed Fighting
+ID: 
+>>> FRONTEND.bin #51 id=0x09B30293 max=26 tags=-
+EN: Weapon Fighting
+ID: 
+>>> FRONTEND.bin #52 id=0x09B3459A max=12 tags=-
+EN: Romance
+ID: 
+>>> FRONTEND.bin #53 id=0x09B3459B max=33 tags=-
+EN: Social Interactions
+ID: 
+>>> FRONTEND.bin #54 id=0x09B3459C max=15 tags=-
+EN: Authority
+ID: 
+>>> FRONTEND.bin #55 id=0x09B388A3 max=12 tags=-
+EN: Classes
+ID: 
+>>> FRONTEND.bin #56 id=0x09B388A4 max=6 tags=-
+EN: Jobs
+ID: 
+>>> FRONTEND.bin #57 id=0x09B388A5 max=17 tags=-
+EN: Bike Races
+ID: 
+>>> FRONTEND.bin #58 id=0x09B388A6 max=24 tags=-
+EN: Boxing Matches
+ID: 
+>>> FRONTEND.bin #59 id=0x09B388A7 max=19 tags=-
+EN: Photography
+ID: 
+>>> FRONTEND.bin #60 id=0x09B388A8 max=12 tags=-
+EN: Tagging
+ID: 
+>>> FRONTEND.bin #61 id=0x09B388A9 max=12 tags=-
+EN: Lockers
+ID: 
+>>> FRONTEND.bin #62 id=0x09B3CBAC max=15 tags=-
+EN: Dodgeball
+ID: 
+>>> FRONTEND.bin #63 id=0x09B3CBAE max=13 tags=-
+EN: Keep-ups
+ID: 
+>>> FRONTEND.bin #64 id=0x09B3CBAF max=27 tags=-
+EN: Penalty Shootout
+ID: 
+>>> FRONTEND.bin #65 id=0x09B3CBB0 max=12 tags=-
+EN: Errands
+ID: 
+>>> FRONTEND.bin #66 id=0x09B3CBB1 max=20 tags=-
+EN: Arcade Games
+ID: 
+>>> FRONTEND.bin #67 id=0x09B3CBB2 max=13 tags=-
+EN: Carnival
+ID: 
+>>> FRONTEND.bin #68 id=0x0A887D30 max=6 tags=-
+EN: None
+ID: 
+>>> FRONTEND.bin #69 id=0x0B9C6988 max=10 tags=-
+EN: Medium
+ID: 
+>>> FRONTEND.bin #70 id=0x0BC92576 max=3 tags=-
+EN: No
+ID: 
+>>> FRONTEND.bin #71 id=0x0BC925F8 max=3 tags=-
+EN: ON
+ID: 
+>>> FRONTEND.bin #72 id=0x0D8E9634 max=31 tags=-
+EN: Cycle Weapon Right
+ID: 
+>>> FRONTEND.bin #73 id=0x0DD0FCEC max=274 tags=~rtm~ ~n~ ~i~
+EN: Insufficient space to save a picture on memory card (8MB)(for PlayStation~rtm~2) in MEMORY CARD slot 1.~n~At least ~i~KB of space is required to save a photo.
+ID: 
+>>> FRONTEND.bin #74 id=0x0E1960F1 max=31 tags=-
+EN: Cycle Weapon Right
+ID: 
+>>> FRONTEND.bin #75 id=0x0E2CD79D max=15 tags=-
+EN: INVENTORY
+ID: 
+>>> FRONTEND.bin #76 id=0x0E2DDD14 max=5 tags=-
+EN: map
+ID: 
+>>> FRONTEND.bin #77 id=0x0E2E6AD7 max=12 tags=-
+EN: OPTIONS
+ID: 
+>>> FRONTEND.bin #78 id=0x0E2F7156 max=1 tags=-
+EN: :
+ID: 
+>>> FRONTEND.bin #79 id=0x0EAB2749 max=13 tags=-
+EN: Greasers
+ID: 
+>>> FRONTEND.bin #80 id=0x0F058845 max=222 tags=~rtm~ ~n~ ~i~
+EN: No memory card (8MB)(for PlayStation~rtm~2) in MEMORY CARD slot 1.~n~At least ~i~KB of free space is required to save game data.
+ID: 
+>>> FRONTEND.bin #81 id=0x0F05884F max=280 tags=~rtm~ ~n~ ~i~
+EN: Insufficient space to save a new game on memory card (8MB)(for PlayStation~rtm~2) in MEMORY CARD slot 1.~n~At least ~i~KB of space is required to save game data.
+ID: 
+>>> FRONTEND.bin #82 id=0x0F058855 max=180 tags=~rtm~
+EN: No save data for this game is present on memory card (8MB)(for PlayStation~rtm~2) in MEMORY CARD slot 1.
+ID: 
+>>> FRONTEND.bin #83 id=0x1001F99E max=12 tags=-
+EN: CONTENT
+ID: 
+>>> FRONTEND.bin #84 id=0x1019ACF4 max=10 tags=~f~
+EN: ~f~ km
+ID: 
+>>> FRONTEND.bin #85 id=0x1037924F max=10 tags=-
+EN: Unused
+ID: 
+>>> FRONTEND.bin #86 id=0x107E18E6 max=26 tags=-
+EN: No Collectibles
+ID: 
+>>> FRONTEND.bin #87 id=0x1129119C max=99 tags=~o~ ~dup~ ~dright~ ~ddown~ ~dleft~ ~t~
+EN: ~o~ Retry  ~dup~~dright~~ddown~~dleft~ Navigate  ~t~ Exit
+ID: 
+>>> FRONTEND.bin #88 id=0x11BE7242 max=293 tags=~a~ ~n~ ~nbsp~ ~rtm~ ~i~
+EN: ~a~!~n~There is insufficient space on the memory card (8MB)(for~nbsp~PlayStation~rtm~2) in MEMORY CARD slot 1.  An additional ~i~KB is required to create a further save.
+ID: 
+>>> FRONTEND.bin #89 id=0x120A4AC1 max=36 tags=~n~
+EN: Weapon Fire /~n~Punch
+ID: 
+>>> FRONTEND.bin #90 id=0x126CE82D max=80 tags=~dup~ ~dright~ ~ddown~ ~dleft~ ~t~
+EN: ~dup~~dright~~ddown~~dleft~ Navigate  ~t~ Back
+ID: 
+>>> FRONTEND.bin #91 id=0x1295157E max=19 tags=-
+EN: Weapon Fire
+ID: 
+>>> FRONTEND.bin #92 id=0x13094CC7 max=156 tags=~n~
+EN: All unsaved progress in your current game will be lost.~n~Do you wish to restart the game?
+ID: 
+>>> FRONTEND.bin #93 id=0x13354126 max=26 tags=~z~ ~z~ ~z~ ~a~
+EN: ~z~:~z~:~z~ ~a~
+ID: 
+>>> FRONTEND.bin #94 id=0x133541AB max=19 tags=~z~ ~z~ ~z~
+EN: ~z~:~z~:~z~
+ID: 
+>>> FRONTEND.bin #95 id=0x133D9101 max=10 tags=-
+EN: Spring
+ID: 
+>>> FRONTEND.bin #96 id=0x13D06B8B max=12 tags=~i~ ~i~
+EN: ~i~/~i~
+ID: 
+>>> FRONTEND.bin #97 id=0x13EF6271 max=140 tags=~n~
+EN: All settings will be restored to their default values.~n~Do you wish to continue?
+ID: 
+>>> FRONTEND.bin #98 id=0x14803AF4 max=46 tags=-
+EN: Chemistry set fire crackers
+ID: 
+>>> FRONTEND.bin #99 id=0x14803AF5 max=43 tags=-
+EN: Chemistry set stink bombs
+ID: 
+>>> FRONTEND.bin #100 id=0x14803AF6 max=48 tags=-
+EN: Chemistry set itching powder
+ID: 
+>>> FRONTEND.bin #101 id=0x14803AF7 max=40 tags=-
+EN: Full ammo chemistry set
+ID: 
+>>> FRONTEND.bin #102 id=0x14803AF8 max=40 tags=-
+EN: Unlimited chemistry set
+ID: 
+>>> FRONTEND.bin #103 id=0x1651112D max=80 tags=~dup~ ~dright~ ~ddown~ ~dleft~ ~t~
+EN: ~dup~~dright~~ddown~~dleft~ Navigate  ~t~ Back
+ID: 
+>>> FRONTEND.bin #104 id=0x1A9C16AD max=8 tags=-
+EN: gifts
+ID: 
+>>> FRONTEND.bin #105 id=0x1ABEA0DA max=10 tags=-
+EN: STATUS
+ID: 
+>>> FRONTEND.bin #106 id=0x1AF6BA19 max=19 tags=-
+EN: Photography
+ID: 
+>>> FRONTEND.bin #107 id=0x1B1396E6 max=10 tags=-
+EN: Unused
+ID: 
+>>> FRONTEND.bin #108 id=0x1B60DC31 max=80 tags=~dup~ ~dright~ ~ddown~ ~dleft~ ~t~
+EN: ~dup~~dright~~ddown~~dleft~ Navigate  ~t~ Back
+ID: 
+>>> FRONTEND.bin #109 id=0x1BC78F82 max=121 tags=~x~ ~o~ ~dup~ ~dright~ ~ddown~ ~dleft~ ~t~
+EN: ~x~ Choose  ~o~ Delete  ~dup~~dright~~ddown~~dleft~ Navigate  ~t~ Back
+ID: 
+>>> FRONTEND.bin #110 id=0x1BC78F8C max=80 tags=~dup~ ~dright~ ~ddown~ ~dleft~ ~t~
+EN: ~dup~~dright~~ddown~~dleft~ Navigate  ~t~ Back
+ID: 
+>>> FRONTEND.bin #111 id=0x1BC78F90 max=99 tags=~o~ ~dup~ ~dright~ ~ddown~ ~dleft~ ~t~
+EN: ~o~ Retry  ~dup~~dright~~ddown~~dleft~ Navigate  ~t~ Back
+ID: 
+>>> FRONTEND.bin #112 id=0x1F0FBFEA max=20 tags=-
+EN: ????????????
+ID: 
+>>> FRONTEND.bin #113 id=0x1F3509F5 max=12 tags=-
+EN: Bullies
+ID: 
+>>> FRONTEND.bin #114 id=0x1F6BA99F max=97 tags=~x~ ~dup~ ~dright~ ~ddown~ ~dleft~ ~t~
+EN: ~x~ Load  ~dup~~dright~~ddown~~dleft~ Navigate  ~t~ Back
+ID: 
+>>> FRONTEND.bin #115 id=0x2050A042 max=10 tags=-
+EN: Unused
+ID: 
+>>> FRONTEND.bin #116 id=0x2162EB5E max=19 tags=-
+EN: Save failed
+ID: 
+>>> FRONTEND.bin #117 id=0x2211F1B8 max=10 tags=-
+EN: Scroll
+ID: 
+>>> FRONTEND.bin #118 id=0x22781D6B max=34 tags=-
+EN: Show Secondary Tasks
+ID: 
+>>> FRONTEND.bin #119 id=0x2302E828 max=34 tags=-
+EN: Show Secondary Tasks
+ID: 
+>>> FRONTEND.bin #120 id=0x234231AE max=31 tags=-
+EN: Delete successful.
+ID: 
+>>> FRONTEND.bin #121 id=0x25012CD9 max=102 tags=~x~ ~dup~ ~dright~ ~ddown~ ~dleft~ ~t~
+EN: ~x~ Choose  ~dup~~dright~~ddown~~dleft~ Navigate   ~t~ Back
+ID: 
+>>> FRONTEND.bin #122 id=0x25075376 max=29 tags=-
+EN: 25% kissing bonus
+ID: 
+>>> FRONTEND.bin #123 id=0x25075377 max=29 tags=-
+EN: 50% kissing bonus
+ID: 
+>>> FRONTEND.bin #124 id=0x25075378 max=29 tags=-
+EN: 75% kissing bonus
+ID: 
+>>> FRONTEND.bin #125 id=0x25075379 max=31 tags=-
+EN: 100% kissing bonus
+ID: 
+>>> FRONTEND.bin #126 id=0x2507537A max=52 tags=-
+EN: Don't need gifts to kiss girls
+ID: 
+>>> FRONTEND.bin #127 id=0x25A844BD max=31 tags=-
+EN: No Mission Objects
+ID: 
+>>> FRONTEND.bin #128 id=0x25D6F6C2 max=13 tags=-
+EN: Headbutt
+ID: 
+>>> FRONTEND.bin #129 id=0x25D6F6C3 max=41 tags=-
+EN: Good projectile accuracy
+ID: 
+>>> FRONTEND.bin #130 id=0x25D6F6C4 max=36 tags=-
+EN: Take down knee strike
+ID: 
+>>> FRONTEND.bin #131 id=0x25D6F6C5 max=45 tags=-
+EN: Better projectile accuracy
+ID: 
+>>> FRONTEND.bin #132 id=0x25D6F6C6 max=41 tags=-
+EN: Best projectile accuracy
+ID: 
+>>> FRONTEND.bin #133 id=0x262A990C max=26 tags=-
+EN: Game Completion
+ID: 
+>>> FRONTEND.bin #134 id=0x262A990D max=31 tags=-
+EN: Missions Completed
+ID: 
+>>> FRONTEND.bin #135 id=0x262A990E max=20 tags=-
+EN: Money Earned
+ID: 
+>>> FRONTEND.bin #136 id=0x262A990F max=38 tags=-
+EN: Room Trophies Unlocked
+ID: 
+>>> FRONTEND.bin #137 id=0x262A9910 max=19 tags=-
+EN: Time Played
+ID: 
+>>> FRONTEND.bin #138 id=0x262A9911 max=20 tags=-
+EN: Times Busted
+ID: 
+>>> FRONTEND.bin #139 id=0x262A9912 max=27 tags=-
+EN: Times Passed Out
+ID: 
+>>> FRONTEND.bin #140 id=0x262A9913 max=45 tags=-
+EN: Distance Travelled On Foot
+ID: 
+>>> FRONTEND.bin #141 id=0x262A9914 max=45 tags=-
+EN: Distance Travelled On Bike
+ID: 
+>>> FRONTEND.bin #142 id=0x262A9915 max=50 tags=-
+EN: Distance Travelled On Go Kart
+ID: 
+>>> FRONTEND.bin #143 id=0x262A998F max=46 tags=-
+EN: Distance Travelled On Moped
+ID: 
+>>> FRONTEND.bin #144 id=0x262A9990 max=53 tags=-
+EN: Distance Travelled On Lawnmower
+ID: 
+>>> FRONTEND.bin #145 id=0x262A9991 max=22 tags=-
+EN: Distance Swam
+ID: 
+>>> FRONTEND.bin #146 id=0x262A9992 max=27 tags=-
+EN: Times Tattled On
+ID: 
+>>> FRONTEND.bin #147 id=0x262A9993 max=48 tags=-
+EN: Times Slipped On Banana Skin
+ID: 
+>>> FRONTEND.bin #148 id=0x262A9994 max=41 tags=-
+EN: Times Slipped On Marbles
+ID: 
+>>> FRONTEND.bin #149 id=0x262A9995 max=40 tags=-
+EN: Mascot Dances Attempted
+ID: 
+>>> FRONTEND.bin #150 id=0x262A9996 max=40 tags=-
+EN: Mascot Dances Completed
+ID: 
+>>> FRONTEND.bin #151 id=0x262A9997 max=36 tags=-
+EN: Mascot Dance Accuracy
+ID: 
+>>> FRONTEND.bin #152 id=0x262A9998 max=17 tags=-
+EN: Hit By Car
+ID: 
+>>> FRONTEND.bin #153 id=0x262A9A12 max=33 tags=-
+EN: Food Fights Started
+ID: 
+>>> FRONTEND.bin #154 id=0x262A9A13 max=40 tags=-
+EN: Snowball Fights Started
+ID: 
+>>> FRONTEND.bin #155 id=0x262A9A14 max=24 tags=-
+EN: Windows Broken
+ID: 
+>>> FRONTEND.bin #156 id=0x262A9A15 max=24 tags=-
+EN: Plants Smashed
+ID: 
+>>> FRONTEND.bin #157 id=0x262A9A16 max=17 tags=-
+EN: Cars Egged
+ID: 
+>>> FRONTEND.bin #158 id=0x262A9A17 max=41 tags=-
+EN: Fire Crackers In Toilets
+ID: 
+>>> FRONTEND.bin #159 id=0x262A9A18 max=20 tags=-
+EN: Cars Damaged
+ID: 
+>>> FRONTEND.bin #160 id=0x262A9A19 max=29 tags=-
+EN: Mailboxes Smashed
+ID: 
+>>> FRONTEND.bin #161 id=0x262A9A1A max=31 tags=-
+EN: Trash Bins Smashed
+ID: 
+>>> FRONTEND.bin #162 id=0x262A9A1B max=33 tags=-
+EN: Gravestones Smashed
+ID: 
+>>> FRONTEND.bin #163 id=0x262A9A95 max=27 tags=-
+EN: Pumpkins Smashed
+ID: 
+>>> FRONTEND.bin #164 id=0x262A9A96 max=24 tags=-
+EN: Gnomes Smashed
+ID: 
+>>> FRONTEND.bin #165 id=0x262A9A97 max=24 tags=-
+EN: Crates Smashed
+ID: 
+>>> FRONTEND.bin #166 id=0x262A9A99 max=55 tags=-
+EN: Total Value Of Destroyed Objects
+ID: 
+>>> FRONTEND.bin #167 id=0x262A9A9A max=20 tags=-
+EN: Times Hidden
+ID: 
+>>> FRONTEND.bin #168 id=0x262A9A9B max=31 tags=-
+EN: Times Using Toilet
+ID: 
+>>> FRONTEND.bin #169 id=0x262A9A9C max=31 tags=-
+EN: Times Using Urinal
+ID: 
+>>> FRONTEND.bin #170 id=0x262A9A9D max=31 tags=-
+EN: Fire Alarms Pulled
+ID: 
+>>> FRONTEND.bin #171 id=0x262A9B18 max=22 tags=-
+EN: Wedgies Given
+ID: 
+>>> FRONTEND.bin #172 id=0x262A9B19 max=24 tags=-
+EN: Swirlies Given
+ID: 
+>>> FRONTEND.bin #173 id=0x262A9B1A max=43 tags=-
+EN: People Stuffed In Lockers
+ID: 
+>>> FRONTEND.bin #174 id=0x262A9B1B max=38 tags=-
+EN: People Stuffed In Bins
+ID: 
+>>> FRONTEND.bin #175 id=0x262A9B1C max=36 tags=-
+EN: Transistors Collected
+ID: 
+>>> FRONTEND.bin #176 id=0x262A9B1D max=38 tags=-
+EN: Rubber Bands Collected
+ID: 
+>>> FRONTEND.bin #177 id=0x262A9B1E max=27 tags=-
+EN: Chocolates Found
+ID: 
+>>> FRONTEND.bin #178 id=0x262A9B1F max=33 tags=-
+EN: Chocolates Obtained
+ID: 
+>>> FRONTEND.bin #179 id=0x262A9B20 max=22 tags=-
+EN: Flowers Found
+ID: 
+>>> FRONTEND.bin #180 id=0x262A9B21 max=27 tags=-
+EN: Flowers Obtained
+ID: 
+>>> FRONTEND.bin #181 id=0x262A9B9B max=59 tags=-
+EN: Grottos & Gremlins Cards Collected
+ID: 
+>>> FRONTEND.bin #182 id=0x262A9B9C max=40 tags=-
+EN: Clothing Items Acquired
+ID: 
+>>> FRONTEND.bin #183 id=0x262A9B9D max=19 tags=-
+EN: Sodas Drank
+ID: 
+>>> FRONTEND.bin #184 id=0x262A9B9E max=26 tags=-
+EN: Frisbees Thrown
+ID: 
+>>> FRONTEND.bin #185 id=0x262A9B9F max=34 tags=-
+EN: Basketballs Dribbled
+ID: 
+>>> FRONTEND.bin #186 id=0x262A9BA0 max=33 tags=-
+EN: Soccer Balls Kicked
+ID: 
+>>> FRONTEND.bin #187 id=0x262A9BA1 max=27 tags=-
+EN: Footballs Thrown
+ID: 
+>>> FRONTEND.bin #188 id=0x262A9BA2 max=50 tags=-
+EN: Facts Gained From World Globe
+ID: 
+>>> FRONTEND.bin #189 id=0x262A9BA3 max=33 tags=-
+EN: Favorite Bike Model
+ID: 
+>>> FRONTEND.bin #190 id=0x262A9BA4 max=20 tags=-
+EN: Bikes Jacked
+ID: 
+>>> FRONTEND.bin #191 id=0x262A9C1E max=36 tags=-
+EN: Times Crashed On Bike
+ID: 
+>>> FRONTEND.bin #192 id=0x262A9C1F max=26 tags=-
+EN: Pushed Off Bike
+ID: 
+>>> FRONTEND.bin #193 id=0x262A9C20 max=13 tags=-
+EN: Wheelies
+ID: 
+>>> FRONTEND.bin #194 id=0x262A9C23 max=29 tags=-
+EN: Bike Garages Used
+ID: 
+>>> FRONTEND.bin #195 id=0x262A9C25 max=34 tags=-
+EN: Carnival Races Raced
+ID: 
+>>> FRONTEND.bin #196 id=0x262A9C26 max=31 tags=-
+EN: Carnival Races Won
+ID: 
+>>> FRONTEND.bin #197 id=0x262A9C27 max=33 tags=-
+EN: Carnival Races Lost
+ID: 
+>>> FRONTEND.bin #198 id=0x262A9CA1 max=31 tags=-
+EN: Street Races Raced
+ID: 
+>>> FRONTEND.bin #199 id=0x262A9CA2 max=27 tags=-
+EN: Street Races Won
+ID: 
+>>> FRONTEND.bin #200 id=0x262A9CA3 max=29 tags=-
+EN: Street Races Lost
+ID: 
+>>> FRONTEND.bin #201 id=0x262A9CA4 max=34 tags=-
+EN: Money Spent on Bikes
+ID: 
+>>> FRONTEND.bin #202 id=0x262A9CA5 max=55 tags=-
+EN: Money Spent In The General Store
+ID: 
+>>> FRONTEND.bin #203 id=0x262A9CA6 max=40 tags=-
+EN: Money Spent On Clothing
+ID: 
+>>> FRONTEND.bin #204 id=0x262A9CA7 max=52 tags=-
+EN: Money Spent In The Comic Store
+ID: 
+>>> FRONTEND.bin #205 id=0x262A9CA8 max=40 tags=-
+EN: Money Spent On Haircuts
+ID: 
+>>> FRONTEND.bin #206 id=0x262A9CA9 max=38 tags=-
+EN: Money Spent On Tattoos
+ID: 
+>>> FRONTEND.bin #207 id=0x262A9CAA max=26 tags=-
+EN: Items Purchased
+ID: 
+>>> FRONTEND.bin #208 id=0x262A9D24 max=26 tags=-
+EN: Bikes Purchased
+ID: 
+>>> FRONTEND.bin #209 id=0x262A9D25 max=41 tags=-
+EN: Clothing Items Purchased
+ID: 
+>>> FRONTEND.bin #210 id=0x262A9D26 max=31 tags=-
+EN: Haircuts Purchased
+ID: 
+>>> FRONTEND.bin #211 id=0x262A9D27 max=29 tags=-
+EN: Tattoos Purchased
+ID: 
+>>> FRONTEND.bin #212 id=0x262A9D28 max=33 tags=-
+EN: Water Balloons Made
+ID: 
+>>> FRONTEND.bin #213 id=0x262A9D29 max=36 tags=-
+EN: Water Balloons Thrown
+ID: 
+>>> FRONTEND.bin #214 id=0x262A9D2A max=31 tags=-
+EN: Water Balloon Hits
+ID: 
+>>> FRONTEND.bin #215 id=0x262A9D2B max=38 tags=-
+EN: Water Balloon Accuracy
+ID: 
+>>> FRONTEND.bin #216 id=0x262A9D2C max=38 tags=-
+EN: Itching Powders Thrown
+ID: 
+>>> FRONTEND.bin #217 id=0x262A9D2D max=33 tags=-
+EN: Itching Powder Hits
+ID: 
+>>> FRONTEND.bin #218 id=0x262A9DA7 max=40 tags=-
+EN: Itching Powder Accuracy
+ID: 
+>>> FRONTEND.bin #219 id=0x262A9DA8 max=31 tags=-
+EN: Stink Bombs Thrown
+ID: 
+>>> FRONTEND.bin #220 id=0x262A9DA9 max=26 tags=-
+EN: Stink Bomb Hits
+ID: 
+>>> FRONTEND.bin #221 id=0x262A9DAA max=33 tags=-
+EN: Stink Bomb Accuracy
+ID: 
+>>> FRONTEND.bin #222 id=0x262A9DAB max=31 tags=-
+EN: Kick Me Signs Used
+ID: 
+>>> FRONTEND.bin #223 id=0x262A9DAC max=26 tags=-
+EN: Marbles Dropped
+ID: 
+>>> FRONTEND.bin #224 id=0x262A9DAD max=46 tags=-
+EN: People Tripped With Marbles
+ID: 
+>>> FRONTEND.bin #225 id=0x262A9DAE max=24 tags=-
+EN: Marble Success
+ID: 
+>>> FRONTEND.bin #226 id=0x262A9DAF max=34 tags=-
+EN: Banana Skins Dropped
+ID: 
+>>> FRONTEND.bin #227 id=0x262A9DB0 max=52 tags=-
+EN: People Tripped By Banana Skins
+ID: 
+>>> FRONTEND.bin #228 id=0x262ADC15 max=34 tags=-
+EN: Banana Skin Accuracy
+ID: 
+>>> FRONTEND.bin #229 id=0x262ADC17 max=31 tags=-
+EN: Volcano 4000s Used
+ID: 
+>>> FRONTEND.bin #230 id=0x262ADC18 max=60 tags=-
+EN: People Knocked Down By Volcano 4000
+ID: 
+>>> FRONTEND.bin #231 id=0x262ADC19 max=36 tags=-
+EN: Volcano 4000 Accuracy
+ID: 
+>>> FRONTEND.bin #232 id=0x262ADC1A max=33 tags=-
+EN: Save Zones Unlocked
+ID: 
+>>> FRONTEND.bin #233 id=0x262ADC1B max=31 tags=-
+EN: People Knocked Out
+ID: 
+>>> FRONTEND.bin #234 id=0x262ADC1C max=29 tags=-
+EN: Times Knocked Out
+ID: 
+>>> FRONTEND.bin #235 id=0x262ADC1D max=40 tags=-
+EN: Fighting Moves Unlocked
+ID: 
+>>> FRONTEND.bin #236 id=0x262ADC1E max=29 tags=-
+EN: Nerds Knocked Out
+ID: 
+>>> FRONTEND.bin #237 id=0x262ADC98 max=34 tags=-
+EN: Knocked Out By Nerds
+ID: 
+>>> FRONTEND.bin #238 id=0x262ADC99 max=27 tags=-
+EN: Success vs Nerds
+ID: 
+>>> FRONTEND.bin #239 id=0x262ADC9A max=33 tags=-
+EN: Bullies Knocked Out
+ID: 
+>>> FRONTEND.bin #240 id=0x262ADC9B max=38 tags=-
+EN: Knocked Out By Bullies
+ID: 
+>>> FRONTEND.bin #241 id=0x262ADC9C max=31 tags=-
+EN: Success vs Bullies
+ID: 
+>>> FRONTEND.bin #242 id=0x262ADC9D max=29 tags=-
+EN: Preps Knocked Out
+ID: 
+>>> FRONTEND.bin #243 id=0x262ADC9E max=33 tags=-
+EN: Knocked Out By Prep
+ID: 
+>>> FRONTEND.bin #244 id=0x262ADC9F max=27 tags=-
+EN: Success vs Preps
+ID: 
+>>> FRONTEND.bin #245 id=0x262ADCA0 max=34 tags=-
+EN: Greasers Knocked Out
+ID: 
+>>> FRONTEND.bin #246 id=0x262ADCA1 max=38 tags=-
+EN: Knocked Out By Greaser
+ID: 
+>>> FRONTEND.bin #247 id=0x262ADD1B max=33 tags=-
+EN: Success vs Greasers
+ID: 
+>>> FRONTEND.bin #248 id=0x262ADD1C max=29 tags=-
+EN: Jocks Knocked Out
+ID: 
+>>> FRONTEND.bin #249 id=0x262ADD1D max=33 tags=-
+EN: Knocked Out By Jock
+ID: 
+>>> FRONTEND.bin #250 id=0x262ADD1E max=27 tags=-
+EN: Success vs Jocks
+ID: 
+>>> FRONTEND.bin #251 id=0x262ADD1F max=33 tags=-
+EN: Townies Knocked Out
+ID: 
+>>> FRONTEND.bin #252 id=0x262ADD20 max=36 tags=-
+EN: Knocked Out By Townie
+ID: 
+>>> FRONTEND.bin #253 id=0x262ADD21 max=31 tags=-
+EN: Success vs Townies
+ID: 
+>>> FRONTEND.bin #254 id=0x262ADD22 max=34 tags=-
+EN: Prefects Knocked Out
+ID: 
+>>> FRONTEND.bin #255 id=0x262ADD23 max=29 tags=-
+EN: Busted By Prefect
+ID: 
+>>> FRONTEND.bin #256 id=0x262ADD24 max=33 tags=-
+EN: Success vs Prefects
+ID: 
+>>> FRONTEND.bin #257 id=0x262ADD9F max=19 tags=-
+EN: Rats Killed
+ID: 
+>>> FRONTEND.bin #258 id=0x262ADDA1 max=22 tags=-
+EN: Times Slapped
+ID: 
+>>> FRONTEND.bin #259 id=0x262ADDA2 max=41 tags=-
+EN: Times Kicked In The Nuts
+ID: 
+>>> FRONTEND.bin #260 id=0x262ADDA3 max=24 tags=-
+EN: Punches Thrown
+ID: 
+>>> FRONTEND.bin #261 id=0x262ADDA4 max=19 tags=-
+EN: Punches Hit
+ID: 
+>>> FRONTEND.bin #262 id=0x262ADDA5 max=24 tags=-
+EN: Punch Accuracy
+ID: 
+>>> FRONTEND.bin #263 id=0x262ADDA6 max=26 tags=-
+EN: Kicks Attempted
+ID: 
+>>> FRONTEND.bin #264 id=0x262ADDA7 max=20 tags=-
+EN: Kicks Landed
+ID: 
+>>> FRONTEND.bin #265 id=0x262ADE21 max=24 tags=-
+EN: Kicks Accuracy
+ID: 
+>>> FRONTEND.bin #266 id=0x262ADE22 max=31 tags=-
+EN: Grapples Attempted
+ID: 
+>>> FRONTEND.bin #267 id=0x262ADE23 max=33 tags=-
+EN: Successful Grapples
+ID: 
+>>> FRONTEND.bin #268 id=0x262ADE24 max=27 tags=-
+EN: Grapple Accuracy
+ID: 
+>>> FRONTEND.bin #269 id=0x262ADE26 max=34 tags=-
+EN: Melee Weapon Attacks
+ID: 
+>>> FRONTEND.bin #270 id=0x262ADE27 max=29 tags=-
+EN: Melee Weapon Hits
+ID: 
+>>> FRONTEND.bin #271 id=0x262ADE28 max=24 tags=-
+EN: Melee Accuracy
+ID: 
+>>> FRONTEND.bin #272 id=0x262ADE2A max=29 tags=-
+EN: Projectiles Fired
+ID: 
+>>> FRONTEND.bin #273 id=0x262ADEA4 max=27 tags=-
+EN: Projectiles Hits
+ID: 
+>>> FRONTEND.bin #274 id=0x262ADEA5 max=33 tags=-
+EN: Projectile Accuracy
+ID: 
+>>> FRONTEND.bin #275 id=0x262ADEA7 max=40 tags=-
+EN: Fire Crackers Collected
+ID: 
+>>> FRONTEND.bin #276 id=0x262ADEA8 max=34 tags=-
+EN: Fire Crackers Thrown
+ID: 
+>>> FRONTEND.bin #277 id=0x262ADEA9 max=29 tags=-
+EN: Fire Cracker Hits
+ID: 
+>>> FRONTEND.bin #278 id=0x262ADEAA max=36 tags=-
+EN: Fire Cracker Accuracy
+ID: 
+>>> FRONTEND.bin #279 id=0x262ADEAB max=26 tags=-
+EN: Spuds Collected
+ID: 
+>>> FRONTEND.bin #280 id=0x262ADEAC max=24 tags=-
+EN: Spud Gun Fired
+ID: 
+>>> FRONTEND.bin #281 id=0x262ADEAD max=22 tags=-
+EN: Spud Gun Hits
+ID: 
+>>> FRONTEND.bin #282 id=0x262ADF27 max=29 tags=-
+EN: Spud Gun Accuracy
+ID: 
+>>> FRONTEND.bin #283 id=0x262ADF28 max=24 tags=-
+EN: Eggs Collected
+ID: 
+>>> FRONTEND.bin #284 id=0x262ADF29 max=19 tags=-
+EN: Eggs Thrown
+ID: 
+>>> FRONTEND.bin #285 id=0x262ADF2A max=13 tags=-
+EN: Egg Hits
+ID: 
+>>> FRONTEND.bin #286 id=0x262ADF2B max=20 tags=-
+EN: Egg Accuracy
+ID: 
+>>> FRONTEND.bin #287 id=0x262ADF2C max=41 tags=-
+EN: Bottle Rockets Collected
+ID: 
+>>> FRONTEND.bin #288 id=0x262ADF2D max=34 tags=-
+EN: Bottle Rockets Fired
+ID: 
+>>> FRONTEND.bin #289 id=0x262ADF2E max=31 tags=-
+EN: Bottle Rocket Hits
+ID: 
+>>> FRONTEND.bin #290 id=0x262ADF2F max=38 tags=-
+EN: Bottle Rocket Accuracy
+ID: 
+>>> FRONTEND.bin #291 id=0x262ADF30 max=26 tags=-
+EN: Slingshot Fired
+ID: 
+>>> FRONTEND.bin #292 id=0x262ADFAA max=24 tags=-
+EN: Slingshot Hits
+ID: 
+>>> FRONTEND.bin #293 id=0x262ADFAB max=31 tags=-
+EN: Slingshot Accuracy
+ID: 
+>>> FRONTEND.bin #294 id=0x262ADFAC max=36 tags=-
+EN: Super Slingshot Fired
+ID: 
+>>> FRONTEND.bin #295 id=0x262ADFAD max=34 tags=-
+EN: Super Slingshot Hits
+ID: 
+>>> FRONTEND.bin #296 id=0x262ADFAE max=41 tags=-
+EN: Super Slingshot Accuracy
+ID: 
+>>> FRONTEND.bin #297 id=0x262ADFAF max=27 tags=-
+EN: Snowballs Thrown
+ID: 
+>>> FRONTEND.bin #298 id=0x262ADFB0 max=22 tags=-
+EN: Snowball Hits
+ID: 
+>>> FRONTEND.bin #299 id=0x262ADFB1 max=29 tags=-
+EN: Snowball Accuracy
+ID: 
+>>> FRONTEND.bin #300 id=0x262ADFB2 max=29 tags=-
+EN: Food Items Thrown
+ID: 
+>>> FRONTEND.bin #301 id=0x262ADFB3 max=24 tags=-
+EN: Food Item Hits
+ID: 
+>>> FRONTEND.bin #302 id=0x262AE02D max=31 tags=-
+EN: Food Item Accuracy
+ID: 
+>>> FRONTEND.bin #303 id=0x262AE02E max=26 tags=-
+EN: Kisses Received
+ID: 
+>>> FRONTEND.bin #304 id=0x262AE030 max=26 tags=-
+EN: Bottoms Pinched
+ID: 
+>>> FRONTEND.bin #305 id=0x262AE031 max=36 tags=-
+EN: Gifts Given To People
+ID: 
+>>> FRONTEND.bin #306 id=0x262AE033 max=22 tags=-
+EN: Times Slapped
+ID: 
+>>> FRONTEND.bin #307 id=0x262AE034 max=20 tags=-
+EN: Times Sacked
+ID: 
+>>> FRONTEND.bin #308 id=0x262AE035 max=34 tags=-
+EN: Most Hostile Towards
+ID: 
+>>> FRONTEND.bin #309 id=0x262AE036 max=22 tags=-
+EN: Hated Most By
+ID: 
+>>> FRONTEND.bin #310 id=0x262AE0B0 max=15 tags=-
+EN: Greetings
+ID: 
+>>> FRONTEND.bin #311 id=0x262AE0B1 max=10 tags=-
+EN: Taunts
+ID: 
+>>> FRONTEND.bin #312 id=0x262AE0B2 max=52 tags=-
+EN: Successful Authority Apologies
+ID: 
+>>> FRONTEND.bin #313 id=0x262AE0B3 max=22 tags=-
+EN: Nerds Greeted
+ID: 
+>>> FRONTEND.bin #314 id=0x262AE0B4 max=22 tags=-
+EN: Nerds Taunted
+ID: 
+>>> FRONTEND.bin #315 id=0x262AE0B5 max=26 tags=-
+EN: Bullies Greeted
+ID: 
+>>> FRONTEND.bin #316 id=0x262AE0B6 max=26 tags=-
+EN: Bullies Taunted
+ID: 
+>>> FRONTEND.bin #317 id=0x262AE0B7 max=22 tags=-
+EN: Preps Greeted
+ID: 
+>>> FRONTEND.bin #318 id=0x262AE0B8 max=22 tags=-
+EN: Preps Taunted
+ID: 
+>>> FRONTEND.bin #319 id=0x262AE0B9 max=27 tags=-
+EN: Greasers Greeted
+ID: 
+>>> FRONTEND.bin #320 id=0x262B1F1E max=27 tags=-
+EN: Greasers Taunted
+ID: 
+>>> FRONTEND.bin #321 id=0x262B1F1F max=22 tags=-
+EN: Jocks Greeted
+ID: 
+>>> FRONTEND.bin #322 id=0x262B1F20 max=22 tags=-
+EN: Jocks Taunted
+ID: 
+>>> FRONTEND.bin #323 id=0x262B1F21 max=26 tags=-
+EN: Townies Greeted
+ID: 
+>>> FRONTEND.bin #324 id=0x262B1F22 max=26 tags=-
+EN: Townies Taunted
+ID: 
+>>> FRONTEND.bin #325 id=0x262B1F23 max=27 tags=-
+EN: Teachers Greeted
+ID: 
+>>> FRONTEND.bin #326 id=0x262B1F24 max=27 tags=-
+EN: Teachers Taunted
+ID: 
+>>> FRONTEND.bin #327 id=0x262B1F25 max=27 tags=-
+EN: Prefects Greeted
+ID: 
+>>> FRONTEND.bin #328 id=0x262B1F26 max=27 tags=-
+EN: Prefects Taunted
+ID: 
+>>> FRONTEND.bin #329 id=0x262B1F27 max=20 tags=-
+EN: Cops Greeted
+ID: 
+>>> FRONTEND.bin #330 id=0x262B1FA1 max=20 tags=-
+EN: Cops Taunted
+ID: 
+>>> FRONTEND.bin #331 id=0x262B1FA2 max=29 tags=-
+EN: Orderlies Greeted
+ID: 
+>>> FRONTEND.bin #332 id=0x262B1FA3 max=29 tags=-
+EN: Orderlies Taunted
+ID: 
+>>> FRONTEND.bin #333 id=0x262B1FA4 max=45 tags=-
+EN: Trouble Points Accumulated
+ID: 
+>>> FRONTEND.bin #334 id=0x262B1FA5 max=55 tags=-
+EN: Called To The Principal's Office
+ID: 
+>>> FRONTEND.bin #335 id=0x262B1FA6 max=27 tags=-
+EN: Earliest Bedtime
+ID: 
+>>> FRONTEND.bin #336 id=0x262B1FA7 max=24 tags=-
+EN: Latest Bedtime
+ID: 
+>>> FRONTEND.bin #337 id=0x262B1FA8 max=26 tags=-
+EN: Average Bedtime
+ID: 
+>>> FRONTEND.bin #338 id=0x262B1FA9 max=36 tags=-
+EN: Time Out After Curfew
+ID: 
+>>> FRONTEND.bin #339 id=0x262B1FAA max=33 tags=-
+EN: Busted After Curfew
+ID: 
+>>> FRONTEND.bin #340 id=0x262B2024 max=52 tags=-
+EN: Escaped From Authority Figures
+ID: 
+>>> FRONTEND.bin #341 id=0x262B2025 max=29 tags=-
+EN: Busted By Teacher
+ID: 
+>>> FRONTEND.bin #342 id=0x262B2026 max=34 tags=-
+EN: Escaped From Teacher
+ID: 
+>>> FRONTEND.bin #343 id=0x262B2027 max=29 tags=-
+EN: Busted By Prefect
+ID: 
+>>> FRONTEND.bin #344 id=0x262B2028 max=34 tags=-
+EN: Escaped From Prefect
+ID: 
+>>> FRONTEND.bin #345 id=0x262B2029 max=22 tags=-
+EN: Busted By Cop
+ID: 
+>>> FRONTEND.bin #346 id=0x262B202A max=27 tags=-
+EN: Escaped From Cop
+ID: 
+>>> FRONTEND.bin #347 id=0x262B202B max=29 tags=-
+EN: Busted By Orderly
+ID: 
+>>> FRONTEND.bin #348 id=0x262B202C max=34 tags=-
+EN: Escaped From Orderly
+ID: 
+>>> FRONTEND.bin #349 id=0x262B202D max=27 tags=-
+EN: Classes Attended
+ID: 
+>>> FRONTEND.bin #350 id=0x262B20A7 max=26 tags=-
+EN: Classes Skipped
+ID: 
+>>> FRONTEND.bin #351 id=0x262B20A8 max=17 tags=-
+EN: Attendance
+ID: 
+>>> FRONTEND.bin #352 id=0x262B20A9 max=33 tags=-
+EN: Most Attended Class
+ID: 
+>>> FRONTEND.bin #353 id=0x262B20AA max=34 tags=-
+EN: Least Attended Class
+ID: 
+>>> FRONTEND.bin #354 id=0x262B20AB max=34 tags=-
+EN: Art Classes Attended
+ID: 
+>>> FRONTEND.bin #355 id=0x262B20AC max=31 tags=-
+EN: Art Classes Failed
+ID: 
+>>> FRONTEND.bin #356 id=0x262B20AD max=29 tags=-
+EN: Art Class Success
+ID: 
+>>> FRONTEND.bin #357 id=0x262B20AE max=45 tags=-
+EN: Chemistry Classes Attended
+ID: 
+>>> FRONTEND.bin #358 id=0x262B20AF max=41 tags=-
+EN: Chemistry Classes Failed
+ID: 
+>>> FRONTEND.bin #359 id=0x262B20B0 max=40 tags=-
+EN: Chemistry Class Success
+ID: 
+>>> FRONTEND.bin #360 id=0x262B212A max=41 tags=-
+EN: English Classes Attended
+ID: 
+>>> FRONTEND.bin #361 id=0x262B212B max=38 tags=-
+EN: English Classes Failed
+ID: 
+>>> FRONTEND.bin #362 id=0x262B212C max=36 tags=-
+EN: English Class Success
+ID: 
+>>> FRONTEND.bin #363 id=0x262B212D max=48 tags=-
+EN: Photography Classes Attended
+ID: 
+>>> FRONTEND.bin #364 id=0x262B212E max=45 tags=-
+EN: Photography Classes Failed
+ID: 
+>>> FRONTEND.bin #365 id=0x262B212F max=43 tags=-
+EN: Photography Class Success
+ID: 
+>>> FRONTEND.bin #366 id=0x262B2130 max=36 tags=-
+EN: Shop Classes Attended
+ID: 
+>>> FRONTEND.bin #367 id=0x262B2131 max=33 tags=-
+EN: Shop Classes Failed
+ID: 
+>>> FRONTEND.bin #368 id=0x262B2132 max=31 tags=-
+EN: Shop Class Success
+ID: 
+>>> FRONTEND.bin #369 id=0x262B2133 max=34 tags=-
+EN: Gym Classes Attended
+ID: 
+>>> FRONTEND.bin #370 id=0x262B21AD max=31 tags=-
+EN: Gym Classes Failed
+ID: 
+>>> FRONTEND.bin #371 id=0x262B21AE max=29 tags=-
+EN: Gym Class Success
+ID: 
+>>> FRONTEND.bin #372 id=0x262B21AF max=38 tags=-
+EN: Paper Routes Attempted
+ID: 
+>>> FRONTEND.bin #373 id=0x262B21B0 max=38 tags=-
+EN: Paper Routes Completed
+ID: 
+>>> FRONTEND.bin #374 id=0x262B21B1 max=33 tags=-
+EN: Paper Route Success
+ID: 
+>>> FRONTEND.bin #375 id=0x262B21B2 max=22 tags=-
+EN: Papers Thrown
+ID: 
+>>> FRONTEND.bin #376 id=0x262B21B3 max=27 tags=-
+EN: Papers Delivered
+ID: 
+>>> FRONTEND.bin #377 id=0x262B21B4 max=40 tags=-
+EN: Paper Delivery Accuracy
+ID: 
+>>> FRONTEND.bin #378 id=0x262B21B5 max=34 tags=-
+EN: People Hit By Papers
+ID: 
+>>> FRONTEND.bin #379 id=0x262B21B6 max=31 tags=-
+EN: Dogs Hit By Papers
+ID: 
+>>> FRONTEND.bin #380 id=0x262B2230 max=27 tags=-
+EN: Paper Route Time
+ID: 
+>>> FRONTEND.bin #381 id=0x262B2231 max=48 tags=-
+EN: Money Earned On Paper Routes
+ID: 
+>>> FRONTEND.bin #382 id=0x262B2232 max=27 tags=-
+EN: Mowing Attempted
+ID: 
+>>> FRONTEND.bin #383 id=0x262B2233 max=27 tags=-
+EN: Mowing Completed
+ID: 
+>>> FRONTEND.bin #384 id=0x262B2234 max=22 tags=-
+EN: Mowing Failed
+ID: 
+>>> FRONTEND.bin #385 id=0x262B2235 max=24 tags=-
+EN: Mowing Success
+ID: 
+>>> FRONTEND.bin #386 id=0x262B2236 max=19 tags=-
+EN: Time Mowing
+ID: 
+>>> FRONTEND.bin #387 id=0x262B2237 max=33 tags=-
+EN: Money Earned Mowing
+ID: 
+>>> FRONTEND.bin #388 id=0x262B2238 max=41 tags=-
+EN: Snow Shoveling Attempted
+ID: 
+>>> FRONTEND.bin #389 id=0x262B2239 max=41 tags=-
+EN: Snow Shoveling Completed
+ID: 
+>>> FRONTEND.bin #390 id=0x262B22B3 max=36 tags=-
+EN: Snow Shoveling Failed
+ID: 
+>>> FRONTEND.bin #391 id=0x262B22B4 max=38 tags=-
+EN: Snow Shoveling Success
+ID: 
+>>> FRONTEND.bin #392 id=0x262B22B5 max=33 tags=-
+EN: Time Shoveling Snow
+ID: 
+>>> FRONTEND.bin #393 id=0x262B22B6 max=46 tags=-
+EN: Money Earned Snow Shoveling
+ID: 
+>>> FRONTEND.bin #394 id=0x262B22B7 max=31 tags=-
+EN: Bike Races Entered
+ID: 
+>>> FRONTEND.bin #395 id=0x262B22B8 max=24 tags=-
+EN: Bike Races Won
+ID: 
+>>> FRONTEND.bin #396 id=0x262B22B9 max=26 tags=-
+EN: Bike Races Lost
+ID: 
+>>> FRONTEND.bin #397 id=0x262B22BA max=29 tags=-
+EN: Bike Race Success
+ID: 
+>>> FRONTEND.bin #398 id=0x262B22BB max=40 tags=-
+EN: Money Won In Bike Races
+ID: 
+>>> FRONTEND.bin #399 id=0x262B22BC max=38 tags=-
+EN: Boxing Matches Entered
+ID: 
+>>> FRONTEND.bin #400 id=0x262B2336 max=31 tags=-
+EN: Boxing Matches Won
+ID: 
+>>> FRONTEND.bin #401 id=0x262B2337 max=33 tags=-
+EN: Boxing Matches Lost
+ID: 
+>>> FRONTEND.bin #402 id=0x262B2338 max=34 tags=-
+EN: Boxing Match Success
+ID: 
+>>> FRONTEND.bin #403 id=0x262B2339 max=33 tags=-
+EN: Money Won In Boxing
+ID: 
+>>> FRONTEND.bin #404 id=0x262B233A max=24 tags=-
+EN: Pictures Taken
+ID: 
+>>> FRONTEND.bin #405 id=0x262B233B max=33 tags=-
+EN: Good Pictures Taken
+ID: 
+>>> FRONTEND.bin #406 id=0x262B233C max=31 tags=-
+EN: Bad Pictures Taken
+ID: 
+>>> FRONTEND.bin #407 id=0x262B233D max=29 tags=-
+EN: Pictures Of Nerds
+ID: 
+>>> FRONTEND.bin #408 id=0x262B233E max=29 tags=-
+EN: Pictures Of Preps
+ID: 
+>>> FRONTEND.bin #409 id=0x262B233F max=34 tags=-
+EN: Pictures Of Greasers
+ID: 
+>>> FRONTEND.bin #410 id=0x262B23B9 max=29 tags=-
+EN: Pictures Of Jocks
+ID: 
+>>> FRONTEND.bin #411 id=0x262B23BA max=33 tags=-
+EN: Pictures Of Townies
+ID: 
+>>> FRONTEND.bin #412 id=0x262B23BB max=34 tags=-
+EN: Pictures Of Teachers
+ID: 
+>>> FRONTEND.bin #413 id=0x262B23BC max=34 tags=-
+EN: Pictures Of Prefects
+ID: 
+>>> FRONTEND.bin #414 id=0x262B23BD max=36 tags=-
+EN: Pictures Of Townsfolk
+ID: 
+>>> FRONTEND.bin #415 id=0x262B23BE max=33 tags=-
+EN: Pictures of Bullies
+ID: 
+>>> FRONTEND.bin #416 id=0x262B6228 max=36 tags=-
+EN: Yearbook Photos Added
+ID: 
+>>> FRONTEND.bin #417 id=0x262B6229 max=20 tags=-
+EN: Tags Sprayed
+ID: 
+>>> FRONTEND.bin #418 id=0x262B622A max=29 tags=-
+EN: Nerd Tags Sprayed
+ID: 
+>>> FRONTEND.bin #419 id=0x262B622B max=34 tags=-
+EN: Preppie Tags Sprayed
+ID: 
+>>> FRONTEND.bin #420 id=0x262B622C max=34 tags=-
+EN: Greaser Tags Sprayed
+ID: 
+>>> FRONTEND.bin #421 id=0x262B622D max=29 tags=-
+EN: Jock Tags Sprayed
+ID: 
+>>> FRONTEND.bin #422 id=0x262B622F max=48 tags=-
+EN: Tagging In View Of Authority
+ID: 
+>>> FRONTEND.bin #423 id=0x262B6230 max=34 tags=-
+EN: Attempted Lock Picks
+ID: 
+>>> FRONTEND.bin #424 id=0x262B62AA max=36 tags=-
+EN: Successful Lock Picks
+ID: 
+>>> FRONTEND.bin #425 id=0x262B62AB max=29 tags=-
+EN: Failed Lock Picks
+ID: 
+>>> FRONTEND.bin #426 id=0x262B62AC max=41 tags=-
+EN: Items Taken From Lockers
+ID: 
+>>> FRONTEND.bin #427 id=0x262B62AE max=38 tags=-
+EN: Dodgeball Games Played
+ID: 
+>>> FRONTEND.bin #428 id=0x262B62AF max=33 tags=-
+EN: Dodgeball Games Won
+ID: 
+>>> FRONTEND.bin #429 id=0x262B62B0 max=34 tags=-
+EN: Dodgeball Games Lost
+ID: 
+>>> FRONTEND.bin #430 id=0x262B62B1 max=22 tags=-
+EN: Dodgeball Win
+ID: 
+>>> FRONTEND.bin #431 id=0x262B62B2 max=31 tags=-
+EN: Dodgeball Accuracy
+ID: 
+>>> FRONTEND.bin #432 id=0x262B62B3 max=31 tags=-
+EN: Times Knocked Down
+ID: 
+>>> FRONTEND.bin #433 id=0x262B632D max=29 tags=-
+EN: Dodgeballs Thrown
+ID: 
+>>> FRONTEND.bin #434 id=0x262B632E max=43 tags=-
+EN: Successful Dodgeball Hits
+ID: 
+>>> FRONTEND.bin #435 id=0x262B6332 max=10 tags=-
+EN: Played
+ID: 
+>>> FRONTEND.bin #436 id=0x262B6333 max=5 tags=-
+EN: Won
+ID: 
+>>> FRONTEND.bin #437 id=0x262B6334 max=6 tags=-
+EN: Lost
+ID: 
+>>> FRONTEND.bin #438 id=0x262B6335 max=10 tags=-
+EN: Played
+ID: 
+>>> FRONTEND.bin #439 id=0x262B6336 max=5 tags=-
+EN: Won
+ID: 
+>>> FRONTEND.bin #440 id=0x262B63B0 max=6 tags=-
+EN: Lost
+ID: 
+>>> FRONTEND.bin #441 id=0x262B63B1 max=29 tags=-
+EN: Errands Attempted
+ID: 
+>>> FRONTEND.bin #442 id=0x262B63B2 max=29 tags=-
+EN: Errands Succeeded
+ID: 
+>>> FRONTEND.bin #443 id=0x262B63B3 max=24 tags=-
+EN: Errand Success
+ID: 
+>>> FRONTEND.bin #444 id=0x262B63B4 max=40 tags=-
+EN: Items Earned On Errands
+ID: 
+>>> FRONTEND.bin #445 id=0x262B63B5 max=40 tags=-
+EN: Money Earned On Errands
+ID: 
+>>> FRONTEND.bin #446 id=0x262B63B6 max=34 tags=-
+EN: ConSumo Games Played
+ID: 
+>>> FRONTEND.bin #447 id=0x262B63B7 max=31 tags=-
+EN: ConSumo High Score
+ID: 
+>>> FRONTEND.bin #448 id=0x262B63B8 max=38 tags=-
+EN: Money Spent On ConSumo
+ID: 
+>>> FRONTEND.bin #449 id=0x262B63B9 max=43 tags=-
+EN: Monkey Fling Games Played
+ID: 
+>>> FRONTEND.bin #450 id=0x262B6433 max=40 tags=-
+EN: Monkey Fling High Score
+ID: 
+>>> FRONTEND.bin #451 id=0x262B6434 max=46 tags=-
+EN: Money Spent On Monkey Fling
+ID: 
+>>> FRONTEND.bin #452 id=0x262B6435 max=38 tags=-
+EN: Nut Shots Games Played
+ID: 
+>>> FRONTEND.bin #453 id=0x262B6436 max=34 tags=-
+EN: Nut Shots High Score
+ID: 
+>>> FRONTEND.bin #454 id=0x262B6437 max=41 tags=-
+EN: Money Spent On Nut Shots
+ID: 
+>>> FRONTEND.bin #455 id=0x262B6438 max=45 tags=-
+EN: FS Racer 2165 Games Played
+ID: 
+>>> FRONTEND.bin #456 id=0x262B6439 max=48 tags=-
+EN: Money Spent On FS Racer 2165
+ID: 
+>>> FRONTEND.bin #457 id=0x262B643A max=41 tags=-
+EN: FS Racer 3D Games Played
+ID: 
+>>> FRONTEND.bin #458 id=0x262B643B max=45 tags=-
+EN: Money Spent On FS Racer 3D
+ID: 
+>>> FRONTEND.bin #459 id=0x262B643C max=29 tags=-
+EN: Tickets Collected
+ID: 
+>>> FRONTEND.bin #460 id=0x262B64B6 max=20 tags=-
+EN: Tickets Used
+ID: 
+>>> FRONTEND.bin #461 id=0x262B64B7 max=45 tags=-
+EN: Items Bought Using Tickets
+ID: 
+>>> FRONTEND.bin #462 id=0x262B64B8 max=20 tags=-
+EN: Games Played
+ID: 
+>>> FRONTEND.bin #463 id=0x262B64B9 max=15 tags=-
+EN: Games Won
+ID: 
+>>> FRONTEND.bin #464 id=0x262B64BA max=17 tags=-
+EN: Games Lost
+ID: 
+>>> FRONTEND.bin #465 id=0x262B64BB max=33 tags=-
+EN: High Striker Played
+ID: 
+>>> FRONTEND.bin #466 id=0x262B64BC max=27 tags=-
+EN: High Striker Won
+ID: 
+>>> FRONTEND.bin #467 id=0x262B64BD max=29 tags=-
+EN: High Striker Lost
+ID: 
+>>> FRONTEND.bin #468 id=0x262B64BE max=34 tags=-
+EN: High Striker Success
+ID: 
+>>> FRONTEND.bin #469 id=0x262B64BF max=40 tags=-
+EN: High Striker High Score
+ID: 
+>>> FRONTEND.bin #470 id=0x262B6539 max=34 tags=-
+EN: Baseball Toss Played
+ID: 
+>>> FRONTEND.bin #471 id=0x262B653A max=29 tags=-
+EN: Baseball Toss Won
+ID: 
+>>> FRONTEND.bin #472 id=0x262B653B max=31 tags=-
+EN: Baseball Toss Lost
+ID: 
+>>> FRONTEND.bin #473 id=0x262B653C max=57 tags=-
+EN: Baseball Toss Special Targets Hit
+ID: 
+>>> FRONTEND.bin #474 id=0x262B653D max=43 tags=-
+EN: Baseball Toss Umpires Hit
+ID: 
+>>> FRONTEND.bin #475 id=0x262B653E max=33 tags=-
+EN: Baseball Toss Balls
+ID: 
+>>> FRONTEND.bin #476 id=0x262B653F max=36 tags=-
+EN: Baseball Toss Strikes
+ID: 
+>>> FRONTEND.bin #477 id=0x262B6540 max=38 tags=-
+EN: Baseball Toss Accuracy
+ID: 
+>>> FRONTEND.bin #478 id=0x262B6541 max=36 tags=-
+EN: Baseball Toss Success
+ID: 
+>>> FRONTEND.bin #479 id=0x262B6542 max=40 tags=-
+EN: Shooting Gallery Played
+ID: 
+>>> FRONTEND.bin #480 id=0x262B65BC max=34 tags=-
+EN: Shooting Gallery Won
+ID: 
+>>> FRONTEND.bin #481 id=0x262B65BD max=36 tags=-
+EN: Shooting Gallery Lost
+ID: 
+>>> FRONTEND.bin #482 id=0x262B65BE max=48 tags=-
+EN: Shooting Gallery Shots Taken
+ID: 
+>>> FRONTEND.bin #483 id=0x262B65BF max=53 tags=-
+EN: Shooting Gallery Bottles Broken
+ID: 
+>>> FRONTEND.bin #484 id=0x262B65C0 max=43 tags=-
+EN: Shooting Gallery Accuracy
+ID: 
+>>> FRONTEND.bin #485 id=0x262B65C1 max=41 tags=-
+EN: Shooting Gallery Success
+ID: 
+>>> FRONTEND.bin #486 id=0x262B65C2 max=27 tags=-
+EN: Dunk Tank Played
+ID: 
+>>> FRONTEND.bin #487 id=0x262B65C3 max=22 tags=-
+EN: Dunk Tank Won
+ID: 
+>>> FRONTEND.bin #488 id=0x262B65C4 max=24 tags=-
+EN: Dunk Tank Lost
+ID: 
+>>> FRONTEND.bin #489 id=0x262B65C5 max=29 tags=-
+EN: Dunk Tank Success
+ID: 
+>>> FRONTEND.bin #490 id=0x262B663F max=34 tags=-
+EN: Roller Coaster Rides
+ID: 
+>>> FRONTEND.bin #491 id=0x262B6640 max=22 tags=-
+EN: Octopus Rides
+ID: 
+>>> FRONTEND.bin #492 id=0x262B6642 max=22 tags=-
+EN: Fortunes Read
+ID: 
+>>> FRONTEND.bin #493 id=0x262B6643 max=20 tags=-
+EN: Sodas Bought
+ID: 
+>>> FRONTEND.bin #494 id=0x262B6644 max=31 tags=-
+EN: Ferris Wheel Rides
+ID: 
+>>> FRONTEND.bin #495 id=0x266F3449 max=55 tags=-
+EN: Distance Travelled On Skateboard
+ID: 
+>>> FRONTEND.bin #496 id=0x28BE0D66 max=34 tags=~a~
+EN: Endless Summer : ~a~
+ID: 
+>>> FRONTEND.bin #497 id=0x28DFC720 max=154 tags=-
+EN: Data may be corrupted. Check memory card (8MB)(for PlayStation®2) in MEMORY CARD slot 1.
+ID: 
+>>> FRONTEND.bin #498 id=0x293A31B1 max=132 tags=~a~ ~n~ ~rtm~
+EN: ~a~!~n~Check memory card (8MB)(for PlayStation~rtm~2) in MEMORY CARD slot 1.
+ID: 
+>>> FRONTEND.bin #499 id=0x2948D7F0 max=24 tags=~L3~
+EN: Look Back ~L3~
+ID: 
+>>> FRONTEND.bin #500 id=0x2A32FB22 max=17 tags=-
+EN: No Weapons
+ID: 
+>>> FRONTEND.bin #501 id=0x2B0633E5 max=8 tags=-
+EN: audio
+ID: 
+>>> FRONTEND.bin #502 id=0x2B06F6EB max=12 tags=-
+EN: display
+ID: 
+>>> FRONTEND.bin #503 id=0x2B09574A max=6 tags=-
+EN: misc
+ID: 
+>>> FRONTEND.bin #504 id=0x2B3B67AF max=83 tags=~dup~ ~dright~ ~ddown~ ~dleft~ ~t~
+EN: ~dup~~dright~~ddown~~dleft~ Navigate  ~t~ Cancel
+ID: 
+>>> FRONTEND.bin #505 id=0x2BD430D4 max=17 tags=-
+EN: Steer Bike
+ID: 
+>>> FRONTEND.bin #506 id=0x2C1262B9 max=154 tags=-
+EN: Data may be corrupted. Check memory card (8MB)(for PlayStation®2) in MEMORY CARD slot 1.
+ID: 
+>>> FRONTEND.bin #507 id=0x2C146B31 max=5 tags=-
+EN: ~$~
+ID: 
+>>> FRONTEND.bin #508 id=0x2C168C23 max=142 tags=~rtm~
+EN: Save this photo to memory card (8MB)(for PlayStation~rtm~2) in MEMORY CARD slot 1?
+ID: 
+>>> FRONTEND.bin #509 id=0x2C5EFB91 max=13 tags=-
+EN: Movement
+ID: 
+>>> FRONTEND.bin #510 id=0x2C7D73E0 max=5 tags=~i~
+EN: ~i~
+ID: 
+>>> FRONTEND.bin #511 id=0x2C7F437E max=6 tags=~f~
+EN: ~f~%
+ID: 
+>>> FRONTEND.bin #512 id=0x2D1122ED max=306 tags=~a~ ~n~ ~nbsp~ ~rtm~ ~i~
+EN: ~a~!~n~There is insufficient space on the memory card (8MB)(for~nbsp~PlayStation~rtm~2) in MEMORY CARD slot 1. To save the data, at least ~i~KB of free space must be available.
+ID: 
+>>> FRONTEND.bin #513 id=0x2D5E3FE7 max=15 tags=-
+EN: Basic BMX
+ID: 
+>>> FRONTEND.bin #514 id=0x2D5E3FE8 max=15 tags=-
+EN: Retro BMX
+ID: 
+>>> FRONTEND.bin #515 id=0x2D5E3FE9 max=15 tags=-
+EN: Green BMX
+ID: 
+>>> FRONTEND.bin #516 id=0x2D5E3FEA max=13 tags=-
+EN: Blue BMX
+ID: 
+>>> FRONTEND.bin #517 id=0x2D5E3FEB max=12 tags=-
+EN: Red BMX
+ID: 
+>>> FRONTEND.bin #518 id=0x2E0ABDDB max=106 tags=~x~ ~dup~ ~dright~ ~ddown~ ~dleft~ ~t~
+EN: ~x~ Confirm  ~dup~~dright~~ddown~~dleft~ Navigate  ~t~ Cancel
+ID: 
+>>> FRONTEND.bin #519 id=0x2E448AA0 max=177 tags=~a~ ~n~ ~rtm~
+EN: ~a~!~n~Too many files currently open on memory card (8MB)(for PlayStation~rtm~2) in MEMORY CARD slot 1
+ID: 
+>>> FRONTEND.bin #520 id=0x2E5B6B8D max=34 tags=~x~
+EN: Press ~x~ to confirm
+ID: 
+>>> FRONTEND.bin #521 id=0x2E5B6B9B max=41 tags=-
+EN: Do you wish to continue?
+ID: 
+>>> FRONTEND.bin #522 id=0x2E8AD939 max=278 tags=~nbsp~ ~rtm~ ~i~
+EN: There is insufficient space on the memory card (8MB)(for~nbsp~PlayStation~rtm~2) in MEMORY CARD slot 1. An additional ~i~KB is required to save a further photo.
+ID: 
+>>> FRONTEND.bin #523 id=0x2EE7A9BF max=8 tags=-
+EN: Nerds
+ID: 
+>>> FRONTEND.bin #524 id=0x3005AB36 max=12 tags=-
+EN: Townies
+ID: 
+>>> FRONTEND.bin #525 id=0x3026FAB4 max=12 tags=-
+EN: DISPLAY
+ID: 
+>>> FRONTEND.bin #526 id=0x302951EA max=5 tags=-
+EN: MAP
+ID: 
+>>> FRONTEND.bin #527 id=0x30AA17AD max=19 tags=-
+EN: No Classes.
+ID: 
+>>> FRONTEND.bin #528 id=0x30C0FA02 max=100 tags=~x~ ~dup~ ~dright~ ~ddown~ ~dleft~ ~t~
+EN: ~x~ Choose  ~dup~~dright~~ddown~~dleft~ Navigate  ~t~ Back
+ID: 
+>>> FRONTEND.bin #529 id=0x30CDC721 max=5 tags=~f~
+EN: ~f~
+ID: 
+>>> FRONTEND.bin #530 id=0x30E7676C max=22 tags=~i~ ~i~ ~z~
+EN: ~i~/~i~/20~z~
+ID: 
+>>> FRONTEND.bin #531 id=0x3163380A max=104 tags=~x~ ~dup~ ~dright~ ~ddown~ ~dleft~ ~t~
+EN: ~x~ Accept  ~dup~~dright~~ddown~~dleft~ Navigate  ~t~ Cancel
+ID: 
+>>> FRONTEND.bin #532 id=0x338273D4 max=17 tags=-
+EN: Brightness
+ID: 
+>>> FRONTEND.bin #533 id=0x338273DE max=13 tags=-
+EN: Language
+ID: 
+>>> FRONTEND.bin #534 id=0x348116B5 max=20 tags=-
+EN: collectibles
+ID: 
+>>> FRONTEND.bin #535 id=0x3601E307 max=398 tags=~n~
+EN: Your photo album is full.~n~You will need to delete photos from your photo album in order to save more photos. To do this, please insert a memory card (8MB)(for PlayStation®2) in MEMORY CARD slot 1 that contains photo save data.
+ID: 
+>>> FRONTEND.bin #536 id=0x36122C26 max=19 tags=-
+EN: PHOTO ALBUM
+ID: 
+>>> FRONTEND.bin #537 id=0x374654FA max=26 tags=-
+EN: Brake / Reverse
+ID: 
+>>> FRONTEND.bin #538 id=0x37C0D729 max=22 tags=-
+EN: Delete failed
+ID: 
+>>> FRONTEND.bin #539 id=0x37D11FB7 max=20 tags=-
+EN: Melee Attack
+ID: 
+>>> FRONTEND.bin #540 id=0x3817CAA6 max=36 tags=-
+EN: Save Current Progress
+ID: 
+>>> FRONTEND.bin #541 id=0x38717FE7 max=80 tags=~dup~ ~dright~ ~ddown~ ~dleft~ ~t~
+EN: ~dup~~dright~~ddown~~dleft~ Navigate  ~t~ Back
+ID: 
+>>> FRONTEND.bin #542 id=0x39004190 max=154 tags=~a~ ~n~ ~rtm~
+EN: ~a~!~n~Unknown Error with memory card (8MB)(for PlayStation~rtm~2) in MEMORY CARD slot 1 
+ID: 
+>>> FRONTEND.bin #543 id=0x398671E2 max=172 tags=~a~ ~n~ ~rtm~
+EN: ~a~!~n~Data may be corrupted. Check memory card (8MB)(for PlayStation~rtm~2) in MEMORY CARD slot 1.
+ID: 
+>>> FRONTEND.bin #544 id=0x39C64D19 max=170 tags=~a~ ~n~ ~rtm~
+EN: ~a~!~n~Data could not be written to memory card (8MB)(for PlayStation~rtm~2) in MEMORY CARD slot 1
+ID: 
+>>> FRONTEND.bin #545 id=0x39D73600 max=13 tags=-
+EN: Surround
+ID: 
+>>> FRONTEND.bin #546 id=0x3A20DE96 max=13 tags=-
+EN: No Gifts
+ID: 
+>>> FRONTEND.bin #547 id=0x3CED9BBE max=100 tags=~x~ ~dup~ ~dright~ ~ddown~ ~dleft~ ~t~
+EN: ~x~ Choose  ~dup~~dright~~ddown~~dleft~ Navigate  ~t~ Back
+ID: 
+>>> FRONTEND.bin #548 id=0x3E29198A max=48 tags=~n~
+EN: Really?~n~Delete this photo?
+ID: 
+>>> FRONTEND.bin #549 id=0x3E9E2461 max=17 tags=~t~
+EN: ~t~ Cancel
+ID: 
+>>> FRONTEND.bin #550 id=0x3FCF708E max=26 tags=-
+EN: YEARBOOK PHOTOS
+ID: 
+>>> FRONTEND.bin #551 id=0x3FD499F4 max=10 tags=-
+EN: Unused
+ID: 
+>>> FRONTEND.bin #552 id=0x4026142B max=13 tags=-
+EN: CONTROLS
+ID: 
+>>> FRONTEND.bin #553 id=0x415976B6 max=6 tags=-
+EN: LOAD
+ID: 
+>>> FRONTEND.bin #554 id=0x4169B795 max=100 tags=~x~ ~dup~ ~dright~ ~ddown~ ~dleft~ ~t~
+EN: ~x~ Choose  ~dup~~dright~~ddown~~dleft~ Navigate  ~t~ Back
+ID: 
+>>> FRONTEND.bin #555 id=0x41782190 max=5 tags=-
+EN: MAP
+ID: 
+>>> FRONTEND.bin #556 id=0x4245F635 max=6 tags=-
+EN: SAVE
+ID: 
+>>> FRONTEND.bin #557 id=0x424AE530 max=8 tags=-
+EN: STATS
+ID: 
+>>> FRONTEND.bin #558 id=0x449D1C57 max=24 tags=-
+EN: Camera Control
+ID: 
+>>> FRONTEND.bin #559 id=0x4518586A max=22 tags=-
+EN: Collectibles:
+ID: 
+>>> FRONTEND.bin #560 id=0x45393697 max=10 tags=-
+EN: Unused
+ID: 
+>>> FRONTEND.bin #561 id=0x45AA4ECC max=19 tags=~z~ ~z~ ~z~
+EN: ~z~:~z~:~z~
+ID: 
+>>> FRONTEND.bin #562 id=0x4655C1D3 max=10 tags=-
+EN: Unused
+ID: 
+>>> FRONTEND.bin #563 id=0x46E08C90 max=13 tags=-
+EN: Zoom Out
+ID: 
+>>> FRONTEND.bin #564 id=0x47B95C2E max=53 tags=~f~
+EN: game percentage completed: ~f~%
+ID: 
+>>> FRONTEND.bin #565 id=0x4820928C max=22 tags=~i~ ~i~ ~z~
+EN: ~i~/~i~/20~z~
+ID: 
+>>> FRONTEND.bin #566 id=0x4826B317 max=13 tags=-
+EN: Preppies
+ID: 
+>>> FRONTEND.bin #567 id=0x482DC482 max=80 tags=~dup~ ~dright~ ~ddown~ ~dleft~ ~t~
+EN: ~dup~~dright~~ddown~~dleft~ Navigate  ~t~ Back
+ID: 
+>>> FRONTEND.bin #568 id=0x482DC486 max=99 tags=~o~ ~dup~ ~dright~ ~ddown~ ~dleft~ ~t~
+EN: ~o~ Retry  ~dup~~dright~~ddown~~dleft~ Navigate  ~t~ Back
+ID: 
+>>> FRONTEND.bin #569 id=0x490278FC max=20 tags=~i~ ~i~
+EN: Page ~i~/~i~
+ID: 
+>>> FRONTEND.bin #570 id=0x491C7BB4 max=153 tags=~a~ ~n~ ~rtm~
+EN: ~a~!~n~File not found on memory card (8MB)(for PlayStation~rtm~2) in MEMORY CARD slot 1 
+ID: 
+>>> FRONTEND.bin #571 id=0x4926ED29 max=15 tags=-
+EN: Chemistry
+ID: 
+>>> FRONTEND.bin #572 id=0x49BC8069 max=154 tags=~rtm~
+EN: Do you want to format the memory card (8MB)(for PlayStation~rtm~2) in MEMORY CARD slot 1?
+ID: 
+>>> FRONTEND.bin #573 id=0x49D444E8 max=17 tags=-
+EN: Hobo Moves
+ID: 
+>>> FRONTEND.bin #574 id=0x4A3992D5 max=27 tags=-
+EN: Load successful.
+ID: 
+>>> FRONTEND.bin #575 id=0x4A61EF43 max=100 tags=~x~ ~dup~ ~dright~ ~ddown~ ~dleft~ ~t~
+EN: ~x~ Choose  ~dup~~dright~~ddown~~dleft~ Navigate  ~t~ Back
+ID: 
+>>> FRONTEND.bin #576 id=0x4A85D6EE max=22 tags=~a~ ~i~ ~i~
+EN: ~a~ (~i~/~i~)
+ID: 
+>>> FRONTEND.bin #577 id=0x4AA252FF max=36 tags=-
+EN: Overwrite successful.
+ID: 
+>>> FRONTEND.bin #578 id=0x4AA3C7FE max=31 tags=-
+EN: Format successful.
+ID: 
+>>> FRONTEND.bin #579 id=0x4B261254 max=27 tags=-
+EN: Save successful.
+ID: 
+>>> FRONTEND.bin #580 id=0x4B4B698E max=8 tags=-
+EN: tasks
+ID: 
+>>> FRONTEND.bin #581 id=0x4B4BCBFA max=6 tags=-
+EN: Shop
+ID: 
+>>> FRONTEND.bin #582 id=0x4BDB6B90 max=5 tags=~a~
+EN: ~a~
+ID: 
+>>> FRONTEND.bin #583 id=0x4C90B641 max=19 tags=~x~
+EN: ~x~ Confirm
+ID: 
+>>> FRONTEND.bin #584 id=0x4CA11E18 max=135 tags=~rtm~
+EN: Memory card (8MB)(for PlayStation~rtm~2) in MEMORY CARD slot 1 is unformatted.
+ID: 
+>>> FRONTEND.bin #585 id=0x4CE33A91 max=24 tags=~L3~
+EN: Look Back ~L3~
+ID: 
+>>> FRONTEND.bin #586 id=0x4D6E054E max=24 tags=~L3~
+EN: Look Back ~L3~
+ID: 
+>>> FRONTEND.bin #587 id=0x4E35F8F1 max=12 tags=-
+EN: weapons
+ID: 
+>>> FRONTEND.bin #588 id=0x4E546EFA max=12 tags=-
+EN: Gifts: 
+ID: 
+>>> FRONTEND.bin #589 id=0x4F0416B4 max=212 tags=~n~ ~rtm~
+EN: Deleting save data.~n~Do not remove memory card (8MB)(for PlayStation~rtm~2), controller, or reset/switch off the console.
+ID: 
+>>> FRONTEND.bin #590 id=0x4F0416B5 max=64 tags=-
+EN: Do you want to delete your save data?
+ID: 
+>>> FRONTEND.bin #591 id=0x4F0416B7 max=31 tags=-
+EN: Delete successful.
+ID: 
+>>> FRONTEND.bin #592 id=0x5059AC8A max=120 tags=~x~ ~dup~ ~dright~ ~ddown~ ~dleft~ ~t~
+EN: ~x~ Toggle Radar Blip  ~dup~~dright~~ddown~~dleft~ Navigate  ~t~ Back
+ID: 
+>>> FRONTEND.bin #593 id=0x515EEF1E max=29 tags=-
+EN: Cycle Weapon Left
+ID: 
+>>> FRONTEND.bin #594 id=0x51CD87AB max=12 tags=-
+EN: Classes
+ID: 
+>>> FRONTEND.bin #595 id=0x51E9B9DB max=29 tags=-
+EN: Cycle Weapon Left
+ID: 
+>>> FRONTEND.bin #596 id=0x523DDDB6 max=26 tags=-
+EN: completed tasks
+ID: 
+>>> FRONTEND.bin #597 id=0x52D10322 max=26 tags=-
+EN: available tasks
+ID: 
+>>> FRONTEND.bin #598 id=0x52D1D297 max=146 tags=~a~ ~n~ ~rtm~
+EN: ~a~!~n~Memory card (8MB)(for PlayStation~rtm~2) in MEMORY CARD slot 1 is unformatted
+ID: 
+>>> FRONTEND.bin #599 id=0x535A26F1 max=80 tags=~dup~ ~dright~ ~ddown~ ~dleft~ ~t~
+EN: ~dup~~dright~~ddown~~dleft~ Navigate  ~t~ Back
+ID: 
+>>> FRONTEND.bin #600 id=0x53D46125 max=13 tags=-
+EN: Dismount
+ID: 
+>>> FRONTEND.bin #601 id=0x54261981 max=22 tags=-
+EN: Steer Vehicle
+ID: 
+>>> FRONTEND.bin #602 id=0x545F2BE2 max=31 tags=-
+EN: Grapple / Interact
+ID: 
+>>> FRONTEND.bin #603 id=0x55AC284D max=17 tags=-
+EN: in vehicle
+ID: 
+>>> FRONTEND.bin #604 id=0x55DAA3AB max=29 tags=~n~
+EN: Lock On /~n~Punch
+ID: 
+>>> FRONTEND.bin #605 id=0x5617D113 max=13 tags=-
+EN: UPGRADES
+ID: 
+>>> FRONTEND.bin #606 id=0x56656E68 max=12 tags=-
+EN: Lock On
+ID: 
+>>> FRONTEND.bin #607 id=0x571009C7 max=24 tags=-
+EN: No Objectives.
+ID: 
+>>> FRONTEND.bin #608 id=0x586721B0 max=15 tags=-
+EN: Vibration
+ID: 
+>>> FRONTEND.bin #609 id=0x597EEDD4 max=116 tags=~x~ ~o~ ~dup~ ~dright~ ~ddown~ ~dleft~ ~t~
+EN: ~x~ Save ~o~ Delete  ~dup~~dright~~ddown~~dleft~  Navigate ~t~ Back
+ID: 
+>>> FRONTEND.bin #610 id=0x5B54717B max=15 tags=~a~
+EN: Task: ~a~
+ID: 
+>>> FRONTEND.bin #611 id=0x5BBE22DF max=29 tags=-
+EN: Reset to Defaults
+ID: 
+>>> FRONTEND.bin #612 id=0x5BC1454B max=20 tags=-
+EN: Aspect Ratio
+ID: 
+>>> FRONTEND.bin #613 id=0x5BC14E83 max=15 tags=-
+EN: Subtitles
+ID: 
+>>> FRONTEND.bin #614 id=0x5DB5095F max=80 tags=~dup~ ~dright~ ~ddown~ ~dleft~ ~t~
+EN: ~dup~~dright~~ddown~~dleft~ Navigate  ~t~ Back
+ID: 
+>>> FRONTEND.bin #615 id=0x5DB50963 max=99 tags=~o~ ~dup~ ~dright~ ~ddown~ ~dleft~ ~t~
+EN: ~o~ Retry  ~dup~~dright~~ddown~~dleft~ Navigate  ~t~ Back
+ID: 
+>>> FRONTEND.bin #616 id=0x5E0D9110 max=80 tags=~dup~ ~dright~ ~ddown~ ~dleft~ ~t~
+EN: ~dup~~dright~~ddown~~dleft~ Navigate  ~t~ Back
+ID: 
+>>> FRONTEND.bin #617 id=0x5E0D9127 max=97 tags=~x~ ~dup~ ~dright~ ~ddown~ ~dleft~ ~t~
+EN: ~x~ Zoom  ~dup~~dright~~ddown~~dleft~ Navigate  ~t~ Back
+ID: 
+>>> FRONTEND.bin #618 id=0x5ECD3AA6 max=15 tags=-
+EN: Weapons: 
+ID: 
+>>> FRONTEND.bin #619 id=0x602E75B2 max=53 tags=-
+EN: Restart Game From The Beginning
+ID: 
+>>> FRONTEND.bin #620 id=0x610A272B max=85 tags=~x~ ~dup~ ~dright~ ~ddown~ ~dleft~
+EN: ~x~ Confirm  ~dup~~dright~~ddown~~dleft~ Navigate
+ID: 
+>>> FRONTEND.bin #621 id=0x62AEE0FB max=19 tags=-
+EN: Save Points
+ID: 
+>>> FRONTEND.bin #622 id=0x638A44F9 max=26 tags=-
+EN: Basic apologies
+ID: 
+>>> FRONTEND.bin #623 id=0x638A44FA max=29 tags=-
+EN: Improved taunting
+ID: 
+>>> FRONTEND.bin #624 id=0x638A44FB max=50 tags=-
+EN: Prefect and teacher apologies
+ID: 
+>>> FRONTEND.bin #625 id=0x638A44FC max=29 tags=-
+EN: Advanced taunting
+ID: 
+>>> FRONTEND.bin #626 id=0x638A44FD max=27 tags=-
+EN: Police apologies
+ID: 
+>>> FRONTEND.bin #627 id=0x639D309A max=8 tags=-
+EN: Shops
+ID: 
+>>> FRONTEND.bin #628 id=0x639DC3EE max=34 tags=-
+EN: Show Secondary Tasks
+ID: 
+>>> FRONTEND.bin #629 id=0x642D6A83 max=26 tags=-
+EN: Brake / Reverse
+ID: 
+>>> FRONTEND.bin #630 id=0x6487B1B6 max=24 tags=-
+EN: Camera Control
+ID: 
+>>> FRONTEND.bin #631 id=0x650FFED1 max=5 tags=-
+EN: Gas
+ID: 
+>>> FRONTEND.bin #632 id=0x65127C73 max=24 tags=-
+EN: Camera Control
+ID: 
+>>> FRONTEND.bin #633 id=0x653D2DBF max=12 tags=-
+EN: RESTART
+ID: 
+>>> FRONTEND.bin #634 id=0x676B780B max=203 tags=~n~ ~rtm~
+EN: Deleting data.~n~Do not remove memory card (8MB)(for PlayStation~rtm~2), controller, or reset/switch off the console.
+ID: 
+>>> FRONTEND.bin #635 id=0x67A0E2DD max=6 tags=-
+EN: Jump
+ID: 
+>>> FRONTEND.bin #636 id=0x68230433 max=29 tags=-
+EN: Starting new game
+ID: 
+>>> FRONTEND.bin #637 id=0x682BAD9A max=6 tags=-
+EN: Jump
+ID: 
+>>> FRONTEND.bin #638 id=0x69A1E42E max=13 tags=-
+EN: fighting
+ID: 
+>>> FRONTEND.bin #639 id=0x6A03EE97 max=8 tags=-
+EN: Jocks
+ID: 
+>>> FRONTEND.bin #640 id=0x6A2033CC max=22 tags=~z~ ~i~ ~i~
+EN: 20~z~/~i~/~i~
+ID: 
+>>> FRONTEND.bin #641 id=0x6A57A423 max=10 tags=-
+EN: Summer
+ID: 
+>>> FRONTEND.bin #642 id=0x6AE16B57 max=13 tags=-
+EN: Recenter
+ID: 
+>>> FRONTEND.bin #643 id=0x6AFB917E max=149 tags=~a~ ~n~ ~rtm~
+EN: ~a~!~n~Access to memory card (8MB)(for PlayStation~rtm~2) in MEMORY CARD slot 1 denied
+ID: 
+>>> FRONTEND.bin #644 id=0x6D3421B1 max=13 tags=-
+EN: Uppercut
+ID: 
+>>> FRONTEND.bin #645 id=0x6D3421B2 max=15 tags=-
+EN: Leg Sweep
+ID: 
+>>> FRONTEND.bin #646 id=0x6D3421B3 max=17 tags=-
+EN: Heavy Kick
+ID: 
+>>> FRONTEND.bin #647 id=0x6D3421B4 max=34 tags=-
+EN: 5-Hit Combo unlocked
+ID: 
+>>> FRONTEND.bin #648 id=0x6D3421B5 max=26 tags=-
+EN: Roundhouse Kick
+ID: 
+>>> FRONTEND.bin #649 id=0x6D3421B6 max=24 tags=-
+EN: Overhead Punch
+ID: 
+>>> FRONTEND.bin #650 id=0x6DA4CD94 max=29 tags=-
+EN: Small photo album
+ID: 
+>>> FRONTEND.bin #651 id=0x6DA4CD95 max=13 tags=-
+EN: Yearbook
+ID: 
+>>> FRONTEND.bin #652 id=0x6DA4CD96 max=29 tags=-
+EN: Large photo album
+ID: 
+>>> FRONTEND.bin #653 id=0x6DA4CD97 max=24 tags=-
+EN: Digital camera
+ID: 
+>>> FRONTEND.bin #654 id=0x6DA4CD98 max=48 tags=-
+EN: Bonus carnival prize tickets
+ID: 
+>>> FRONTEND.bin #655 id=0x6E2E1500 max=38 tags=~n~
+EN: Hand Brake /~n~Reverse
+ID: 
+>>> FRONTEND.bin #656 id=0x6E805FEC max=15 tags=-
+EN: Bus Stops
+ID: 
+>>> FRONTEND.bin #657 id=0x6E9DCA82 max=10 tags=-
+EN: status
+ID: 
+>>> FRONTEND.bin #658 id=0x6EB91C05 max=5 tags=~a~
+EN: ~a~
+ID: 
+>>> FRONTEND.bin #659 id=0x6EB91C0B max=15 tags=~a~ ~a~
+EN: [~a~ ~a~]
+ID: 
+>>> FRONTEND.bin #660 id=0x6EB9253B max=29 tags=~i~ ~a~
+EN: Chapter ~i~ : ~a~
+ID: 
+>>> FRONTEND.bin #661 id=0x6EB92541 max=41 tags=~f~ ~i~ ~z~ ~z~ ~z~
+EN: ~f~% : ~i~ d ~z~:~z~:~z~
+ID: 
+>>> FRONTEND.bin #662 id=0x6EBF5AFF max=24 tags=~n~
+EN: Toggle~n~Blips
+ID: 
+>>> FRONTEND.bin #663 id=0x6FD65A46 max=19 tags=-
+EN: Hud Display
+ID: 
+>>> FRONTEND.bin #664 id=0x701E164F max=6 tags=-
+EN: Full
+ID: 
+>>> FRONTEND.bin #665 id=0x70996224 max=66 tags=-
+EN: Proceed with deleting this save game? 
+ID: 
+>>> FRONTEND.bin #666 id=0x7099622C max=135 tags=-
+EN: All unsaved progress in your current game will be lost. Proceed with loading? 
+ID: 
+>>> FRONTEND.bin #667 id=0x7099622F max=71 tags=-
+EN: Proceed with overwriting this save game? 
+ID: 
+>>> FRONTEND.bin #668 id=0x70996233 max=139 tags=~rtm~
+EN: Save data to the memory card (8MB)(for PlayStation~rtm~2) in MEMORY CARD slot 1?
+ID: 
+>>> FRONTEND.bin #669 id=0x70996544 max=245 tags=~n~ ~rtm~
+EN: Saving data.~n~Do not remove memory card (8MB)(for PlayStation~rtm~2), controller, or reset/switch off the console, as data may be corrupted.
+ID: 
+>>> FRONTEND.bin #670 id=0x70E45090 max=12 tags=-
+EN: English
+ID: 
+>>> FRONTEND.bin #671 id=0x7138ACF5 max=17 tags=~n~
+EN: Exit~n~Map
+ID: 
+>>> FRONTEND.bin #672 id=0x713D8B97 max=307 tags=~rtm~ ~n~ ~rtm~
+EN: Formatting memory card (8MB)(for PlayStation~rtm~2) in MEMORY CARD slot 1.~n~Do not remove memory card (8MB)(for PlayStation~rtm~2), controller, or reset/switch off the console.
+ID: 
+>>> FRONTEND.bin #673 id=0x7140718B max=114 tags=~rtm~
+EN: No memory card (8MB)(for PlayStation~rtm~2) in MEMORY CARD slot 1.
+ID: 
+>>> FRONTEND.bin #674 id=0x71E1D215 max=6 tags=-
+EN: Jobs
+ID: 
+>>> FRONTEND.bin #675 id=0x724622B2 max=19 tags=~n~
+EN: Blip~n~Menu
+ID: 
+>>> FRONTEND.bin #676 id=0x72C6B37C max=224 tags=~n~ ~rtm~
+EN: Load failed!~n~ Data may be corrupted. Check memory card (8MB)(for PlayStation~rtm~2) in MEMORY CARD slot 1 and please try again.
+ID: 
+>>> FRONTEND.bin #677 id=0x72C6B912 max=180 tags=~rtm~
+EN: No save data for this game is present on memory card (8MB)(for PlayStation~rtm~2) in MEMORY CARD slot 1.
+ID: 
+>>> FRONTEND.bin #678 id=0x72C6BDBB max=201 tags=~n~ ~rtm~
+EN: Loading data.~n~Do not remove memory card (8MB)(for PlayStation~rtm~2), controller, or reset/switch off the console.
+ID: 
+>>> FRONTEND.bin #679 id=0x736FFA16 max=20 tags=-
+EN: Music Volume
+ID: 
+>>> FRONTEND.bin #680 id=0x737185BA max=24 tags=-
+EN: Effects Volume
+ID: 
+>>> FRONTEND.bin #681 id=0x73987C06 max=20 tags=-
+EN: current task
+ID: 
+>>> FRONTEND.bin #682 id=0x73A3D18C max=102 tags=~x~ ~dup~ ~dright~ ~ddown~ ~dleft~ ~t~
+EN: ~x~ Confirm  ~dup~~dright~~ddown~~dleft~ Navigate  ~t~ Back
+ID: 
+>>> FRONTEND.bin #683 id=0x73E67634 max=38 tags=-
+EN: Adjust Screen Position
+ID: 
+>>> FRONTEND.bin #684 id=0x73EE4A9E max=17 tags=-
+EN: Full (4:3)
+ID: 
+>>> FRONTEND.bin #685 id=0x73EE5351 max=19 tags=-
+EN: Wide (16:9)
+ID: 
+>>> FRONTEND.bin #686 id=0x7406B266 max=6 tags=-
+EN: Zoom
+ID: 
+>>> FRONTEND.bin #687 id=0x743BD143 max=8 tags=-
+EN: Tasks
+ID: 
+>>> FRONTEND.bin #688 id=0x74A457B5 max=15 tags=-
+EN: No Tasks.
+ID: 
+>>> FRONTEND.bin #689 id=0x75426FF8 max=12 tags=-
+EN: on bike
+ID: 
+>>> FRONTEND.bin #690 id=0x75CD3AB5 max=12 tags=-
+EN: on foot
+ID: 
+>>> FRONTEND.bin #691 id=0x75CE26CF max=36 tags=~x~
+EN: Press ~x~ to continue
+ID: 
+>>> FRONTEND.bin #692 id=0x7610EBDC max=15 tags=-
+EN: CHAPTER I
+ID: 
+>>> FRONTEND.bin #693 id=0x7610EBDD max=17 tags=-
+EN: CHAPTER II
+ID: 
+>>> FRONTEND.bin #694 id=0x7610EBDE max=19 tags=-
+EN: CHAPTER III
+ID: 
+>>> FRONTEND.bin #695 id=0x7610EBDF max=17 tags=-
+EN: CHAPTER IV
+ID: 
+>>> FRONTEND.bin #696 id=0x7610EBE0 max=15 tags=-
+EN: CHAPTER V
+ID: 
+>>> FRONTEND.bin #697 id=0x7610EBE1 max=24 tags=-
+EN: ENDLESS SUMMER
+ID: 
+>>> FRONTEND.bin #698 id=0x7610EBE2 max=38 tags=-
+EN: CHAPTER SEVEN : SUMMER
+ID: 
+>>> FRONTEND.bin #699 id=0x7635834E max=12 tags=-
+EN: classes
+ID: 
+>>> FRONTEND.bin #700 id=0x765E1984 max=12 tags=-
+EN: English
+ID: 
+>>> FRONTEND.bin #701 id=0x765E5E97 max=10 tags=-
+EN: French
+ID: 
+>>> FRONTEND.bin #702 id=0x765E9B06 max=10 tags=-
+EN: German
+ID: 
+>>> FRONTEND.bin #703 id=0x765F28B4 max=12 tags=-
+EN: Italian
+ID: 
+>>> FRONTEND.bin #704 id=0x7660F858 max=15 tags=-
+EN: Pig Latin
+ID: 
+>>> FRONTEND.bin #705 id=0x7661C502 max=12 tags=-
+EN: Spanish
+ID: 
+>>> FRONTEND.bin #706 id=0x7678034B max=17 tags=-
+EN: Save Zones
+ID: 
+>>> FRONTEND.bin #707 id=0x77264CAE max=10 tags=-
+EN: Unused
+ID: 
+>>> FRONTEND.bin #708 id=0x78341031 max=43 tags=-
+EN: Load Previous Saved Games
+ID: 
+>>> FRONTEND.bin #709 id=0x78FE34F2 max=19 tags=-
+EN: Not Present
+ID: 
+>>> FRONTEND.bin #710 id=0x79726ECA max=36 tags=-
+EN: Do you wish to retry?
+ID: 
+>>> FRONTEND.bin #711 id=0x79DEA8B4 max=280 tags=~nbsp~ ~rtm~ ~i~
+EN: There is insufficient space on the memory card (8MB)(for~nbsp~PlayStation~rtm~2) in MEMORY CARD slot 1. An additional ~i~KB is required to create a further save.
+ID: 
+>>> FRONTEND.bin #712 id=0x79E02B96 max=67 tags=-
+EN: Do you wish to continue without saving?
+ID: 
+>>> FRONTEND.bin #713 id=0x79E74508 max=36 tags=-
+EN: Invert Camera Control
+ID: 
+>>> FRONTEND.bin #714 id=0x7A0565B4 max=43 tags=~n~
+EN: Show Tasks /~n~Objectives
+ID: 
+>>> FRONTEND.bin #715 id=0x7A1EC476 max=10 tags=-
+EN: Unused
+ID: 
+>>> FRONTEND.bin #716 id=0x7AA98F33 max=12 tags=-
+EN: Zoom In
+ID: 
+>>> FRONTEND.bin #717 id=0x7AB87A45 max=22 tags=-
+EN: Speech Volume
+ID: 
+>>> FRONTEND.bin #718 id=0x7B60590B max=166 tags=~a~ ~n~
+EN: ~a~!~n~Data may be corrupted. Check memory card (8MB)(for PlayStation®2) in MEMORY CARD slot 1.
+ID: 
+>>> FRONTEND.bin #719 id=0x7C0B27E9 max=29 tags=-
+EN: Mission Objects: 
+ID: 
+>>> FRONTEND.bin #720 id=0x7C979C5E max=27 tags=~a~ ~infinity~
+EN: ~a~ (~infinity~)
+ID: 
+>>> FRONTEND.bin #721 id=0x7D265081 max=288 tags=~nbsp~ ~rtm~ ~n~ ~i~
+EN: Insufficient space to save a new game on memory card (8MB)(for~nbsp~PlayStation~rtm~2) in MEMORY CARD slot 1.~n~At least ~i~KB of space is required to save game data.
+ID: 
+>>> FRONTEND.bin #722 id=0x7F921FB1 max=36 tags=~right~ ~left~
+EN: ~right~        ~left~
+ID: 
+>>> FRONTEND.bin #723 id=0x7F94500F max=5 tags=-
+EN: Art
+ID: 
+>>> FRONTEND.bin #724 id=0x7F95E5D3 max=5 tags=-
+EN: Gym
+ID: 
+

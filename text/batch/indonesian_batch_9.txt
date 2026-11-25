@@ -1,0 +1,3465 @@
+; indonesian_batch_9 - 1142 baris - file: 5_04.bin, 5_05.bin, 5_06.bin, 5_07.bin, 5_07A.bin, 5_07B.bin, 5_07C.bin, 5_09.bin, 5_B.bin, 5_G5.bin, 6-02B_SUB.bin, 6-02_SUB.bin, 6-0_SUB.bin, 6-BB_SUB.bin, 6-BC_SUB.bin, 6-BD_SUB.bin, 6-B_SUB.bin, 6_01.bin, 6_02.bin, 6_03.bin, 6_B.bin, CHAPT1TRANS.bin, CHAPT2TRANS.bin, CHAPT3TRANS.bin, CHAPT4TRANS.bin, CHAPT5TRANS.bin, CLASSART.bin, CLASSCHEM.bin, CLASSENGLISH.bin, CLASSPHOTO.bin, CLASSSHOP.bin, COASTER.bin
+; Baca RULES.md dulu. Aturan lengkap: TRANSLATE.md.
+; Isi HANYA baris 'ID:'. '>>>' dan 'EN:' jangan diubah.
+; 'ID:' kosong = tetap teks Inggris. 'EN:' hanya acuan baca.
+; Tag ~n~ ~i~ ~t~ ~R1~ dan simbol tombol WAJIB dipertahankan.
+; Selesai: serahkan file ini apa adanya ke penggabung.
+
+>>> 5_04.bin #0 id=0x0030A56C max=8 tags=-
+EN: Jerk.
+ID: 
+>>> 5_04.bin #1 id=0x0030E9FB max=52 tags=-
+EN: Jimmy is that you?  Thank you.
+ID: 
+>>> 5_04.bin #2 id=0x0031B009 max=80 tags=-
+EN: I think the flames are getting out of control.
+ID: 
+>>> 5_04.bin #3 id=0x00526E7F max=60 tags=-
+EN: Jimmy you pyro scum, you gonna pay!
+ID: 
+>>> 5_04.bin #4 id=0x0053BA95 max=33 tags=-
+EN: Now Kirby, get out.
+ID: 
+>>> 5_04.bin #5 id=0x0074FD17 max=41 tags=-
+EN: I'm getting out of here.
+ID: 
+>>> 5_04.bin #6 id=0x007609BD max=33 tags=-
+EN: Aaaaah!  I'm stuck!
+ID: 
+>>> 5_04.bin #7 id=0x00B8D13D max=85 tags=-
+EN: I don't know... but I saw some weirdo downstairs.
+ID: 
+>>> 5_04.bin #8 id=0x00B9543C max=27 tags=-
+EN: What's going on?
+ID: 
+>>> 5_04.bin #9 id=0x00DB60DD max=88 tags=-
+EN: Is everybody safe?  Ohmigod Jimmy, please get them.
+ID: 
+>>> 5_04.bin #10 id=0x00DC2B7F max=59 tags=-
+EN: Hey!  What the hell are you doing?
+ID: 
+>>> 5_04.bin #11 id=0x0B2D687F max=22 tags=-
+EN: Thanks Jimmy.
+ID: 
+>>> 5_04.bin #12 id=0x0B2E3090 max=55 tags=-
+EN: Where do you think you're going?
+ID: 
+>>> 5_04.bin #13 id=0x0E87F9C5 max=27 tags=-
+EN: Jock Respect +10
+ID: 
+>>> 5_04.bin #14 id=0x10B52F61 max=34 tags=-
+EN: You ran out of time.
+ID: 
+>>> 5_04.bin #15 id=0x10B52F62 max=46 tags=-
+EN: The townie is getting away.
+ID: 
+>>> 5_04.bin #16 id=0x10B52F63 max=33 tags=-
+EN: The townie escaped.
+ID: 
+>>> 5_04.bin #17 id=0x10B52F64 max=45 tags=-
+EN: You attacked the students.
+ID: 
+>>> 5_04.bin #18 id=0x10B52FE1 max=45 tags=-
+EN: Get the fire extinguisher.
+ID: 
+>>> 5_04.bin #19 id=0x10B52FE2 max=59 tags=-
+EN: Search the gym for the pyromaniac.
+ID: 
+>>> 5_04.bin #20 id=0x10B52FE3 max=60 tags=-
+EN: Catch the townie before he escapes.
+ID: 
+>>> 5_04.bin #21 id=0x10B530EB max=78 tags=-
+EN: Put out all the fires before the cops arrive.
+ID: 
+>>> 5_04.bin #22 id=0x10B530EC max=38 tags=-
+EN: Save all the students.
+ID: 
+>>> 5_04.bin #23 id=0x10B530ED max=24 tags=-
+EN: Talk to Mandy.
+ID: 
+>>> 5_04.bin #24 id=0x10B53169 max=52 tags=-
+EN: Don't let the townie get away.
+ID: 
+>>> 5_04.bin #25 id=0x10B5316A max=52 tags=-
+EN: There are no fires downstairs.
+ID: 
+>>> 5_04.bin #26 id=0x119B017A max=71 tags=-
+EN: I'll check it out... you get out of here.
+ID: 
+>>> 5_04.bin #27 id=0x11BD9222 max=99 tags=-
+EN: Uhm... Jimmy... would you mind helping me again?  Please?
+ID: 
+>>> 5_04.bin #28 id=0x11BDD7B9 max=59 tags=-
+EN: You're not wanted here school boy.
+ID: 
+>>> 5_04.bin #29 id=0x11BE19BC max=34 tags=-
+EN: That's more like it.
+ID: 
+>>> 5_04.bin #30 id=0x11BE5D47 max=93 tags=-
+EN: Hahaha!  I lit a little fire under your butt didn't I.
+ID: 
+>>> 5_04.bin #31 id=0x11BFAC6E max=78 tags=-
+EN: I hate that school!  Hate it hate it hate it!
+ID: 
+>>> 5_04.bin #32 id=0x11DF9B25 max=83 tags=-
+EN: Bullworth is run by psychopaths!  You know that!
+ID: 
+>>> 5_04.bin #33 id=0x11DFE2CB max=55 tags=-
+EN: No problem, Mandy, you'll be ok.
+ID: 
+>>> 5_04.bin #34 id=0x11E064C7 max=29 tags=-
+EN: I regret NOTHING!
+ID: 
+>>> 5_04.bin #35 id=0x11E064C9 max=104 tags=-
+EN: I hope no one's getting hurt. Oh Jimmy, won't you save them?
+ID: 
+>>> 5_04.bin #36 id=0x11E06758 max=36 tags=-
+EN: There he is, get him!
+ID: 
+>>> 5_04.bin #37 id=0x1201ED5B max=40 tags=-
+EN: Outta my way schoolboy!
+ID: 
+>>> 5_04.bin #38 id=0x12037B7B max=29 tags=-
+EN: Be careful Jimmy.
+ID: 
+>>> 5_04.bin #39 id=0x126AEB60 max=24 tags=-
+EN: Get lost brat.
+ID: 
+>>> 5_04.bin #40 id=0x128B1F2F max=29 tags=-
+EN: Somebody help me!
+ID: 
+>>> 5_04.bin #41 id=0x12AE39FD max=41 tags=-
+EN: Who set fire to the gym?
+ID: 
+>>> 5_04.bin #42 id=0x37F8630A max=19 tags=-
+EN: Thanks man!
+ID: 
+>>> 5_04.bin #43 id=0x381A6E9F max=66 tags=-
+EN: Where are the others?  Is everyone ok?
+ID: 
+>>> 5_04.bin #44 id=0x383B6C0C max=64 tags=-
+EN: Jimmy!  Please save the gym!  Please!
+ID: 
+>>> 5_04.bin #45 id=0x383BAC84 max=20 tags=-
+EN: Hey new guy.
+ID: 
+>>> 5_04.bin #46 id=0x383C3210 max=128 tags=-
+EN: Burn baby burn!  Ahahaha!  I told you you'd all be sorry for expelling me.
+ID: 
+>>> 5_04.bin #47 id=0x383CB827 max=36 tags=-
+EN: Oh Jimmy!  Thank you!
+ID: 
+>>> 5_04.bin #48 id=0x6EA2F09F max=36 tags=-
+EN: What happened, Mandy?
+ID: 
+>>> 5_04.bin #49 id=0x6EA37738 max=48 tags=-
+EN: "Hey guy, help me out here!"
+ID: 
+>>> 5_04.bin #50 id=0x6EE67EAF max=53 tags=-
+EN: The gym!  How could you do it!?
+ID: 
+>>> 5_04.bin #51 id=0x6EE89569 max=67 tags=-
+EN: Jimmy!  The fire!  Please get the fire!
+ID: 
+>>> 5_04.bin #52 id=0x6F0994E5 max=33 tags=-
+EN: Jimmy... over here!
+ID: 
+>>> 5_04.bin #53 id=0x6F2B19E4 max=73 tags=-
+EN: Admit it! You wish you'd done it yourself.
+ID: 
+>>> 5_04.bin #54 id=0x6F2CA989 max=67 tags=-
+EN: You're nothing but a terrorist Hopkins!
+ID: 
+>>> 5_04.bin #55 id=0x6F2D30A7 max=81 tags=-
+EN: Oh, thanks a lot.  I could've done that myself.
+ID: 
+>>> 5_04.bin #56 id=0x6F4D6578 max=46 tags=-
+EN: Over here!  Help me please.
+ID: 
+
+>>> 5_05.bin #0 id=0x00317010 max=64 tags=-
+EN: Hopkins, I know you're up to no good!
+ID: 
+>>> 5_05.bin #1 id=0x00764ED1 max=203 tags=-
+EN: Burton always goes to the can when he goes running.  We've got to make sure he uses this one, and send him on a trip.
+ID: 
+>>> 5_05.bin #2 id=0x00974BB7 max=31 tags=-
+EN: Ah... much better.
+ID: 
+>>> 5_05.bin #3 id=0x00FEFFAD max=46 tags=-
+EN: Ewwww... what's that smell?
+ID: 
+>>> 5_05.bin #4 id=0x0284A9AE max=74 tags=-
+EN: Meet Zoe at the park in Old Bullworth Vale.
+ID: 
+>>> 5_05.bin #5 id=0x0A455BE3 max=29 tags=-
+EN: You attacked Zoe.
+ID: 
+>>> 5_05.bin #6 id=0x0CE96380 max=36 tags=-
+EN: Sabotage the potties.
+ID: 
+>>> 5_05.bin #7 id=0x10D77D82 max=74 tags=-
+EN: Meet Zoe at the park in Old Bullworth Vale.
+ID: 
+>>> 5_05.bin #8 id=0x1119555F max=55 tags=-
+EN: Burton finished using the potty.
+ID: 
+>>> 5_05.bin #9 id=0x1119DE7D max=41 tags=-
+EN: Burton finished his run.
+ID: 
+>>> 5_05.bin #10 id=0x119BCB9F max=41 tags=-
+EN: I am NOT going in there.
+ID: 
+>>> 5_05.bin #11 id=0x119CD94B max=64 tags=-
+EN: Heh.  Thanks.  He sure had it coming.
+ID: 
+>>> 5_05.bin #12 id=0x1225471D max=29 tags=-
+EN: Did you get them?
+ID: 
+>>> 5_05.bin #13 id=0x12695BC1 max=73 tags=-
+EN: No shenanigans Hopkins!  I'm watching you.
+ID: 
+>>> 5_05.bin #14 id=0x24B20886 max=95 tags=-
+EN: Destroy the potties before Mr. Burton finishes his run.
+ID: 
+>>> 5_05.bin #15 id=0x344F0260 max=45 tags=-
+EN: Sabotaged the porta-potty.
+ID: 
+>>> 5_05.bin #16 id=0x37D6166F max=60 tags=-
+EN: That arrogant bastard's going down!
+ID: 
+>>> 5_05.bin #17 id=0x3818DBE6 max=48 tags=-
+EN: Yeah, I got them.  Now what?
+ID: 
+>>> 5_05.bin #18 id=0x3925F137 max=33 tags=-
+EN: Return to the park.
+ID: 
+>>> 5_05.bin #19 id=0x3CC01C84 max=40 tags=-
+EN: Hide in the last potty.
+ID: 
+>>> 5_05.bin #20 id=0x40887615 max=62 tags=-
+EN: Push the porta-potty over the ledge.
+ID: 
+>>> 5_05.bin #21 id=0x469CFBF4 max=31 tags=-
+EN: Zoe now likes you.
+ID: 
+>>> 5_05.bin #22 id=0x4A8927D9 max=34 tags=-
+EN: Get the boltcutters.
+ID: 
+>>> 5_05.bin #23 id=0x4B365994 max=81 tags=-
+EN: Travel to the hardware store in Bullworth Town.
+ID: 
+>>> 5_05.bin #24 id=0x4B5A3D7C max=34 tags=-
+EN: Get the boltcutters.
+ID: 
+>>> 5_05.bin #25 id=0x4D02EB48 max=53 tags=-
+EN: Ram the tractor into the potty.
+ID: 
+>>> 5_05.bin #26 id=0x6EC4FA2C max=133 tags=-
+EN: I'll take care of this... you make sure he doesn't use one of the other ones.
+ID: 
+>>> 5_05.bin #27 id=0x6EE8D7F8 max=64 tags=-
+EN: I bet Hopkins is behind this somehow.
+ID: 
+>>> 5_05.bin #28 id=0x6F0994DE max=67 tags=-
+EN: This sounds like it's going to be good.
+ID: 
+>>> 5_05.bin #29 id=0x6F0A1B7A max=22 tags=-
+EN: Damn vandals.
+ID: 
+>>> 5_05.bin #30 id=0x6F0B28A3 max=45 tags=-
+EN: What's going on out there?
+ID: 
+>>> 5_05.bin #31 id=0x6F4EFB3D max=43 tags=-
+EN: Man, that's pretty nasty.
+ID: 
+>>> 5_05.bin #32 id=0x6F71CE65 max=38 tags=-
+EN: See anything exciting?
+ID: 
+>>> 5_05.bin #33 id=0x763CE49D max=78 tags=-
+EN: Return to Zoe to exact revenge on Mr. Burton.
+ID: 
+>>> 5_05.bin #34 id=0x7900C439 max=31 tags=-
+EN: You left the park.
+ID: 
+
+>>> 5_06.bin #0 id=0x00522B76 max=113 tags=-
+EN: Hey Russell, I need your help to bust into the dropouts' hideout.
+ID: 
+>>> 5_06.bin #1 id=0x00DBE870 max=40 tags=-
+EN: Damn... they're locked.
+ID: 
+>>> 5_06.bin #2 id=0x00FF85BC max=55 tags=-
+EN: Only if Russell gets to destroy.
+ID: 
+>>> 5_06.bin #3 id=0x10F9CA94 max=83 tags=-
+EN: Travel to Russell's house in Old Bullworth Vale.
+ID: 
+>>> 5_06.bin #4 id=0x10F9CA95 max=111 tags=-
+EN: Hey Russell, I need your help to bust into the townie's hideout.
+ID: 
+>>> 5_06.bin #5 id=0x10F9CA96 max=90 tags=-
+EN: Alright, this is a good time to show you my new toy.
+ID: 
+>>> 5_06.bin #6 id=0x10F9CA97 max=33 tags=-
+EN: Get on the scooter.
+ID: 
+>>> 5_06.bin #7 id=0x10F9CA98 max=26 tags=-
+EN: Follow Russell.
+ID: 
+>>> 5_06.bin #8 id=0x10F9CA99 max=15 tags=-
+EN: Now what?
+ID: 
+>>> 5_06.bin #9 id=0x10F9CA9A max=13 tags=-
+EN: I Smash!
+ID: 
+>>> 5_06.bin #10 id=0x10F9CA9B max=40 tags=-
+EN: You are falling behind.
+ID: 
+>>> 5_06.bin #11 id=0x10F9CA9C max=43 tags=-
+EN: Russell got too far away.
+ID: 
+
+>>> 5_07.bin #0 id=0x0074767B max=34 tags=-
+EN: All right, let's go.
+ID: 
+>>> 5_07.bin #1 id=0x00754123 max=126 tags=-
+EN: Now that we have the power restored, we've got get to the chem plant... .
+ID: 
+>>> 5_07.bin #2 id=0x00754225 max=59 tags=-
+EN: I love it when you talk all tough.
+ID: 
+>>> 5_07.bin #3 id=0x009708AA max=67 tags=-
+EN: I guess you better get outta here then.
+ID: 
+>>> 5_07.bin #4 id=0x00B9DE61 max=149 tags=-
+EN: Hey dumbass.  You gotta find the reset switch first.  In the slaughterhouse.  Dumbass.
+ID: 
+>>> 5_07.bin #5 id=0x00BA647A max=8 tags=-
+EN: Yeah.
+ID: 
+>>> 5_07.bin #6 id=0x00BAE881 max=62 tags=-
+EN: We don't like your kind around here.
+ID: 
+>>> 5_07.bin #7 id=0x00DC2769 max=41 tags=-
+EN: Get the switch, dumbass.
+ID: 
+>>> 5_07.bin #8 id=0x00FE360E max=43 tags=-
+EN: Take that punk to school!
+ID: 
+>>> 5_07.bin #9 id=0x00FEB806 max=52 tags=-
+EN: Enough of this messing around.
+ID: 
+>>> 5_07.bin #10 id=0x00FFC4AE max=71 tags=-
+EN: We gotta be careful they don't notice us.
+ID: 
+>>> 5_07.bin #11 id=0x0B2C5E63 max=73 tags=-
+EN: We gotta go through the Red Star building.
+ID: 
+>>> 5_07.bin #12 id=0x0B2D2365 max=31 tags=-
+EN: Well, let's do it.
+ID: 
+>>> 5_07.bin #13 id=0x11BD9328 max=41 tags=-
+EN: Hurt him!  Hurt him bad!
+ID: 
+>>> 5_07.bin #14 id=0x11E0ABE8 max=160 tags=-
+EN: I don't think he wants to talk to you.  And you can't get in while the power is out anyways.
+ID: 
+>>> 5_07.bin #15 id=0x12044827 max=147 tags=-
+EN: Smashing into to our barricade like that?  Completely out of control.  Are you crazy?
+ID: 
+>>> 5_07.bin #16 id=0x1268D218 max=41 tags=-
+EN: Oooh! That's gotta hurt.
+ID: 
+>>> 5_07.bin #17 id=0x128C2B56 max=34 tags=-
+EN: Get him from behind!
+ID: 
+>>> 5_07.bin #18 id=0x128C2E68 max=151 tags=-
+EN: This gate is controlled by an electronic security switch... I think it's in the office.
+ID: 
+>>> 5_07.bin #19 id=0x378FA601 max=97 tags=-
+EN: That's it.  Finally you found the right button to press.
+ID: 
+>>> 5_07.bin #20 id=0x37B236A6 max=64 tags=-
+EN: I don't think I can beat all of them.
+ID: 
+>>> 5_07.bin #21 id=0x37D58C4D max=69 tags=-
+EN: What the hell do you think you're doing?
+ID: 
+>>> 5_07.bin #22 id=0x37D5D368 max=59 tags=-
+EN: You gonna get that switch or what?
+ID: 
+>>> 5_07.bin #23 id=0x37F6D1D5 max=60 tags=-
+EN: I've got to talk to that Edgar kid.
+ID: 
+>>> 5_07.bin #24 id=0x37F711D3 max=29 tags=-
+EN: What do you mean?
+ID: 
+>>> 5_07.bin #25 id=0x37F7DAEC max=126 tags=-
+EN: He's Edgar's right hand man... he's the only one with a key to the plant.
+ID: 
+>>> 5_07.bin #26 id=0x383B6A7F max=22 tags=-
+EN: Hehe... boom!
+ID: 
+>>> 5_07.bin #27 id=0x383C7499 max=60 tags=-
+EN: Uh oh... this doesn't look so good.
+ID: 
+>>> 5_07.bin #28 id=0x385E7F29 max=81 tags=-
+EN: I'll get this switch, you go get the other one.
+ID: 
+>>> 5_07.bin #29 id=0x38A3E47C max=34 tags=-
+EN: Wipe that stain out!
+ID: 
+>>> 5_07.bin #30 id=0x6EA266F9 max=45 tags=-
+EN: He's still here!  Get him!
+ID: 
+>>> 5_07.bin #31 id=0x6EC4FB36 max=80 tags=-
+EN: ... and to do that, we've got to take on Omar.
+ID: 
+>>> 5_07.bin #32 id=0x6EE85572 max=8 tags=-
+EN: Yeah.
+ID: 
+>>> 5_07.bin #33 id=0x6F4FC03E max=64 tags=-
+EN: We gotta cut through the train yards.
+ID: 
+>>> 5_07.bin #34 id=0x6FB559E8 max=50 tags=-
+EN: Show him what we got for him!
+ID: 
+
+>>> 5_07A.bin #0 id=0x0074767B max=34 tags=-
+EN: All right, let's go.
+ID: 
+>>> 5_07A.bin #1 id=0x00754123 max=126 tags=-
+EN: Now that we have the power restored, we've got get to the chem plant... .
+ID: 
+>>> 5_07A.bin #2 id=0x00754225 max=59 tags=-
+EN: I love it when you talk all tough.
+ID: 
+>>> 5_07A.bin #3 id=0x009708AA max=67 tags=-
+EN: I guess you better get outta here then.
+ID: 
+>>> 5_07A.bin #4 id=0x00B9DE61 max=149 tags=-
+EN: Hey dumbass.  You gotta find the reset switch first.  In the slaughterhouse.  Dumbass.
+ID: 
+>>> 5_07A.bin #5 id=0x00BA647A max=8 tags=-
+EN: Yeah.
+ID: 
+>>> 5_07A.bin #6 id=0x00BAE881 max=62 tags=-
+EN: We don't like your kind around here.
+ID: 
+>>> 5_07A.bin #7 id=0x00DB615D max=29 tags=-
+EN: Hang on Jimmy... 
+ID: 
+>>> 5_07A.bin #8 id=0x00DC2769 max=41 tags=-
+EN: Get the switch, dumbass.
+ID: 
+>>> 5_07A.bin #9 id=0x00FE360E max=43 tags=-
+EN: Take that punk to school!
+ID: 
+>>> 5_07A.bin #10 id=0x00FEB806 max=52 tags=-
+EN: Enough of this messing around.
+ID: 
+>>> 5_07A.bin #11 id=0x00FFC4AE max=71 tags=-
+EN: We gotta be careful they don't notice us.
+ID: 
+>>> 5_07A.bin #12 id=0x0B2C5E63 max=73 tags=-
+EN: We gotta go through the Red Star building.
+ID: 
+>>> 5_07A.bin #13 id=0x0B2D2365 max=31 tags=-
+EN: Well, let's do it.
+ID: 
+>>> 5_07A.bin #14 id=0x11BD9328 max=41 tags=-
+EN: Hurt him!  Hurt him bad!
+ID: 
+>>> 5_07A.bin #15 id=0x11BFAB69 max=19 tags=-
+EN: You'll see.
+ID: 
+>>> 5_07A.bin #16 id=0x11E0ABE8 max=160 tags=-
+EN: I don't think he wants to talk to you.  And you can't get in while the power is out anyways.
+ID: 
+>>> 5_07A.bin #17 id=0x12044827 max=147 tags=-
+EN: Smashing into to our barricade like that?  Completely out of control.  Are you crazy?
+ID: 
+>>> 5_07A.bin #18 id=0x1268D218 max=41 tags=-
+EN: Oooh! That's gotta hurt.
+ID: 
+>>> 5_07A.bin #19 id=0x128C2B56 max=34 tags=-
+EN: Get him from behind!
+ID: 
+>>> 5_07A.bin #20 id=0x128C2E68 max=151 tags=-
+EN: This gate is controlled by an electronic security switch... I think it's in the office.
+ID: 
+>>> 5_07A.bin #21 id=0x378FA601 max=97 tags=-
+EN: That's it.  Finally you found the right button to press.
+ID: 
+>>> 5_07A.bin #22 id=0x37B236A6 max=64 tags=-
+EN: I don't think I can beat all of them.
+ID: 
+>>> 5_07A.bin #23 id=0x37D58C4D max=69 tags=-
+EN: What the hell do you think you're doing?
+ID: 
+>>> 5_07A.bin #24 id=0x37D5D368 max=59 tags=-
+EN: You gonna get that switch or what?
+ID: 
+>>> 5_07A.bin #25 id=0x37F6D1D5 max=60 tags=-
+EN: I've got to talk to that Edgar kid.
+ID: 
+>>> 5_07A.bin #26 id=0x37F711D3 max=29 tags=-
+EN: What do you mean?
+ID: 
+>>> 5_07A.bin #27 id=0x37F7DAEC max=126 tags=-
+EN: He's Edgar's right hand man... he's the only one with a key to the plant.
+ID: 
+>>> 5_07A.bin #28 id=0x383B6A7F max=22 tags=-
+EN: Hehe... boom!
+ID: 
+>>> 5_07A.bin #29 id=0x383C7499 max=60 tags=-
+EN: Uh oh... this doesn't look so good.
+ID: 
+>>> 5_07A.bin #30 id=0x385E7F29 max=81 tags=-
+EN: I'll get this switch, you go get the other one.
+ID: 
+>>> 5_07A.bin #31 id=0x38A3E47C max=34 tags=-
+EN: Wipe that stain out!
+ID: 
+>>> 5_07A.bin #32 id=0x3D6797C2 max=73 tags=-
+EN: The power plant generators are overloaded.
+ID: 
+>>> 5_07A.bin #33 id=0x3D6797C3 max=86 tags=-
+EN: Reset the generator switches to restore the power.
+ID: 
+>>> 5_07A.bin #34 id=0x3D6797C4 max=31 tags=~n~ ~i~ ~i~
+EN: Switches~n~~i~/~i~
+ID: 
+>>> 5_07A.bin #35 id=0x3D6797C5 max=29 tags=-
+EN: You attacked Zoe.
+ID: 
+>>> 5_07A.bin #36 id=0x3D6797C6 max=5 tags=-
+EN: Zoe
+ID: 
+>>> 5_07A.bin #37 id=0x4920EF65 max=52 tags=-
+EN: Reset both generator switches.
+ID: 
+>>> 5_07A.bin #38 id=0x4920EF66 max=31 tags=-
+EN: Reset the breaker.
+ID: 
+>>> 5_07A.bin #39 id=0x4920EF67 max=102 tags=-
+EN: Reset the breaker located inside the Wonder Meats building.
+ID: 
+>>> 5_07A.bin #40 id=0x4920EF68 max=48 tags=-
+EN: Go to the Red Star building.
+ID: 
+>>> 5_07A.bin #41 id=0x4920EF69 max=67 tags=-
+EN: Find your way around to the chem plant.
+ID: 
+>>> 5_07A.bin #42 id=0x4920EF6A max=67 tags=-
+EN: Find Omar and get the key to the plant.
+ID: 
+>>> 5_07A.bin #43 id=0x4920EF6B max=53 tags=-
+EN: Get to the chem plant entrance.
+ID: 
+>>> 5_07A.bin #44 id=0x4920EF6C max=73 tags=-
+EN: Go to the trainyard and find a way around.
+ID: 
+>>> 5_07A.bin #45 id=0x4920EF6D max=52 tags=-
+EN: Get the key to the chem plant.
+ID: 
+>>> 5_07A.bin #46 id=0x6BDA80DF max=60 tags=-
+EN: Find the switch to let Zoe through.
+ID: 
+>>> 5_07A.bin #47 id=0x6EA266F9 max=45 tags=-
+EN: He's still here!  Get him!
+ID: 
+>>> 5_07A.bin #48 id=0x6EC4FB36 max=80 tags=-
+EN: ... and to do that, we've got to take on Omar.
+ID: 
+>>> 5_07A.bin #49 id=0x6EE85572 max=8 tags=-
+EN: Yeah.
+ID: 
+>>> 5_07A.bin #50 id=0x6F4FC03E max=64 tags=-
+EN: We gotta cut through the train yards.
+ID: 
+>>> 5_07A.bin #51 id=0x6FB559E8 max=50 tags=-
+EN: Show him what we got for him!
+ID: 
+
+>>> 5_07B.bin #0 id=0x3D89E3D3 max=73 tags=-
+EN: You won't be able to get through this way.
+ID: 
+>>> 5_07B.bin #1 id=0x3D89E3D4 max=193 tags=-
+EN: We've got all of Blue Skies Industrial Park blocked off. You'll need to go through the Red Star Industries lot.
+ID: 
+>>> 5_07B.bin #2 id=0x3D89E3D5 max=151 tags=-
+EN: It looks like the power outage reset these gates. We'll have to go the back way around.
+ID: 
+>>> 5_07B.bin #3 id=0x3D89E3D6 max=86 tags=-
+EN: There's a back alley from the trainyard. Let's go!
+ID: 
+>>> 5_07B.bin #4 id=0x3D89E3D7 max=135 tags=-
+EN: There's no way through this barricade. You'll have to find another way around.
+ID: 
+>>> 5_07B.bin #5 id=0x3D89E3D8 max=165 tags=-
+EN: This power outage must have reset these security gates. You'll have to find another way around.
+ID: 
+>>> 5_07B.bin #6 id=0x3D89E3D9 max=126 tags=-
+EN: Now that we've got the power restored, we've gotta get to the chem plant.
+ID: 
+>>> 5_07B.bin #7 id=0x3D89E3DA max=86 tags=-
+EN: And to do that, you're gonna have to take on Omar.
+ID: 
+>>> 5_07B.bin #8 id=0x3D89E3DB max=19 tags=-
+EN: Who's Omar?
+ID: 
+>>> 5_07B.bin #9 id=0x3D89E455 max=135 tags=-
+EN: Omar is Edgar's second. He's the only one with the key to the chem plant gate.
+ID: 
+>>> 5_07B.bin #10 id=0x3D89E456 max=38 tags=-
+EN: Where can I find Omar?
+ID: 
+>>> 5_07B.bin #11 id=0x3D89E457 max=90 tags=-
+EN: He usually hangs out around the Gloop Oil container.
+ID: 
+>>> 5_07B.bin #12 id=0x3D89E458 max=31 tags=-
+EN: Alright, let's go.
+ID: 
+>>> 5_07B.bin #13 id=0x3D89E459 max=118 tags=-
+EN: This gate is locked. Without power, there's no way to open it again.
+ID: 
+>>> 5_07B.bin #14 id=0x3D89E45A max=142 tags=-
+EN: This gate is controlled by an electronic switch. It must be around here somewhere.
+ID: 
+>>> 5_07B.bin #15 id=0x3D89E45B max=130 tags=-
+EN: This gate is controlled by an electronic switch inside the security office.
+ID: 
+>>> 5_07B.bin #16 id=0x3D89E45C max=154 tags=-
+EN: Be careful. Edgar has a couple of the guys in there keeping track of who goes in and out.
+ID: 
+>>> 5_07B.bin #17 id=0x3D89E45D max=57 tags=-
+EN: Edgar's a bit paranoid, isn't he?
+ID: 
+>>> 5_07B.bin #18 id=0x3D89E45E max=85 tags=-
+EN: There's a reason he was put in the asylum, Jimmy.
+ID: 
+>>> 5_07B.bin #19 id=0x3D89E4D8 max=95 tags=-
+EN: You know he's insane, but you hang out with him anyway?
+ID: 
+>>> 5_07B.bin #20 id=0x3D89E4D9 max=107 tags=-
+EN: Jimmy, you just drove a car built by nerds into our barricade.
+ID: 
+>>> 5_07B.bin #21 id=0x3D89E4DA max=182 tags=-
+EN: Now you plan to fight your way through our complex to confront Edgar, the toughest bastard I've ever met.
+ID: 
+>>> 5_07B.bin #22 id=0x3D89E4DB max=114 tags=-
+EN: I wouldn't exactly say that YOUR grip on reality is all that firm.
+ID: 
+>>> 5_07B.bin #23 id=0x3D89E4DC max=50 tags=-
+EN: What's that supposed to mean?
+ID: 
+>>> 5_07B.bin #24 id=0x3D89E4DD max=132 tags=-
+EN: Don't worry, I like 'em a bit crazy. Just don't start frothing at the mouth.
+ID: 
+>>> 5_07B.bin #25 id=0x3D89E4DE max=43 tags=-
+EN: I just washed this shirt.
+ID: 
+>>> 5_07B.bin #26 id=0x3D89E4DF max=53 tags=-
+EN: Get to the chem plant entrance.
+ID: 
+>>> 5_07B.bin #27 id=0x3D89E4E0 max=59 tags=~L1~ ~L3~
+EN: Hold ~L1~ and press ~L3~ to crawl.
+ID: 
+
+>>> 5_07C.bin #0 id=0x3DAC316E max=83 tags=-
+EN: Hello, Zoe. Your betrayal will not be forgotten.
+ID: 
+>>> 5_07C.bin #1 id=0x3DAC316F max=76 tags=-
+EN: Bite me, Omar. Jimmy needs to talk to Edgar.
+ID: 
+>>> 5_07C.bin #2 id=0x3DAC3170 max=139 tags=-
+EN: No one sees Edgar until the plan is complete, Zoe. Especially not this outsider.
+ID: 
+>>> 5_07C.bin #3 id=0x3DAC3171 max=120 tags=-
+EN: I'm going to see Edgar, Omar. You might as well just give me the key.
+ID: 
+>>> 5_07C.bin #4 id=0x3DAC3172 max=86 tags=-
+EN: You want the key, Hopkins? You'll have to take it.
+ID: 
+>>> 5_07C.bin #5 id=0x3DAC3173 max=38 tags=-
+EN: I'm here to see Edgar.
+ID: 
+>>> 5_07C.bin #6 id=0x3DAC3174 max=126 tags=-
+EN: No one sees Edgar until the plan is complete. Especially not an outsider.
+ID: 
+>>> 5_07C.bin #7 id=0x3DAC3175 max=123 tags=-
+EN: Gaining access to Edgar isn't as easy as you may have thought, Hopkins.
+ID: 
+>>> 5_07C.bin #8 id=0x3DAC3176 max=128 tags=-
+EN: Each and every member of our order will gladly fight to keep you from him.
+ID: 
+>>> 5_07C.bin #9 id=0x3DAC31F0 max=38 tags=-
+EN: Alright. Bring 'em on.
+ID: 
+>>> 5_07C.bin #10 id=0x3DAC31F1 max=62 tags=-
+EN: I can't go up there with you, Jimmy.
+ID: 
+>>> 5_07C.bin #11 id=0x3DAC31F2 max=24 tags=-
+EN: What? Why not?
+ID: 
+>>> 5_07C.bin #12 id=0x3DAC31F3 max=144 tags=-
+EN: I've already done more than I should have. They're my friends. I. . . I just can't.
+ID: 
+>>> 5_07C.bin #13 id=0x3DAC31F4 max=107 tags=-
+EN: Alright, Zoe. I'll see you when I come back down with the key.
+ID: 
+>>> 5_07C.bin #14 id=0x3DAC31F5 max=109 tags=-
+EN: No. I'd better go. Good luck with Omar, Jimmy...and with Edgar.
+ID: 
+>>> 5_07C.bin #15 id=0x3DAC31F6 max=10 tags=-
+EN: Begin!
+ID: 
+>>> 5_07C.bin #16 id=0x3DAC31F7 max=20 tags=-
+EN: Defeat Omar.
+ID: 
+>>> 5_07C.bin #17 id=0x3DAC31F8 max=34 tags=-
+EN: First group, engage!
+ID: 
+>>> 5_07C.bin #18 id=0x3DAC31F9 max=88 tags=-
+EN: Second group, engage! Do better than your brethren!
+ID: 
+>>> 5_07C.bin #19 id=0x3DAC3273 max=83 tags=-
+EN: Don't let him win! Everyone dogpile the bastard.
+ID: 
+>>> 5_07C.bin #20 id=0x3DAC3274 max=64 tags=-
+EN: I'll have to take care of you myself!
+ID: 
+>>> 5_07C.bin #21 id=0x3DAC3275 max=81 tags=-
+EN: The entrance to the chemical plant is now open.
+ID: 
+>>> 5_07C.bin #22 id=0x3DAC3276 max=6 tags=-
+EN: Omar
+ID: 
+
+>>> 5_09.bin #0 id=0x0B594013 max=48 tags=-
+EN: You can't buy anymore spray.
+ID: 
+>>> 5_09.bin #1 id=0x119780F5 max=31 tags=-
+EN: You got the paint.
+ID: 
+>>> 5_09.bin #2 id=0x119780F6 max=36 tags=-
+EN: You tagged City Hall.
+ID: 
+>>> 5_09.bin #3 id=0x119780F7 max=31 tags=-
+EN: You got the photo.
+ID: 
+>>> 5_09.bin #4 id=0x12C5F702 max=31 tags=-
+EN: Townie Respect +50
+ID: 
+>>> 5_09.bin #5 id=0x12C5F705 max=33 tags=-
+EN: Greaser Respect -60
+ID: 
+>>> 5_09.bin #6 id=0x12C5F708 max=27 tags=-
+EN: Jock Respect -60
+ID: 
+>>> 5_09.bin #7 id=0x12C5F70C max=27 tags=-
+EN: Nerd Respect -60
+ID: 
+>>> 5_09.bin #8 id=0x12C5F70E max=31 tags=-
+EN: Preppy Respect -60
+ID: 
+>>> 5_09.bin #9 id=0x13DEA843 max=60 tags=-
+EN: Travel to Bullworth Town City Hall.
+ID: 
+>>> 5_09.bin #10 id=0x13DEA844 max=88 tags=-
+EN: Climb the side entrance wall without being spotted.
+ID: 
+>>> 5_09.bin #11 id=0x13DEA845 max=52 tags=-
+EN: Climb to the top of City Hall.
+ID: 
+>>> 5_09.bin #12 id=0x13DEA847 max=60 tags=-
+EN: Photograph the tag from the street.
+ID: 
+>>> 5_09.bin #13 id=0x13DEA8C1 max=46 tags=-
+EN: Get back to the boy's dorm.
+ID: 
+>>> 5_09.bin #14 id=0x1768C592 max=26 tags=-
+EN: Buy some spray.
+ID: 
+>>> 5_09.bin #15 id=0x1AD39666 max=43 tags=-
+EN: Take the photo from here.
+ID: 
+>>> 5_09.bin #16 id=0x1B5B063C max=60 tags=-
+EN: Travel to Bullworth Town City Hall.
+ID: 
+>>> 5_09.bin #17 id=0x3E4BCD6B max=43 tags=-
+EN: Return to your dorm room.
+ID: 
+>>> 5_09.bin #18 id=0x758018BE max=40 tags=-
+EN: Lay a tag on City Hall.
+ID: 
+
+>>> 5_B.bin #0 id=0x000D4DB4 max=85 tags=-
+EN: Hahaha... You can't beat me with your weak hands.
+ID: 
+>>> 5_B.bin #1 id=0x0030A6EF max=53 tags=-
+EN: You know, you're alright Jimmy.
+ID: 
+>>> 5_B.bin #2 id=0x00317112 max=36 tags=-
+EN: Alright! Let's fight!
+ID: 
+>>> 5_B.bin #3 id=0x00533589 max=93 tags=-
+EN: You think a pipe will take me down?  I don't think so.
+ID: 
+>>> 5_B.bin #4 id=0x007541A4 max=95 tags=-
+EN: Heh... using tools.  You're a clever monkey aren't you?
+ID: 
+>>> 5_B.bin #5 id=0x00BAE87B max=26 tags=-
+EN: Better run now!
+ID: 
+>>> 5_B.bin #6 id=0x00BB28FA max=102 tags=-
+EN: Ha... nice try kid.  You'll need more than that to beat me.
+ID: 
+>>> 5_B.bin #7 id=0x00FF853C max=93 tags=-
+EN: Nothing like a chemical peel for your skin, huh Jimmy?
+ID: 
+>>> 5_B.bin #8 id=0x0E9EA0FC max=17 tags=~R3~
+EN: ~R3~ Crawl
+ID: 
+>>> 5_B.bin #9 id=0x119B8A19 max=90 tags=-
+EN: Good idea kid.  Let's see what you can do with that.
+ID: 
+>>> 5_B.bin #10 id=0x119C5028 max=29 tags=-
+EN: Yeah ok.  See ya.
+ID: 
+>>> 5_B.bin #11 id=0x11E024D1 max=33 tags=-
+EN: Save yourself. Run.
+ID: 
+>>> 5_B.bin #12 id=0x1225C917 max=66 tags=-
+EN: Poor little Jimmy taking an acid bath.
+ID: 
+>>> 5_B.bin #13 id=0x1247D73B max=55 tags=-
+EN: Keep talking, it won't help you.
+ID: 
+>>> 5_B.bin #14 id=0x12AE38F4 max=40 tags=-
+EN: You want some fun huh!?
+ID: 
+>>> 5_B.bin #15 id=0x12AE79F2 max=113 tags=-
+EN: Using a pipe won't help you Jimmy, I'm still gonna kick your ass.
+ID: 
+>>> 5_B.bin #16 id=0x1EEB41EC max=8 tags=-
+EN: Edgar
+ID: 
+>>> 5_B.bin #17 id=0x2CB214B9 max=62 tags=-
+EN: Search the chemical plant for Edgar.
+ID: 
+>>> 5_B.bin #18 id=0x2CB214BA max=22 tags=-
+EN: Follow Edgar.
+ID: 
+>>> 5_B.bin #19 id=0x2CB214BB max=22 tags=-
+EN: Defeat Edgar.
+ID: 
+>>> 5_B.bin #20 id=0x2D629789 max=97 tags=~L1~
+EN: Hold down ~L1~ to use the shield to block Edgar's blows.
+ID: 
+>>> 5_B.bin #21 id=0x2D62978A max=67 tags=-
+EN: You can pull more shields off the wall.
+ID: 
+>>> 5_B.bin #22 id=0x2D62978B max=85 tags=-
+EN: Rip the pipes off the walls to use against Edgar.
+ID: 
+>>> 5_B.bin #23 id=0x37D58FDA max=46 tags=-
+EN: That stings, doesn't it?!!?
+ID: 
+>>> 5_B.bin #24 id=0x37F79AF7 max=45 tags=-
+EN: I'm gonna break your face!
+ID: 
+>>> 5_B.bin #25 id=0x6EE7484A max=151 tags=-
+EN: Haha... you're not as strong as you think you are kid.  You're going to need more help.
+ID: 
+>>> 5_B.bin #26 id=0x6F2D33B3 max=60 tags=-
+EN: I'll show you how it's really done.
+ID: 
+>>> 5_B.bin #27 id=0x6F2D343B max=46 tags=-
+EN: You think you're smart huh?
+ID: 
+>>> 5_B.bin #28 id=0x6F4E2F15 max=41 tags=-
+EN: This is going to be fun.
+ID: 
+>>> 5_B.bin #29 id=0x6F4F3ECC max=45 tags=-
+EN: The fun's over here Jimmy!
+ID: 
+>>> 5_B.bin #30 id=0x6F707EB5 max=40 tags=-
+EN: Come on Jimmy! Step up!
+ID: 
+>>> 5_B.bin #31 id=0x6FB55B70 max=80 tags=-
+EN: There you go.  Now maybe you'll have a chance.
+ID: 
+>>> 5_B.bin #32 id=0x6FB5A10A max=66 tags=-
+EN: Whatever, man - you're gonna get hurt.
+ID: 
+
+>>> 5_G5.bin #0 id=0x003020DD max=100 tags=-
+EN: I wish I could see their faces when they come in tomorrow.
+ID: 
+>>> 5_G5.bin #1 id=0x00764B3F max=88 tags=-
+EN: Requesting back up. Seems we have a situation here.
+ID: 
+>>> 5_G5.bin #2 id=0x00970931 max=62 tags=-
+EN: It's punk hunting time. You boys in?
+ID: 
+>>> 5_G5.bin #3 id=0x00DCF205 max=59 tags=-
+EN: All right Jimmy... here we are....
+ID: 
+>>> 5_G5.bin #4 id=0x01420722 max=64 tags=-
+EN: Come on Jimmy... is that all you got?
+ID: 
+>>> 5_G5.bin #5 id=0x0B2D2576 max=10 tags=-
+EN: Whooo!
+ID: 
+>>> 5_G5.bin #6 id=0x0B2DA8F3 max=41 tags=-
+EN: OK... enough... you win.
+ID: 
+>>> 5_G5.bin #7 id=0x0B2E339D max=41 tags=-
+EN: Wreck it!  Wreck it all!
+ID: 
+>>> 5_G5.bin #8 id=0x119B43FE max=62 tags=-
+EN: Wait, isn't Tad's last name Spencer?
+ID: 
+>>> 5_G5.bin #9 id=0x1247D637 max=46 tags=-
+EN: This is the best date ever!
+ID: 
+>>> 5_G5.bin #10 id=0x126918B5 max=8 tags=-
+EN: Yeah!
+ID: 
+>>> 5_G5.bin #11 id=0x12ADF4E2 max=74 tags=-
+EN: A warehouse full of expensive looking junk.
+ID: 
+>>> 5_G5.bin #12 id=0x1965B2CB max=34 tags=-
+EN: Zoe was knocked out.
+ID: 
+>>> 5_G5.bin #13 id=0x269A53BE max=15 tags=~i~
+EN: Zoe $:~i~
+ID: 
+>>> 5_G5.bin #14 id=0x30CA4540 max=29 tags=~n~ ~i~
+EN: Your Score~n~$~i~
+ID: 
+>>> 5_G5.bin #15 id=0x30CA4541 max=31 tags=~n~ ~i~
+EN: Zoe's Score~n~$~i~
+ID: 
+>>> 5_G5.bin #16 id=0x34011ADF max=17 tags=-
+EN: Time's Up!
+ID: 
+>>> 5_G5.bin #17 id=0x373200C7 max=36 tags=-
+EN: You beat Zoe's score.
+ID: 
+>>> 5_G5.bin #18 id=0x37F68A35 max=41 tags=-
+EN: Who'd pay for this junk?
+ID: 
+>>> 5_G5.bin #19 id=0x388046B3 max=53 tags=-
+EN: I'm winning Jimmy!  Pick it up!
+ID: 
+>>> 5_G5.bin #20 id=0x3882208B max=156 tags=-
+EN: Yup... and now we're going to play a little game.  Whoever smashes up the most stuff wins.
+ID: 
+>>> 5_G5.bin #21 id=0x3B3D3716 max=34 tags=-
+EN: Enter the warehouse.
+ID: 
+>>> 5_G5.bin #22 id=0x3B3D3717 max=45 tags=-
+EN: Smash more stuff than Zoe.
+ID: 
+>>> 5_G5.bin #23 id=0x3B3D3718 max=29 tags=-
+EN: Meet up with Zoe.
+ID: 
+>>> 5_G5.bin #24 id=0x3C9247DE max=83 tags=-
+EN: There's more stuff to smash on the second floor.
+ID: 
+>>> 5_G5.bin #25 id=0x3D1D130F max=48 tags=-
+EN: You didn't beat Zoe's score.
+ID: 
+>>> 5_G5.bin #26 id=0x4ABB607E max=1 tags=-
+EN:  
+ID: 
+>>> 5_G5.bin #27 id=0x50310790 max=41 tags=~i~ ~n~ ~i~
+EN: Jimmy $:~i~~n~Zoe $: ~i~
+ID: 
+>>> 5_G5.bin #28 id=0x626C76DA max=46 tags=-
+EN: Zoe will accept your gifts.
+ID: 
+>>> 5_G5.bin #29 id=0x6E80E506 max=74 tags=-
+EN: You sure know how to have a good time, Zoe.
+ID: 
+>>> 5_G5.bin #30 id=0x6EA1E582 max=45 tags=-
+EN: Isn't this exciting Jimmy?
+ID: 
+>>> 5_G5.bin #31 id=0x6EA3F9B9 max=20 tags=-
+EN: Cheap trash.
+ID: 
+>>> 5_G5.bin #32 id=0x6EC4B59F max=99 tags=-
+EN: Looks like you're not as tough as you pretend, huh Jimmy?
+ID: 
+>>> 5_G5.bin #33 id=0x6EE8D9FB max=17 tags=-
+EN: Take that!
+ID: 
+>>> 5_G5.bin #34 id=0x6F2D33B9 max=24 tags=-
+EN: Come on Jimmy!
+ID: 
+>>> 5_G5.bin #35 id=0x6F4DAB0C max=33 tags=-
+EN: This feels so good.
+ID: 
+>>> 5_G5.bin #36 id=0x6F4DAB91 max=36 tags=-
+EN: See you around Jimmy.
+ID: 
+>>> 5_G5.bin #37 id=0x6F703C35 max=60 tags=-
+EN: "This is the BPD, we're coming in!"
+ID: 
+>>> 5_G5.bin #38 id=0x6F924746 max=99 tags=-
+EN: Come on... we're going to the Spencer Shipping warehouse.
+ID: 
+>>> 5_G5.bin #39 id=0x6F93D770 max=116 tags=-
+EN: It makes it much more satisfying that all this is Spencer Shipping.
+ID: 
+
+>>> 6-02B_SUB.bin #0 id=0x4452AEE4 max=93 tags=-
+EN: Hey, Jim, this is your turf. What the hell's going on?
+ID: 
+>>> 6-02B_SUB.bin #1 id=0x4452AEE5 max=55 tags=-
+EN: The whole place has gone mental.
+ID: 
+>>> 6-02B_SUB.bin #2 id=0x4452AEE6 max=123 tags=-
+EN: Yeah, it's your old friend Gary. He's the one causing all the trouble. 
+ID: 
+>>> 6-02B_SUB.bin #3 id=0x4452AEE7 max=50 tags=-
+EN: The kid's a complete psycho, 
+ID: 
+>>> 6-02B_SUB.bin #4 id=0x4452AEE8 max=95 tags=-
+EN: and now he's got the teachers and prefects on his side.
+ID: 
+>>> 6-02B_SUB.bin #5 id=0x4452AEE9 max=5 tags=-
+EN: So?
+ID: 
+>>> 6-02B_SUB.bin #6 id=0x4452AEEA max=81 tags=-
+EN: So, we run in there, try to stop the fighting, 
+ID: 
+>>> 6-02B_SUB.bin #7 id=0x4452AEEB max=57 tags=-
+EN: and find a way to deal with Gary.
+ID: 
+>>> 6-02B_SUB.bin #8 id=0x4452AEEC max=40 tags=-
+EN: Alright, one question. 
+ID: 
+>>> 6-02B_SUB.bin #9 id=0x4452AF66 max=67 tags=-
+EN: How are we going to stop a load of kids
+ID: 
+>>> 6-02B_SUB.bin #10 id=0x4452AF67 max=69 tags=-
+EN: from beating the crap out of each other?
+ID: 
+>>> 6-02B_SUB.bin #11 id=0x4452AF68 max=24 tags=-
+EN: It's America! 
+ID: 
+>>> 6-02B_SUB.bin #12 id=0x4452AF69 max=113 tags=-
+EN: We go in there with threats and bribes until we get what we want.
+ID: 
+>>> 6-02B_SUB.bin #13 id=0x4452AF6A max=92 tags=-
+EN: If all else fails, we beat the crap out of everyone. 
+ID: 
+>>> 6-02B_SUB.bin #14 id=0x4452AF6B max=60 tags=-
+EN: That's why I brought along back-up.
+ID: 
+>>> 6-02B_SUB.bin #15 id=0x4452AF6C max=78 tags=-
+EN: Russell... likes to hurt people... for peace!
+ID: 
+>>> 6-02B_SUB.bin #16 id=0x4452AF6D max=8 tags=-
+EN: Cool.
+ID: 
+>>> 6-02B_SUB.bin #17 id=0x4452AF6E max=29 tags=-
+EN: Then it's a plan.
+ID: 
+
+>>> 6-02_SUB.bin #0 id=0x496E0190 max=57 tags=-
+EN: What the hell are you doing here?
+ID: 
+>>> 6-02_SUB.bin #1 id=0x496E0191 max=76 tags=-
+EN: Looking for you, Zoe. I think I'm in love...
+ID: 
+>>> 6-02_SUB.bin #2 id=0x496E0192 max=71 tags=-
+EN: Don't be ridiculous... haven't you heard?
+ID: 
+>>> 6-02_SUB.bin #3 id=0x496E0193 max=34 tags=-
+EN: Heard what, my love?
+ID: 
+>>> 6-02_SUB.bin #4 id=0x496E0194 max=81 tags=-
+EN: The school has broken out into a massive fight.
+ID: 
+>>> 6-02_SUB.bin #5 id=0x496E0195 max=83 tags=-
+EN: Every gang and faction is fighting each other...
+ID: 
+>>> 6-02_SUB.bin #6 id=0x496E0196 max=8 tags=-
+EN: What?
+ID: 
+>>> 6-02_SUB.bin #7 id=0x496E0197 max=12 tags=-
+EN: Yeah...
+ID: 
+>>> 6-02_SUB.bin #8 id=0x496E0198 max=33 tags=-
+EN: Oh man, I gotta go.
+ID: 
+>>> 6-02_SUB.bin #9 id=0x496E0212 max=57 tags=-
+EN: How am I going to deal with this?
+ID: 
+>>> 6-02_SUB.bin #10 id=0x496E0213 max=62 tags=-
+EN: I'm gonna need some serious back up.
+ID: 
+>>> 6-02_SUB.bin #11 id=0x496E0214 max=73 tags=-
+EN: Where's Russell? Where's your buddy Edgar?
+ID: 
+>>> 6-02_SUB.bin #12 id=0x496E0215 max=43 tags=-
+EN: Russell has been holed up
+ID: 
+>>> 6-02_SUB.bin #13 id=0x496E0216 max=60 tags=-
+EN: in the Wonder Meats slaughterhouse,
+ID: 
+>>> 6-02_SUB.bin #14 id=0x496E0217 max=36 tags=-
+EN: hiding from the cops.
+ID: 
+>>> 6-02_SUB.bin #15 id=0x496E0218 max=59 tags=-
+EN: He's worried about going to prison
+ID: 
+>>> 6-02_SUB.bin #16 id=0x496E0219 max=43 tags=-
+EN: after stealing that bike.
+ID: 
+>>> 6-02_SUB.bin #17 id=0x496E021A max=52 tags=-
+EN: Russell can comprehend prison?
+ID: 
+>>> 6-02_SUB.bin #18 id=0x496E021B max=52 tags=-
+EN: Wow. Look, I'll see you later.
+ID: 
+>>> 6-02_SUB.bin #19 id=0x496E0295 max=38 tags=-
+EN: Well, what about love?
+ID: 
+>>> 6-02_SUB.bin #20 id=0x496E0296 max=62 tags=-
+EN: It'll have to wait, Zoe. Duty calls!
+ID: 
+
+>>> 6-0_SUB.bin #0 id=0x3AF14D24 max=22 tags=-
+EN: Aah, Hopkins.
+ID: 
+>>> 6-0_SUB.bin #1 id=0x3AF14D25 max=83 tags=-
+EN: Now, I'm not one to give into popular sentiment.
+ID: 
+>>> 6-0_SUB.bin #2 id=0x3AF14D26 max=59 tags=-
+EN: You can tell that by your clothes.
+ID: 
+>>> 6-0_SUB.bin #3 id=0x3AF14D27 max=8 tags=-
+EN: What?
+ID: 
+>>> 6-0_SUB.bin #4 id=0x3AF14D28 max=48 tags=-
+EN: I'm saying, you dress great.
+ID: 
+>>> 6-0_SUB.bin #5 id=0x3AF14D29 max=88 tags=-
+EN: Irrelevant... as I said, I am not a people-pleaser,
+ID: 
+>>> 6-0_SUB.bin #6 id=0x3AF14D2A max=83 tags=-
+EN: but in your case I'm going to make an exception.
+ID: 
+>>> 6-0_SUB.bin #7 id=0x3AF14D2B max=33 tags=-
+EN: An exception? Cool.
+ID: 
+>>> 6-0_SUB.bin #8 id=0x3AF14D2C max=88 tags=-
+EN: Yes - you are without a doubt the least popular boy
+ID: 
+>>> 6-0_SUB.bin #9 id=0x3AF14DA6 max=78 tags=-
+EN: in this school right now, even that fat child
+ID: 
+>>> 6-0_SUB.bin #10 id=0x3AF14DA7 max=73 tags=-
+EN: who wets himself is more popular than you.
+ID: 
+>>> 6-0_SUB.bin #11 id=0x3AF14DA8 max=92 tags=-
+EN: Coincidentally, it has also come to my attention that
+ID: 
+>>> 6-0_SUB.bin #12 id=0x3AF14DA9 max=100 tags=-
+EN: you are a filthy, dirty, foul-mouthed awful little vandal.
+ID: 
+>>> 6-0_SUB.bin #13 id=0x3AF14DAA max=55 tags=-
+EN: Yeah well, we already knew that.
+ID: 
+>>> 6-0_SUB.bin #14 id=0x3AF14DAB max=62 tags=-
+EN: Very droll. A comedian 'til the end.
+ID: 
+>>> 6-0_SUB.bin #15 id=0x3AF14DAC max=107 tags=-
+EN: Well you'll have to pursue your comedic talents elsewhere boy;
+ID: 
+>>> 6-0_SUB.bin #16 id=0x3AF14DAD max=43 tags=-
+EN: Bullworth is not for you.
+ID: 
+>>> 6-0_SUB.bin #17 id=0x3AF14DAE max=88 tags=-
+EN: I'm not the one who's funny. You know what's funny?
+ID: 
+>>> 6-0_SUB.bin #18 id=0x3AF14DAF max=59 tags=-
+EN: You. You're a joke, you old creep.
+ID: 
+>>> 6-0_SUB.bin #19 id=0x3AF14E29 max=67 tags=-
+EN: You and your stuck-up, lame-ass school,
+ID: 
+>>> 6-0_SUB.bin #20 id=0x3AF14E2A max=62 tags=-
+EN: with its bullies, sex-pest teachers.
+ID: 
+>>> 6-0_SUB.bin #21 id=0x3AF14E2B max=86 tags=-
+EN: This place is a dump and you're a big-nosed freak.
+ID: 
+>>> 6-0_SUB.bin #22 id=0x3AF14E2C max=67 tags=-
+EN: This school rewards losers and bullies.
+ID: 
+>>> 6-0_SUB.bin #23 id=0x3AF14E2D max=41 tags=-
+EN: I just stand up to them.
+ID: 
+>>> 6-0_SUB.bin #24 id=0x3AF14E2E max=88 tags=-
+EN: You painted obscene graffiti on the town hall, boy.
+ID: 
+>>> 6-0_SUB.bin #25 id=0x3AF14E2F max=67 tags=-
+EN: I have it on good authority it was you.
+ID: 
+>>> 6-0_SUB.bin #26 id=0x3AF14E30 max=71 tags=-
+EN: Oh yeah? Then who squealed? Tell me that.
+ID: 
+>>> 6-0_SUB.bin #27 id=0x3AF14E31 max=64 tags=-
+EN: A commendable pupil did feel the need
+ID: 
+>>> 6-0_SUB.bin #28 id=0x3AF14E32 max=85 tags=-
+EN: to tell me you were responsible for this outrage.
+ID: 
+>>> 6-0_SUB.bin #29 id=0x3AF14EAC max=19 tags=-
+EN: Gary Smith!
+ID: 
+>>> 6-0_SUB.bin #30 id=0x3AF14EAD max=93 tags=-
+EN: Look, I may have painted a few jokes on the town hall,
+ID: 
+>>> 6-0_SUB.bin #31 id=0x3AF14EAE max=64 tags=-
+EN: but that kid likes to torture people.
+ID: 
+>>> 6-0_SUB.bin #32 id=0x3AF14EAF max=74 tags=-
+EN: Gary Smith is the next head of this school.
+ID: 
+>>> 6-0_SUB.bin #33 id=0x3AF14EB0 max=48 tags=-
+EN: He is responsible, courteous
+ID: 
+>>> 6-0_SUB.bin #34 id=0x3AF14EB1 max=76 tags=-
+EN: and not afraid of being an unpopular leader.
+ID: 
+>>> 6-0_SUB.bin #35 id=0x3AF14EB2 max=52 tags=-
+EN: You are blind, old man. Blind.
+ID: 
+>>> 6-0_SUB.bin #36 id=0x3AF14EB3 max=34 tags=-
+EN: And you are leaving.
+ID: 
+>>> 6-0_SUB.bin #37 id=0x3AF14EB4 max=111 tags=-
+EN: I tried to contact your mother, but she's still off on a cruise.
+ID: 
+>>> 6-0_SUB.bin #38 id=0x3AF14EB5 max=38 tags=-
+EN: Until I hear from her,
+ID: 
+>>> 6-0_SUB.bin #39 id=0x3AF14F2F max=80 tags=-
+EN: I will have to let you stay here in your room,
+ID: 
+>>> 6-0_SUB.bin #40 id=0x3AF14F30 max=67 tags=-
+EN: but you may not wear the school uniform
+ID: 
+>>> 6-0_SUB.bin #41 id=0x3AF14F31 max=31 tags=-
+EN: or attend classes.
+ID: 
+>>> 6-0_SUB.bin #42 id=0x3AF14F32 max=43 tags=-
+EN: Ah, you gotta be kidding.
+ID: 
+>>> 6-0_SUB.bin #43 id=0x3AF14F33 max=46 tags=-
+EN: You are leaving the academy
+ID: 
+>>> 6-0_SUB.bin #44 id=0x3AF14F34 max=66 tags=-
+EN: to attend to your education elsewhere.
+ID: 
+>>> 6-0_SUB.bin #45 id=0x3AF14F35 max=20 tags=-
+EN: Now get out.
+ID: 
+>>> 6-0_SUB.bin #46 id=0x3AF14F36 max=24 tags=-
+EN: Whatever, man.
+ID: 
+
+>>> 6-BB_SUB.bin #0 id=0x3F99B496 max=86 tags=-
+EN: The thing is - if I win, you're just another punk.
+ID: 
+>>> 6-BB_SUB.bin #1 id=0x3F99B497 max=76 tags=-
+EN: You win and you'll be sent away even quicker
+ID: 
+>>> 6-BB_SUB.bin #2 id=0x3F99B498 max=48 tags=-
+EN: for beating up the head boy.
+ID: 
+>>> 6-BB_SUB.bin #3 id=0x3F99B499 max=38 tags=-
+EN: Why'd you do it, Gary?
+ID: 
+>>> 6-BB_SUB.bin #4 id=0x3F99B49A max=90 tags=-
+EN: Because I can. Because making little people like you
+ID: 
+>>> 6-BB_SUB.bin #5 id=0x3F99B49B max=57 tags=-
+EN: and the morons who run this place
+ID: 
+>>> 6-BB_SUB.bin #6 id=0x3F99B49C max=74 tags=-
+EN: eat out of the palm of my hand feels great!
+ID: 
+>>> 6-BB_SUB.bin #7 id=0x3F99B49D max=55 tags=-
+EN: But I never did anything to you.
+ID: 
+>>> 6-BB_SUB.bin #8 id=0x3F99B49E max=78 tags=-
+EN: You would have - if I'd given you the chance.
+ID: 
+>>> 6-BB_SUB.bin #9 id=0x3F99B518 max=52 tags=-
+EN: Face it, I'm smarter than you.
+ID: 
+>>> 6-BB_SUB.bin #10 id=0x3F99B519 max=76 tags=-
+EN: Oh, congratulations. You're smarter than me.
+ID: 
+>>> 6-BB_SUB.bin #11 id=0x3F99B51A max=85 tags=-
+EN: You hate everyone and everyone hates you. Genius.
+ID: 
+>>> 6-BB_SUB.bin #12 id=0x3F99B51B max=57 tags=-
+EN: The head likes me. I tied him up,
+ID: 
+>>> 6-BB_SUB.bin #13 id=0x3F99B51C max=74 tags=-
+EN: turned his dumb school into a battleground,
+ID: 
+>>> 6-BB_SUB.bin #14 id=0x3F99B51D max=107 tags=-
+EN: got kids expelled - unfairly, put several others into therapy,
+ID: 
+>>> 6-BB_SUB.bin #15 id=0x3F99B51E max=38 tags=-
+EN: and he still likes me!
+ID: 
+>>> 6-BB_SUB.bin #16 id=0x3F99B51F max=34 tags=-
+EN: You're such a loser.
+ID: 
+>>> 6-BB_SUB.bin #17 id=0x3F99B520 max=100 tags=-
+EN: Well, at least my mom doesn't make her living on her back.
+ID: 
+>>> 6-BB_SUB.bin #18 id=0x3F99B521 max=20 tags=-
+EN: You're dead!
+ID: 
+
+>>> 6-BC_SUB.bin #0 id=0x58AAFA37 max=83 tags=-
+EN: Smith! I heard the whole thing. You're expelled.
+ID: 
+>>> 6-BC_SUB.bin #1 id=0x58AAFA38 max=38 tags=-
+EN: Come and untie me boy!
+ID: 
+>>> 6-BC_SUB.bin #2 id=0x58AAFA39 max=15 tags=-
+EN: Yes, Sir!
+ID: 
+>>> 6-BC_SUB.bin #3 id=0x58AAFA3A max=48 tags=-
+EN: Sorry, didn't see you there.
+ID: 
+>>> 6-BC_SUB.bin #4 id=0x58AAFA3B max=102 tags=-
+EN: You know, I think I may have judged you too unfairly boy...
+ID: 
+>>> 6-BC_SUB.bin #5 id=0x58AAFA3C max=64 tags=-
+EN: Yes, a little rough around the edges,
+ID: 
+>>> 6-BC_SUB.bin #6 id=0x58AAFA3D max=64 tags=-
+EN: but you're a diamond, boy. A diamond.
+ID: 
+>>> 6-BC_SUB.bin #7 id=0x58AAFA3E max=24 tags=-
+EN: Thank you Sir.
+ID: 
+>>> 6-BC_SUB.bin #8 id=0x58AAFA3F max=73 tags=-
+EN: Now take out the trash would you, Hopkins?
+ID: 
+>>> 6-BC_SUB.bin #9 id=0x58AAFAB9 max=20 tags=-
+EN: My pleasure.
+ID: 
+>>> 6-BC_SUB.bin #10 id=0x58AAFABA max=109 tags=-
+EN: So it was you who took on this monstrous little wretch, was it?
+ID: 
+>>> 6-BC_SUB.bin #11 id=0x58AAFABB max=6 tags=-
+EN: Yep.
+ID: 
+>>> 6-BC_SUB.bin #12 id=0x58AAFABC max=46 tags=-
+EN: What a hero, a lone wolf...
+ID: 
+>>> 6-BC_SUB.bin #13 id=0x58AAFABD max=66 tags=-
+EN: Uh huh... well, no.  To be honest Sir,
+ID: 
+>>> 6-BC_SUB.bin #14 id=0x58AAFABE max=74 tags=-
+EN: I did have a lot of help from some friends.
+ID: 
+>>> 6-BC_SUB.bin #15 id=0x58AAFABF max=64 tags=-
+EN: Like this girl, Zoe, she got expelled
+ID: 
+>>> 6-BC_SUB.bin #16 id=0x58AAFAC0 max=95 tags=-
+EN: because she complained about Mr. Burton hitting on her.
+ID: 
+>>> 6-BC_SUB.bin #17 id=0x58AAFAC1 max=85 tags=-
+EN: Burton? Well, he's fired! I hope he rots in hell!
+ID: 
+>>> 6-BC_SUB.bin #18 id=0x58AAFAC2 max=93 tags=-
+EN: And a guy named Peter Kowalski. A good friend of mine.
+ID: 
+>>> 6-BC_SUB.bin #19 id=0x58AAFB3C max=33 tags=-
+EN: Never heard of him.
+ID: 
+>>> 6-BC_SUB.bin #20 id=0x58AAFB3D max=73 tags=-
+EN: Yeah well, he keeps quiet. He's kinda shy.
+ID: 
+>>> 6-BC_SUB.bin #21 id=0x58AAFB3E max=52 tags=-
+EN: Shy! The boy must be a genius.
+ID: 
+>>> 6-BC_SUB.bin #22 id=0x58AAFB3F max=62 tags=-
+EN: Why he should be head of the school!
+ID: 
+>>> 6-BC_SUB.bin #23 id=0x58AAFB40 max=29 tags=-
+EN: Pete? Great idea!
+ID: 
+>>> 6-BC_SUB.bin #24 id=0x58AAFB41 max=60 tags=-
+EN: Now about that letter to my mother?
+ID: 
+>>> 6-BC_SUB.bin #25 id=0x58AAFB42 max=20 tags=-
+EN: What letter?
+ID: 
+
+>>> 6-BD_SUB.bin #0 id=0x71BC3FD8 max=83 tags=-
+EN: Smith! I heard the whole thing. You're expelled.
+ID: 
+>>> 6-BD_SUB.bin #1 id=0x71BC3FD9 max=38 tags=-
+EN: Come and untie me boy!
+ID: 
+>>> 6-BD_SUB.bin #2 id=0x71BC3FDA max=15 tags=-
+EN: Yes, sir!
+ID: 
+>>> 6-BD_SUB.bin #3 id=0x71BC3FDB max=48 tags=-
+EN: Sorry, didn't see you there.
+ID: 
+>>> 6-BD_SUB.bin #4 id=0x71BC3FDC max=102 tags=-
+EN: You know, I think I may have judged you too unfairly boy...
+ID: 
+>>> 6-BD_SUB.bin #5 id=0x71BC3FDD max=64 tags=-
+EN: Yes, a little rough around the edges,
+ID: 
+>>> 6-BD_SUB.bin #6 id=0x71BC3FDE max=64 tags=-
+EN: but you're a diamond, boy. A diamond.
+ID: 
+>>> 6-BD_SUB.bin #7 id=0x71BC3FDF max=24 tags=-
+EN: Thank you sir.
+ID: 
+>>> 6-BD_SUB.bin #8 id=0x71BC3FE0 max=73 tags=-
+EN: Now take out the trash would you, Hopkins?
+ID: 
+>>> 6-BD_SUB.bin #9 id=0x71BC405A max=20 tags=-
+EN: My pleasure.
+ID: 
+>>> 6-BD_SUB.bin #10 id=0x71BC405B max=109 tags=-
+EN: So it was you who took on this monstrous little wretch, was it?
+ID: 
+>>> 6-BD_SUB.bin #11 id=0x71BC405C max=6 tags=-
+EN: Yep.
+ID: 
+>>> 6-BD_SUB.bin #12 id=0x71BC405D max=46 tags=-
+EN: What a hero, a lone wolf...
+ID: 
+>>> 6-BD_SUB.bin #13 id=0x71BC405E max=67 tags=-
+EN: Uh huh... well, no.  To be honest sir, 
+ID: 
+>>> 6-BD_SUB.bin #14 id=0x71BC405F max=74 tags=-
+EN: I did have a lot of help from some friends.
+ID: 
+>>> 6-BD_SUB.bin #15 id=0x71BC4060 max=66 tags=-
+EN: Like this girl, Zoe, she got expelled 
+ID: 
+>>> 6-BD_SUB.bin #16 id=0x71BC4061 max=95 tags=-
+EN: because she complained about Mr. Burton hitting on her.
+ID: 
+>>> 6-BD_SUB.bin #17 id=0x71BC4062 max=85 tags=-
+EN: Burton? Well, he's fired! I hope he rots in hell!
+ID: 
+>>> 6-BD_SUB.bin #18 id=0x71BC4063 max=93 tags=-
+EN: And a guy named Peter Kowalski. A good friend of mine.
+ID: 
+>>> 6-BD_SUB.bin #19 id=0x71BC40DD max=33 tags=-
+EN: Never heard of him.
+ID: 
+>>> 6-BD_SUB.bin #20 id=0x71BC40DE max=73 tags=-
+EN: Yeah well, he keeps quiet. He's kinda shy.
+ID: 
+>>> 6-BD_SUB.bin #21 id=0x71BC40DF max=53 tags=-
+EN: Shy! The boy must be a genius. 
+ID: 
+>>> 6-BD_SUB.bin #22 id=0x71BC40E0 max=62 tags=-
+EN: Why he should be head of the school!
+ID: 
+>>> 6-BD_SUB.bin #23 id=0x71BC40E1 max=29 tags=-
+EN: Pete? Great idea!
+ID: 
+>>> 6-BD_SUB.bin #24 id=0x71BC40E2 max=60 tags=-
+EN: Now about that letter to my mother?
+ID: 
+>>> 6-BD_SUB.bin #25 id=0x71BC40E3 max=20 tags=-
+EN: What letter?
+ID: 
+
+>>> 6-B_SUB.bin #0 id=0x7E283276 max=8 tags=-
+EN: Gary!
+ID: 
+>>> 6-B_SUB.bin #1 id=0x7E283277 max=10 tags=-
+EN: Moron!
+ID: 
+>>> 6-B_SUB.bin #2 id=0x7E283278 max=38 tags=-
+EN: Why'd you do it, Gary?
+ID: 
+>>> 6-B_SUB.bin #3 id=0x7E283279 max=60 tags=-
+EN: Why not? I won, I tricked everyone,
+ID: 
+>>> 6-B_SUB.bin #4 id=0x7E28327A max=88 tags=-
+EN: starting with you, the head, the loser kids in town
+ID: 
+>>> 6-B_SUB.bin #5 id=0x7E28327B max=48 tags=-
+EN: and the prefects. Me! I won.
+ID: 
+>>> 6-B_SUB.bin #6 id=0x7E28327C max=29 tags=-
+EN: You are sad, man.
+ID: 
+>>> 6-B_SUB.bin #7 id=0x7E28327D max=78 tags=-
+EN: I might be sad but I run your world, moron...
+ID: 
+>>> 6-B_SUB.bin #8 id=0x7E28327E max=41 tags=-
+EN: and don't you forget it.
+ID: 
+>>> 6-B_SUB.bin #9 id=0x7E2832F8 max=73 tags=-
+EN: You did all my dirty work for me, Hopkins.
+ID: 
+>>> 6-B_SUB.bin #10 id=0x7E2832F9 max=59 tags=-
+EN: You're like a puppet, only dumber!
+ID: 
+>>> 6-B_SUB.bin #11 id=0x7E2832FA max=48 tags=-
+EN: Whatever. Let's finish this.
+ID: 
+
+>>> 6_01.bin #0 id=0x2C74A703 max=78 tags=-
+EN: Go meet with Mr. Crabblesnitch at his office.
+ID: 
+>>> 6_01.bin #1 id=0x5B1AF574 max=40 tags=-
+EN: You have been expelled.
+ID: 
+
+>>> 6_02.bin #0 id=0x0030205C max=121 tags=-
+EN: Jimmy!  There you are!  I don't know what to do and I smell like meat.
+ID: 
+>>> 6_02.bin #1 id=0x00522A70 max=114 tags=-
+EN: Come on... we gotta get to the school.  All hell's breaking loose.
+ID: 
+>>> 6_02.bin #2 id=0x012212D2 max=92 tags=-
+EN: Your attention please: Jimmy is complete human trash.
+ID: 
+>>> 6_02.bin #3 id=0x014354C7 max=45 tags=-
+EN: Just waiting for the word.
+ID: 
+>>> 6_02.bin #4 id=0x08C65698 max=50 tags=~t~
+EN: Press ~t~ to talk to Russell.
+ID: 
+>>> 6_02.bin #5 id=0x128D3B0E max=50 tags=-
+EN: This is going to be fun boys.
+ID: 
+>>> 6_02.bin #6 id=0x128D7D11 max=52 tags=-
+EN: There's just a single suspect.
+ID: 
+>>> 6_02.bin #7 id=0x27F8F276 max=73 tags=-
+EN: Gain access into the Wonder Meats factory.
+ID: 
+>>> 6_02.bin #8 id=0x27F8F277 max=57 tags=-
+EN: Rescue Russell from Wonder Meats.
+ID: 
+>>> 6_02.bin #9 id=0x27F8F278 max=69 tags=-
+EN: Escape out of Wonder Meats with Russell.
+ID: 
+>>> 6_02.bin #10 id=0x27F8F279 max=64 tags=-
+EN: Lose the cops and hide in the tunnel.
+ID: 
+>>> 6_02.bin #11 id=0x33D9A892 max=12 tags=-
+EN: Russell
+ID: 
+>>> 6_02.bin #12 id=0x37B2BAAB max=40 tags=-
+EN: Rubberduck in position.
+ID: 
+>>> 6_02.bin #13 id=0x385D7512 max=22 tags=-
+EN: Thanks Jimmy.
+ID: 
+>>> 6_02.bin #14 id=0x50849AD7 max=41 tags=-
+EN: Russell was knocked out.
+ID: 
+
+>>> 6_03.bin #0 id=0x000FA4EF max=41 tags=-
+EN: Get off my little buddy!
+ID: 
+>>> 6_03.bin #1 id=0x0030205C max=121 tags=-
+EN: Jimmy!  There you are!  I don't know what to do and I smell like meat.
+ID: 
+>>> 6_03.bin #2 id=0x00522A70 max=114 tags=-
+EN: Come on... we gotta get to the school.  All hell's breaking loose.
+ID: 
+>>> 6_03.bin #3 id=0x0052F286 max=52 tags=-
+EN: Weapons are for prefects only.
+ID: 
+>>> 6_03.bin #4 id=0x00537AA0 max=97 tags=-
+EN: How does it feel to be expelled for the last time Jimmy?
+ID: 
+>>> 6_03.bin #5 id=0x00DBE870 max=40 tags=-
+EN: Damn... they're locked.
+ID: 
+>>> 6_03.bin #6 id=0x00FDF0FB max=128 tags=-
+EN: Edgar, we'll take out the gang leaders.  Without them, Gary's got nothing.
+ID: 
+>>> 6_03.bin #7 id=0x00FF81A3 max=95 tags=-
+EN: Jimmy, beating up people doesn't make anybody like you.
+ID: 
+>>> 6_03.bin #8 id=0x012211C4 max=88 tags=-
+EN: Why do you try Jimmy?  You think you have a chance?
+ID: 
+>>> 6_03.bin #9 id=0x012212D2 max=92 tags=-
+EN: Your attention please: Jimmy is complete human trash.
+ID: 
+>>> 6_03.bin #10 id=0x01424AB1 max=168 tags=-
+EN: I'd tell you what people say about you Jimmy  but I wouldn't want to hurt your feelings.  Hahaha.
+ID: 
+>>> 6_03.bin #11 id=0x01428BAA max=55 tags=-
+EN: You!  What is that in your hand?
+ID: 
+>>> 6_03.bin #12 id=0x01428E3E max=102 tags=-
+EN: Gary said you'd turn up.  There's no way you're getting in.
+ID: 
+>>> 6_03.bin #13 id=0x01439959 max=64 tags=-
+EN: I beat you once, I'll beat you again.
+ID: 
+>>> 6_03.bin #14 id=0x069AFE7E max=64 tags=-
+EN: Find the rest of the faction leaders.
+ID: 
+>>> 6_03.bin #15 id=0x069AFF01 max=50 tags=-
+EN: Meet Edgar inside the school.
+ID: 
+>>> 6_03.bin #16 id=0x069AFF84 max=29 tags=-
+EN: Defeated Earnest.
+ID: 
+>>> 6_03.bin #17 id=0x069B0007 max=22 tags=-
+EN: Defeated Ted.
+ID: 
+>>> 6_03.bin #18 id=0x0B2D2467 max=48 tags=-
+EN: Ted.  I need you to help me.
+ID: 
+>>> 6_03.bin #19 id=0x119C0EA0 max=62 tags=-
+EN: It doesn't get any better than this.
+ID: 
+>>> 6_03.bin #20 id=0x119D5ED9 max=52 tags=-
+EN: I told you I had a plan Jimmy.
+ID: 
+>>> 6_03.bin #21 id=0x11BFAB70 max=59 tags=-
+EN: Don't worry.  Russell will get it.
+ID: 
+>>> 6_03.bin #22 id=0x1201EACD max=60 tags=-
+EN: Get lost Jimmy!  You ain't nothing!
+ID: 
+>>> 6_03.bin #23 id=0x1203C21D max=8 tags=-
+EN: Nooo!
+ID: 
+>>> 6_03.bin #24 id=0x12044826 max=104 tags=-
+EN: Oh...  it's the thug.  Don't worry boys, I'll deal with him.
+ID: 
+>>> 6_03.bin #25 id=0x12489DC6 max=86 tags=-
+EN: You're getting really tiresome Derby.  Cut it out.
+ID: 
+>>> 6_03.bin #26 id=0x12AF0002 max=60 tags=-
+EN: Slow down so Russell can smash you!
+ID: 
+>>> 6_03.bin #27 id=0x2916ADE8 max=90 tags=-
+EN: Search the school buildings for the faction leaders.
+ID: 
+>>> 6_03.bin #28 id=0x2916ADE9 max=38 tags=-
+EN: Take out the greasers.
+ID: 
+>>> 6_03.bin #29 id=0x2916ADEA max=33 tags=-
+EN: Take out the preps.
+ID: 
+>>> 6_03.bin #30 id=0x2916ADEB max=33 tags=-
+EN: Take out the nerds.
+ID: 
+>>> 6_03.bin #31 id=0x2916ADEC max=33 tags=-
+EN: Take out the jocks.
+ID: 
+>>> 6_03.bin #32 id=0x2916ADED max=24 tags=-
+EN: Take out Gary.
+ID: 
+>>> 6_03.bin #33 id=0x3791FE3E max=111 tags=-
+EN: So is it true what they say Jimmy?  About you and those animals?
+ID: 
+>>> 6_03.bin #34 id=0x37B2BBAD max=62 tags=-
+EN: Awh, did I hurt your feelings Jimmy?
+ID: 
+>>> 6_03.bin #35 id=0x37B385CD max=93 tags=-
+EN: You're sick in the head Jimmy, and everybody knows it.
+ID: 
+>>> 6_03.bin #36 id=0x37B3C859 max=57 tags=-
+EN: Gary you little bitch!  Come out!
+ID: 
+>>> 6_03.bin #37 id=0x37F798E3 max=45 tags=-
+EN: You're just asking for it.
+ID: 
+>>> 6_03.bin #38 id=0x3819A2FA max=83 tags=-
+EN: Pinky told me you were a horrific kisser, Jimmy.
+ID: 
+>>> 6_03.bin #39 id=0x381A6D15 max=43 tags=-
+EN: Slow as always, eh Jimmy?
+ID: 
+>>> 6_03.bin #40 id=0x385D738A max=116 tags=-
+EN: We've got the suspect.  Pinned him in the vicinity of wonder meats.
+ID: 
+>>> 6_03.bin #41 id=0x385D7512 max=22 tags=-
+EN: Thanks Jimmy.
+ID: 
+>>> 6_03.bin #42 id=0x385DF995 max=126 tags=-
+EN: What the hell are you doing Johnny?  Why are you taking orders from Gary?
+ID: 
+>>> 6_03.bin #43 id=0x385DFB27 max=81 tags=-
+EN: James, I've been waiting.  Let the games begin!
+ID: 
+>>> 6_03.bin #44 id=0x385F09DA max=109 tags=-
+EN: You fool!  You don't see it.  Gary's got a plan.  A great plan.
+ID: 
+>>> 6_03.bin #45 id=0x388112E0 max=126 tags=-
+EN: Edgar, go help get everyone calm down.  I've got some business with Gary.
+ID: 
+>>> 6_03.bin #46 id=0x38A35EF1 max=48 tags=-
+EN: HA HA HA!  This is the best!
+ID: 
+>>> 6_03.bin #47 id=0x3A2C75A2 max=53 tags=-
+EN: You've left the school grounds.
+ID: 
+>>> 6_03.bin #48 id=0x4CEAEE33 max=12 tags=-
+EN: Russell
+ID: 
+>>> 6_03.bin #49 id=0x59DA5ECF max=36 tags=-
+EN: Return to the school.
+ID: 
+>>> 6_03.bin #50 id=0x5C14CA12 max=41 tags=-
+EN: Russell got knocked out.
+ID: 
+>>> 6_03.bin #51 id=0x6514F082 max=50 tags=-
+EN: Find the last faction leader.
+ID: 
+>>> 6_03.bin #52 id=0x6E801AED max=60 tags=-
+EN: Give it up Jimmy.  You're pathetic.
+ID: 
+>>> 6_03.bin #53 id=0x6E805DF1 max=95 tags=-
+EN: Jimmy  you know your mother never loved you, don't you?
+ID: 
+>>> 6_03.bin #54 id=0x6E805DF6 max=132 tags=-
+EN: You don't get it. With my brains and his lack of morals nothing can stop us.
+ID: 
+>>> 6_03.bin #55 id=0x6E816889 max=109 tags=-
+EN: You idiot.  Gary's plans are all a load of crap. I should know.
+ID: 
+>>> 6_03.bin #56 id=0x6EA2AA07 max=66 tags=-
+EN: Whatever.  I'm going to stop you both.
+ID: 
+>>> 6_03.bin #57 id=0x6EA2F023 max=38 tags=-
+EN: That... kinda... hurt.
+ID: 
+>>> 6_03.bin #58 id=0x6EE8DB06 max=53 tags=-
+EN: That was incredibly satisfying.
+ID: 
+>>> 6_03.bin #59 id=0x6F0952E1 max=60 tags=-
+EN: You're finished you buncha bitches.
+ID: 
+>>> 6_03.bin #60 id=0x6F09D76A max=111 tags=-
+EN: Shut up Jimmy!  You left us and everything went down the toilet.
+ID: 
+>>> 6_03.bin #61 id=0x6F0A9FFB max=120 tags=-
+EN: It was laughably easy to manipulate you.  Does that bother you Jimmy?
+ID: 
+>>> 6_03.bin #62 id=0x6F2D73B0 max=73 tags=-
+EN: It's too late, Jimmy - everyone hates you.
+ID: 
+>>> 6_03.bin #63 id=0x6F71464B max=40 tags=-
+EN: Understood.  Good luck.
+ID: 
+>>> 6_03.bin #64 id=0x6F928AD6 max=73 tags=-
+EN: Earnest, you nerd, what are you THINKING?!
+ID: 
+>>> 6_03.bin #65 id=0x6FB55C73 max=43 tags=-
+EN: He's a Bullworth student.
+ID: 
+>>> 6_03.bin #66 id=0x6FB62304 max=64 tags=-
+EN: Hey Derby, someone's here to see you.
+ID: 
+>>> 6_03.bin #67 id=0x6FB6AB1C max=19 tags=-
+EN: RRRRAAARRR!
+ID: 
+
+>>> 6_B.bin #0 id=0x000D9042 max=288 tags=-
+EN: And once we were friends it was all so clear. You had your lust for power, but without the intelligence to back it up. Using you as a pawn was so wonderfully obvious.
+ID: 
+>>> 6_B.bin #1 id=0x000F657E max=161 tags=-
+EN: So sad, so hopeless, just needing a friend. Any friend. You were so easy to manipulate Jimmy.
+ID: 
+>>> 6_B.bin #2 id=0x0052B28A max=15 tags=-
+EN: Heads up!
+ID: 
+>>> 6_B.bin #3 id=0x0053BA99 max=217 tags=-
+EN: No school will take a child with your history. No prospects, you'll end up begging for money on the streets, if you're lucky.
+ID: 
+>>> 6_B.bin #4 id=0x00B914CA max=107 tags=-
+EN: Exciting isn't it Jimmy! Do you have the guts to keep this up?
+ID: 
+>>> 6_B.bin #5 id=0x00DC2A74 max=147 tags=-
+EN: If you've proved to be one thing this year it's slow. You'll never catch me, Hopkins.
+ID: 
+>>> 6_B.bin #6 id=0x00FFC5B4 max=62 tags=-
+EN: Awh, you should've seen that coming!
+ID: 
+>>> 6_B.bin #7 id=0x0121D04D max=53 tags=-
+EN: Awh, did little Jimmy get hurt?
+ID: 
+>>> 6_B.bin #8 id=0x11BD51A8 max=83 tags=-
+EN: Just give up, Jimmy, before you get really hurt.
+ID: 
+>>> 6_B.bin #9 id=0x11BE5AB6 max=193 tags=-
+EN: Does it hurt? Looking back at all the time you wasted over the last year? All the time you were working for me.
+ID: 
+>>> 6_B.bin #10 id=0x11DFE0C1 max=50 tags=-
+EN: Are you having fun yet Jimmy?
+ID: 
+>>> 6_B.bin #11 id=0x11E1FA0C max=186 tags=-
+EN: After you're expelled from here for your antics over the last few weeks you won't have anywhere left to go.
+ID: 
+>>> 6_B.bin #12 id=0x122436E4 max=43 tags=-
+EN: I told you to give it up.
+ID: 
+>>> 6_B.bin #13 id=0x12470B95 max=153 tags=-
+EN: While you were off wasting your time with whores like Lola, I was in the dorm, planning.
+ID: 
+>>> 6_B.bin #14 id=0x1ACC3E84 max=19 tags=-
+EN: Chase Gary.
+ID: 
+>>> 6_B.bin #15 id=0x1ACC3E85 max=20 tags=-
+EN: Defeat Gary.
+ID: 
+>>> 6_B.bin #16 id=0x23052923 max=6 tags=-
+EN: Gary
+ID: 
+>>> 6_B.bin #17 id=0x378FE6FC max=147 tags=-
+EN: No wonder your mother left you here, she must be so embarassed by you, Jimmy Hopkins.
+ID: 
+>>> 6_B.bin #18 id=0x37B23206 max=52 tags=-
+EN: Careful!  Don't hurt yourself.
+ID: 
+>>> 6_B.bin #19 id=0x37D612DF max=189 tags=-
+EN: While you were racing bikes, while you were playing at the carnival like a child, my plan was coming together
+ID: 
+>>> 6_B.bin #20 id=0x37F81F7A max=295 tags=-
+EN: Let Jimmy have his fun, let him play his childish little games with Earnest, Ted, Derby, Johnny and Edgar, and just wait for the right moment to swoop in and take it all.
+ID: 
+>>> 6_B.bin #21 id=0x387FC4BA max=38 tags=-
+EN: Got something for you.
+ID: 
+>>> 6_B.bin #22 id=0x388048BA max=123 tags=-
+EN: You're too trusting, Jimmy. From the start you were pathetically naive.
+ID: 
+>>> 6_B.bin #23 id=0x4A23BB43 max=1 tags=-
+EN:  
+ID: 
+>>> 6_B.bin #24 id=0x63D272B8 max=53 tags=-
+EN: You're supposed to follow Gary.
+ID: 
+>>> 6_B.bin #25 id=0x63D272B9 max=36 tags=-
+EN: You were knocked out.
+ID: 
+>>> 6_B.bin #26 id=0x63D272BA max=24 tags=-
+EN: Gary got away.
+ID: 
+>>> 6_B.bin #27 id=0x6E81AE28 max=29 tags=-
+EN: Special delivery.
+ID: 
+>>> 6_B.bin #28 id=0x6EC57EB4 max=31 tags=-
+EN: Look out!  Hahaha!
+ID: 
+>>> 6_B.bin #29 id=0x6F09D768 max=113 tags=-
+EN: It was like lining up dominos, it all fell together so perfectly.
+ID: 
+>>> 6_B.bin #30 id=0x6F4D66FA max=193 tags=-
+EN: Poor little Jimmy, all alone at big scary Bullworth. Under fire from Russell and his goons, desperate for help.
+ID: 
+>>> 6_B.bin #31 id=0x6F720EDE max=149 tags=-
+EN: Any regrets Jimmy? Looking forward to the wasteland that your life is about to become?
+ID: 
+>>> 6_B.bin #32 id=0x6FB6250F max=41 tags=-
+EN: I can take you, Hopkins!
+ID: 
+>>> 6_B.bin #33 id=0x72AF7ABF max=36 tags=~left~ ~lstick~ ~right~
+EN: ~left~~lstick~~right~
+ID: 
+
+>>> CHAPT1TRANS.bin #0 id=0x34BBC238 max=27 tags=-
+EN: "Rich Kid Blues"
+ID: 
+>>> CHAPT1TRANS.bin #1 id=0x47C5D01D max=8 tags=-
+EN: Bikes
+ID: 
+>>> CHAPT1TRANS.bin #2 id=0x47E6090E max=59 tags=-
+EN: Billy Crane's Travelling Carnival.
+ID: 
+>>> CHAPT1TRANS.bin #3 id=0x4A30DD66 max=41 tags=-
+EN: Bullworth Town unlocked.
+ID: 
+>>> CHAPT1TRANS.bin #4 id=0x51283512 max=31 tags=-
+EN: Bully Respect +100
+ID: 
+>>> CHAPT1TRANS.bin #5 id=0x5128351E max=27 tags=-
+EN: Nerd Respect +10
+ID: 
+>>> CHAPT1TRANS.bin #6 id=0x51283520 max=31 tags=-
+EN: Preppy Respect +25
+ID: 
+>>> CHAPT1TRANS.bin #7 id=0x572BB01E max=17 tags=-
+EN: Chapter II
+ID: 
+>>> CHAPT1TRANS.bin #8 id=0x67FAF730 max=1 tags=-
+EN:  
+ID: 
+>>> CHAPT1TRANS.bin #9 id=0x769507AF max=57 tags=-
+EN: The Bullies are now your friends.
+ID: 
+
+>>> CHAPT2TRANS.bin #0 id=0x015E5B71 max=27 tags=-
+EN: Nerd Respect +10
+ID: 
+>>> CHAPT2TRANS.bin #1 id=0x015E5B73 max=29 tags=-
+EN: Prep Respect +100
+ID: 
+>>> CHAPT2TRANS.bin #2 id=0x14FB452F max=19 tags=-
+EN: Chapter III
+ID: 
+>>> CHAPT2TRANS.bin #3 id=0x3033F1C8 max=55 tags=-
+EN: "Love Makes the World Go Around"
+ID: 
+>>> CHAPT2TRANS.bin #4 id=0x3126ED50 max=36 tags=-
+EN: New Coventry unlocked
+ID: 
+>>> CHAPT2TRANS.bin #5 id=0x5639012C max=46 tags=-
+EN: Preps are now your friends.
+ID: 
+>>> CHAPT2TRANS.bin #6 id=0x596663AF max=1 tags=-
+EN:  
+ID: 
+
+>>> CHAPT3TRANS.bin #0 id=0x17088771 max=90 tags=~n~
+EN: "A Healthy Mind In a~n~Healthy Body, and Other Lies"
+ID: 
+>>> CHAPT3TRANS.bin #1 id=0x33C3DAAA max=17 tags=-
+EN: Chapter IV
+ID: 
+>>> CHAPT3TRANS.bin #2 id=0x3FF3B528 max=29 tags=-
+EN: Bully Respect -20
+ID: 
+>>> CHAPT3TRANS.bin #3 id=0x3FF3B52D max=34 tags=-
+EN: Greaser Respect +100
+ID: 
+>>> CHAPT3TRANS.bin #4 id=0x3FF3B534 max=27 tags=-
+EN: Nerd Respect +10
+ID: 
+>>> CHAPT3TRANS.bin #5 id=0x47FAD8DF max=52 tags=-
+EN: Greasers are now your friends.
+ID: 
+>>> CHAPT3TRANS.bin #6 id=0x782EF92A max=1 tags=-
+EN:  
+ID: 
+
+>>> CHAPT4TRANS.bin #0 id=0x16F78EA5 max=1 tags=-
+EN:  
+ID: 
+>>> CHAPT4TRANS.bin #1 id=0x23CCAE8F max=53 tags=-
+EN: The Jocks are now your friends.
+ID: 
+>>> CHAPT4TRANS.bin #2 id=0x3759753B max=29 tags=-
+EN: Jock Respect +100
+ID: 
+>>> CHAPT4TRANS.bin #3 id=0x3759753F max=27 tags=-
+EN: Nerd Respect +10
+ID: 
+>>> CHAPT4TRANS.bin #4 id=0x43407514 max=62 tags=-
+EN: Blue Skies Industrial Park unlocked.
+ID: 
+>>> CHAPT4TRANS.bin #5 id=0x528C7025 max=15 tags=-
+EN: Chapter V
+ID: 
+>>> CHAPT4TRANS.bin #6 id=0x7DDD1D1A max=81 tags=~n~
+EN: "The Fall and Rise~n~of Jimmy Hopkins, Aged 15"
+ID: 
+
+>>> CHAPT5TRANS.bin #0 id=0x34C2B04A max=15 tags=-
+EN: Chapter 6
+ID: 
+>>> CHAPT5TRANS.bin #1 id=0x7AF29B7C max=27 tags=-
+EN: "Endless Summer"
+ID: 
+
+>>> CLASSART.bin #0 id=0x00750027 max=217 tags=-
+EN: In this assignment I'd like you to pay particular attention to the emotions you experience and try to get them onto the page.
+ID: 
+>>> CLASSART.bin #1 id=0x00B8CF2D max=43 tags=-
+EN: Very pleasing work Jimmy.
+ID: 
+>>> CLASSART.bin #2 id=0x00B8D13B max=86 tags=-
+EN: It's all right Jimmy... I have days like that too.
+ID: 
+>>> CLASSART.bin #3 id=0x00B99744 max=208 tags=-
+EN: The principal has informed me of some drawings in the boys washroom.  Apparently the sense of detail shows real promise.
+ID: 
+>>> CLASSART.bin #4 id=0x00BAA6FB max=74 tags=-
+EN: That's excellent Jimmy.  Mind if I keep it?
+ID: 
+>>> CLASSART.bin #5 id=0x119BCB1A max=88 tags=-
+EN: Shall we get started then?  And please, no talking.
+ID: 
+>>> CLASSART.bin #6 id=0x119C533A max=99 tags=-
+EN: This is very good.  Have you ever been privately tutored?
+ID: 
+>>> CLASSART.bin #7 id=0x12033B85 max=125 tags=-
+EN: Looks like you're having difficulties today.  Don't worry... it'll come.
+ID: 
+>>> CLASSART.bin #8 id=0x1204049A max=62 tags=-
+EN: Ah Jimmy... can't concentrate today?
+ID: 
+>>> CLASSART.bin #9 id=0x128B63C1 max=100 tags=-
+EN: Ah... here we are again.  Please get out your sketchbooks.
+ID: 
+>>> CLASSART.bin #10 id=0x1C20EAF7 max=38 tags=-
+EN: Art Class Instructions
+ID: 
+>>> CLASSART.bin #11 id=0x1E36BC8C max=13 tags=-
+EN: Exploder
+ID: 
+>>> CLASSART.bin #12 id=0x2966DF9C max=10 tags=-
+EN: Freeze
+ID: 
+>>> CLASSART.bin #13 id=0x2F7C4A7F max=12 tags=-
+EN: Floater
+ID: 
+>>> CLASSART.bin #14 id=0x2FFFAC23 max=13 tags=~t~
+EN: ~t~ Exit
+ID: 
+>>> CLASSART.bin #15 id=0x31B31251 max=8 tags=-
+EN: Speed
+ID: 
+>>> CLASSART.bin #16 id=0x33F0BF52 max=20 tags=~x~
+EN: ~x~ Continue
+ID: 
+>>> CLASSART.bin #17 id=0x3790F115 max=80 tags=-
+EN: Such passion in your work Jimmy.  Very moving.
+ID: 
+>>> CLASSART.bin #18 id=0x37D58D53 max=102 tags=-
+EN: Jimmy I don't think you're really feeling it today are you?
+ID: 
+>>> CLASSART.bin #19 id=0x37D65878 max=180 tags=-
+EN: Hello ladies and gentlemen.  I'm Ms. Philips and it is my pleasure to induct you into the world of arts.
+ID: 
+>>> CLASSART.bin #20 id=0x4278489A max=12 tags=-
+EN: Enemies
+ID: 
+>>> CLASSART.bin #21 id=0x451672B6 max=10 tags=-
+EN: Freeze
+ID: 
+>>> CLASSART.bin #22 id=0x459DAE56 max=12 tags=-
+EN: Crawler
+ID: 
+>>> CLASSART.bin #23 id=0x49644AF7 max=19 tags=-
+EN: Speed Boost
+ID: 
+>>> CLASSART.bin #24 id=0x4E10FF5B max=8 tags=-
+EN: Brush
+ID: 
+>>> CLASSART.bin #25 id=0x569430A1 max=13 tags=-
+EN: Reversal
+ID: 
+>>> CLASSART.bin #26 id=0x5EE71658 max=71 tags=~x~ ~o~ ~t~
+EN: ~x~ Try again  ~o~ Instructions  ~t~ Exit
+ID: 
+>>> CLASSART.bin #27 id=0x6993AEE5 max=15 tags=-
+EN: Power ups
+ID: 
+>>> CLASSART.bin #28 id=0x6EE852E5 max=222 tags=-
+EN: Well done Jimmy... you've completed all the assignments.  If you'd like to come back to work on your skills you're very welcome.
+ID: 
+>>> CLASSART.bin #29 id=0x6F2B195F max=123 tags=-
+EN: You've certainly captured my character I think... you're very talented.
+ID: 
+>>> CLASSART.bin #30 id=0x6F945BFA max=85 tags=-
+EN: What's the matter Jimmy?  Is your mind elsewhere?
+ID: 
+>>> CLASSART.bin #31 id=0x70EA916A max=22 tags=-
+EN: Clear Enemies
+ID: 
+>>> CLASSART.bin #32 id=0x710DB048 max=8 tags=-
+EN: Clear
+ID: 
+>>> CLASSART.bin #33 id=0x794E3BC5 max=304 tags=-
+EN: The objective of Art Class is to draw boxes with your paint brush to expose the hidden picture. Claim as much of the canvas as possible without getting in the path of enemies.
+ID: 
+>>> CLASSART.bin #34 id=0x799E769B max=64 tags=~x~ ~o~ ~t~
+EN: ~x~ Start  ~o~ Instructions  ~t~ Exit
+ID: 
+
+>>> CLASSCHEM.bin #0 id=0x000E5853 max=69 tags=-
+EN: We've got a lot of work before us today!
+ID: 
+>>> CLASSCHEM.bin #1 id=0x007541A3 max=53 tags=-
+EN: Please go to your lab stations.
+ID: 
+>>> CLASSCHEM.bin #2 id=0x00968010 max=62 tags=-
+EN: Ah, James.  Hurry up and get a table
+ID: 
+>>> CLASSCHEM.bin #3 id=0x01435342 max=59 tags=-
+EN: Excellent work today, Mr. Hopkins.
+ID: 
+>>> CLASSCHEM.bin #4 id=0x11E024CE max=80 tags=-
+EN: Oh right... I didn't give one did I?  Oh well.
+ID: 
+>>> CLASSCHEM.bin #5 id=0x11E17503 max=93 tags=-
+EN: Please leave your assignments on my desk as you enter.
+ID: 
+>>> CLASSCHEM.bin #6 id=0x12247A67 max=80 tags=-
+EN: You may have a future ahead of you, young man.
+ID: 
+>>> CLASSCHEM.bin #7 id=0x128BA6C4 max=81 tags=-
+EN: You're a regular budding scientist Mr. Hopkins.
+ID: 
+>>> CLASSCHEM.bin #8 id=0x37B2FB23 max=114 tags=-
+EN: Don't get too creative now, and for God's sake don't eat anything.
+ID: 
+>>> CLASSCHEM.bin #9 id=0x37D43EA0 max=86 tags=-
+EN: Satisfactory work James.  I'll see you next class.
+ID: 
+>>> CLASSCHEM.bin #10 id=0x38A46C9F max=236 tags=-
+EN: The coursework is done gentlemen, you may go.  Those of you with a keen interest in the subject may return and do work for extra credit.
+ID: 
+>>> CLASSCHEM.bin #11 id=0x401E4983 max=15 tags=-
+EN: Get Ready
+ID: 
+>>> CLASSCHEM.bin #12 id=0x4F7F9E3B max=15 tags=-
+EN: Try Again
+ID: 
+>>> CLASSCHEM.bin #13 id=0x4F7F9E3C max=19 tags=-
+EN: Last Chance
+ID: 
+>>> CLASSCHEM.bin #14 id=0x59DB9373 max=8 tags=-
+EN: Begin
+ID: 
+>>> CLASSCHEM.bin #15 id=0x6F0A1B7B max=172 tags=-
+EN: Take care to follow my instructions precisely, as we will be working with volatile chemicals today.
+ID: 
+>>> CLASSCHEM.bin #16 id=0x6FB66918 max=81 tags=-
+EN: What are you doing in here?  Oh right... class.
+ID: 
+>>> CLASSCHEM.bin #17 id=0x7B946255 max=142 tags=-
+EN: Press the correct button as it passes through the box in the middle of the screen.
+ID: 
+
+>>> CLASSENGLISH.bin #0 id=0x000D8CAD max=133 tags=-
+EN: Why don't you finish them here in class? That way you'll have more free time.
+ID: 
+>>> CLASSENGLISH.bin #1 id=0x00974BB3 max=120 tags=-
+EN: Don't worry James... failure is just a natural consequence of trying.
+ID: 
+>>> CLASSENGLISH.bin #2 id=0x00B9133E max=64 tags=-
+EN: You're a feisty one aren't you James?
+ID: 
+>>> CLASSENGLISH.bin #3 id=0x00DD7AA8 max=59 tags=-
+EN: Well done James. Well done indeed.
+ID: 
+>>> CLASSENGLISH.bin #4 id=0x01428EBC max=128 tags=-
+EN: The curriculum demands that you do these vocabulary... uhm... assignments.
+ID: 
+>>> CLASSENGLISH.bin #5 id=0x01435653 max=88 tags=-
+EN: Ah, you have the makings of a Poet Laureate, James.
+ID: 
+>>> CLASSENGLISH.bin #6 id=0x015B6807 max=3 tags=-
+EN: 25
+ID: 
+>>> CLASSENGLISH.bin #7 id=0x0AE3BFAA max=5 tags=-
+EN: ELM
+ID: 
+>>> CLASSENGLISH.bin #8 id=0x0AE3BFAB max=5 tags=-
+EN: LIE
+ID: 
+>>> CLASSENGLISH.bin #9 id=0x0AE3BFAC max=5 tags=-
+EN: LEI
+ID: 
+>>> CLASSENGLISH.bin #10 id=0x0AE3BFAD max=5 tags=-
+EN: MIL
+ID: 
+>>> CLASSENGLISH.bin #11 id=0x0AE3BFAE max=6 tags=-
+EN: ELMS
+ID: 
+>>> CLASSENGLISH.bin #12 id=0x0AE3BFAF max=6 tags=-
+EN: ISLE
+ID: 
+>>> CLASSENGLISH.bin #13 id=0x0AE3BFB0 max=6 tags=-
+EN: LEIS
+ID: 
+>>> CLASSENGLISH.bin #14 id=0x0AE3BFB1 max=6 tags=-
+EN: LESS
+ID: 
+>>> CLASSENGLISH.bin #15 id=0x0AE3BFB2 max=6 tags=-
+EN: LIES
+ID: 
+>>> CLASSENGLISH.bin #16 id=0x0AE3C02C max=6 tags=-
+EN: LIME
+ID: 
+>>> CLASSENGLISH.bin #17 id=0x0AE3C02D max=6 tags=-
+EN: MESS
+ID: 
+>>> CLASSENGLISH.bin #18 id=0x0AE3C02E max=6 tags=-
+EN: MILE
+ID: 
+>>> CLASSENGLISH.bin #19 id=0x0AE3C02F max=6 tags=-
+EN: MISE
+ID: 
+>>> CLASSENGLISH.bin #20 id=0x0AE3C030 max=6 tags=-
+EN: MISS
+ID: 
+>>> CLASSENGLISH.bin #21 id=0x0AE3C031 max=6 tags=-
+EN: SEMI
+ID: 
+>>> CLASSENGLISH.bin #22 id=0x0AE3C032 max=6 tags=-
+EN: SLIM
+ID: 
+>>> CLASSENGLISH.bin #23 id=0x0AE3C033 max=8 tags=-
+EN: ISLES
+ID: 
+>>> CLASSENGLISH.bin #24 id=0x0AE3C034 max=8 tags=-
+EN: LIMES
+ID: 
+>>> CLASSENGLISH.bin #25 id=0x0AE3C035 max=8 tags=-
+EN: MILES
+ID: 
+>>> CLASSENGLISH.bin #26 id=0x0AE3C0AF max=8 tags=-
+EN: SEISM
+ID: 
+>>> CLASSENGLISH.bin #27 id=0x0AE3C0B0 max=8 tags=-
+EN: SLIME
+ID: 
+>>> CLASSENGLISH.bin #28 id=0x0AE3C0B1 max=8 tags=-
+EN: SLIMS
+ID: 
+>>> CLASSENGLISH.bin #29 id=0x0AE3C0B2 max=8 tags=-
+EN: SMILE
+ID: 
+>>> CLASSENGLISH.bin #30 id=0x0AE3C0B3 max=10 tags=-
+EN: SLIMES
+ID: 
+>>> CLASSENGLISH.bin #31 id=0x0AE3C0B4 max=10 tags=-
+EN: SMILES
+ID: 
+>>> CLASSENGLISH.bin #32 id=0x0AE3C0B5 max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #33 id=0x0AE3C0B6 max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #34 id=0x0AE3C0B7 max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #35 id=0x0AE3C0B8 max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #36 id=0x0AE3C132 max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #37 id=0x0AE3C133 max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #38 id=0x0AE3C134 max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #39 id=0x0AE3C135 max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #40 id=0x0AE3C136 max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #41 id=0x0AE3C137 max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #42 id=0x0AE3C138 max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #43 id=0x0AE3C139 max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #44 id=0x0AE3C13A max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #45 id=0x0AE3C13B max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #46 id=0x0AE3C1B5 max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #47 id=0x0AE3C1B6 max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #48 id=0x0AE3C1B7 max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #49 id=0x0AE3C1B8 max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #50 id=0x0AE3C1B9 max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #51 id=0x0AE3C1BA max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #52 id=0x0AE3C1BB max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #53 id=0x0AE3C1BC max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #54 id=0x0AE3C1BD max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #55 id=0x0AE3C1BE max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #56 id=0x0AE3C238 max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #57 id=0x0AE3C239 max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #58 id=0x0AE3C23A max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #59 id=0x0AE3C23B max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #60 id=0x0AE3C23C max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #61 id=0x0AE3C23D max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #62 id=0x0AE3C23E max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #63 id=0x0AE3C23F max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #64 id=0x0AE3C240 max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #65 id=0x0AE3C241 max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #66 id=0x0AE3C2BB max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #67 id=0x0AE3C2BC max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #68 id=0x0AE3C2BD max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #69 id=0x0AE3C2BE max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #70 id=0x0AE3C2BF max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #71 id=0x0AE3C2C0 max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #72 id=0x0AE3C2C1 max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #73 id=0x0AE3C2C2 max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #74 id=0x0AE3C2C3 max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #75 id=0x0AE3C2C4 max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #76 id=0x0AE3C33E max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #77 id=0x1202F901 max=78 tags=-
+EN: I'm afraid I can't give that a passing grade.
+ID: 
+>>> CLASSENGLISH.bin #78 id=0x122438ED max=69 tags=-
+EN: Hahaha... I'm afraid I can't allow that.
+ID: 
+>>> CLASSENGLISH.bin #79 id=0x128C72F7 max=133 tags=-
+EN: Do the assignment and be quiet. I'll just be sitting here drinking my... tea.
+ID: 
+>>> CLASSENGLISH.bin #80 id=0x128CF677 max=144 tags=-
+EN: Well done. I can't help but wonder how you'd do with a more challenging curriculum.
+ID: 
+>>> CLASSENGLISH.bin #81 id=0x186D34DF max=1 tags=-
+EN: 1
+ID: 
+>>> CLASSENGLISH.bin #82 id=0x1A6CADA8 max=3 tags=-
+EN: 31
+ID: 
+>>> CLASSENGLISH.bin #83 id=0x1BC9F6F7 max=1 tags=-
+EN: I
+ID: 
+>>> CLASSENGLISH.bin #84 id=0x1BC9F6F8 max=1 tags=-
+EN: A
+ID: 
+>>> CLASSENGLISH.bin #85 id=0x1BC9F6F9 max=3 tags=-
+EN: AD
+ID: 
+>>> CLASSENGLISH.bin #86 id=0x1BC9F6FA max=3 tags=-
+EN: AM
+ID: 
+>>> CLASSENGLISH.bin #87 id=0x1BC9F6FB max=3 tags=-
+EN: AN
+ID: 
+>>> CLASSENGLISH.bin #88 id=0x1BC9F6FC max=3 tags=-
+EN: AS
+ID: 
+>>> CLASSENGLISH.bin #89 id=0x1BC9F6FD max=3 tags=-
+EN: AT
+ID: 
+>>> CLASSENGLISH.bin #90 id=0x1BC9F6FE max=3 tags=-
+EN: AX
+ID: 
+>>> CLASSENGLISH.bin #91 id=0x1BC9F6FF max=3 tags=-
+EN: DO
+ID: 
+>>> CLASSENGLISH.bin #92 id=0x1BC9F779 max=3 tags=-
+EN: GO
+ID: 
+>>> CLASSENGLISH.bin #93 id=0x1BC9F77A max=3 tags=-
+EN: HE
+ID: 
+>>> CLASSENGLISH.bin #94 id=0x1BC9F77B max=3 tags=-
+EN: HI
+ID: 
+>>> CLASSENGLISH.bin #95 id=0x1BC9F77C max=3 tags=-
+EN: ID
+ID: 
+>>> CLASSENGLISH.bin #96 id=0x1BC9F77D max=3 tags=-
+EN: IF
+ID: 
+>>> CLASSENGLISH.bin #97 id=0x1BC9F77E max=3 tags=-
+EN: IN
+ID: 
+>>> CLASSENGLISH.bin #98 id=0x1BC9F77F max=3 tags=-
+EN: IS
+ID: 
+>>> CLASSENGLISH.bin #99 id=0x1BC9F780 max=3 tags=-
+EN: IT
+ID: 
+>>> CLASSENGLISH.bin #100 id=0x1BC9F781 max=3 tags=-
+EN: ME
+ID: 
+>>> CLASSENGLISH.bin #101 id=0x1BC9F782 max=3 tags=-
+EN: NO
+ID: 
+>>> CLASSENGLISH.bin #102 id=0x1BC9F7FC max=3 tags=-
+EN: OF
+ID: 
+>>> CLASSENGLISH.bin #103 id=0x1BC9F7FD max=3 tags=-
+EN: ON
+ID: 
+>>> CLASSENGLISH.bin #104 id=0x1BC9F7FE max=3 tags=-
+EN: OR
+ID: 
+>>> CLASSENGLISH.bin #105 id=0x1BC9F7FF max=3 tags=-
+EN: OX
+ID: 
+>>> CLASSENGLISH.bin #106 id=0x1BC9F800 max=3 tags=-
+EN: SO
+ID: 
+>>> CLASSENGLISH.bin #107 id=0x1BC9F801 max=3 tags=-
+EN: TO
+ID: 
+>>> CLASSENGLISH.bin #108 id=0x1BC9F802 max=3 tags=-
+EN: UP
+ID: 
+>>> CLASSENGLISH.bin #109 id=0x1BC9F803 max=3 tags=-
+EN: US
+ID: 
+>>> CLASSENGLISH.bin #110 id=0x1BC9F804 max=3 tags=-
+EN: WE
+ID: 
+>>> CLASSENGLISH.bin #111 id=0x1BC9F805 max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #112 id=0x1BC9F87F max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #113 id=0x217E87F8 max=5 tags=-
+EN: ELM
+ID: 
+>>> CLASSENGLISH.bin #114 id=0x217E87F9 max=5 tags=-
+EN: LOW
+ID: 
+>>> CLASSENGLISH.bin #115 id=0x217E87FA max=5 tags=-
+EN: MEW
+ID: 
+>>> CLASSENGLISH.bin #116 id=0x217E87FB max=5 tags=-
+EN: MOW
+ID: 
+>>> CLASSENGLISH.bin #117 id=0x217E87FC max=5 tags=-
+EN: OWE
+ID: 
+>>> CLASSENGLISH.bin #118 id=0x217E87FD max=5 tags=-
+EN: OWL
+ID: 
+>>> CLASSENGLISH.bin #119 id=0x217E87FE max=5 tags=-
+EN: WOE
+ID: 
+>>> CLASSENGLISH.bin #120 id=0x217E87FF max=6 tags=-
+EN: MEOW
+ID: 
+>>> CLASSENGLISH.bin #121 id=0x217E8800 max=6 tags=-
+EN: MEWL
+ID: 
+>>> CLASSENGLISH.bin #122 id=0x217E887A max=6 tags=-
+EN: MOLE
+ID: 
+>>> CLASSENGLISH.bin #123 id=0x217E887B max=6 tags=-
+EN: MOLL
+ID: 
+>>> CLASSENGLISH.bin #124 id=0x217E887C max=6 tags=-
+EN: WELL
+ID: 
+>>> CLASSENGLISH.bin #125 id=0x217E887D max=10 tags=-
+EN: MELLOW
+ID: 
+>>> CLASSENGLISH.bin #126 id=0x217E887E max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #127 id=0x217E887F max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #128 id=0x217E8880 max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #129 id=0x217E8881 max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #130 id=0x217E8882 max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #131 id=0x217E8883 max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #132 id=0x217E88FD max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #133 id=0x217E88FE max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #134 id=0x217E88FF max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #135 id=0x217E8900 max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #136 id=0x217E8901 max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #137 id=0x217E8902 max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #138 id=0x217E8903 max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #139 id=0x217E8904 max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #140 id=0x217E8905 max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #141 id=0x217E8906 max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #142 id=0x217E8980 max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #143 id=0x217E8981 max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #144 id=0x217E8982 max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #145 id=0x217E8983 max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #146 id=0x217E8984 max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #147 id=0x217E8985 max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #148 id=0x217E8986 max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #149 id=0x217E8987 max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #150 id=0x217E8988 max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #151 id=0x217E8989 max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #152 id=0x217E8A03 max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #153 id=0x217E8A04 max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #154 id=0x217E8A05 max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #155 id=0x217E8A06 max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #156 id=0x217E8A07 max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #157 id=0x217E8A08 max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #158 id=0x217E8A09 max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #159 id=0x217E8A0A max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #160 id=0x217E8A0B max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #161 id=0x217E8A0C max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #162 id=0x217E8A86 max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #163 id=0x22C29DF0 max=17 tags=~s~
+EN: ~s~ Delete
+ID: 
+>>> CLASSENGLISH.bin #164 id=0x22C68B77 max=17 tags=~x~
+EN: ~x~ Select
+ID: 
+>>> CLASSENGLISH.bin #165 id=0x2913FD77 max=10 tags=-
+EN: Passed
+ID: 
+>>> CLASSENGLISH.bin #166 id=0x2913FD78 max=15 tags=-
+EN: Excellent
+ID: 
+>>> CLASSENGLISH.bin #167 id=0x2913FD79 max=12 tags=-
+EN: Perfect
+ID: 
+>>> CLASSENGLISH.bin #168 id=0x2F07FD2D max=1 tags=-
+EN: 1
+ID: 
+>>> CLASSENGLISH.bin #169 id=0x2F37644F max=6 tags=~i~
+EN: ~i~%
+ID: 
+>>> CLASSENGLISH.bin #170 id=0x2F3824BF max=22 tags=~R1~
+EN: ~R1~ Scramble
+ID: 
+>>> CLASSENGLISH.bin #171 id=0x337DF349 max=3 tags=-
+EN: 30
+ID: 
+>>> CLASSENGLISH.bin #172 id=0x37B33E2E max=144 tags=-
+EN: Hmmm... maybe you should spend a little more time reading James. Would do you good.
+ID: 
+>>> CLASSENGLISH.bin #173 id=0x37D482B1 max=33 tags=-
+EN: Uhm... hello class.
+ID: 
+>>> CLASSENGLISH.bin #174 id=0x37F81F7D max=170 tags=-
+EN: Looks like it's time to do the second assignment. If you finish before time I'll let you go early.
+ID: 
+>>> CLASSENGLISH.bin #175 id=0x38191C64 max=92 tags=-
+EN: Come on James... just apply yourself a little harder.
+ID: 
+>>> CLASSENGLISH.bin #176 id=0x383BEF8B max=104 tags=-
+EN: Real learning is unstructured, that's what I've always said.
+ID: 
+>>> CLASSENGLISH.bin #177 id=0x385F07CD max=133 tags=-
+EN: Ah... you remind me of myself at your age. So full of hope. So full of vigor.
+ID: 
+>>> CLASSENGLISH.bin #178 id=0x38815568 max=205 tags=-
+EN: I've heard reports that some of you have been helping each other on the assignments... an admirable show of team work.
+ID: 
+>>> CLASSENGLISH.bin #179 id=0x3AF20A1D max=8 tags=-
+EN: ENTER
+ID: 
+>>> CLASSENGLISH.bin #180 id=0x3F965B83 max=5 tags=-
+EN: ANY
+ID: 
+>>> CLASSENGLISH.bin #181 id=0x3F965B84 max=5 tags=-
+EN: ARC
+ID: 
+>>> CLASSENGLISH.bin #182 id=0x3F965B85 max=5 tags=-
+EN: CAN
+ID: 
+>>> CLASSENGLISH.bin #183 id=0x3F965B86 max=5 tags=-
+EN: CAR
+ID: 
+>>> CLASSENGLISH.bin #184 id=0x3F965B87 max=5 tags=-
+EN: CAY
+ID: 
+>>> CLASSENGLISH.bin #185 id=0x3F965B88 max=5 tags=-
+EN: CON
+ID: 
+>>> CLASSENGLISH.bin #186 id=0x3F965B89 max=5 tags=-
+EN: COY
+ID: 
+>>> CLASSENGLISH.bin #187 id=0x3F965B8A max=5 tags=-
+EN: CRY
+ID: 
+>>> CLASSENGLISH.bin #188 id=0x3F965B8B max=5 tags=-
+EN: NAY
+ID: 
+>>> CLASSENGLISH.bin #189 id=0x3F965C05 max=5 tags=-
+EN: NOR
+ID: 
+>>> CLASSENGLISH.bin #190 id=0x3F965C06 max=5 tags=-
+EN: OAR
+ID: 
+>>> CLASSENGLISH.bin #191 id=0x3F965C07 max=5 tags=-
+EN: RAN
+ID: 
+>>> CLASSENGLISH.bin #192 id=0x3F965C08 max=5 tags=-
+EN: RAY
+ID: 
+>>> CLASSENGLISH.bin #193 id=0x3F965C09 max=5 tags=-
+EN: RYA
+ID: 
+>>> CLASSENGLISH.bin #194 id=0x3F965C0A max=5 tags=-
+EN: YON
+ID: 
+>>> CLASSENGLISH.bin #195 id=0x3F965C0B max=6 tags=-
+EN: CONY
+ID: 
+>>> CLASSENGLISH.bin #196 id=0x3F965C0C max=6 tags=-
+EN: CORN
+ID: 
+>>> CLASSENGLISH.bin #197 id=0x3F965C0D max=6 tags=-
+EN: CRAN
+ID: 
+>>> CLASSENGLISH.bin #198 id=0x3F965C0E max=6 tags=-
+EN: CYAN
+ID: 
+>>> CLASSENGLISH.bin #199 id=0x3F965C88 max=6 tags=-
+EN: NARC
+ID: 
+>>> CLASSENGLISH.bin #200 id=0x3F965C89 max=6 tags=-
+EN: NARY
+ID: 
+>>> CLASSENGLISH.bin #201 id=0x3F965C8A max=6 tags=-
+EN: ORCA
+ID: 
+>>> CLASSENGLISH.bin #202 id=0x3F965C8B max=6 tags=-
+EN: RACY
+ID: 
+>>> CLASSENGLISH.bin #203 id=0x3F965C8C max=6 tags=-
+EN: ROAN
+ID: 
+>>> CLASSENGLISH.bin #204 id=0x3F965C8D max=6 tags=-
+EN: YARN
+ID: 
+>>> CLASSENGLISH.bin #205 id=0x3F965C8E max=8 tags=-
+EN: ACORN
+ID: 
+>>> CLASSENGLISH.bin #206 id=0x3F965C8F max=8 tags=-
+EN: CARNY
+ID: 
+>>> CLASSENGLISH.bin #207 id=0x3F965C90 max=8 tags=-
+EN: CORNY
+ID: 
+>>> CLASSENGLISH.bin #208 id=0x3F965C91 max=8 tags=-
+EN: CRONY
+ID: 
+>>> CLASSENGLISH.bin #209 id=0x3F965D0B max=8 tags=-
+EN: RAYON
+ID: 
+>>> CLASSENGLISH.bin #210 id=0x3F965D0C max=10 tags=-
+EN: CRAYON
+ID: 
+>>> CLASSENGLISH.bin #211 id=0x3F965D0D max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #212 id=0x3F965D0E max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #213 id=0x3F965D0F max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #214 id=0x3F965D10 max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #215 id=0x3F965D11 max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #216 id=0x3F965D12 max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #217 id=0x3F965D13 max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #218 id=0x3F965D14 max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #219 id=0x3F965D8E max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #220 id=0x3F965D8F max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #221 id=0x3F965D90 max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #222 id=0x3F965D91 max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #223 id=0x3F965D92 max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #224 id=0x3F965D93 max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #225 id=0x3F965D94 max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #226 id=0x3F965D95 max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #227 id=0x3F965D96 max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #228 id=0x3F965D97 max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #229 id=0x3F965E11 max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #230 id=0x3F965E12 max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #231 id=0x3F965E13 max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #232 id=0x3F965E14 max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #233 id=0x3F965E15 max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #234 id=0x3F965E16 max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #235 id=0x3F965E17 max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #236 id=0x3F965E18 max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #237 id=0x3F965E19 max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #238 id=0x3F965E1A max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #239 id=0x3F965E94 max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #240 id=0x3F965E95 max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #241 id=0x3F965E96 max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #242 id=0x3F965E97 max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #243 id=0x3F965E98 max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #244 id=0x3F965E99 max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #245 id=0x3F965E9A max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #246 id=0x3F965E9B max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #247 id=0x3F965E9C max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #248 id=0x3F965E9D max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #249 id=0x3F965F17 max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #250 id=0x41904DF6 max=1 tags=-
+EN: 5
+ID: 
+>>> CLASSENGLISH.bin #251 id=0x458E7C1B max=1 tags=-
+EN: 2
+ID: 
+>>> CLASSENGLISH.bin #252 id=0x49BE17E1 max=13 tags=~t~
+EN: ~t~ Exit
+ID: 
+>>> CLASSENGLISH.bin #253 id=0x4A44AE65 max=177 tags=~n~ ~n~ ~n~ ~n~ ~n~ ~n~
+EN: Find as many hidden~n~ ~n~words as possible using~n~ ~n~the scrambled letters~n~ ~n~before class ends.
+ID: 
+>>> CLASSENGLISH.bin #254 id=0x4BBCB86C max=24 tags=~i~ ~z~
+EN: Time:  ~i~:~z~
+ID: 
+>>> CLASSENGLISH.bin #255 id=0x4D1FD0B8 max=1 tags=-
+EN: 1
+ID: 
+>>> CLASSENGLISH.bin #256 id=0x4F38DCC5 max=3 tags=-
+EN: 13
+ID: 
+>>> CLASSENGLISH.bin #257 id=0x50FBD41E max=6 tags=-
+EN: SHIT
+ID: 
+>>> CLASSENGLISH.bin #258 id=0x50FBD41F max=6 tags=-
+EN: FUCK
+ID: 
+>>> CLASSENGLISH.bin #259 id=0x563123D1 max=5 tags=-
+EN: FIG
+ID: 
+>>> CLASSENGLISH.bin #260 id=0x563123D2 max=5 tags=-
+EN: FIT
+ID: 
+>>> CLASSENGLISH.bin #261 id=0x563123D3 max=5 tags=-
+EN: HIS
+ID: 
+>>> CLASSENGLISH.bin #262 id=0x563123D4 max=5 tags=-
+EN: HIT
+ID: 
+>>> CLASSENGLISH.bin #263 id=0x563123D5 max=5 tags=-
+EN: IFS
+ID: 
+>>> CLASSENGLISH.bin #264 id=0x563123D6 max=5 tags=-
+EN: ITS
+ID: 
+>>> CLASSENGLISH.bin #265 id=0x563123D7 max=5 tags=-
+EN: SIT
+ID: 
+>>> CLASSENGLISH.bin #266 id=0x563123D8 max=6 tags=-
+EN: FIGS
+ID: 
+>>> CLASSENGLISH.bin #267 id=0x563123D9 max=6 tags=-
+EN: FISH
+ID: 
+>>> CLASSENGLISH.bin #268 id=0x56312453 max=6 tags=-
+EN: FIST
+ID: 
+>>> CLASSENGLISH.bin #269 id=0x56312454 max=6 tags=-
+EN: FITS
+ID: 
+>>> CLASSENGLISH.bin #270 id=0x56312455 max=6 tags=-
+EN: GIFT
+ID: 
+>>> CLASSENGLISH.bin #271 id=0x56312456 max=6 tags=-
+EN: GIST
+ID: 
+>>> CLASSENGLISH.bin #272 id=0x56312457 max=6 tags=-
+EN: HITS
+ID: 
+>>> CLASSENGLISH.bin #273 id=0x56312458 max=6 tags=-
+EN: SIFT
+ID: 
+>>> CLASSENGLISH.bin #274 id=0x56312459 max=6 tags=-
+EN: SIGH
+ID: 
+>>> CLASSENGLISH.bin #275 id=0x5631245A max=6 tags=-
+EN: THIS
+ID: 
+>>> CLASSENGLISH.bin #276 id=0x5631245B max=8 tags=-
+EN: FIGHT
+ID: 
+>>> CLASSENGLISH.bin #277 id=0x5631245C max=8 tags=-
+EN: GIFTS
+ID: 
+>>> CLASSENGLISH.bin #278 id=0x563124D6 max=8 tags=-
+EN: SHIFT
+ID: 
+>>> CLASSENGLISH.bin #279 id=0x563124D7 max=8 tags=-
+EN: SIGHT
+ID: 
+>>> CLASSENGLISH.bin #280 id=0x563124D8 max=10 tags=-
+EN: FIGHTS
+ID: 
+>>> CLASSENGLISH.bin #281 id=0x563124D9 max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #282 id=0x563124DA max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #283 id=0x563124DB max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #284 id=0x563124DC max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #285 id=0x563124DD max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #286 id=0x563124DE max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #287 id=0x563124DF max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #288 id=0x56312559 max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #289 id=0x5631255A max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #290 id=0x5631255B max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #291 id=0x5631255C max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #292 id=0x5631255D max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #293 id=0x5631255E max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #294 id=0x5631255F max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #295 id=0x56312560 max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #296 id=0x56312561 max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #297 id=0x56312562 max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #298 id=0x563125DC max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #299 id=0x563125DD max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #300 id=0x563125DE max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #301 id=0x563125DF max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #302 id=0x563125E0 max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #303 id=0x563125E1 max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #304 id=0x563125E2 max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #305 id=0x563125E3 max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #306 id=0x563125E4 max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #307 id=0x563125E5 max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #308 id=0x5631265F max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #309 id=0x59EC80BC max=3 tags=-
+EN: 28
+ID: 
+>>> CLASSENGLISH.bin #310 id=0x63BA9906 max=1 tags=-
+EN: 1
+ID: 
+>>> CLASSENGLISH.bin #311 id=0x684A2266 max=3 tags=-
+EN: 22
+ID: 
+>>> CLASSENGLISH.bin #312 id=0x6E81F2B4 max=153 tags=-
+EN: So nice to see your spirit before it's beaten out of you... still... I can't allow that.
+ID: 
+>>> CLASSENGLISH.bin #313 id=0x6F0A1BFC max=147 tags=-
+EN: Well Jimmy... I suppose you don't have to come back any more unless you feel like it.
+ID: 
+>>> CLASSENGLISH.bin #314 id=0x6F2B5A60 max=55 tags=-
+EN: All right... you know the drill.
+ID: 
+>>> CLASSENGLISH.bin #315 id=0x6F2CED9E max=160 tags=-
+EN: Hahaha. Well, I'll let this one slide James, as I don't want to stifle your creative spirit.
+ID: 
+>>> CLASSENGLISH.bin #316 id=0x6FB4D5DF max=118 tags=-
+EN: It's all right James... you can always do the assignment next class.
+ID: 
+>>> CLASSENGLISH.bin #317 id=0x7448F75C max=5 tags=-
+EN: AGE
+ID: 
+>>> CLASSENGLISH.bin #318 id=0x7448F75D max=5 tags=-
+EN: ARE
+ID: 
+>>> CLASSENGLISH.bin #319 id=0x7448F75E max=5 tags=-
+EN: DAG
+ID: 
+>>> CLASSENGLISH.bin #320 id=0x7448F75F max=5 tags=-
+EN: EAR
+ID: 
+>>> CLASSENGLISH.bin #321 id=0x7448F760 max=5 tags=-
+EN: EGG
+ID: 
+>>> CLASSENGLISH.bin #322 id=0x7448F761 max=5 tags=-
+EN: ERA
+ID: 
+>>> CLASSENGLISH.bin #323 id=0x7448F762 max=5 tags=-
+EN: ERG
+ID: 
+>>> CLASSENGLISH.bin #324 id=0x7448F763 max=5 tags=-
+EN: GAD
+ID: 
+>>> CLASSENGLISH.bin #325 id=0x7448F764 max=5 tags=-
+EN: GAG
+ID: 
+>>> CLASSENGLISH.bin #326 id=0x7448F7DE max=5 tags=-
+EN: GAR
+ID: 
+>>> CLASSENGLISH.bin #327 id=0x7448F7DF max=5 tags=-
+EN: RAD
+ID: 
+>>> CLASSENGLISH.bin #328 id=0x7448F7E0 max=5 tags=-
+EN: RAG
+ID: 
+>>> CLASSENGLISH.bin #329 id=0x7448F7E1 max=5 tags=-
+EN: RED
+ID: 
+>>> CLASSENGLISH.bin #330 id=0x7448F7E2 max=6 tags=-
+EN: AGED
+ID: 
+>>> CLASSENGLISH.bin #331 id=0x7448F7E3 max=6 tags=-
+EN: DARE
+ID: 
+>>> CLASSENGLISH.bin #332 id=0x7448F7E4 max=6 tags=-
+EN: DEAR
+ID: 
+>>> CLASSENGLISH.bin #333 id=0x7448F7E5 max=6 tags=-
+EN: DRAG
+ID: 
+>>> CLASSENGLISH.bin #334 id=0x7448F7E6 max=6 tags=-
+EN: DREG
+ID: 
+>>> CLASSENGLISH.bin #335 id=0x7448F7E7 max=6 tags=-
+EN: EGAD
+ID: 
+>>> CLASSENGLISH.bin #336 id=0x7448F861 max=6 tags=-
+EN: GAGE
+ID: 
+>>> CLASSENGLISH.bin #337 id=0x7448F862 max=6 tags=-
+EN: GEAR
+ID: 
+>>> CLASSENGLISH.bin #338 id=0x7448F863 max=6 tags=-
+EN: GRAD
+ID: 
+>>> CLASSENGLISH.bin #339 id=0x7448F864 max=6 tags=-
+EN: RAGE
+ID: 
+>>> CLASSENGLISH.bin #340 id=0x7448F865 max=6 tags=-
+EN: READ
+ID: 
+>>> CLASSENGLISH.bin #341 id=0x7448F866 max=8 tags=-
+EN: AGGER
+ID: 
+>>> CLASSENGLISH.bin #342 id=0x7448F867 max=8 tags=-
+EN: GAGER
+ID: 
+>>> CLASSENGLISH.bin #343 id=0x7448F868 max=8 tags=-
+EN: GRADE
+ID: 
+>>> CLASSENGLISH.bin #344 id=0x7448F869 max=8 tags=-
+EN: RAGED
+ID: 
+>>> CLASSENGLISH.bin #345 id=0x7448F86A max=10 tags=-
+EN: DAGGER
+ID: 
+>>> CLASSENGLISH.bin #346 id=0x7448F8E4 max=10 tags=-
+EN: RAGGED
+ID: 
+>>> CLASSENGLISH.bin #347 id=0x7448F8E5 max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #348 id=0x7448F8E6 max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #349 id=0x7448F8E7 max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #350 id=0x7448F8E8 max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #351 id=0x7448F8E9 max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #352 id=0x7448F8EA max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #353 id=0x7448F8EB max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #354 id=0x7448F8EC max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #355 id=0x7448F8ED max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #356 id=0x7448F967 max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #357 id=0x7448F968 max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #358 id=0x7448F969 max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #359 id=0x7448F96A max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #360 id=0x7448F96B max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #361 id=0x7448F96C max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #362 id=0x7448F96D max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #363 id=0x7448F96E max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #364 id=0x7448F96F max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #365 id=0x7448F970 max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #366 id=0x7448F9EA max=1 tags=-
+EN:  
+ID: 
+>>> CLASSENGLISH.bin #367 id=0x7A556154 max=1 tags=-
+EN: 1
+ID: 
+>>> CLASSENGLISH.bin #368 id=0x7D6ED115 max=13 tags=~o~
+EN: ~o~ Info
+ID: 
+
+>>> CLASSPHOTO.bin #0 id=0x11E0EBDA max=97 tags=-
+EN: Great work Jimmy... it really shows your sensitive side.
+ID: 
+>>> CLASSPHOTO.bin #1 id=0x126A22C9 max=158 tags=-
+EN: I have no more assignments for you Jimmy.  I'll miss these afternoons we've spent together.
+ID: 
+>>> CLASSPHOTO.bin #2 id=0x1F49C162 max=38 tags=-
+EN: You failed this class.
+ID: 
+>>> CLASSPHOTO.bin #3 id=0x1F49C163 max=41 tags=-
+EN: Return to the classroom.
+ID: 
+>>> CLASSPHOTO.bin #4 id=0x1F49C164 max=41 tags=-
+EN: New yearbook photo added
+ID: 
+>>> CLASSPHOTO.bin #5 id=0x1F49C165 max=43 tags=-
+EN: New yearbook photos added
+ID: 
+>>> CLASSPHOTO.bin #6 id=0x1F49C166 max=48 tags=-
+EN: Successful class photo taken
+ID: 
+>>> CLASSPHOTO.bin #7 id=0x1F49C167 max=50 tags=-
+EN: Successful class photos taken
+ID: 
+>>> CLASSPHOTO.bin #8 id=0x1F49C168 max=1 tags=-
+EN:  
+ID: 
+>>> CLASSPHOTO.bin #9 id=0x1F49C169 max=74 tags=-
+EN: Take pictures of students for the yearbook.
+ID: 
+>>> CLASSPHOTO.bin #10 id=0x1F49C16A max=109 tags=-
+EN: Take pictures of the banners located around the school grounds.
+ID: 
+>>> CLASSPHOTO.bin #11 id=0x1F49C1E4 max=111 tags=-
+EN: Go to the marked locations around town to take panoramic photos.
+ID: 
+>>> CLASSPHOTO.bin #12 id=0x1F49C1E5 max=78 tags=-
+EN: Take photos of hobos or dogs in New Coventry.
+ID: 
+>>> CLASSPHOTO.bin #13 id=0x1F49C1E6 max=73 tags=-
+EN: Take photos of the freaks in the carnival.
+ID: 
+>>> CLASSPHOTO.bin #14 id=0x1F49C1E7 max=76 tags=-
+EN: Find some hobos or dogs and photograph them.
+ID: 
+>>> CLASSPHOTO.bin #15 id=0x37F71359 max=147 tags=-
+EN: I'm sure you'll all be happy to hear that this is the last assignment I have for you.
+ID: 
+>>> CLASSPHOTO.bin #16 id=0x3819A0EC max=114 tags=-
+EN: I'll be handing out your cameras and first assignment in a moment.
+ID: 
+>>> CLASSPHOTO.bin #17 id=0x38804AC9 max=170 tags=-
+EN: I was looking over your last assignments and some of you have real talent.  It really was a treat.
+ID: 
+>>> CLASSPHOTO.bin #18 id=0x38821C6F max=114 tags=-
+EN: I'm very pleased with your progress Jimmy.  You show real promise.
+ID: 
+>>> CLASSPHOTO.bin #19 id=0x38A3A386 max=177 tags=-
+EN: You know Jimmy, you have a bit of a rough edge but I really think there's something special about you.
+ID: 
+>>> CLASSPHOTO.bin #20 id=0x38A42701 max=85 tags=-
+EN: Nice work Jimmy... you're quite the photographer.
+ID: 
+>>> CLASSPHOTO.bin #21 id=0x67A77FA2 max=71 tags=-
+EN: Take a photo of the main school building.
+ID: 
+>>> CLASSPHOTO.bin #22 id=0x67A77FA3 max=64 tags=-
+EN: Take a photo of the Bullworth statue.
+ID: 
+>>> CLASSPHOTO.bin #23 id=0x67A77FA4 max=59 tags=-
+EN: Take a photo of the Bullworth Dam.
+ID: 
+>>> CLASSPHOTO.bin #24 id=0x67A77FA5 max=64 tags=-
+EN: Take a photo of the beach lighthouse.
+ID: 
+>>> CLASSPHOTO.bin #25 id=0x67A77FA6 max=50 tags=-
+EN: Take a photo of the carnival.
+ID: 
+>>> CLASSPHOTO.bin #26 id=0x67A77FA7 max=62 tags=-
+EN: Take a photo of Bullworth City Hall.
+ID: 
+>>> CLASSPHOTO.bin #27 id=0x67A77FA8 max=71 tags=-
+EN: Take a photo of the old Bullworth Church.
+ID: 
+>>> CLASSPHOTO.bin #28 id=0x67A77FA9 max=57 tags=-
+EN: Take a photo of the burger joint.
+ID: 
+>>> CLASSPHOTO.bin #29 id=0x6F0AE594 max=111 tags=-
+EN: Welcome back everybody.  I hope none of you forgot your cameras.
+ID: 
+>>> CLASSPHOTO.bin #30 id=0x6F70BFB2 max=80 tags=-
+EN: Welcome to photography class, I'm Ms. Philips.
+ID: 
+
+>>> CLASSSHOP.bin #0 id=0x000F22F4 max=36 tags=-
+EN: Cars are for seniors!
+ID: 
+>>> CLASSSHOP.bin #1 id=0x0030A4EC max=135 tags=-
+EN: What the hell were you thinking about Hopkins? Not your work, that's for sure.
+ID: 
+>>> CLASSSHOP.bin #2 id=0x00DD7697 max=137 tags=-
+EN: You'd better bring your 'A' game next time, Jim. I won't have slackers in here.
+ID: 
+>>> CLASSSHOP.bin #3 id=0x119BCC1A max=74 tags=-
+EN: Jim, go stand over by the bike workstation.
+ID: 
+>>> CLASSSHOP.bin #4 id=0x12250391 max=179 tags=-
+EN: OK son, you're learned what there is to learn.  Anytime you want to come tool around you're welcome to.
+ID: 
+>>> CLASSSHOP.bin #5 id=0x124750A4 max=74 tags=-
+EN: You're pretty useless. Get out of my sight.
+ID: 
+>>> CLASSSHOP.bin #6 id=0x1247D5B6 max=90 tags=-
+EN: You're a step above the usual brats, son. Good show.
+ID: 
+>>> CLASSSHOP.bin #7 id=0x1D28C98D max=15 tags=-
+EN: Try Again
+ID: 
+>>> CLASSSHOP.bin #8 id=0x1D28C98E max=19 tags=-
+EN: Last Chance
+ID: 
+>>> CLASSSHOP.bin #9 id=0x37B384CA max=90 tags=-
+EN: What part of shut up and work didn't you understand?
+ID: 
+>>> CLASSSHOP.bin #10 id=0x37D44132 max=60 tags=-
+EN: You have some real skill there son.
+ID: 
+>>> CLASSSHOP.bin #11 id=0x37F710C9 max=123 tags=-
+EN: Alright kids, I'm in a good mood today so just shut up and get to work.
+ID: 
+>>> CLASSSHOP.bin #12 id=0x38191F74 max=123 tags=-
+EN: Alright kids, I'm in a crap mood today so just shut up and get to work.
+ID: 
+>>> CLASSSHOP.bin #13 id=0x381960F1 max=53 tags=-
+EN: You're showing promise Hopkins.
+ID: 
+>>> CLASSSHOP.bin #14 id=0x383BAD88 max=179 tags=-
+EN: If you're ever in doubt what to do, it's best to keep your mouth shut and keep working... so get to it.
+ID: 
+>>> CLASSSHOP.bin #15 id=0x385F48C5 max=69 tags=-
+EN: You gotta walk before you can run, boyo.
+ID: 
+>>> CLASSSHOP.bin #16 id=0x65AFBF6E max=38 tags=-
+EN: You failed this class.
+ID: 
+>>> CLASSSHOP.bin #17 id=0x6706CCA1 max=38 tags=-
+EN: You passed this class.
+ID: 
+>>> CLASSSHOP.bin #18 id=0x6A5FE26B max=76 tags=-
+EN: Match the controller inputs to fix the bike.
+ID: 
+>>> CLASSSHOP.bin #19 id=0x6A85116F max=15 tags=-
+EN: Get Ready
+ID: 
+>>> CLASSSHOP.bin #20 id=0x6A851170 max=8 tags=-
+EN: Begin
+ID: 
+>>> CLASSSHOP.bin #21 id=0x6B67C298 max=45 tags=-
+EN: You unlocked the Basic BMX
+ID: 
+>>> CLASSSHOP.bin #22 id=0x6B67C299 max=38 tags=-
+EN: You unlocked a new BMX
+ID: 
+>>> CLASSSHOP.bin #23 id=0x6B67C29A max=38 tags=-
+EN: You unlocked a new BMX
+ID: 
+>>> CLASSSHOP.bin #24 id=0x6B67C29B max=38 tags=-
+EN: You unlocked a new BMX
+ID: 
+>>> CLASSSHOP.bin #25 id=0x6B67C29C max=43 tags=-
+EN: You unlocked the best BMX
+ID: 
+>>> CLASSSHOP.bin #26 id=0x6E816A1B max=217 tags=-
+EN: You kids don't know how ignorant you are. There's so many schemes and plans within plans. Anyways... shut up and get to work.
+ID: 
+>>> CLASSSHOP.bin #27 id=0x6EA373A2 max=102 tags=-
+EN: I thought you weren't a loser Hopkins. I guess I was wrong.
+ID: 
+>>> CLASSSHOP.bin #28 id=0x6EC43197 max=59 tags=-
+EN: Wait, I don't get to work on cars?
+ID: 
+>>> CLASSSHOP.bin #29 id=0x6F2B17D9 max=50 tags=-
+EN: Okay. See you next time, Jim.
+ID: 
+
+>>> COASTER.bin #0 id=0x1DB907A7 max=17 tags=-
+EN: I'm ready!
+ID: 
+>>> COASTER.bin #1 id=0x341344F7 max=29 tags=-
+EN: Ride the coaster?
+ID: 
+>>> COASTER.bin #2 id=0x61EFBE0D max=53 tags=-
+EN: Roller coaster rides!  Only $3!
+ID: 
+>>> COASTER.bin #3 id=0x61EFCD85 max=52 tags=-
+EN: Those things make me nauseous.
+ID: 
+

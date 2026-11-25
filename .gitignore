@@ -3,9 +3,11 @@ backup/*.iso
 backup/*.iso.original
 *.iso
 
-# folder kerja & hasil batch
+# folder kerja (turunan: bisa dibuat ulang dari ISO dengan 'pull')
 work/
-text/batch/
+
+# catatan: text/batch/ SENGAJA tidak di-ignore.
+# Itu hasil kerja terjemahan, aset utama proyek — wajib masuk git.
 
 # python
 __pycache__/
