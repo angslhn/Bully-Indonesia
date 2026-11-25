@@ -34,20 +34,28 @@ bahasa dan `RULES.md` untuk soal prosedur.
 ## 2. File kerja
 
 ```
-text/batch/indonesian_batch_1.txt    725 baris   (menu / FRONTEND)
-text/batch/indonesian_batch_2.txt   1200 baris   (item, misi, pesan)
-text/batch/indonesian_batch_3.txt   1200 baris
-text/batch/indonesian_batch_4.txt    933 baris
-text/batch/indonesian_batch_5.txt   1192 baris   (dialog misi)
-text/batch/indonesian_batch_6.txt   1103 baris
-text/batch/indonesian_batch_7.txt   1184 baris
-text/batch/indonesian_batch_8.txt   1170 baris
-text/batch/indonesian_batch_9.txt   1142 baris
-text/batch/indonesian_batch_10.txt   998 baris   (minigame, kredit)
+text/batch/indonesian_batch_1.txt    725 baris   menu / FRONTEND      [selesai]
+text/batch/indonesian_batch_2.txt   1200 baris   GENERAL #0-1199      [selesai]
+text/batch/indonesian_batch_3.txt   1200 baris   GENERAL #1200-2399
+text/batch/indonesian_batch_4.txt    933 baris   GENERAL #2400-3332
+text/batch/indonesian_batch_5.txt   1192 baris   dialog Bab 1
+text/batch/indonesian_batch_6.txt   1103 baris   sisa Bab 1 + Bab 2
+text/batch/indonesian_batch_7.txt   1184 baris   sisa Bab 2 + Bab 3
+text/batch/indonesian_batch_8.txt   1170 baris   sisa Bab 3 + Bab 4
+text/batch/indonesian_batch_9.txt   1142 baris   sisa Bab 5-6 + pelajaran kelas
+text/batch/indonesian_batch_10.txt   998 baris  kredit + minigame
 ```
 
 **Kerjakan SATU file per sesi.** Jangan buka 10 file sekaligus — hasilnya
 akan melenceng dan kualitasnya turun.
+
+Rincian isi tiap batch (file apa saja, jebakan apa) ada di
+[`NOTE.md`](NOTE.md) §5. Dua yang paling mudah merusak:
+
+- **Batch 9** — `CLASSENGLISH.bin` berisi 339 kata Inggris untuk minigame
+  menyusun kata. **Jangan diterjemahkan** (§3.5a).
+- **Batch 10** — `CREDITS.bin` berisi nama orang, jabatan, dan angka mentah.
+  Nama dan angka **jangan disentuh** (§3.5b).
 
 ### Isi satu file batch
 
@@ -151,6 +159,35 @@ keluarga (`Hopkins`, `Hattrick`, `Philips`, `Galloway`, ...), gelar (`Mr`,
 `Mrs`, `Miss`, `Dr`), nama tempat (`Bullworth`, `Bullworth Academy`,
 `Old Bullworth Vale`, `New Coventry`, `Carnival`, `Observatory`, ...), dan
 judul game (`Bully`).
+
+### 3.5a Jangan terjemahkan KATA MINIGAME
+
+`CLASSENGLISH.bin` (batch 9) berisi **permainan menyusun kata bahasa Inggris**.
+344 dari 369 entrinya adalah kata Inggris yang harus tetap Inggris, karena
+pemain diminta menyusunnya:
+
+```
+25  ELM  LIE  LEI  MIL  ELMS  ISLE  LESS  LIME  MILE  SLIME  SMILES  ...
+```
+
+Kalau kata-kata ini diterjemahkan, minigame-nya **rusak total**. Biarkan
+`ID:` kosong untuk baris seperti ini — kosong berarti teks Inggris dipakai.
+
+Aturan umumnya: kalau `EN:` berupa **satu kata tanpa spasi** dan file-nya
+`CLASS*`, jangan diterjemahkan. Kalau ragu, kosongkan `ID:`.
+
+### 3.5b Kredit: nama, jabatan, dan angka
+
+`CREDITS.bin` (batch 10) bukan teks game biasa:
+
+| Isi | Contoh | Perlakuan |
+|---|---|---|
+| Nama orang | `Tom Schulz`, `Mark Tennant` | **jangan diterjemahkan** |
+| Jabatan | `Production`, `Written By` | boleh diterjemahkan |
+| Angka mentah | `1`, `2`, `288` | **jangan disentuh** |
+| Newline literal | `\n` di akhir baris | **wajib dipertahankan** |
+
+Kalau ragu, kosongkan `ID:`.
 
 ### 3.6 ASCII saja
 

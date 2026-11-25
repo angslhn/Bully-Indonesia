@@ -113,6 +113,28 @@ def semua_kapital(teks):
 AKHIR_KALIMAT = ".!?:-"
 
 
+def kata_minigame_salah(block):
+    """
+    True kalau entri ini kata minigame Inggris yang DITERJEMAHKAN.
+
+    Di CLASSENGLISH.bin pemain diminta menyusun kata bahasa Inggris, jadi
+    kata seperti ELM, SLIME, SMILES harus tetap Inggris. Kalau ID: diisi
+    teks lain, minigame-nya rusak. Ini pernah nyaris terjadi di batch 9.
+
+    Syarat dianggap salah: file CLASS*, EN berupa satu kata tanpa spasi
+    (murni huruf), dan ID: berbeda dari EN.
+    """
+    if not (block["name"] or "").startswith("CLASS"):
+        return False
+    en = (block["en"] or "").strip()
+    idn = (block["idn"] or "").strip()
+    if not en or not idn or idn == en:
+        return False
+    if " " in en or not en.isalpha():
+        return False
+    return True
+
+
 def label_pendek(teks):
     """
     True kalau teks ini label/judul pendek, bukan kalimat.
@@ -393,7 +415,7 @@ def cmd_check(a):
         name = os.path.basename(path)
         done = bad_tag = bad_ascii = empty = 0
         soft = {"kamu_dialog": [], "kau_menu": [], "nonbaku": [], "panjang": [],
-                "eyd": []}
+                "eyd": [], "minigame": []}
         unknown = dup = shifted = 0
         seen = set()
         posisi = []
@@ -470,6 +492,10 @@ def cmd_check(a):
             if en and len(tr) > len(en) * 1.6:
                 soft["panjang"].append("%s #%d (%d->%d)"
                                        % (b["name"], b["idx"], len(en), len(tr)))
+            # kata minigame Inggris yang diterjemahkan -> minigame rusak
+            if kata_minigame_salah(b):
+                soft["minigame"].append("%s #%d: %s -> %s"
+                                        % (b["name"], b["idx"], en[:20], tr[:20]))
             # kapitalisasi EYD: kata depan/sambung huruf kecil di tengah kalimat
             salah_eyd = kata_bermasalah_eyd(tr)
             if salah_eyd:

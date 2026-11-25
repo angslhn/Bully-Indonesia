@@ -229,6 +229,7 @@ expand.py        pindahkan IMG ke ruang kosong ISO + patch record ISO9660
 batch.py         pecah & gabung indonesian.txt untuk kerja bertahap
 test_check.py    uji regresi batch.py check (struktur, tag, EYD)
 test_case.py     uji regresi batch.py case (aman menulis ke file)
+test_minigame.py uji regresi deteksi kata minigame yang diterjemahkan
 selftest.py      uji 7 tahap di salinan ISO
 text/english.txt        bahan fase 1 (teks Inggris asli, ber-penanda)
 text/indonesian.txt     hasil fase 1 (siap inject)
@@ -265,9 +266,11 @@ backup/          ISO asli + file teks asli (jangan dihapus)
 - [x] **Batch 1 (FRONTEND, 725 baris) diterjemah & masuk ISO** — diverifikasi
        langsung dari ISO
 - [x] `batch.py check` memeriksa struktur (entri hilang, duplikat, EN bergeser,
-       header asing) + uji regresi permanen `tools/test_check.py` (7/7 lolos)
+       header asing) + uji regresi permanen `tools/test_check.py` (8/8 lolos)
 - [x] Kapitalisasi ikut EYD (`TRANSLATE.md` §2.6) + `batch.py case --write`
-       + uji regresi permanen `tools/test_case.py` (6/6 lolos)
+       + uji regresi permanen `tools/test_case.py` (9/9 lolos)
+- [x] Deteksi kata minigame yang diterjemahkan (`CLASSENGLISH.bin`)
+       + `tools/test_minigame.py` (3/3 lolos)
 - [x] Catatan kegagalan & pencegahan: [`NOTE.md`](NOTE.md)
 - [x] **Batch 2 (GENERAL, 1.200 baris) diterjemah & masuk ISO** — 1.147 terisi,
        53 kosong (38 nama diri, 14 tag/simbol, 1 nama internal). Diverifikasi

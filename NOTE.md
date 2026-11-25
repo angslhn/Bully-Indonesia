@@ -160,7 +160,83 @@ sebelum inject dijalankan lagi.
 
 ---
 
-## 5. Checklist untuk batch 2 (dan seterusnya)
+## 5. Isi tiap batch — apa yang dikerjakan
+
+Sepuluh batch, total 10.847 baris. Dibagi **per file**, bukan per jumlah baris,
+supaya satu adegan/misi tidak terbelah ke dua penerjemah berbeda.
+
+| Batch | Baris | File | Isinya | Status |
+|---|---|---|---|---|
+| 1 | 725 | `FRONTEND.bin` | seluruh menu, opsi, save/load, pesan sistem | ✅ selesai |
+| 2 | 1.200 | `GENERAL.bin` #0–1199 | item, pakaian, statistik, tips, pesan | ✅ selesai |
+| 3 | 1.200 | `GENERAL.bin` #1200–2399 | lanjutan: misi, lokasi, peringatan | ⬜ belum |
+| 4 | 933 | `GENERAL.bin` #2400–3332 | lanjutan: pakaian, harga, sisa GENERAL | ⬜ belum |
+| 5 | 1.192 | 38 file `1_*` dan `1-*_SUB` | **dialog Bab 1** | ⬜ belum |
+| 6 | 1.103 | 41 file `1_*`, `2_*`, `2-*_SUB` | sisa Bab 1 + **dialog Bab 2** | ⬜ belum |
+| 7 | 1.184 | 44 file `2_*`, `3_*`, `4-*_SUB` | sisa Bab 2 + **dialog Bab 3** | ⬜ belum |
+| 8 | 1.170 | 41 file `4_*`, `5_*`, `5-*_SUB` | sisa Bab 3 + **dialog Bab 4** | ⬜ belum |
+| 9 | 1.142 | 32 file `5_*`, `6_*`, `CLASS*`, `CHAPT*` | sisa Bab 5–6 + **pelajaran kelas** | ⬜ belum |
+| 10 | 998 | 21 file minigame + `CREDITS` | **kredit** (643 baris) + minigame | ⬜ belum |
+
+### Catatan per batch
+
+**Batch 1 — `FRONTEND.bin`.** Semua yang terlihat sebelum masuk game: menu
+utama, opsi audio/tampilan/kontrol, layar simpan/muat, pesan kartu memori,
+nama bab. Paling banyak teks sistem Sony, termasuk `KARTU MEMORI` yang harus
+kapital. Selesai; sudah diuji di ISO.
+
+**Batch 2–4 — `GENERAL.bin` (3.333 baris).** Satu file raksasa berisi campuran
+hal yang tidak berhubungan:
+
+- nama item dan pakaian: `Red Ninja Outfit`, `Boxing Shorts`, `Gnome Boots`
+- statistik: `Townie Respect +25`, `Rat killed.`
+- tips dan peringatan: `WARNING:~n~If the prefects catch anyone...`
+- dialog yang tidak masuk file misi: `All right you lazy bums... look alive!`
+- nama lokasi: `Infirmary`, `Serpent`
+- label UI umum: `Retry`, `Purchased`, `Good Photo`
+
+Karena itu batch 2–4 sebenarnya **satu pekerjaan yang dipecah tiga**, bukan
+tiga topik berbeda. Konteks tiap baris harus dibaca dari `EN:`-nya.
+
+**Batch 5–9 — dialog misi.** Ini bagian terbesar dan paling penting. Nama file
+menunjukkan bab dan misi: `1_02.bin` = Bab 1 misi 2, `3_R09.bin` = Bab 3 misi
+R09. File `*_SUB.bin` adalah subtitle, `*_R*.bin` biasanya dialog jalanan/acak.
+
+Register di sini **`kau`**, bukan `kamu` (lihat `TRANSLATE.md` §2.2). Nada harus
+mengikuti aslinya — banyak yang kasar, dan itu memang disengaja.
+
+**Batch 9 — jebakan `CLASSENGLISH.bin`.** Berisi 369 entri, dan **344 di
+antaranya adalah kata bahasa Inggris untuk minigame menyusun kata**:
+
+```
+25  ELM  LIE  LEI  MIL  ELMS  ISLE  SLIME  SMILES ...
+```
+
+Kata-kata itu **tidak boleh diterjemahkan**. Kalau diubah, minigame pelajaran
+bahasa Inggris rusak total — pemain diminta menyusun kata Inggris, jadi
+jawabannya harus tetap Inggris. Hanya **25 entri** (dialog guru, `#0–5`,
+`#77–80`, `#170–178`, `#253–254`, `#312–316`) yang diterjemahkan.
+
+Cara cepat memisahkannya: kalau `EN:` tidak mengandung spasi, itu kata
+minigame — kosongkan `ID:`.
+
+File `CLASSART`, `CLASSCHEM`, `CLASSPHOTO`, `CLASSSHOP` juga berisi dialog guru
+dan komentar siswa — itu boleh diterjemahkan.
+
+**Batch 10 — kredit.** `CREDITS.bin` 643 baris, dan sebagian besar **bukan
+kalimat**:
+
+- nama orang: `Tom Schulz`, `Mark Tennant` → **jangan diterjemahkan**
+- jabatan: `Production`, `Art Direction`, `Written By` → boleh diterjemahkan
+- angka mentah: `1`, `2`, `288` → **jangan disentuh**
+- newline literal `\n` di akhir → **wajib dipertahankan**
+
+Sisa batch 10 adalah minigame (`DODGEBALLGAME`, `GOKART`, `MGDARTS`,
+`WRESTLING1`, `LAWNMOWING`) — berisi aturan main dan pesan singkat.
+
+---
+
+## 5a. Checklist untuk batch berikutnya
 
 ### Sebelum menyerahkan tugas ke penerjemah
 
@@ -260,6 +336,11 @@ ikut diubah.
 `check` sengaja hanya **memperingatkan**, tidak menggagalkan: kapitalisasi
 adalah soal mutu bahasa, bukan kerusakan teknis, jadi tidak boleh menghalangi
 merge.
+
+**Jebakan minigame (`CLASSENGLISH.bin`, batch 9).** 344 dari 369 entri adalah
+kata Inggris untuk permainan menyusun kata (`ELM`, `SLIME`, `SMILES`). Kalau
+diterjemahkan, minigame rusak total. `check` sekarang melaporkan kategori
+`minigame` untuk kasus ini, diuji di `tools/test_minigame.py` (3/3).
 
 **Bug yang ditemukan saat batch 2** (semua sudah diperbaiki + diuji):
 
