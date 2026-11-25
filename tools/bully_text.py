@@ -524,6 +524,21 @@ def cmd_dump(c, a):
     real = cap - sum((f["used"] + SECTOR - 1) // SECTOR * SECTOR for f in files)
     os.makedirs(c.text, exist_ok=True)
 
+    # pengaman: jangan menimpa terjemahan yang sudah ada tanpa izin.
+    # Tanpa ini satu kali 'dump' bisa menghapus hasil kerja berhari-hari.
+    if os.path.exists(c.indonesian) and not a.force:
+        done = 0
+        with open(c.indonesian, encoding="utf-8", errors="surrogateescape") as fh:
+            for line in fh:
+                if line.startswith("ID:") and line[3:].strip():
+                    done += 1
+        if done:
+            raise SystemExit(
+                "indonesian.txt sudah berisi %d terjemahan.\n"
+                "'dump' akan menimpanya dengan kerangka kosong.\n"
+                "Pakai --force kalau memang ingin memulai ulang\n"
+                "(atau hapus/rename file itu dulu)." % done)
+
     # ---------- english.txt : bahan, hanya teks Inggris ----------
     with open(c.english, "w", encoding="utf-8", errors="surrogateescape", newline="\n") as out:
         w = out.write
@@ -801,7 +816,9 @@ def main():
     ap.add_argument("--txt", default=None)
     sub = ap.add_subparsers(dest="cmd", required=True)
     sub.add_parser("pull")
-    sub.add_parser("dump")
+    d = sub.add_parser("dump")
+    d.add_argument("--force", action="store_true",
+                   help="timpa indonesian.txt walau sudah berisi terjemahan")
     i = sub.add_parser("inject")
     i.add_argument("--force", action="store_true")
     i.add_argument("--dry-run", action="store_true")
