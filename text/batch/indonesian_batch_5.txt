@@ -1906,7 +1906,7 @@ EN: You harassed Gary.
 ID: Kau mengganggu Gary.
 >>> 1_02A.bin #8 id=0x4BC42283 max=36 tags=-
 EN: Gary was knocked out.
-ID: Gary terpukul.
+ID: Gary pingsan.
 
 >>> 1_02B.bin #0 id=0x0031F725 max=146 tags=-
 EN: That's Russell's locker. Let's break into it and steal something. That'll teach him.
@@ -1952,7 +1952,7 @@ EN: You attacked Eunice.
 ID: Kau menyerang Eunice.
 >>> 1_02B.bin #14 id=0x0A082622 max=36 tags=-
 EN: Gary was knocked out.
-ID: Gary terpukul.
+ID: Gary pingsan.
 >>> 1_02B.bin #15 id=0x0A082623 max=36 tags=-
 EN: You attacked Russell.
 ID: Kau menyerang Russell.
@@ -2312,13 +2312,13 @@ EN: You do have some talent.
 ID: Kau memang punya bakat.
 >>> 1_04.bin #25 id=0x1820431A max=46 tags=-
 EN: You knocked out Mr. Burton.
-ID: Kau memukul jatuh Pak Burton.
+ID: Kau membuat Pak Burton pingsan.
 >>> 1_04.bin #26 id=0x1ECBE51F max=69 tags=-
 EN: Shoot out the windows of the bus, Jimmy.
 ID: Tembak kaca jendela bus itu, Jimmy.
 >>> 1_04.bin #27 id=0x1F761B42 max=69 tags=-
 EN: Knock the jocks out with your slingshot.
-ID: Pukul jatuh para jock dengan ketapelmu.
+ID: Buat para jock pingsan dengan ketapelmu.
 >>> 1_04.bin #28 id=0x225ADF53 max=80 tags=-
 EN: Hide in a tree and wait for football practice.
 ID: Sembunyi di pohon dan tunggu latihan sepak bola.
@@ -2378,7 +2378,7 @@ EN: You pissed off Gary. He is leaving.
 ID: Kau membuat Gary marah. Dia pergi.
 >>> 1_04.bin #47 id=0x471D204F max=36 tags=-
 EN: Gary was knocked out.
-ID: Gary terpukul.
+ID: Gary pingsan.
 >>> 1_04.bin #48 id=0x511DC948 max=29 tags=-
 EN: You were spotted.
 ID: Kau terlihat.
@@ -2475,7 +2475,7 @@ EN: I really really really really really have to go!
 ID: Aku benar-benar benar-benar benar-benar benar-benar harus pergi!
 >>> 1_05.bin #16 id=0x15FADCFA max=38 tags=-
 EN: Algie was knocked out.
-ID: Algie terpukul.
+ID: Algie pingsan.
 >>> 1_05.bin #17 id=0x15FADCFB max=31 tags=-
 EN: Algie wet himself.
 ID: Algie mengompol.
@@ -2623,7 +2623,7 @@ EN: Petey
 ID: Petey
 >>> 1_06_01.bin #12 id=0x1C2F55DD max=38 tags=-
 EN: Petey was knocked out.
-ID: Petey terpukul.
+ID: Petey pingsan.
 >>> 1_06_01.bin #13 id=0x22B0655B max=59 tags=~n~
 EN: Hobo Training Missions~n~unlocked.
 ID: Misi Latihan Gelandangan~n~terbuka.
@@ -2707,7 +2707,7 @@ EN: You better try that again.
 ID: Sebaiknya kau coba lagi.
 >>> 1_06_01.bin #40 id=0x7E12770C max=36 tags=-
 EN: Gary was knocked out.
-ID: Gary terpukul.
+ID: Gary pingsan.
 
 >>> 1_07.bin #0 id=0x000EDF68 max=46 tags=-
 EN: Get them Jimmy!  Hurt them!
@@ -2756,7 +2756,7 @@ EN: Find Bucky and help him out.
 ID: Cari Bucky dan bantu dia.
 >>> 1_07.bin #15 id=0x3232C60C max=38 tags=-
 EN: Bucky was knocked out.
-ID: Bucky terpukul.
+ID: Bucky pingsan.
 >>> 1_07.bin #16 id=0x3790F197 max=45 tags=-
 EN: Dammit kids, keep it down!
 ID: Sialan anak-anak, pelan-pelan!
@@ -2877,7 +2877,7 @@ EN: Grab the stink bombs.
 ID: Ambil bom baunya.
 >>> 1_08.bin #21 id=0x2994EB89 max=43 tags=-
 EN: Beatrice was knocked out.
-ID: Beatrice terpukul.
+ID: Beatrice pingsan.
 >>> 1_08.bin #22 id=0x37913835 max=95 tags=-
 EN: Hey, Gary! I need to get something from Mandy's locker.
 ID: Hei, Gary! Aku harus mengambil sesuatu dari loker Mandy.
@@ -3167,7 +3167,7 @@ EN: Jimmy you dunce, use your slingshot to hit the broom.
 ID: Jimmy bodoh, pakai ketapelmu untuk memukul sapu itu.
 >>> 1_10.bin #23 id=0x41158851 max=36 tags=-
 EN: Gary was knocked out.
-ID: Gary terpukul.
+ID: Gary pingsan.
 >>> 1_10.bin #24 id=0x41158852 max=33 tags=-
 EN: Do not attack Gary.
 ID: Jangan serang Gary.
@@ -3385,10 +3385,10 @@ EN: Find some pranks to play.
 ID: Cari kejahilan untuk dilakukan.
 >>> 1_11X1.bin #24 id=0x2A98B7E2 max=36 tags=-
 EN: Gary was knocked out.
-ID: Gary terpukul.
+ID: Gary pingsan.
 >>> 1_11X1.bin #25 id=0x2A98B7E3 max=38 tags=-
 EN: Petey was knocked out.
-ID: Petey terpukul.
+ID: Petey pingsan.
 >>> 1_11X1.bin #26 id=0x378FA36B max=67 tags=-
 EN: Looks like the rat is smarter than you.
 ID: Rupanya tikus itu lebih pintar darimu.
@@ -3575,7 +3575,7 @@ EN: Pull the fire alarm.
 ID: Tarik alarm kebakaran.
 >>> 1_11X2.bin #48 id=0x43A9FD83 max=36 tags=-
 EN: Gary was knocked out.
-ID: Gary terpukul.
+ID: Gary pingsan.
 >>> 1_11X2.bin #49 id=0x43A9FD84 max=36 tags=-
 EN: You ruined the prank.
 ID: Kau merusak kejahilannya.

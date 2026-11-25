@@ -1254,7 +1254,7 @@ ID: Kami tak punya bar di asrama, cuma mesin minuman.
 >>> 1_02A.bin #7 id=0x455CD916 max=31 tags=-
 ID: Kau mengganggu Gary.
 >>> 1_02A.bin #8 id=0x4BC42283 max=36 tags=-
-ID: Gary terpukul.
+ID: Gary pingsan.
 >>> 1_02B.bin #0 id=0x0031F725 max=146 tags=-
 ID: Itu loker Russell. Ayo kita bobol dan curi sesuatu. Itu akan mengajarinya.
 >>> 1_02B.bin #1 id=0x005444C6 max=123 tags=-
@@ -1284,7 +1284,7 @@ ID:
 >>> 1_02B.bin #13 id=0x0A082621 max=34 tags=-
 ID: Kau menyerang Eunice.
 >>> 1_02B.bin #14 id=0x0A082622 max=36 tags=-
-ID: Gary terpukul.
+ID: Gary pingsan.
 >>> 1_02B.bin #15 id=0x0A082623 max=36 tags=-
 ID: Kau menyerang Russell.
 >>> 1_02B.bin #16 id=0x0A082624 max=48 tags=-
@@ -1522,11 +1522,11 @@ ID: Kurasa kau tidak payah.
 >>> 1_04.bin #24 id=0x12AF89B0 max=41 tags=-
 ID: Kau memang punya bakat.
 >>> 1_04.bin #25 id=0x1820431A max=46 tags=-
-ID: Kau memukul jatuh Pak Burton.
+ID: Kau membuat Pak Burton pingsan.
 >>> 1_04.bin #26 id=0x1ECBE51F max=69 tags=-
 ID: Tembak kaca jendela bus itu, Jimmy.
 >>> 1_04.bin #27 id=0x1F761B42 max=69 tags=-
-ID: Pukul jatuh para jock dengan ketapelmu.
+ID: Buat para jock pingsan dengan ketapelmu.
 >>> 1_04.bin #28 id=0x225ADF53 max=80 tags=-
 ID: Sembunyi di pohon dan tunggu latihan sepak bola.
 >>> 1_04.bin #29 id=0x2314AEAA max=57 tags=-
@@ -1566,7 +1566,7 @@ ID: Pergi ke lapangan sepak bola.
 >>> 1_04.bin #46 id=0x43A91008 max=60 tags=-
 ID: Kau membuat Gary marah. Dia pergi.
 >>> 1_04.bin #47 id=0x471D204F max=36 tags=-
-ID: Gary terpukul.
+ID: Gary pingsan.
 >>> 1_04.bin #48 id=0x511DC948 max=29 tags=-
 ID: Kau terlihat.
 >>> 1_04.bin #49 id=0x55D34675 max=6 tags=-
@@ -1630,7 +1630,7 @@ ID: Ada masalah apa dengannya.
 >>> 1_05.bin #15 id=0x12CFBD75 max=83 tags=-
 ID: Aku benar-benar benar-benar benar-benar benar-benar harus pergi!
 >>> 1_05.bin #16 id=0x15FADCFA max=38 tags=-
-ID: Algie terpukul.
+ID: Algie pingsan.
 >>> 1_05.bin #17 id=0x15FADCFB max=31 tags=-
 ID: Algie mengompol.
 >>> 1_05.bin #18 id=0x15FADCFC max=36 tags=-
@@ -1728,7 +1728,7 @@ ID:
 >>> 1_06_01.bin #11 id=0x18D6E005 max=8 tags=-
 ID: Petey
 >>> 1_06_01.bin #12 id=0x1C2F55DD max=38 tags=-
-ID: Petey terpukul.
+ID: Petey pingsan.
 >>> 1_06_01.bin #13 id=0x22B0655B max=59 tags=~n~
 ID: Misi Latihan Gelandangan~n~terbuka.
 >>> 1_06_01.bin #14 id=0x23FD5A85 max=76 tags=-
@@ -1784,7 +1784,7 @@ ID: Kau membuat Gelandangan marah.
 >>> 1_06_01.bin #39 id=0x6EA3752B max=45 tags=-
 ID: Sebaiknya kau coba lagi.
 >>> 1_06_01.bin #40 id=0x7E12770C max=36 tags=-
-ID: Gary terpukul.
+ID: Gary pingsan.
 >>> 1_07.bin #0 id=0x000EDF68 max=46 tags=-
 ID: Tangkap mereka, Jimmy!  Lukai mereka!
 >>> 1_07.bin #1 id=0x007541A2 max=48 tags=-
@@ -1816,7 +1816,7 @@ ID: Kau mendapat Papan Luncur.
 >>> 1_07.bin #14 id=0x31931039 max=48 tags=-
 ID: Cari Bucky dan bantu dia.
 >>> 1_07.bin #15 id=0x3232C60C max=38 tags=-
-ID: Bucky terpukul.
+ID: Bucky pingsan.
 >>> 1_07.bin #16 id=0x3790F197 max=45 tags=-
 ID: Sialan anak-anak, pelan-pelan!
 >>> 1_07.bin #17 id=0x37F754D5 max=69 tags=-
@@ -1896,7 +1896,7 @@ ID: Mengambil kembali sesuatu dari loker Mandy untuk seorang teman.
 >>> 1_08.bin #20 id=0x1A36A329 max=36 tags=-
 ID: Ambil bom baunya.
 >>> 1_08.bin #21 id=0x2994EB89 max=43 tags=-
-ID: Beatrice terpukul.
+ID: Beatrice pingsan.
 >>> 1_08.bin #22 id=0x37913835 max=95 tags=-
 ID: Hei, Gary! Aku harus mengambil sesuatu dari loker Mandy.
 >>> 1_08.bin #23 id=0x38191F77 max=104 tags=-
@@ -2088,7 +2088,7 @@ ID: Hei Jimmy, coba kalau kau bisa menjatuhkan sapu itu, buat sakelarnya terteka
 >>> 1_10.bin #22 id=0x38A2DBF5 max=92 tags=-
 ID: Jimmy bodoh, pakai ketapelmu untuk memukul sapu itu.
 >>> 1_10.bin #23 id=0x41158851 max=36 tags=-
-ID: Gary terpukul.
+ID: Gary pingsan.
 >>> 1_10.bin #24 id=0x41158852 max=33 tags=-
 ID: Jangan serang Gary.
 >>> 1_10.bin #25 id=0x4564D154 max=6 tags=-
@@ -2232,9 +2232,9 @@ ID: Pakai kostum Halloweenmu.
 >>> 1_11X1.bin #23 id=0x27D413F4 max=43 tags=-
 ID: Cari kejahilan untuk dilakukan.
 >>> 1_11X1.bin #24 id=0x2A98B7E2 max=36 tags=-
-ID: Gary terpukul.
+ID: Gary pingsan.
 >>> 1_11X1.bin #25 id=0x2A98B7E3 max=38 tags=-
-ID: Petey terpukul.
+ID: Petey pingsan.
 >>> 1_11X1.bin #26 id=0x378FA36B max=67 tags=-
 ID: Rupanya tikus itu lebih pintar darimu.
 >>> 1_11X1.bin #27 id=0x37B44BD7 max=116 tags=-
@@ -2358,7 +2358,7 @@ ID: Lindungi Gary dari Chad.
 >>> 1_11X2.bin #47 id=0x41D004B5 max=34 tags=-
 ID: Tarik alarm kebakaran.
 >>> 1_11X2.bin #48 id=0x43A9FD83 max=36 tags=-
-ID: Gary terpukul.
+ID: Gary pingsan.
 >>> 1_11X2.bin #49 id=0x43A9FD84 max=36 tags=-
 ID: Kau merusak kejahilannya.
 >>> 1_11X2.bin #50 id=0x57386B76 max=1 tags=-

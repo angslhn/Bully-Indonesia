@@ -251,6 +251,17 @@ Nama diri tetap memakai huruf kapital awal seperti aslinya.
 | Score | Skor |
 | Radar | Radar |
 | Minimap | Peta mini |
+| Knocked out / KO | Pingsan / KO |
+| Passed out | Pingsan |
+
+**`Knocked out` = `pingsan`, bukan `terpukul`.** Dalam bahasa Indonesia
+`terpukul` lebih sering berarti "terkejut" atau "tersinggung", bukan hilang
+kesadaran. Untuk baris seperti `Gary was knocked out.`, konteksnya jelas
+pingsan. `KO` tetap `KO` karena sudah lazim di layar pertarungan.
+
+Hati-hati: `knock` punya arti lain yang **tidak** berarti pingsan —
+`knock out the windows` = memecahkan kaca, `knock the broom over` =
+menjatuhkan sapu, `knock it off` = menyuruh berhenti.
 
 Kalau menemukan istilah penting yang belum ada di tabel ini, **catat
 pilihannya** dan pakai konsisten sampai akhir.
