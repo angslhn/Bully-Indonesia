@@ -1,0 +1,19 @@
+# file besar & hasil kerja lokal — jangan masuk repo
+backup/*.iso
+backup/*.iso.original
+*.iso
+
+# folder kerja & hasil batch
+work/
+text/batch/
+
+# python
+__pycache__/
+*.pyc
+*.pyo
+
+# editor / OS
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini

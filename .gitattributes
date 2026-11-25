@@ -1,0 +1,13 @@
+# file teks proyek ini ditulis dengan LF oleh tool.
+# jangan biarkan git mengubahnya jadi CRLF.
+* text=auto eol=lf
+
+*.py   text eol=lf
+*.md   text eol=lf
+*.txt  text eol=lf
+
+# biner: jangan diubah sama sekali
+*.iso       binary
+*.DIR       binary
+*.IMG       binary
+*.BIN       binary

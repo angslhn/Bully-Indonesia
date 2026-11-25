@@ -1,0 +1,223 @@
+# Bully (PS2) — Terjemahan Teks Indonesia
+
+Tool untuk menerjemahkan **seluruh teks** Bully PS2 (`SLUS-212.69`): menu,
+percakapan/subtitle, nama item, misi, tips loading. Audio tetap Inggris
+(suara ada di `AUDIO/PLAYLIST/SPEECH.BIN`, file terpisah).
+
+Semua teks game ada di **satu tempat**: `CONFIG/TEXT/AMERICAN.DIR` +
+`AMERICAN.IMG` (730 KB dari ISO 4,6 GB).
+
+**Aturan terjemahan untuk agent: [`TRANSLATE.md`](TRANSLATE.md)**
+
+---
+
+## ⚠️ Soal "Inggris pendek, Indonesia panjang"
+
+Ini bagian yang perlu kamu tahu dulu, karena hitungan awal saya sempat salah.
+
+`AMERICAN.IMG` asli = **353 blok × 2048 byte = 722.944 byte**. Terpakai
+481.668 byte, jadi kelihatannya sisa 241.276 byte (33%). **Tapi sisa itu bukan
+ruang kosong** — itu cuma ekor blok terakhir tiap file (218 file, tiap file
+dibulatkan ke 2048). Buktinya: `sum(ceil(used/2048)) = 353` → **IMG asli sudah
+100% terpakai**.
+
+Tanpa langkah tambahan:
+
+| | |
+|---|---|
+| ruang tambahan efektif | **0 byte** |
+| teks boleh memanjang | **0%** |
+
+Dan `AMERICAN.IMG` **tidak bisa membesar di tempat**, karena blok setelahnya
+(7723) sudah dipakai `CONFIG/TIMECYCE.DAT`.
+
+### Solusinya: `expand.py`
+
+ISO ini punya lubang **~899 MB** (blok 95696–534938, isinya nol semua) bekas
+data yang tidak dipakai. Game merakit nama file saat runtime
+(`Config\%s` + `AMERICAN` + `%s%s.img`), jadi file dicari **lewat ISO9660
+berdasarkan nama**, bukan LBA hardcoded. Karena itu `AMERICAN.IMG` boleh
+dipindah ke lubang tersebut, asal record direktorinya diperbarui.
+
+```
+python tools/expand.py              # +2 MB -> kapasitas teks jadi ~717% ekstra
+python tools/expand.py --mb 8       # kalau mau lebih lega lagi
+```
+
+Hasil uji di salinan ISO (bukan ISO asli):
+
+| panjang teks | hasil |
+|---|---|
+| asli (x1) | muat |
+| **x2** (2× panjang Inggris) | muat |
+| **x3** | muat |
+| **x5** | muat |
+| x7 | muat |
+| x8 | tidak muat |
+
+Jadi setelah `expand`, teks Indonesia yang ~20–30% lebih panjang dari Inggris
+**sangat aman** — bahkan 3× pun masih muat.
+
+Tanpa `expand` masih bisa menerjemah, asalkan **total panjang tidak melebihi
+aslinya** (`inject` akan menolak dan melaporkan berapa byte kelebihan).
+
+---
+
+## Alur kerja
+
+```
+python tools/expand.py          # 0. sekali saja: beri ruang teks (disarankan)
+python tools/bully_text.py pull     # 1. ISO -> work/
+python tools/bully_text.py dump     # 2. work/ -> text/english.txt + indonesian.txt
+                                    # 3. isi baris "ID:" di indonesian.txt
+python tools/bully_text.py inject   # 4. txt -> work/ (rebuild IMG + rebalance blok)
+python tools/bully_text.py push     # 5. work/ -> ISO
+python tools/bully_text.py verify   # 6. cek ISO vs txt
+```
+
+`pull` **hanya** mengambil `CONFIG/TEXT/AMERICAN.{DIR,IMG}` dari ISO. Kalau
+`work/` sudah ada isinya, langkah ini boleh dilewati — tapi jalankan sekali di
+awal supaya ada acuan.
+
+### Kerja bertahap (disarankan)
+
+```
+python tools/batch.py split --prio   # pecah per file, menu dulu
+#  ...isi text/batch/batch_001.txt, batch_002.txt, dst...
+python tools/batch.py merge          # gabung ke indonesian.txt
+python tools/batch.py status         # progres per file
+python tools/bully_text.py inject
+python tools/bully_text.py push
+```
+
+`--prio` mengurutkan: `FRONTEND.bin` (menu/setting/save) → `GENERAL.bin`
+(item/misi/pesan) → dialog misi → `CREDITS.bin`. Jadi hasil yang paling
+kelihatan selesai dulu.
+
+### Utilitas
+
+```
+python tools/bully_text.py stats              # progres + kapasitas per file
+python tools/bully_text.py inject --dry-run   # validasi saja, tidak menulis
+python tools/bully_text.py push --dry-run     # lihat offset tujuan, tidak menulis
+python tools/bully_text.py restore            # balikin file teks ke versi asli
+```
+
+---
+
+## Format txt
+
+`text/english.txt` (bahan, jangan diubah) dan `text/indonesian.txt` (hasil)
+memakai penanda yang sama:
+
+```
+>>> 1-02B_SUB.bin #0 id=0x011C392F max=43 tags=-
+EN: Hey - you're the new kid!
+ID: Hei - kau anak baru ya!
+```
+
+| bagian | arti |
+|---|---|
+| `>>>` | penanda file + nomor + id hash. **jangan diubah** |
+| `EN:` | teks asli (acuan, hanya di `english.txt`) |
+| `ID:` | **isi terjemahan di sini** |
+| `max=` | perkiraan jatah wajar (panduan, bukan dinding keras) |
+| `tags=` | tag yang wajib dipertahankan |
+
+Aturan lengkap ada di [`TRANSLATE.md`](TRANSLATE.md). Ringkasnya:
+
+- `ID:` kosong → pakai teks Inggris (boleh dicicil per batch)
+- `ID: -` → string dikosongkan
+- `\n` = newline asli, `\\` = backslash asli
+- tag `~n~ ~i~ ~t~ ~R1~` dan semua simbol tombol wajib ada, jumlahnya sama
+- `~i~ ~a~ ~f~ ~z~` adalah **variabel angka/nama**, bukan gaya teks
+- baris `;` = komentar
+- teks kembar otomatis ikut terjemahan yang sama (578 duplikat, hemat kerja)
+
+---
+
+## Keamanan
+
+- `pull`/`push` hanya menyentuh **2 file** di dalam ISO, bukan menulis ulang ISO.
+- **Backup ISO otomatis**: setiap perintah yang menulis ke ISO (`push`,
+  `expand`, `restore`) menyalin ISO asli ke `backup/Bully.iso.original`
+  lebih dulu — sekali saja, dan tidak menimpa backup yang sudah ada.
+  Kalau ruang disk tidak cukup, proses dibatalkan sebelum ISO disentuh.
+- Backup file teks: `backup/AMERICAN.{DIR,IMG}`.
+- `inject` menolak jalan kalau: tag beda, huruf non-ASCII, id berubah, atau
+  IMG meluap.
+- Setelah `inject`, hasil dibaca ulang dan dibandingkan per entri.
+- `push` memverifikasi ulang isi ISO setelah menulis.
+- `restore` mengembalikan ISO ke versi asli (termasuk memindahkan IMG kembali
+  ke blok 7370 kalau pernah di-`expand`).
+- Rebuild dengan teks asli menghasilkan IMG **identik byte-per-byte** (diuji).
+- `expand` hanya menulis ke blok yang isinya nol, dan memverifikasi semua teks
+  tetap utuh setelah pemindahan.
+
+---
+
+## Format teknis
+
+### AMERICAN.DIR
+`N × 32 byte`: `u32 index`, `u32 blocks`, `char name[24]`
+- `index` = **offset blok kumulatif** (bukan nomor urut)
+- `blocks` = jumlah blok 2048 byte milik file itu
+- urutan entri = urutan tata letak di IMG
+
+### AMERICAN.IMG
+Rangkaian blok 2048 byte, satu blok = satu paket teks:
+
+```
+0x00 u32 magic 0xABCD1234
+0x04 u32 version 1
+0x08 u32 0
+0x0C u32 area_size    panjang area string (relatif ke 0x28)
+0x10 u32 table_size   count * 8
+0x14 u32 count
+0x18 u32 type 2
+0x1C u32 0
+0x20 char tag[8] "BD"
+0x28 area string: FF FF <teks> 00 <pad>, start kelipatan 4,
+                  panjang entri = (floor((len+3)/4) + 1) * 4
+     tabel: count × (u32 id, u32 offset), offset = posisi+1 rel. 0x28
+```
+
+`id` = hash teks asli (lookup key). **Tidak boleh diubah** — kalau diubah,
+game tidak menemukan string-nya.
+
+---
+
+## Struktur folder
+
+```
+bully_text.py    tool utama: pull / dump / inject / push / verify / restore / stats
+expand.py        pindahkan IMG ke ruang kosong ISO + patch record ISO9660
+batch.py         pecah & gabung indonesian.txt untuk kerja bertahap
+text/english.txt     bahan (teks Inggris asli, ber-penanda)
+text/indonesian.txt  hasil terjemahan (siap inject)
+text/batch/          batch kerja opsional
+work/            AMERICAN.DIR + AMERICAN.IMG yang sedang dikerjakan
+backup/          ISO asli + file teks asli (jangan dihapus)
+```
+
+---
+
+## Catatan
+
+- Font (`CONFIG/FONTS.BIN`, `TXD/FONTS.TXD`) ASCII murni → aman untuk Bahasa
+  Indonesia tanpa glyph baru. Hindari huruf beraksen.
+- Nama karakter & istilah khas (Jimmy, Bullworth, Derby, dll) dibiarkan atau
+  mengikuti glosarium di `TRANSLATE.md`.
+- Jangan jalankan game saat `push`/`expand`/`restore`.
+
+---
+
+## Status
+
+- [x] Format teks di-reverse-engineer & tool dibuat
+- [x] Rebuild identik byte-per-byte dengan asli
+- [x] Kapasitas diuji (x3 muat setelah `expand`)
+- [x] Uji end-to-end di salinan ISO
+- [x] Aturan terjemahan untuk agent (`TRANSLATE.md`)
+- [ ] Terjemahan 10.847 baris
+- [ ] Uji main di PCSX2
