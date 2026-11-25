@@ -599,6 +599,38 @@ def cmd_dump(c, a):
         print("           jalankan 'python tools/expand.py' dulu (ISO, sekali saja).")
 
 
+def cek_work_sinkron(c):
+    """
+    Pastikan work/ masih seukuran dengan AMERICAN.{DIR,IMG} di ISO.
+
+    Kenapa ini ada: 'push' hanya menimpa di tempat, jadi ia menolak kalau
+    ukuran work/ beda dari ISO. Itu benar, tapi penolakannya datang TERLAMBAT
+    -- sesudah inject menulis work/ dan melaporkan "verifikasi OK". Akibatnya
+    laporan inject terlihat sukses padahal hasilnya tidak bisa dipakai.
+
+    Ini pernah terjadi sungguhan: expand.py dijalankan dua kali, dan yang
+    kedua membesarkan work/ jadi 2.401 blok sementara ISO tetap 1.377 blok.
+    inject bilang OK, push menolak, dan penyebabnya baru ketahuan setelah
+    memeriksa ukuran blok satu per satu.
+
+    Sekarang inject memeriksa ini di awal dan menyebutkan perbaikannya.
+    """
+    dirb, imgb = c.load()
+    _, dsize = iso_lookup(c.iso, DIR_PATH)
+    _, isize = iso_lookup(c.iso, IMG_PATH)
+    if len(dirb) == dsize and len(imgb) == isize:
+        return
+    raise SystemExit(
+        "work/ tidak sinkron dengan ISO -- jalankan 'pull' dulu.\n"
+        "  DIR  work %d byte, ISO %d byte\n"
+        "  IMG  work %d byte (%d blok), ISO %d byte (%d blok)\n"
+        "Kalau IMG work lebih BESAR, kemungkinan expand.py pernah dijalankan\n"
+        "dan gagal di tengah: work/ sudah dibesarkan, ISO belum. 'pull'\n"
+        "mengembalikan work/ ke ukuran ISO; setelah itu inject bisa lagi."
+        % (len(dirb), dsize, len(imgb), len(imgb) // SECTOR,
+           isize, isize // SECTOR))
+
+
 def cmd_inject(c, a):
     """
     Tulis indonesian.txt kembali ke folder kerja.
@@ -610,6 +642,7 @@ def cmd_inject(c, a):
     Dengan --dry-run hanya memvalidasi dan melaporkan; tidak ada yang ditulis.
     """
     dirb, imgb = c.load()
+    cek_work_sinkron(c)
     files = parse_img(dirb, imgb)
     texts, problems, reused = parse_txt(c.indonesian, files)
 

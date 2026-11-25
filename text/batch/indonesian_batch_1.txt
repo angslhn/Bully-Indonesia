@@ -1231,7 +1231,7 @@ ID: Hadiah Diberi ke Orang
 
 >>> FRONTEND.bin #306 id=0x262AE033 max=22 tags=-
 EN: Times Slapped
-ID: Ditepak
+ID: Jumlah Disabet
 
 >>> FRONTEND.bin #307 id=0x262AE034 max=20 tags=-
 EN: Times Sacked
@@ -1379,7 +1379,7 @@ ID: Kabur dari Guru
 
 >>> FRONTEND.bin #343 id=0x262B2027 max=29 tags=-
 EN: Busted By Prefect
-ID: Tertangkap oleh Prefek
+ID: Ditangkap oleh Prefek
 
 >>> FRONTEND.bin #344 id=0x262B2028 max=34 tags=-
 EN: Escaped From Prefect
@@ -2715,7 +2715,7 @@ ID: Memuat gagal!~n~ Data mungkin rusak. Periksa kartu memori (8MB)(untuk PlaySt
 
 >>> FRONTEND.bin #677 id=0x72C6B912 max=180 tags=~rtm~
 EN: No save data for this game is present on memory card (8MB)(for PlayStation~rtm~2) in MEMORY CARD slot 1.
-ID: Tidak ada data simpan untuk game ini pada kartu memori (8MB)(untuk PlayStation~rtm~2) di slot KARTU MEMORI 1.
+ID: Tidak ada data simpan untuk permainan ini di kartu memori (8MB)(untuk PlayStation~rtm~2) di slot KARTU MEMORI 1.
 
 >>> FRONTEND.bin #678 id=0x72C6BDBB max=201 tags=~n~ ~rtm~
 EN: Loading data.~n~Do not remove memory card (8MB)(for PlayStation~rtm~2), controller, or reset/switch off the console.

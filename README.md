@@ -230,6 +230,8 @@ batch.py         pecah & gabung indonesian.txt untuk kerja bertahap
 test_check.py    uji regresi batch.py check (struktur, tag, EYD)
 test_case.py     uji regresi batch.py case (aman menulis ke file)
 test_minigame.py uji regresi deteksi kata minigame yang diterjemahkan
+test_kata_ganti.py uji regresi aturan kau/kamu per jenis teks
+test_sinkron.py  uji regresi inject menolak work/ tak sinkron dengan ISO
 selftest.py      uji 7 tahap di salinan ISO
 text/english.txt        bahan fase 1 (teks Inggris asli, ber-penanda)
 text/indonesian.txt     hasil fase 1 (siap inject)
@@ -271,10 +273,17 @@ backup/          ISO asli + file teks asli (jangan dihapus)
        + uji regresi permanen `tools/test_case.py` (9/9 lolos)
 - [x] Deteksi kata minigame yang diterjemahkan (`CLASSENGLISH.bin`)
        + `tools/test_minigame.py` (3/3 lolos)
+- [x] Aturan kata ganti berbasis jenis teks, bukan nama file
+       + `tools/test_kata_ganti.py` (5/5 lolos)
+- [x] `inject` menolak `work/` yang tidak sinkron dengan ISO
+       + `tools/test_sinkron.py` (3/3 lolos)
 - [x] Catatan kegagalan & pencegahan: [`NOTE.md`](NOTE.md)
 - [x] **Batch 2 (GENERAL, 1.200 baris) diterjemah & masuk ISO** — 1.147 terisi,
        53 kosong (38 nama diri, 14 tag/simbol, 1 nama internal). Diverifikasi
        langsung dari ISO: 1.147/1.147 cocok, 0 gagal.
-- [ ] Terjemahan fase 1: batch 3–10 (8.975 baris sisa)
+- [x] **Batch 3 (GENERAL, 1.200 baris) diterjemah & masuk ISO** — 1.102 terisi,
+       98 kosong (83 nama diri, 15 tag/angka). Diverifikasi langsung dari ISO:
+       1.102/1.102 cocok, 0 gagal.
+- [ ] Terjemahan fase 1: batch 4–10 (7.775 baris sisa)
 - [ ] Terjemahan fase 2: 27 baris (`text/scripts_english.txt`)
 - [ ] Uji main di PCSX2 (belum pernah sama sekali)

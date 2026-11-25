@@ -113,6 +113,39 @@ def semua_kapital(teks):
 AKHIR_KALIMAT = ".!?:-"
 
 
+def jenis_file(nama):
+    """
+    Klasifikasi file berdasarkan keyakinan kita soal jenis teksnya.
+
+    'dialog'  : file misi (*_SUB.bin, berawalan angka) -- isinya percakapan.
+    'ui'      : FRONTEND.bin -- isinya menu dan pesan sistem.
+    'campur'  : sisanya (GENERAL, CLASS*, CREDITS, minigame) -- TIDAK bisa
+                diputuskan secara mekanis.
+
+    Kenapa ini perlu: aturan lama menganggap semua file selain FRONTEND adalah
+    dialog, lalu mewajibkan 'kau'. Itu melaporkan 155 peringatan PALSU di
+    batch 2 dan 3 (69 + 86), dan setelah diperiksa satu per satu, nol di
+    antaranya benar-benar salah.
+
+    GENERAL.bin adalah buktinya: satu file berisi DUA register sekaligus.
+
+        #1226  Kamu tertangkap.                    <- pesan sistem, 'kamu'
+        #1362  Kau bajingan!                       <- teriakan NPC, 'kau'
+
+    Keduanya benar. Tidak ada petunjuk mekanis (kutipan, panjang, tanda baca)
+    yang bisa memisahkannya -- 63 dari 65 baris 'kau' di batch 3 berakhir
+    tanda baca, sama seperti pesan sistem. Karena itu file campuran sengaja
+    TIDAK diperiksa otomatis: lebih baik tidak memeriksa daripada menuduh
+    yang benar sebagai salah.
+    """
+    nama = nama or ""
+    if nama.endswith("_SUB.bin") or re.match(r"^\d[_\-]", nama):
+        return "dialog"
+    if nama == "FRONTEND.bin":
+        return "ui"
+    return "campur"
+
+
 def kata_minigame_salah(block):
     """
     True kalau entri ini kata minigame Inggris yang DITERJEMAHKAN.
@@ -482,13 +515,20 @@ def cmd_check(a):
                 if re.search(r"\b" + re.escape(w) + r"\b", tr, re.I):
                     soft["nonbaku"].append("%s #%d: %s" % (b["name"], b["idx"], w))
                     break
-            # UI (FRONTEND) wajib 'kamu'; dialog wajib 'kau'
-            if b["name"] == "FRONTEND.bin":
-                if re.search(r"\bkau\b", tr, re.I):
-                    soft["kau_menu"].append("%s #%d" % (b["name"], b["idx"]))
-            else:
-                if re.search(r"\bkamu\b", tr, re.I):
-                    soft["kamu_dialog"].append("%s #%d" % (b["name"], b["idx"]))
+            # Kata ganti: 'kau' untuk dialog, 'kamu' untuk menu/informasi.
+            #
+            # Aturan lama memakai NAMA FILE (FRONTEND = menu, sisanya dialog).
+            # Itu salah: GENERAL.bin berisi CAMPURAN. Di batch 2 dan 3 aturan
+            # itu melaporkan 155 peringatan palsu -- 69 + 86 -- dan setelah
+            # diperiksa satu per satu, NOL di antaranya benar-benar salah.
+            #
+            # Karena itu pemeriksaan hanya dilakukan pada file yang jenisnya
+            # pasti. File campuran dilewati; lihat jenis_file().
+            jenis = jenis_file(b["name"])
+            if jenis == "dialog" and re.search(r"\bkamu\b", tr, re.I):
+                soft["kamu_dialog"].append("%s #%d" % (b["name"], b["idx"]))
+            elif jenis == "ui" and re.search(r"\bkau\b", tr, re.I):
+                soft["kau_menu"].append("%s #%d" % (b["name"], b["idx"]))
             if en and len(tr) > len(en) * 1.6:
                 soft["panjang"].append("%s #%d (%d->%d)"
                                        % (b["name"], b["idx"], len(en), len(tr)))

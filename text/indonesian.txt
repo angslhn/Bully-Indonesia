@@ -13714,7 +13714,7 @@ ID: Bokong Dikibas
 >>> FRONTEND.bin #305 id=0x262AE031 max=36 tags=-
 ID: Hadiah Diberi ke Orang
 >>> FRONTEND.bin #306 id=0x262AE033 max=22 tags=-
-ID: Ditepak
+ID: Jumlah Disabet
 >>> FRONTEND.bin #307 id=0x262AE034 max=20 tags=-
 ID: Ditendang
 >>> FRONTEND.bin #308 id=0x262AE035 max=34 tags=-
@@ -13788,7 +13788,7 @@ ID: Tertangkap oleh Guru
 >>> FRONTEND.bin #342 id=0x262B2026 max=34 tags=-
 ID: Kabur dari Guru
 >>> FRONTEND.bin #343 id=0x262B2027 max=29 tags=-
-ID: Tertangkap oleh Prefek
+ID: Ditangkap oleh Prefek
 >>> FRONTEND.bin #344 id=0x262B2028 max=34 tags=-
 ID: Kabur dari Prefek
 >>> FRONTEND.bin #345 id=0x262B2029 max=22 tags=-
@@ -14456,7 +14456,7 @@ ID: Blip~n~Menu
 >>> FRONTEND.bin #676 id=0x72C6B37C max=224 tags=~n~ ~rtm~
 ID: Memuat gagal!~n~ Data mungkin rusak. Periksa kartu memori (8MB)(untuk PlayStation~rtm~2) di slot KARTU MEMORI 1 dan coba lagi.
 >>> FRONTEND.bin #677 id=0x72C6B912 max=180 tags=~rtm~
-ID: Tidak ada data simpan untuk game ini pada kartu memori (8MB)(untuk PlayStation~rtm~2) di slot KARTU MEMORI 1.
+ID: Tidak ada data simpan untuk permainan ini di kartu memori (8MB)(untuk PlayStation~rtm~2) di slot KARTU MEMORI 1.
 >>> FRONTEND.bin #678 id=0x72C6BDBB max=201 tags=~n~ ~rtm~
 ID: Memuat data.~n~Jangan lepaskan kartu memori (8MB)(untuk PlayStation~rtm~2), kontroler, atau matikan/reset konsol.
 >>> FRONTEND.bin #679 id=0x736FFA16 max=20 tags=-
@@ -14866,7 +14866,7 @@ ID: ~t~ Masukkan kode
 >>> GENERAL.bin #156 id=0x02946A1D max=20 tags=-
 ID: Pukul Kuat
 >>> GENERAL.bin #157 id=0x029D2981 max=41 tags=-
-ID: Kau tertinggal terlalu jauh.
+ID: Kamu tertinggal terlalu jauh.
 >>> GENERAL.bin #158 id=0x02AB72C8 max=90 tags=~t~ ~w~
 ID: Tekan tombol ~t~" ~w~untuk masuk atau keluar kendaraan.
 >>> GENERAL.bin #159 id=0x02AB734C max=60 tags=~o~ ~w~
@@ -14878,7 +14878,7 @@ ID: Berhenti di penanda ~q~merah muda.
 >>> GENERAL.bin #162 id=0x02AB73D3 max=73 tags=-
 ID: Ada delapan jenis senjata berbeda.
 >>> GENERAL.bin #163 id=0x02AB73D4 max=166 tags=-
-ID: Kau hanya bisa membawa satu senjata per jenis - satu jenis pistol, satu jenis senapan. 
+ID: Kamu hanya bisa membawa satu senjata per jenis - satu jenis pistol, satu jenis senapan. 
 >>> GENERAL.bin #164 id=0x02AB7450 max=95 tags=~h~ ~w~
 ID: Tekan tombol ~h~L1~w~ untuk menaruh kamera di belakangmu.
 >>> GENERAL.bin #165 id=0x02AB7451 max=93 tags=~t~ ~w~
@@ -14924,11 +14924,11 @@ ID: Para Nerd sekarang jadi temanmu.
 >>> GENERAL.bin #185 id=0x0413CD35 max=33 tags=-
 ID: Topi Pesta Kotak-kotak
 >>> GENERAL.bin #186 id=0x041D8FE4 max=83 tags=-
-ID: Kau mendapat kemampuan mengejek lebih baik.
+ID: Kamu mendapat kemampuan mengejek lebih baik.
 >>> GENERAL.bin #187 id=0x041D8FE5 max=76 tags=~L1~ ~o~ ~s_taunt2~
 ID: Tahan ~L1~ dan tekan ~o~ untuk ~s_taunt2~ mengejek.
 >>> GENERAL.bin #188 id=0x041D8FE6 max=80 tags=-
-ID: Kau sekarang bisa menghadapi bully dari jarak jauh.
+ID: Kamu sekarang bisa menghadapi bully dari jarak jauh.
 >>> GENERAL.bin #189 id=0x041F2111 max=83 tags=-
 ID: Telur itu pasti enak dibuat telur dadar.
 >>> GENERAL.bin #190 id=0x041F2112 max=85 tags=-
@@ -14952,13 +14952,13 @@ ID: Ini cincin merah
 >>> GENERAL.bin #199 id=0x041F2194 max=27 tags=-
 ID: Ini cincin biru
 >>> GENERAL.bin #200 id=0x041F2195 max=93 tags=-
-ID: Kau bisa meluncurkan kentang ke orbit dengan senapan kentang ini!
+ID: Kamu bisa meluncurkan kentang ke orbit dengan senapan kentang ini!
 >>> GENERAL.bin #201 id=0x041F2196 max=95 tags=-
 ID: Ini peluncur yang telah meluncurkan 1000 roket botol!
 >>> GENERAL.bin #202 id=0x041F2197 max=46 tags=-
 ID: Sepertinya obat-obatan...
 >>> GENERAL.bin #203 id=0x041F2198 max=93 tags=-
-ID: Pastikan kau menghindar kalau bola ini melesat ke arahmu
+ID: Pastikan kamu menghindar kalau bola ini melesat ke arahmu
 >>> GENERAL.bin #204 id=0x041F2199 max=177 tags=-
 ID: Pesta Polka Franky Buchwitz! Dilarang di 30 negara bagian. Peringatan Orang Tua: Mengandung musik polka.
 >>> GENERAL.bin #205 id=0x041F219A max=97 tags=-
@@ -14980,7 +14980,7 @@ ID: Boleh aku minta minumanmu untuk menelan ini?
 >>> GENERAL.bin #213 id=0x041F221B max=120 tags=-
 ID: Kecil dan bulat, jangan dibiarkan berserakan atau orang bisa terpeleset.
 >>> GENERAL.bin #214 id=0x041F221C max=52 tags=-
-ID: Jangan makan ini. Kau akan muntah.
+ID: Jangan makan ini. Kamu akan muntah.
 >>> GENERAL.bin #215 id=0x041F22A3 max=45 tags=-
 ID: Benar, permen itu menyenangkan.
 >>> GENERAL.bin #216 id=0x041F231D max=100 tags=-
@@ -15018,7 +15018,7 @@ ID: Kaleng soda berkilau. Segar dan lezat.
 >>> GENERAL.bin #232 id=0x041F23A6 max=62 tags=-
 ID: Sebotol obat resep.
 >>> GENERAL.bin #233 id=0x041F23A7 max=55 tags=-
-ID: Kau terlalu muda untuk minum ini.
+ID: Kamu terlalu muda untuk minum ini.
 >>> GENERAL.bin #234 id=0x041F23A8 max=34 tags=-
 ID: Tumpukan "cucian".
 >>> GENERAL.bin #235 id=0x041F23A9 max=69 tags=-
@@ -15070,7 +15070,7 @@ ID: Kecepatan: ~bullet~ ~bullet~ ~bullet~ ~bullet~ ~bullet~~n~Akselerasi: ~bulle
 >>> GENERAL.bin #258 id=0x041F252D max=156 tags=~bullet~ ~bullet~ ~n~ ~bullet~ ~bullet~ ~n~ ~bullet~ ~bullet~ ~bullet~
 ID: Kecepatan: ~bullet~ ~bullet~~n~Akselerasi: ~bullet~ ~bullet~~n~Kendali: ~bullet~ ~bullet~ ~bullet~
 >>> GENERAL.bin #259 id=0x041F252E max=132 tags=-
-ID: Ini karet gelang. Kondisinya bagus. Apa lagi yang perlu kau tahu?
+ID: Ini karet gelang. Kondisinya bagus. Apa lagi yang perlu kamu tahu?
 >>> GENERAL.bin #260 id=0x041F252F max=86 tags=-
 ID: Buku hitam kecil Lola. Isinya tampak penuh...
 >>> GENERAL.bin #261 id=0x041F2530 max=36 tags=-
@@ -15120,7 +15120,7 @@ ID: Memanjat
 >>> GENERAL.bin #283 id=0x04DF0ADF max=13 tags=-
 ID: Jahitan
 >>> GENERAL.bin #284 id=0x04DF697C max=27 tags=-
-ID: Kau mendapat KTP Palsu.
+ID: Kamu mendapat KTP Palsu.
 >>> GENERAL.bin #285 id=0x050323C7 max=27 tags=-
 ID: Ambil paketnya.
 >>> GENERAL.bin #286 id=0x050ED6CD max=33 tags=-
@@ -15136,21 +15136,21 @@ ID: Juara 1 untuk menang
 >>> GENERAL.bin #291 id=0x050ED6D2 max=15 tags=-
 ID: Balapan Selesai
 >>> GENERAL.bin #292 id=0x050ED6D3 max=29 tags=-
-ID: Kau memenangkan balapan!
+ID: Kamu memenangkan balapan!
 >>> GENERAL.bin #293 id=0x050ED6D4 max=24 tags=-
-ID: Kau finis ke-2
+ID: Kamu finis ke-2
 >>> GENERAL.bin #294 id=0x050ED6D5 max=24 tags=-
-ID: Kau finis ke-3
+ID: Kamu finis ke-3
 >>> GENERAL.bin #295 id=0x050ED6D6 max=24 tags=-
-ID: Kau finis ke-4
+ID: Kamu finis ke-4
 >>> GENERAL.bin #296 id=0x050ED750 max=24 tags=-
-ID: Kau finis ke-5
+ID: Kamu finis ke-5
 >>> GENERAL.bin #297 id=0x050ED751 max=26 tags=-
-ID: Kau finis terakhir
+ID: Kamu finis terakhir
 >>> GENERAL.bin #298 id=0x050ED752 max=62 tags=-
-ID: Kau maju ke balapan berikutnya.
+ID: Kamu maju ke balapan berikutnya.
 >>> GENERAL.bin #299 id=0x050ED753 max=64 tags=-
-ID: Kau gagal mengalahkan Space Pirates!
+ID: Kamu gagal mengalahkan Space Pirates!
 >>> GENERAL.bin #300 id=0x050ED754 max=15 tags=-
 ID: Cepat!
 >>> GENERAL.bin #301 id=0x0518C041 max=24 tags=-
@@ -15240,11 +15240,11 @@ ID:
 >>> GENERAL.bin #343 id=0x06DDF312 max=6 tags=-
 ID: Telur
 >>> GENERAL.bin #344 id=0x06E39E30 max=52 tags=-
-ID: Kau dirampok saat tidur!
+ID: Kamu dirampok saat tidur!
 >>> GENERAL.bin #345 id=0x06E39E31 max=43 tags=-
 ID: Seseorang mencuri sepatumu!
 >>> GENERAL.bin #346 id=0x06E802A2 max=151 tags=-
-ID: Meter masalahmu ada di kanan radar dan terisi saat kau berbuat kejahatan.
+ID: Meter masalahmu ada di kanan radar dan terisi saat kamu berbuat kejahatan.
 >>> GENERAL.bin #347 id=0x06E802A4 max=95 tags=-
 ID: Prefek akan berusaha menangkapmu begitu melihatmu.
 >>> GENERAL.bin #348 id=0x06E802A5 max=109 tags=-
@@ -15256,11 +15256,11 @@ ID: Tanduk Setan
 >>> GENERAL.bin #351 id=0x06F8A6C8 max=29 tags=-
 ID: Swirly Berhasil
 >>> GENERAL.bin #352 id=0x07080446 max=83 tags=~n~ ~vendetta~
-ID: Kau membuka~n~~vendetta~ Tantangan Preppy.
+ID: Kamu membuka~n~~vendetta~ Tantangan Preppy.
 >>> GENERAL.bin #353 id=0x07113DC9 max=13 tags=-
 ID: Melempar
 >>> GENERAL.bin #354 id=0x0712CA4B max=67 tags=-
-ID: Kau tidak mengenai siapa pun. Coba lagi nanti.
+ID: Kamu tidak mengenai siapa pun. Coba lagi nanti.
 >>> GENERAL.bin #355 id=0x072EAB00 max=67 tags=-
 ID: Sudah ada sepeda di garasi.
 >>> GENERAL.bin #356 id=0x0740AD21 max=8 tags=-
@@ -15306,7 +15306,7 @@ ID: Waktu Habis
 >>> GENERAL.bin #376 id=0x07C3590F max=15 tags=-
 ID: KO
 >>> GENERAL.bin #377 id=0x07C35910 max=12 tags=-
-ID: Kau Menang
+ID: Kamu Menang
 >>> GENERAL.bin #378 id=0x07C35911 max=5 tags=-
 ID: Seri
 >>> GENERAL.bin #379 id=0x07C35912 max=17 tags=-
@@ -15318,7 +15318,7 @@ ID: Waktu Ronde
 >>> GENERAL.bin #382 id=0x07C35915 max=43 tags=~s~
 ID: Tahan ~s~ untuk melumpuhkannya
 >>> GENERAL.bin #383 id=0x07C3598F max=59 tags=~n~
-ID: Kau mendapat~n~Tambahan Kerusakan Pukulan
+ID: Kamu mendapat~n~Tambahan Kerusakan Pukulan
 >>> GENERAL.bin #384 id=0x07CB3FEA max=17 tags=-
 ID: Papan Luncur
 >>> GENERAL.bin #385 id=0x07D1493C max=48 tags=-
@@ -15344,7 +15344,7 @@ ID: Aman
 >>> GENERAL.bin #395 id=0x08ABDA4C max=10 tags=-
 ID: 
 >>> GENERAL.bin #396 id=0x08E76442 max=153 tags=-
-ID: Sepeda tersimpan. Kau harus menyimpan permainan di titik simpan agar sepeda tersimpan.
+ID: Sepeda tersimpan. Kamu harus menyimpan permainan di titik simpan agar sepeda tersimpan.
 >>> GENERAL.bin #397 id=0x08E92F6D max=13 tags=-
 ID: Gelang Lengan
 >>> GENERAL.bin #398 id=0x08F560EF max=33 tags=-
@@ -15424,9 +15424,9 @@ ID:
 >>> GENERAL.bin #435 id=0x0ACD18F0 max=6 tags=-
 ID: Kolam
 >>> GENERAL.bin #436 id=0x0ACE7B20 max=130 tags=-
-ID: Kelas dimulai. Masuk kelas sebelum 9:30 pagi atau kau dianggap membolos.
+ID: Kelas dimulai. Masuk kelas sebelum 9:30 pagi atau kamu dianggap membolos.
 >>> GENERAL.bin #437 id=0x0ACE7B21 max=130 tags=-
-ID: Kelas dimulai. Masuk kelas sebelum 1:30 siang atau kau dianggap membolos.
+ID: Kelas dimulai. Masuk kelas sebelum 1:30 siang atau kamu dianggap membolos.
 >>> GENERAL.bin #438 id=0x0AD33E54 max=22 tags=-
 ID: Tak Dipercaya
 >>> GENERAL.bin #439 id=0x0AD33E55 max=22 tags=-
@@ -15518,7 +15518,7 @@ ID: ~x~ untuk menembak.
 >>> GENERAL.bin #482 id=0x0B729EDD max=31 tags=-
 ID: Pakaian Ninja Hijau
 >>> GENERAL.bin #483 id=0x0B8E7ED8 max=62 tags=-
-ID: Kau gagal menjelajahi bangkai kapal.
+ID: Kamu gagal menjelajahi bangkai kapal.
 >>> GENERAL.bin #484 id=0x0B98E2E6 max=57 tags=-
 ID: Para Bully sekarang jadi temanmu.
 >>> GENERAL.bin #485 id=0x0BA87A3E max=24 tags=-
@@ -15544,13 +15544,13 @@ ID: Permainan arkade sekarang gratis.
 >>> GENERAL.bin #495 id=0x0C1F4CED max=6 tags=-
 ID: Sedia!
 >>> GENERAL.bin #496 id=0x0C26FE7A max=36 tags=-
-ID: Kau mendapat boneka Karen.
+ID: Kamu mendapat boneka Karen.
 >>> GENERAL.bin #497 id=0x0C273BD6 max=55 tags=-
 ID: Oi! Jauhi dia, dasar tukang bully!
 >>> GENERAL.bin #498 id=0x0C60DAD2 max=109 tags=~vendetta~
 ID: Tantangan preppy ditandai ~vendetta~ di radar.
 >>> GENERAL.bin #499 id=0x0C60DAD3 max=106 tags=-
-ID: Selesaikan tantangan dan kau mendapat lokasi simpan baru.
+ID: Selesaikan tantangan dan kamu mendapat lokasi simpan baru.
 >>> GENERAL.bin #500 id=0x0C687540 max=17 tags=-
 ID: Sangat Lelah
 >>> GENERAL.bin #501 id=0x0C9675A7 max=27 tags=-
@@ -15564,7 +15564,7 @@ ID: ~t~ Letakkan bunga
 >>> GENERAL.bin #505 id=0x0CA34D73 max=36 tags=-
 ID: Kumpulkan beberapa bunga.
 >>> GENERAL.bin #506 id=0x0CA4B49E max=88 tags=-
-ID: Kau bisa merangkak melalui celah di dinding dan pagar.
+ID: Kamu bisa merangkak melalui celah di dinding dan pagar.
 >>> GENERAL.bin #507 id=0x0CA4B49F max=121 tags=~R3~
 ID: Merangkak di bawah pagar dengan menekan ~R3~ saat dekat lubang.
 >>> GENERAL.bin #508 id=0x0CA4B4A0 max=116 tags=-
@@ -15602,7 +15602,7 @@ ID: Usir calon bully dengan ejekan dorongmu.
 >>> GENERAL.bin #524 id=0x0D77B811 max=120 tags=-
 ID: Minta maaf pada prefek untuk kesalahan kecil dan mereka akan membiarkanmu.
 >>> GENERAL.bin #525 id=0x0D77B812 max=80 tags=-
-ID: Kau sekarang bisa menghadapi bully dari jarak jauh.
+ID: Kamu sekarang bisa menghadapi bully dari jarak jauh.
 >>> GENERAL.bin #526 id=0x0D77B813 max=116 tags=-
 ID: Minta maaf pada polisi untuk kesalahan kecil dan mereka akan membiarkanmu.
 >>> GENERAL.bin #527 id=0x0D86BC48 max=34 tags=-
@@ -15654,9 +15654,9 @@ ID: Cukur Rambut Kawasan Kumuh
 >>> GENERAL.bin #550 id=0x0E9B9310 max=135 tags=~n~ ~n~ ~bike~
 ID: Sepeda yang dibeli disimpan di garasi.~n~ ~n~Cari ~bike~ di radar.
 >>> GENERAL.bin #551 id=0x0E9B9311 max=139 tags=~bike~
-ID: Kau hanya bisa menyimpan sepeda yang telah kau buka atau beli di garasi ~bike~.
+ID: Kamu hanya bisa menyimpan sepeda yang telah kamu buka atau beli di garasi ~bike~.
 >>> GENERAL.bin #552 id=0x0EC133A8 max=116 tags=-
-ID: Kau dipaksa mengikuti kelas jika ditangkap saat jam kelas.
+ID: Kamu dipaksa mengikuti kelas jika ditangkap saat jam kelas.
 >>> GENERAL.bin #553 id=0x0EC133A9 max=97 tags=-
 ID: Ditangkap bisa membuatmu dipanggil menghadap kepala sekolah.
 >>> GENERAL.bin #554 id=0x0EC3A33F max=36 tags=-
@@ -15684,9 +15684,9 @@ ID: selesai
 >>> GENERAL.bin #565 id=0x0F3A14E8 max=33 tags=~t~
 ID: ~t~ Operasikan Reaper
 >>> GENERAL.bin #566 id=0x0F4475AB max=147 tags=~bike~
-ID: Sepeda yang kau buka di kelas pertukangan disimpan di garasi. Ikuti ~bike~ di radar.
+ID: Sepeda yang kamu buka di kelas pertukangan disimpan di garasi. Ikuti ~bike~ di radar.
 >>> GENERAL.bin #567 id=0x0F4475AC max=128 tags=-
-ID: Maksimal 2 sepeda disimpan di garasi, baik kau membeli atau membukanya.
+ID: Maksimal 2 sepeda disimpan di garasi, baik kamu membeli atau membukanya.
 >>> GENERAL.bin #568 id=0x0F45C5D0 max=33 tags=-
 ID: Makan ini, enak
 >>> GENERAL.bin #569 id=0x0F4AFE36 max=38 tags=-
@@ -15698,7 +15698,7 @@ ID: Papan Pengumuman~n~ ~n~Pemberitahuan penting~n~selalu ditempel~n~di sini.~n~
 >>> GENERAL.bin #572 id=0x0F79FBF0 max=168 tags=~n~ ~n~ ~n~ ~n~ ~n~
 ID: Untuk Murid Baru:~n~ ~n~Kantor kepala sekolah~n~berada di lantai~n~dua gedung~n~sekolah.
 >>> GENERAL.bin #573 id=0x0F79FBF1 max=219 tags=~n~ ~n~ ~n~ ~n~ ~n~ ~n~
-ID: Untuk Semua Murid:~n~ ~n~Jam malam pukul 11 malam.~n~ ~n~Jika tertangkap setelah jam malam, kau akan~n~langsung dikirim~n~ke kamarmu.
+ID: Untuk Semua Murid:~n~ ~n~Jam malam pukul 11 malam.~n~ ~n~Jika tertangkap setelah jam malam, kamu akan~n~langsung dikirim~n~ke kamarmu.
 >>> GENERAL.bin #574 id=0x0F79FBF2 max=255 tags=~n~ ~n~ ~n~ ~n~ ~n~ ~n~ ~n~ ~n~
 ID: Jadwal Kelas~n~ ~n~Kelas pagi mulai~n~pukul 9 tepat dan berakhir~n~pukul 11:30.~n~ ~n~Kelas siang~n~dimulai setelah makan siang~n~pukul 1 sampai 3:30.
 >>> GENERAL.bin #575 id=0x0F79FBF3 max=191 tags=~n~ ~n~ ~n~ ~n~ ~n~ ~n~
@@ -15712,15 +15712,15 @@ ID: Klub Sains~n~Bantuan PR~n~ ~n~Kami membantu siapa saja~n~dengan PR mereka,~n
 >>> GENERAL.bin #579 id=0x0F79FBF7 max=153 tags=~n~ ~n~ ~n~ ~n~ ~n~ ~n~
 ID: Waspada~n~ ~n~Orang tua gila~n~di belakang sekolah.~n~Mungkin rabies.~n~ ~n~Jangan beri makan!
 >>> GENERAL.bin #580 id=0x0F79FBF8 max=153 tags=~n~ ~n~ ~n~ ~n~ ~n~ ~n~
-ID: Seleksi Pemandu Sorak~n~ ~n~Beatrice, kau tidak lolos.~n~ ~n~Lagi.~n~ ~n~Dengan cinta - Mandy
+ID: Seleksi Pemandu Sorak~n~ ~n~Beatrice, kamu tidak lolos.~n~ ~n~Lagi.~n~ ~n~Dengan cinta - Mandy
 >>> GENERAL.bin #581 id=0x0F79FC72 max=206 tags=~n~ ~n~ ~n~ ~n~ ~n~
-ID: Guru Bermasalah?~n~ ~n~Jika kau melihat guru Bahasa Inggris berperilaku tidak pantas,~n~temui aku.~n~ ~n~- Mr. Hattrick
+ID: Guru Bermasalah?~n~ ~n~Jika kamu melihat guru Bahasa Inggris berperilaku tidak pantas,~n~temui aku.~n~ ~n~- Mr. Hattrick
 >>> GENERAL.bin #582 id=0x0F79FC73 max=179 tags=~n~ ~n~ ~n~ ~n~ ~n~ ~n~ ~n~ ~n~
 ID: Tikus Peliharaan Hilang~n~ ~n~Namanya George.~n~Terakhir terlihat dekat~n~kantin.~n~ ~n~Aku merindukannya.~n~ ~n~- Bucky
 >>> GENERAL.bin #583 id=0x0F79FC74 max=168 tags=~n~ ~n~ ~n~ ~n~ ~n~ ~n~
 ID: Perkumpulan Roleplay~n~ ~n~Mencari anggota baru.~n~ ~n~Terutama gadis.~n~ ~n~ - Hubungi Melvin.
 >>> GENERAL.bin #584 id=0x0F79FC75 max=170 tags=~n~ ~n~ ~n~ ~n~ ~n~ ~n~ ~n~ ~n~
-ID: Kelas Gym~n~ ~n~Bosan jadi~n~pengecut?~n~ ~n~Sebaiknya kau datang~n~ke kelas gym.~n~ ~n~- Burton
+ID: Kelas Gym~n~ ~n~Bosan jadi~n~pengecut?~n~ ~n~Sebaiknya kamu datang~n~ke kelas gym.~n~ ~n~- Burton
 >>> GENERAL.bin #585 id=0x0F79FC76 max=144 tags=~n~ ~n~ ~n~ ~n~ ~job~ ~n~
 ID: Pekerjaan~n~ ~n~Mau uang tambahan?~n~ ~n~Ikuti ikon ~job~ di~n~peta dunia.
 >>> GENERAL.bin #586 id=0x0F79FC77 max=180 tags=~n~ ~n~ ~n~ ~n~
@@ -15744,7 +15744,7 @@ ID: Maskot Diserang~n~ ~n~Memukuli maskot~n~itu lucu,~n~tapi dilarang.~n~ ~n~- B
 >>> GENERAL.bin #595 id=0x0F79FCF9 max=144 tags=~n~ ~n~ ~n~ ~n~ ~n~
 ID: Nilai Matematika Jelek?~n~ ~n~Temui aku dan kita bisa~n~mencari jalan keluar.~n~ ~n~- Mr. Hattrick
 >>> GENERAL.bin #596 id=0x0F79FCFA max=205 tags=~n~ ~n~ ~n~ ~n~ ~n~ ~n~
-ID: Tim Sepak Bola~n~ ~n~Kalau kau bolos latihan, tak usah datang~n~lagi. Tulang~n~patah bukan alasan.~n~ ~n~- Burton
+ID: Tim Sepak Bola~n~ ~n~Kalau kamu bolos latihan, tak usah datang~n~lagi. Tulang~n~patah bukan alasan.~n~ ~n~- Burton
 >>> GENERAL.bin #597 id=0x0F79FCFB max=180 tags=~n~ ~n~ ~n~ ~n~
 ID: Kucing Hilang~n~ ~n~Kucing hitam, bernama "Malevich".~n~ ~n~Kembalikan ke Ms. Philips di Ruang Seni.
 >>> GENERAL.bin #598 id=0x0F79FCFC max=95 tags=~n~ ~n~ ~n~ ~n~
@@ -15776,7 +15776,7 @@ ID: ~x~ - ~s_sorry~ Minta Maaf~n~ ~n~~o~ - ~s_humil~ Permalukan
 >>> GENERAL.bin #611 id=0x102DE822 max=43 tags=~x~ ~s_sorry~
 ID: ~x~ - ~s_sorry~ Minta Maaf
 >>> GENERAL.bin #612 id=0x1079FC4B max=201 tags=~mission~ ~n~ ~n~
-ID: Kejahilan Besar ~mission~ hanya tersedia pada malam Halloween.~n~~n~Tidur dan kau kehilangan kesempatan menyelesaikannya.
+ID: Kejahilan Besar ~mission~ hanya tersedia pada malam Halloween.~n~~n~Tidur dan kamu kehilangan kesempatan menyelesaikannya.
 >>> GENERAL.bin #613 id=0x10996E87 max=48 tags=-
 ID: Pakai ini untuk bermain papan luncur
 >>> GENERAL.bin #614 id=0x10B876CA max=22 tags=-
@@ -15814,7 +15814,7 @@ ID: Beli / Tukar
 >>> GENERAL.bin #630 id=0x10FCFB1F max=33 tags=-
 ID: Semprot tanda greaser.
 >>> GENERAL.bin #631 id=0x110953EF max=118 tags=-
-ID: Kau mendapat kemampuan minta maaf pada prefek untuk kesalahan kecil.
+ID: Kamu mendapat kemampuan minta maaf pada prefek untuk kesalahan kecil.
 >>> GENERAL.bin #632 id=0x110953F0 max=85 tags=~L1~ ~o~ ~s_shove~
 ID: Tahan ~L1~ dan tekan ~o~ untuk ~s_shove~ ejekan dorong.
 >>> GENERAL.bin #633 id=0x110953F1 max=81 tags=~L1~ ~x~ ~s_sorry~
@@ -16038,7 +16038,7 @@ ID: Ikuti ~mission~ untuk memulai tugas baru.~n~ ~n~Tekan ~dright~ untuk melihat
 >>> GENERAL.bin #742 id=0x129D78A8 max=80 tags=~mission~
 ID: Perhatikan bahwa ~mission~ di radar berkedip.
 >>> GENERAL.bin #743 id=0x129D78A9 max=116 tags=-
-ID: Ingat - Setelah memulai tugas, kau tidak bisa membuka buku simpanmu.
+ID: Ingat - Setelah memulai tugas, kamu tidak bisa membuka buku simpanmu.
 >>> GENERAL.bin #744 id=0x12A3FAE8 max=22 tags=-
 ID: Topi Penyamaran
 >>> GENERAL.bin #745 id=0x12A746A9 max=95 tags=~class~
@@ -16134,9 +16134,9 @@ ID: ~t~ Ambil
 >>> GENERAL.bin #790 id=0x144A7FE0 max=17 tags=-
 ID: 
 >>> GENERAL.bin #791 id=0x144B034A max=50 tags=-
-ID: Kau menjatuhkan bola. Ambil.
+ID: Kamu menjatuhkan bola. Ambil.
 >>> GENERAL.bin #792 id=0x1485E7F2 max=48 tags=-
-ID: Kau tidak sampai tepat waktu.
+ID: Kamu tidak sampai tepat waktu.
 >>> GENERAL.bin #793 id=0x148FA509 max=26 tags=~s~ ~s~ ~x~ ~o~
 ID: 
 >>> GENERAL.bin #794 id=0x14A3B734 max=22 tags=-
@@ -16158,7 +16158,7 @@ ID: Tidak Ada
 >>> GENERAL.bin #802 id=0x150C5F92 max=12 tags=-
 ID: Piama
 >>> GENERAL.bin #803 id=0x1514E46E max=59 tags=-
-ID: Kau sudah memasukkan murid itu ke loker.
+ID: Kamu sudah memasukkan murid itu ke loker.
 >>> GENERAL.bin #804 id=0x15295022 max=36 tags=-
 ID: Inventaris Penuh : Gratis
 >>> GENERAL.bin #805 id=0x15390D90 max=27 tags=-
@@ -16424,13 +16424,13 @@ ID: Sepertinya tutup tempat sampah
 >>> GENERAL.bin #935 id=0x158713CE max=26 tags=-
 ID: Ini batu bata. 
 >>> GENERAL.bin #936 id=0x158713CF max=123 tags=-
-ID: Itu kelereng. Kau pasti bisa berbuat nakal dengan itu.
+ID: Itu kelereng. Kamu pasti bisa berbuat nakal dengan itu.
 >>> GENERAL.bin #937 id=0x158713D0 max=97 tags=-
 ID: Petasan lucu ini legal bahkan untuk anak-anak.
 >>> GENERAL.bin #938 id=0x158713D1 max=106 tags=-
 ID: Kaleng kentang ini sempurna untuk siapa pun yang punya senapan kentang.
 >>> GENERAL.bin #939 id=0x158713D2 max=88 tags=-
-ID: Sangat berguna jika kau punya peluncur roket botol.
+ID: Sangat berguna jika kamu punya peluncur roket botol.
 >>> GENERAL.bin #940 id=0x158713D3 max=59 tags=-
 ID: Baunya seperti ruang ganti putra.
 >>> GENERAL.bin #941 id=0x15882E38 max=55 tags=~i~
@@ -16442,7 +16442,7 @@ ID: Antar Christy ke motel.
 >>> GENERAL.bin #944 id=0x15B67175 max=36 tags=-
 ID: Pos pemeriksaan selesai.
 >>> GENERAL.bin #945 id=0x15D00442 max=109 tags=-
-ID: Kau tidak mengenai siapa pun dengan balon air. Coba lagi nanti.
+ID: Kamu tidak mengenai siapa pun dengan balon air. Coba lagi nanti.
 >>> GENERAL.bin #946 id=0x1610740A max=5 tags=~s~
 ID: 
 >>> GENERAL.bin #947 id=0x1615BB72 max=20 tags=-
@@ -16538,7 +16538,7 @@ ID: Spikes! - Biru
 >>> GENERAL.bin #992 id=0x178D1E94 max=22 tags=-
 ID: Spikes! - Merah
 >>> GENERAL.bin #993 id=0x17AAE539 max=64 tags=-
-ID: Kau gagal menghancurkan batu nisan.
+ID: Kamu gagal menghancurkan batu nisan.
 >>> GENERAL.bin #994 id=0x17AF4415 max=19 tags=-
 ID: Skor Tertinggi
 >>> GENERAL.bin #995 id=0x17B510AF max=27 tags=-
@@ -16574,7 +16574,7 @@ ID:
 >>> GENERAL.bin #1010 id=0x18065BF7 max=12 tags=-
 ID: Graffiti
 >>> GENERAL.bin #1011 id=0x180B6853 max=86 tags=-
-ID: Kau tidak mendapatkan kepiting tepat waktu. Coba lagi nanti.
+ID: Kamu tidak mendapatkan kepiting tepat waktu. Coba lagi nanti.
 >>> GENERAL.bin #1012 id=0x18167159 max=36 tags=-
 ID: Menghalangi Aparat
 >>> GENERAL.bin #1013 id=0x182938F3 max=33 tags=~t~
@@ -16606,7 +16606,7 @@ ID: Kostum Ninja Hitam terbuka.
 >>> GENERAL.bin #1026 id=0x198A51D1 max=10 tags=-
 ID: Rumah Sakit Jiwa
 >>> GENERAL.bin #1027 id=0x19AAB1E6 max=55 tags=-
-ID: Kau sudah memasukkan murid itu ke tong sampah.
+ID: Kamu sudah memasukkan murid itu ke tong sampah.
 >>> GENERAL.bin #1028 id=0x19C9A96F max=27 tags=-
 ID: Sepeda Sadel Panjang
 >>> GENERAL.bin #1029 id=0x19CDB70C max=46 tags=-
@@ -16644,7 +16644,7 @@ ID: Paket terkirim.
 >>> GENERAL.bin #1045 id=0x1A7D71AD max=15 tags=-
 ID: Vandalisme
 >>> GENERAL.bin #1046 id=0x1AAC3BE9 max=71 tags=-
-ID: Kau gagal memasukkan siapa pun ke loker.
+ID: Kamu gagal memasukkan siapa pun ke loker.
 >>> GENERAL.bin #1047 id=0x1ACC89A4 max=22 tags=-
 ID: Sang Kandidat
 >>> GENERAL.bin #1048 id=0x1ADC20CB max=104 tags=-
@@ -16670,7 +16670,7 @@ ID: Tahan ~L1~ untuk membidik murid dengan kamera.
 >>> GENERAL.bin #1058 id=0x1B3A9F97 max=135 tags=~L1~ ~R1~
 ID: Pastikan mereka menghadapmu. Dengan ~L1~ ditahan, tekan ~R1~ untuk memotret.
 >>> GENERAL.bin #1059 id=0x1B3A9F98 max=125 tags=~L1~
-ID: Kau tidak membidik murid. Dekati murid dan tekan ~L1~.
+ID: Kamu tidak membidik murid. Dekati murid dan tekan ~L1~.
 >>> GENERAL.bin #1060 id=0x1B3B9741 max=20 tags=-
 ID: Markas Nerd
 >>> GENERAL.bin #1061 id=0x1B401236 max=33 tags=-
@@ -16690,7 +16690,7 @@ ID: Hei pecundang, minggir dari tempatku!
 >>> GENERAL.bin #1068 id=0x1BD8BBA3 max=19 tags=-
 ID: Rumah Tad
 >>> GENERAL.bin #1069 id=0x1BECF83D max=85 tags=-
-ID: Kau tidak bisa membawa lagi. Inventarismu penuh.
+ID: Kamu tidak bisa membawa lagi. Inventarismu penuh.
 >>> GENERAL.bin #1070 id=0x1BEDEBE3 max=62 tags=-
 ID: Bola sepak palsu yang disamarkan dengan cerdik.
 >>> GENERAL.bin #1071 id=0x1BEDEBE4 max=78 tags=-
@@ -16784,7 +16784,7 @@ ID: Kembali ke tukang pos.
 >>> GENERAL.bin #1115 id=0x1DA0441F max=15 tags=-
 ID: Ketangguhan
 >>> GENERAL.bin #1116 id=0x1DA0F7A3 max=41 tags=-
-ID: Kau tidak mendapatkan sepedanya.
+ID: Kamu tidak mendapatkan sepedanya.
 >>> GENERAL.bin #1117 id=0x1DA3F1BD max=10 tags=-
 ID: Otot
 >>> GENERAL.bin #1118 id=0x1DA434C0 max=22 tags=-
@@ -16806,15 +16806,15 @@ ID: Topi Tinggi
 >>> GENERAL.bin #1126 id=0x1DC40DD7 max=33 tags=~i~
 ID: Putar ~i~ murid.
 >>> GENERAL.bin #1127 id=0x1DCF9EA1 max=12 tags=-
-ID: Kau Menang
+ID: Kamu Menang
 >>> GENERAL.bin #1128 id=0x1DCFA1B3 max=67 tags=-
-ID: Kau lulus balapan ini! Selamat! 
+ID: Kamu lulus balapan ini! Selamat! 
 >>> GENERAL.bin #1129 id=0x1DD20776 max=40 tags=~t~
 ID: ~t~ Luruskan lukisan
 >>> GENERAL.bin #1130 id=0x1DE8752D max=19 tags=~i~
 ID: Kerusakan:$~i~
 >>> GENERAL.bin #1131 id=0x1E0830D3 max=191 tags=~n~
-ID: Hancurkan musuh di layar dengan menembakkan Kacang.~n~Hindari menabrak pohon atau kau kehilangan nyawa.
+ID: Hancurkan musuh di layar dengan menembakkan Kacang.~n~Hindari menabrak pohon atau kamu kehilangan nyawa.
 >>> GENERAL.bin #1132 id=0x1E0830D4 max=76 tags=-
 ID: Tawon - Hancurkan 10 Tawon untuk melawan Kelelawar.
 >>> GENERAL.bin #1133 id=0x1E0830D5 max=69 tags=-
@@ -16832,7 +16832,7 @@ ID: Ini set garpu pertama
 >>> GENERAL.bin #1139 id=0x1EAE0847 max=53 tags=-
 ID: Ini set garpu kedua
 >>> GENERAL.bin #1140 id=0x1EAEA923 max=74 tags=~i~
-ID: Waktu Habis. Kau KO ~i~ Bully Berkaos Putih.
+ID: Waktu Habis. Kamu KO ~i~ Bully Berkaos Putih.
 >>> GENERAL.bin #1141 id=0x1EB3C2F1 max=33 tags=-
 ID: Topeng Edna terbuka.
 >>> GENERAL.bin #1142 id=0x1EBA8DBA max=34 tags=~i~
@@ -16872,9 +16872,9 @@ ID: Sepatu Skate - Hitam
 >>> GENERAL.bin #1159 id=0x1F6B191B max=10 tags=-
 ID: 
 >>> GENERAL.bin #1160 id=0x1F883FD5 max=156 tags=~s_humil~
-ID: Ingat - Saat melihat ~s_humil~ di menu sosial, kau bisa mempermalukan lawanmu.
+ID: Ingat - Saat melihat ~s_humil~ di menu sosial, kamu bisa mempermalukan lawanmu.
 >>> GENERAL.bin #1161 id=0x1F887390 max=60 tags=-
-ID: Kau gagal mengantar sepeda ke Otto.
+ID: Kamu gagal mengantar sepeda ke Otto.
 >>> GENERAL.bin #1162 id=0x20092E9A max=13 tags=~i~ ~a~
 ID: 
 >>> GENERAL.bin #1163 id=0x2009EC69 max=27 tags=-
@@ -16890,11 +16890,11 @@ ID: Antar ke Spazz Industries.
 >>> GENERAL.bin #1168 id=0x204631FD max=20 tags=-
 ID: Kepala Labu
 >>> GENERAL.bin #1169 id=0x20609F2F max=92 tags=-
-ID: Pingsan di luar, kau akan bangun di tempat yang sama.
+ID: Pingsan di luar, kamu akan bangun di tempat yang sama.
 >>> GENERAL.bin #1170 id=0x20609F30 max=123 tags=-
-ID: Kau mulai lelah. Tidurlah sebelum pukul 2 pagi atau kau akan pingsan di tempat.
+ID: Kamu mulai lelah. Tidurlah sebelum pukul 2 pagi atau kamu akan pingsan di tempat.
 >>> GENERAL.bin #1171 id=0x20609F31 max=113 tags=-
-ID: Pingsan di dalam, kau akan mulai di kasur atau rumah sakit terdekat.
+ID: Pingsan di dalam, kamu akan mulai di kasur atau rumah sakit terdekat.
 >>> GENERAL.bin #1172 id=0x20765760 max=24 tags=-
 ID: Greaser dilempari telur.
 >>> GENERAL.bin #1173 id=0x20786E39 max=22 tags=-
@@ -16914,11 +16914,11 @@ ID: Uang Saku: ~$~
 >>> GENERAL.bin #1180 id=0x208E0EF9 max=27 tags=-
 ID: 
 >>> GENERAL.bin #1181 id=0x20C766A7 max=31 tags=-
-ID: Kau mendapat Buku.
+ID: Kamu mendapat Buku.
 >>> GENERAL.bin #1182 id=0x20CDCCE2 max=26 tags=~o~ ~s~ ~o~ ~s~
 ID: 
 >>> GENERAL.bin #1183 id=0x20DF2AD6 max=45 tags=-
-ID: Kau gagal membuat tanda apa pun.
+ID: Kamu gagal membuat tanda apa pun.
 >>> GENERAL.bin #1184 id=0x20E2078F max=8 tags=-
 ID: Kartu
 >>> GENERAL.bin #1185 id=0x20FD6498 max=38 tags=-
@@ -16950,319 +16950,319 @@ ID: Buka ~i~ loker.
 >>> GENERAL.bin #1198 id=0x21EAF5F0 max=22 tags=~t~
 ID: ~t~ Beli minuman
 >>> GENERAL.bin #1199 id=0x21F90599 max=71 tags=-
-ID: Kau tidak berhasil mengusir greaser dari atap.
+ID: Kamu tidak berhasil mengusir greaser dari atap.
 >>> GENERAL.bin #1200 id=0x220CDDC9 max=29 tags=-
-ID: 
+ID: Respek Nerd +100
 >>> GENERAL.bin #1201 id=0x22133D02 max=53 tags=-
-ID: 
+ID: Kamu terlalu jauh dari Miss Abby.
 >>> GENERAL.bin #1202 id=0x2219D61C max=26 tags=-
-ID: 
+ID: Markas Greaser
 >>> GENERAL.bin #1203 id=0x22214682 max=15 tags=-
-ID: 
+ID: Setelan Emas
 >>> GENERAL.bin #1204 id=0x224D097C max=12 tags=-
-ID: 
+ID: Pagi
 >>> GENERAL.bin #1205 id=0x2250598B max=15 tags=-
 ID: 
 >>> GENERAL.bin #1206 id=0x22513305 max=97 tags=-
-ID: 
+ID: Jam malam dimulai pukul 11 malam hingga kamu tidur.
 >>> GENERAL.bin #1207 id=0x22612C63 max=41 tags=-
-ID: 
+ID: Beri gelandangan itu pilnya.
 >>> GENERAL.bin #1208 id=0x22644E05 max=52 tags=-
-ID: 
+ID: Berenang mengelilingi pelampung lalu kembali.
 >>> GENERAL.bin #1209 id=0x22984BFD max=238 tags=-
-ID: 
+ID: Gunakan stik analog kanan untuk mempercepat, tarik stik analog kiri ke belakang untuk menanjak, dorong ke depan untuk menurun. Kiri dan kanan untuk berbelok. 
 >>> GENERAL.bin #1210 id=0x22984C11 max=229 tags=~x~ ~w~
-ID: 
+ID: Gunakan tombol ~x~/~w~ untuk mempercepat, tarik stik analog kiri ke belakang untuk menanjak, dorong ke depan untuk menurun. Kiri dan kanan untuk berbelok.
 >>> GENERAL.bin #1211 id=0x2298BCC1 max=52 tags=-
-ID: 
+ID: Kamu perlu sweter Aquaberry.
 >>> GENERAL.bin #1212 id=0x22B9EA85 max=43 tags=-
-ID: 
+ID: Sweter Rusa Ceria
 >>> GENERAL.bin #1213 id=0x22D76CB8 max=5 tags=~f~
-ID: 
+ID: ~f~
 >>> GENERAL.bin #1214 id=0x22EF7E57 max=55 tags=-
-ID: 
+ID: Kenapa tidak cium Ayah.
 >>> GENERAL.bin #1215 id=0x22F9B04B max=74 tags=~t~ ~x~ ~t~ ~o~ ~x~ ~x~
-ID: 
+ID: Tekan ~t~ ~x~ lalu (~t~ ~o~ ~x~ ~x~)
 >>> GENERAL.bin #1216 id=0x22FC81BD max=24 tags=-
-ID: 
+ID: Beruang dikembalikan.
 >>> GENERAL.bin #1217 id=0x22FE80C7 max=38 tags=-
-ID: 
+ID: Kembali dengan fotonya.
 >>> GENERAL.bin #1218 id=0x2301D9CF max=43 tags=~i~
-ID: 
+ID: KO ~i~ Bully berkaos putih.
 >>> GENERAL.bin #1219 id=0x230F184B max=15 tags=-
-ID: 
+ID: Hei kau! 
 >>> GENERAL.bin #1220 id=0x230F184C max=55 tags=-
-ID: 
+ID: Kau sedang apa di wilayah kami! 
 >>> GENERAL.bin #1221 id=0x2315035A max=5 tags=~s~
 ID: 
 >>> GENERAL.bin #1222 id=0x231AD995 max=33 tags=-
-ID: 
+ID: Kelas segera dimulai
 >>> GENERAL.bin #1223 id=0x23313DF5 max=19 tags=-
-ID: 
+ID: Rumah Kaca
 >>> GENERAL.bin #1224 id=0x233BEBAB max=12 tags=-
 ID: 
 >>> GENERAL.bin #1225 id=0x23448E89 max=10 tags=-
-ID: 
+ID: Tertangkap
 >>> GENERAL.bin #1226 id=0x23513C82 max=27 tags=-
-ID: 
+ID: Kamu tertangkap.
 >>> GENERAL.bin #1227 id=0x235FDF7E max=8 tags=-
 ID: 
 >>> GENERAL.bin #1228 id=0x23663157 max=26 tags=-
-ID: 
+ID: Foto diterima.
 >>> GENERAL.bin #1229 id=0x23756352 max=85 tags=-
-ID: 
+ID: Cepat ambilkan aku tisu toilet! Aku harus keluar dari sini.
 >>> GENERAL.bin #1230 id=0x238360DB max=13 tags=-
-ID: 
+ID: Serangan Balik
 >>> GENERAL.bin #1231 id=0x2385A767 max=93 tags=~o~
-ID: 
+ID: Tekan ~o~ saat dekat pagar untuk melompatinya.
 >>> GENERAL.bin #1232 id=0x238C8D6C max=38 tags=-
-ID: 
+ID: Naik kembali ke sepedamu.
 >>> GENERAL.bin #1233 id=0x238D7EA0 max=50 tags=-
-ID: 
+ID: Kostum Ninja Hijau terbuka.
 >>> GENERAL.bin #1234 id=0x239C09AC max=33 tags=-
-ID: 
+ID: Lempar telur ke asrama putra.
 >>> GENERAL.bin #1235 id=0x23AFACFC max=52 tags=-
-ID: 
+ID: Celana Pendek Ketat terbuka.
 >>> GENERAL.bin #1236 id=0x23CC0988 max=17 tags=-
 ID: 
 >>> GENERAL.bin #1237 id=0x23E70669 max=8 tags=-
 ID: 
 >>> GENERAL.bin #1238 id=0x23F87F3A max=26 tags=-
-ID: 
+ID: Merundung Orang Dewasa
 >>> GENERAL.bin #1239 id=0x24062B75 max=29 tags=-
-ID: 
+ID: Sepatu Bot Angst Mewah
 >>> GENERAL.bin #1240 id=0x24062B76 max=20 tags=-
-ID: 
+ID: Sepatu Bot Koboi
 >>> GENERAL.bin #1241 id=0x24062B77 max=33 tags=-
-ID: 
+ID: Sepatu Bot Mode - Cokelat Muda
 >>> GENERAL.bin #1242 id=0x24062B78 max=36 tags=-
-ID: 
+ID: Sepatu Bot Mode - Cokelat
 >>> GENERAL.bin #1243 id=0x24062B79 max=22 tags=-
-ID: 
+ID: Sepatu Bot Pekerja
 >>> GENERAL.bin #1244 id=0x24063346 max=38 tags=-
-ID: 
+ID: Kau bocah menyebalkan!
 >>> GENERAL.bin #1245 id=0x24093E1C max=156 tags=-
-ID: 
+ID: Cincin merah di sekeliling jam adalah penghitung waktumu. Bawa Algie ke kamar mandi sebelum waktunya habis.
 >>> GENERAL.bin #1246 id=0x24144F08 max=99 tags=~x~ ~n~ ~n~ ~x~
-ID: 
+ID: Tekan ~x~ berulang untuk berlari cepat.~n~ ~n~Tahan ~x~ untuk berlari.
 >>> GENERAL.bin #1247 id=0x244D5600 max=27 tags=-
-ID: 
+ID: Kembali ke Algie.
 >>> GENERAL.bin #1248 id=0x2456D456 max=13 tags=~i~
-ID: 
+ID: ~i~ pon.
 >>> GENERAL.bin #1249 id=0x2461F8DF max=17 tags=-
-ID: 
+ID: Keributan Besar
 >>> GENERAL.bin #1250 id=0x246A7B03 max=22 tags=-
-ID: 
+ID: Sepeda Gunung
 >>> GENERAL.bin #1251 id=0x24B4345F max=50 tags=~t~
-ID: 
+ID: Tekan ~t~ agar bola tetap di atas
 >>> GENERAL.bin #1252 id=0x24DC148B max=27 tags=-
-ID: 
+ID: Kamu memenangkan 1 Tiket
 >>> GENERAL.bin #1253 id=0x24DC148C max=33 tags=~i~
-ID: 
+ID: Kamu memenangkan ~i~ Tiket
 >>> GENERAL.bin #1254 id=0x24DC148D max=5 tags=~i~
-ID: 
+ID: ~i~
 >>> GENERAL.bin #1255 id=0x25115B85 max=31 tags=-
-ID: 
+ID: Kekerasan - Lansia
 >>> GENERAL.bin #1256 id=0x25257210 max=17 tags=-
-ID: 
+ID: Topi Bajak Laut
 >>> GENERAL.bin #1257 id=0x25410CFC max=26 tags=-
-ID: 
+ID: Ada apa?
 >>> GENERAL.bin #1258 id=0x255B6E01 max=92 tags=-
-ID: 
+ID: Selamat datang! Aku bisa memenuhi semua kebutuhan kutu bukumu.
 >>> GENERAL.bin #1259 id=0x2563C284 max=22 tags=-
-ID: 
+ID: Toko Kelontong
 >>> GENERAL.bin #1260 id=0x256E2ADE max=31 tags=-
-ID: 
+ID: Serbuan ke Benteng
 >>> GENERAL.bin #1261 id=0x258A5757 max=20 tags=~i~
-ID: 
+ID: Tiket: ~i~
 >>> GENERAL.bin #1262 id=0x259BF079 max=20 tags=~t~
-ID: 
+ID: ~t~ Jaga Bola
 >>> GENERAL.bin #1263 id=0x25C1D338 max=19 tags=-
-ID: 
+ID: Rute Koran
 >>> GENERAL.bin #1264 id=0x25C2F5F9 max=34 tags=-
-ID: 
+ID: Lempar telur ke asrama putri.
 >>> GENERAL.bin #1265 id=0x25C60C17 max=20 tags=~t~
-ID: 
+ID: ~t~ Aktifkan
 >>> GENERAL.bin #1266 id=0x25CB3B4A max=40 tags=-
-ID: 
+ID: Kostum Gnome terbuka.
 >>> GENERAL.bin #1267 id=0x25CF2739 max=52 tags=-
-ID: 
+ID: Kau juga tidak buruk...
 >>> GENERAL.bin #1268 id=0x25D4F6A1 max=22 tags=-
-ID: 
+ID: Jam Unik
 >>> GENERAL.bin #1269 id=0x25F48AFD max=40 tags=-
-ID: 
+ID: Amunisi ketapel
 >>> GENERAL.bin #1270 id=0x260B1263 max=8 tags=-
 ID: 
 >>> GENERAL.bin #1271 id=0x262B6378 max=67 tags=~ddown~
-ID: 
+ID: Keluar dari mode bidik bebas dengan menekan ~ddown~.
 >>> GENERAL.bin #1272 id=0x26445D86 max=102 tags=-
-ID: 
+ID: Pembalap lain sudah finis.  Kamu punya 30 detik untuk finis.
 >>> GENERAL.bin #1273 id=0x26B3AB54 max=22 tags=-
-ID: 
+ID: Buat dia pingsan
 >>> GENERAL.bin #1274 id=0x26C35B8A max=10 tags=-
 ID: 
 >>> GENERAL.bin #1275 id=0x26D45D04 max=13 tags=-
-ID: 
+ID: Kamu kalah
 >>> GENERAL.bin #1276 id=0x26F2C35C max=15 tags=-
-ID: 
+ID: Topeng Edna
 >>> GENERAL.bin #1277 id=0x27030B81 max=59 tags=-
-ID: 
+ID: Terima kasih, Jimmy, untuk cokelatku.
 >>> GENERAL.bin #1278 id=0x270EDE0C max=8 tags=-
-ID: 
+ID: Sepia
 >>> GENERAL.bin #1279 id=0x272CE192 max=34 tags=-
-ID: 
+ID: Respek Greaser +100
 >>> GENERAL.bin #1280 id=0x2746BEBC max=13 tags=~t~
-ID: 
+ID: ~t~ Keluar
 >>> GENERAL.bin #1281 id=0x27F21571 max=71 tags=-
-ID: 
+ID: Oke - OKE - ambil saja, asal jangan sakiti aku.
 >>> GENERAL.bin #1282 id=0x27F614D5 max=74 tags=~t~ ~x~ ~s~ ~s~ ~x~ ~o~
-ID: 
+ID: Tekan ~t~ ~x~ lalu (~s~ ~s~ ~x~ ~o~)
 >>> GENERAL.bin #1283 id=0x27FF3581 max=19 tags=-
-ID: 
+ID: Potong Rumput
 >>> GENERAL.bin #1284 id=0x284B1FFC max=81 tags=-
-ID: 
+ID: Kau punya sesuatu untuk gadis spesial?
 >>> GENERAL.bin #1285 id=0x284F9B1D max=64 tags=-
-ID: 
+ID: Kamu gagal mencapai pulau terakhir.
 >>> GENERAL.bin #1286 id=0x28553877 max=13 tags=~t~
-ID: 
+ID: ~t~ Buka
 >>> GENERAL.bin #1287 id=0x28732A4E max=10 tags=-
 ID: 
 >>> GENERAL.bin #1288 id=0x2880DA41 max=29 tags=-
-ID: 
+ID: Seragam Gulat
 >>> GENERAL.bin #1289 id=0x28A58EB4 max=43 tags=-
-ID: 
+ID: Setelan Lame Emas terbuka.
 >>> GENERAL.bin #1290 id=0x28A96356 max=40 tags=-
-ID: 
+ID: Capai pulau terakhir.
 >>> GENERAL.bin #1291 id=0x28B2FDEA max=29 tags=-
-ID: 
+ID: Anak Baik - Tembaga
 >>> GENERAL.bin #1292 id=0x28B2FDEB max=29 tags=-
-ID: 
+ID: Anak Baik - Merah Kecokelatan
 >>> GENERAL.bin #1293 id=0x28B2FDEC max=33 tags=-
-ID: 
+ID: Anak Baik - Cokelat Kemerahan
 >>> GENERAL.bin #1294 id=0x28B2FDED max=34 tags=-
-ID: 
+ID: Anak Baik - Cokelat
 >>> GENERAL.bin #1295 id=0x28B465BB max=46 tags=-
-ID: 
+ID: Antena parabola dihancurkan.
 >>> GENERAL.bin #1296 id=0x28B83DA5 max=17 tags=-
-ID: 
+ID: Bantu Petey
 >>> GENERAL.bin #1297 id=0x28CDCA3C max=22 tags=-
-ID: 
+ID: Sepatu Bot Petugas
 >>> GENERAL.bin #1298 id=0x28CDCA4A max=22 tags=-
-ID: 
+ID: Celana Petugas
 >>> GENERAL.bin #1299 id=0x28CDCA4E max=22 tags=-
-ID: 
+ID: Kemeja Petugas
 >>> GENERAL.bin #1300 id=0x28D0C161 max=24 tags=-
-ID: 
+ID: TOKO PAKAIAN
 >>> GENERAL.bin #1301 id=0x28D0FA3D max=33 tags=-
-ID: 
+ID: Mengganggu Aparat
 >>> GENERAL.bin #1302 id=0x28E4F5E0 max=8 tags=-
 ID: 
 >>> GENERAL.bin #1303 id=0x28EF3B81 max=166 tags=~objective~ ~blipup~ ~blipdown~
-ID: 
+ID: Ingat - ~objective~ akan muncul sebagai ~blipup~ atau ~blipdown~ jika berada di lantai berbeda.
 >>> GENERAL.bin #1304 id=0x28FBB491 max=24 tags=-
-ID: 
+ID: Semua api padam.
 >>> GENERAL.bin #1305 id=0x29109755 max=26 tags=-
-ID: 
+ID: Gedung dilempari telur.
 >>> GENERAL.bin #1306 id=0x291E2334 max=31 tags=-
-ID: 
+ID: Kamar Mandi Lantai 2
 >>> GENERAL.bin #1307 id=0x293D5BCC max=17 tags=~x~
-ID: 
+ID: ~x~ BUKA
 >>> GENERAL.bin #1308 id=0x294B4FE8 max=15 tags=-
-ID: 
+ID: Halloween
 >>> GENERAL.bin #1309 id=0x299F7EBB max=19 tags=-
-ID: 
+ID: Jersey Sepeda
 >>> GENERAL.bin #1310 id=0x29C9BC6D max=45 tags=-
-ID: 
+ID: Jaket Letterman Bullworth
 >>> GENERAL.bin #1311 id=0x29C9BC6E max=38 tags=-
-ID: 
+ID: Jaket Olahraga Bullworth
 >>> GENERAL.bin #1312 id=0x29D693F0 max=45 tags=-
-ID: 
+ID: Kamu gagal membuat tanda apa pun.
 >>> GENERAL.bin #1313 id=0x29E2467E max=12 tags=-
-ID: 
+ID: Ban 1
 >>> GENERAL.bin #1314 id=0x29E2467F max=12 tags=-
-ID: 
+ID: Ban 2
 >>> GENERAL.bin #1315 id=0x29E767FA max=24 tags=-
-ID: 
+ID: Terlambat ke Kelas
 >>> GENERAL.bin #1316 id=0x29ED63F3 max=22 tags=-
 ID: 
 >>> GENERAL.bin #1317 id=0x2A037E1B max=121 tags=~t~
-ID: 
+ID: Untuk memulai tugas, berdiri di cahaya kuning dan tekan ~t~ saat diminta.
 >>> GENERAL.bin #1318 id=0x2A2866A6 max=19 tags=-
-ID: 
+ID: Fotografi
 >>> GENERAL.bin #1319 id=0x2A2F6ECA max=17 tags=-
-ID: 
+ID: Waktu Makan Siang
 >>> GENERAL.bin #1320 id=0x2A2FB882 max=15 tags=-
-ID: 
+ID: Terbeli
 >>> GENERAL.bin #1321 id=0x2A5E5A61 max=59 tags=-
-ID: 
+ID: Sanjungan tidak akan menolongmu di sini, bocah.
 >>> GENERAL.bin #1322 id=0x2A6B65F7 max=24 tags=-
-ID: 
+ID: Paket diberikan.
 >>> GENERAL.bin #1323 id=0x2A738D81 max=6 tags=-
 ID: 
 >>> GENERAL.bin #1324 id=0x2A7B255A max=43 tags=-
-ID: 
+ID: Kembali ke lintasan balap.
 >>> GENERAL.bin #1325 id=0x2A94DE11 max=8 tags=-
-ID: 
+ID: Pembalap
 >>> GENERAL.bin #1326 id=0x2AA0A00D max=34 tags=-
-ID: 
+ID: Cari jaket Algie.
 >>> GENERAL.bin #1327 id=0x2AA99E8E max=41 tags=-
-ID: 
+ID: Kejahilan Besar Tersedia.
 >>> GENERAL.bin #1328 id=0x2AE37060 max=64 tags=~R1~
-ID: 
+ID: Tekan ~R1~ untuk melihat pakaian yang dibeli
 >>> GENERAL.bin #1329 id=0x2AF06EB3 max=73 tags=-
-ID: 
+ID: Kamu gagal mengantar paket tepat waktu.
 >>> GENERAL.bin #1330 id=0x2AFC1533 max=15 tags=-
-ID: 
+ID: Ruang Kelas
 >>> GENERAL.bin #1331 id=0x2B0A1295 max=8 tags=-
 ID: 
 >>> GENERAL.bin #1332 id=0x2B100E33 max=8 tags=-
 ID: 
 >>> GENERAL.bin #1333 id=0x2B118176 max=15 tags=-
-ID: 
+ID: Harga: ~$~
 >>> GENERAL.bin #1334 id=0x2B1579DC max=43 tags=~i~
-ID: 
+ID: ~i~ pos pemeriksaan tersisa
 >>> GENERAL.bin #1335 id=0x2B2944AA max=13 tags=-
-ID: 
+ID: Kayuhan 1
 >>> GENERAL.bin #1336 id=0x2B2944AB max=13 tags=-
-ID: 
+ID: Kayuhan 2
 >>> GENERAL.bin #1337 id=0x2B373E26 max=38 tags=-
-ID: 
+ID: Bonus Permintaan Maaf terbuka
 >>> GENERAL.bin #1338 id=0x2B373E27 max=36 tags=-
-ID: 
+ID: Bonus Sosial terbuka
 >>> GENERAL.bin #1339 id=0x2B373E28 max=38 tags=-
-ID: 
+ID: Bonus Permintaan Maaf terbuka
 >>> GENERAL.bin #1340 id=0x2B373E29 max=36 tags=-
-ID: 
+ID: Bonus Sosial terbuka
 >>> GENERAL.bin #1341 id=0x2B373E2A max=38 tags=-
-ID: 
+ID: Bonus Permintaan Maaf terbuka
 >>> GENERAL.bin #1342 id=0x2B4C993F max=22 tags=-
-ID: 
+ID: Pakaian Tinju
 >>> GENERAL.bin #1343 id=0x2B4F4F40 max=12 tags=-
 ID: 
 >>> GENERAL.bin #1344 id=0x2B5872DF max=13 tags=~t~
-ID: 
+ID: ~t~ Keluar
 >>> GENERAL.bin #1345 id=0x2B792C29 max=6 tags=-
-ID: 
+ID: Gratis
 >>> GENERAL.bin #1346 id=0x2B96AC0F max=24 tags=-
-ID: 
+ID: Sepatu Bot Lusuh
 >>> GENERAL.bin #1347 id=0x2B96AC10 max=17 tags=-
-ID: 
+ID: Sepatu Bot Kerja
 >>> GENERAL.bin #1348 id=0x2B96AC11 max=27 tags=-
-ID: 
+ID: Sepatu Bot Motor
 >>> GENERAL.bin #1349 id=0x2B96AC12 max=17 tags=-
-ID: 
+ID: Sepatu Bot Tentara
 >>> GENERAL.bin #1350 id=0x2BA25A5E max=26 tags=-
-ID: 
+ID: Ambil tisu toiletnya.
 >>> GENERAL.bin #1351 id=0x2BA9550A max=8 tags=-
 ID: 
 >>> GENERAL.bin #1352 id=0x2BD516A9 max=31 tags=-
-ID: 
+ID: Kemeja Flanel Lusuh
 >>> GENERAL.bin #1353 id=0x2BFE49E7 max=19 tags=-
-ID: 
+ID: Rapor
 >>> GENERAL.bin #1354 id=0x2C119E84 max=12 tags=-
-ID: 
+ID: Bingkai 1
 >>> GENERAL.bin #1355 id=0x2C119E85 max=12 tags=-
-ID: 
+ID: Bingkai 2
 >>> GENERAL.bin #1356 id=0x2C138E0D max=1 tags=-
 ID: 
 >>> GENERAL.bin #1357 id=0x2C138E0E max=1 tags=-
@@ -17274,179 +17274,179 @@ ID:
 >>> GENERAL.bin #1360 id=0x2C138E12 max=1 tags=-
 ID: 
 >>> GENERAL.bin #1361 id=0x2C1E8FAF max=26 tags=-
-ID: 
+ID: Sepatu Bot Ninja Merah
 >>> GENERAL.bin #1362 id=0x2C468023 max=24 tags=-
-ID: 
+ID: Kau bajingan!
 >>> GENERAL.bin #1363 id=0x2C54D066 max=26 tags=-
-ID: 
+ID: Sepatu Gulat
 >>> GENERAL.bin #1364 id=0x2C5B2128 max=22 tags=-
-ID: 
+ID: Fotografi 1
 >>> GENERAL.bin #1365 id=0x2C5B2129 max=22 tags=-
-ID: 
+ID: Fotografi 2
 >>> GENERAL.bin #1366 id=0x2C5B212A max=22 tags=-
-ID: 
+ID: Fotografi 3
 >>> GENERAL.bin #1367 id=0x2C5B212B max=22 tags=-
-ID: 
+ID: Fotografi 4
 >>> GENERAL.bin #1368 id=0x2C5B212C max=22 tags=-
-ID: 
+ID: Fotografi 5
 >>> GENERAL.bin #1369 id=0x2C6A4D9C max=34 tags=~i~
-ID: 
+ID: Semprot ~i~ tanda preppy.
 >>> GENERAL.bin #1370 id=0x2C76E2AB max=53 tags=-
-ID: 
+ID: Kembalikan anak hilang itu ke ayahnya.
 >>> GENERAL.bin #1371 id=0x2C7B2AFE max=38 tags=-
-ID: 
+ID: Kembali dengan fotonya.
 >>> GENERAL.bin #1372 id=0x2C7B3B42 max=180 tags=~L1~ ~n~ ~n~
-ID: 
+ID: Bidik dengan ~L1~ untuk membuka menu sosial.~n~ ~n~Menu itu muncul di sudut kanan bawah layar.
 >>> GENERAL.bin #1373 id=0x2C7B3B43 max=139 tags=~s_humil~ ~o~
-ID: 
+ID: Saat kamu melihat ~s_humil~ di menu sosial, tekan ~o~ untuk mempermalukan perundung itu.
 >>> GENERAL.bin #1374 id=0x2C7B3B44 max=102 tags=-
-ID: 
+ID: Kamu harus lebih dekat untuk mempermalukan lawanmu.
 >>> GENERAL.bin #1375 id=0x2C7B3B45 max=120 tags=~s_humil~
-ID: 
+ID: Kamu hanya bisa ~s_humil~  mempermalukan saat darah lawan rendah.
 >>> GENERAL.bin #1376 id=0x2C7B3B46 max=60 tags=~x~
-ID: 
+ID: Tekan ~x~ untuk melepaskan lawanmu.
 >>> GENERAL.bin #1377 id=0x2C845C7C max=43 tags=-
-ID: 
+ID: Jersey Bisbol Dark Side
 >>> GENERAL.bin #1378 id=0x2C845C7D max=17 tags=-
-ID: 
+ID: Kemeja Tiki
 >>> GENERAL.bin #1379 id=0x2C845C7E max=24 tags=-
-ID: 
+ID: Kemeja Hawaii
 >>> GENERAL.bin #1380 id=0x2C8AD481 max=6 tags=-
-ID: 
+ID: Tidak Ada
 >>> GENERAL.bin #1381 id=0x2C8D6585 max=15 tags=-
-ID: 
+ID: Foto Buruk
 >>> GENERAL.bin #1382 id=0x2C9224DF max=20 tags=~t~
-ID: 
+ID: ~t~ - kaki tiga
 >>> GENERAL.bin #1383 id=0x2CAAEC39 max=12 tags=-
 ID: 
 >>> GENERAL.bin #1384 id=0x2CCA13B6 max=29 tags=-
-ID: 
+ID: Sepatu Bot Ninja Hijau
 >>> GENERAL.bin #1385 id=0x2D047470 max=31 tags=~i~
-ID: 
+ID: Bunuh ~i~ tikus dermaga.
 >>> GENERAL.bin #1386 id=0x2D094C69 max=19 tags=-
-ID: 
+ID: Membuka Kunci
 >>> GENERAL.bin #1387 id=0x2D154B19 max=40 tags=-
-ID: 
+ID: Helm Viking terbuka.
 >>> GENERAL.bin #1388 id=0x2D2107A7 max=43 tags=-
-ID: 
+ID: Hopkins... Kemari!
 >>> GENERAL.bin #1389 id=0x2D243513 max=15 tags=-
-ID: 
+ID: Balapan Sepeda
 >>> GENERAL.bin #1390 id=0x2D2B1C31 max=67 tags=~t~ ~s~ ~s~ ~t~ ~s~
-ID: 
+ID: Tekan ~t~ lalu (~s~ ~s~ ~t~ ~s~)
 >>> GENERAL.bin #1391 id=0x2D5B99E3 max=33 tags=-
-ID: 
+ID: Potong Rumput: Taman 1
 >>> GENERAL.bin #1392 id=0x2D5B99E4 max=33 tags=-
-ID: 
+ID: Potong Rumput: Taman 2
 >>> GENERAL.bin #1393 id=0x2D5B99E5 max=33 tags=-
-ID: 
+ID: Potong Rumput: Taman 3
 >>> GENERAL.bin #1394 id=0x2D600EF5 max=62 tags=-
-ID: 
+ID: Taruh cokelat di loker Trevor.
 >>> GENERAL.bin #1395 id=0x2D714D0A max=12 tags=-
 ID: 
 >>> GENERAL.bin #1396 id=0x2D77D068 max=27 tags=-
-ID: 
+ID: Foto terkirim.
 >>> GENERAL.bin #1397 id=0x2D7AAE35 max=13 tags=~i~
-ID: 
+ID: ~i~ Unit
 >>> GENERAL.bin #1398 id=0x2D7DE77E max=34 tags=-
-ID: 
+ID: Potong Rumput: Rumah 1
 >>> GENERAL.bin #1399 id=0x2D7DE77F max=34 tags=-
-ID: 
+ID: Potong Rumput: Rumah 2
 >>> GENERAL.bin #1400 id=0x2D7DE780 max=34 tags=-
-ID: 
+ID: Potong Rumput: Rumah 3
 >>> GENERAL.bin #1401 id=0x2D84FC37 max=107 tags=~L1~
-ID: 
+ID: Dekati salah satu murid dan tahan ~L1~ untuk membidiknya.
 >>> GENERAL.bin #1402 id=0x2D84FC38 max=121 tags=~s~
-ID: 
+ID: Dekati dari belakang dan tekan ~s~ untuk menempelkan tulisan "Tendang Aku" di punggungnya.
 >>> GENERAL.bin #1403 id=0x2D918FB9 max=41 tags=-
-ID: 
+ID: Balon Air terbuka.
 >>> GENERAL.bin #1404 id=0x2DD62D03 max=24 tags=-
-ID: 
+ID: Rata-rata Nilai
 >>> GENERAL.bin #1405 id=0x2DEAADD3 max=15 tags=~x~
-ID: 
+ID: ~x~ HANTU
 >>> GENERAL.bin #1406 id=0x2DEB6893 max=1 tags=-
 ID: 
 >>> GENERAL.bin #1407 id=0x2DF7681A max=38 tags=-
-ID: 
+ID: Mencari Johnny Vincent
 >>> GENERAL.bin #1408 id=0x2E781759 max=36 tags=~o~
-ID: 
+ID: Tekan ~o~ untuk Lanjut
 >>> GENERAL.bin #1409 id=0x2EC5186E max=26 tags=~rstick~
-ID: 
+ID: ~rstick~ Putar
 >>> GENERAL.bin #1410 id=0x2ECD6BD2 max=24 tags=-
-ID: 
+ID: Inventaris Penuh
 >>> GENERAL.bin #1411 id=0x2ED65FF4 max=71 tags=-
-ID: 
+ID: Bawa Galloway ke pancuran supaya dia sadar!
 >>> GENERAL.bin #1412 id=0x2EF2F0B9 max=6 tags=-
 ID: 
 >>> GENERAL.bin #1413 id=0x2F0CA57F max=36 tags=~t~
-ID: 
+ID: ~t~ Pakai set kimia
 >>> GENERAL.bin #1414 id=0x2F0DEC37 max=12 tags=-
-ID: 
+ID: HEI --!
 >>> GENERAL.bin #1415 id=0x2F17DECD max=6 tags=-
 ID: 
 >>> GENERAL.bin #1416 id=0x2F36866F max=6 tags=-
 ID: 
 >>> GENERAL.bin #1417 id=0x2F3EC371 max=8 tags=-
-ID: 
+ID: Nerd
 >>> GENERAL.bin #1418 id=0x2F5BEBD9 max=15 tags=-
-ID: 
+ID: Buku Harian
 >>> GENERAL.bin #1419 id=0x2F6C2340 max=73 tags=-
-ID: 
+ID: Kamu tidak menimbulkan kerusakan. Coba lagi nanti.
 >>> GENERAL.bin #1420 id=0x2F70ABEB max=6 tags=-
-ID: 
+ID: +~$~
 >>> GENERAL.bin #1421 id=0x2F76B472 max=27 tags=-
-ID: 
+ID: Pendaftaran Balapan Sepeda
 >>> GENERAL.bin #1422 id=0x2F79BC47 max=10 tags=-
-ID: 
+ID: Tolong! 
 >>> GENERAL.bin #1423 id=0x2F79BC48 max=38 tags=-
-ID: 
+ID: Kembalikan bukuku!!
 >>> GENERAL.bin #1424 id=0x2F7A5AAE max=6 tags=-
 ID: 
 >>> GENERAL.bin #1425 id=0x2F7E0517 max=6 tags=-
 ID: 
 >>> GENERAL.bin #1426 id=0x2F91F1CD max=12 tags=~t~
-ID: 
+ID: ~t~ Pakai
 >>> GENERAL.bin #1427 id=0x2F9AEE6E max=33 tags=-
-ID: 
+ID: Juara 1!  Pemenang!
 >>> GENERAL.bin #1428 id=0x2F9B2ED8 max=15 tags=-
-ID: 
+ID: Juara 2
 >>> GENERAL.bin #1429 id=0x2F9B73ED max=15 tags=-
-ID: 
+ID: Juara 3
 >>> GENERAL.bin #1430 id=0x2F9BB800 max=15 tags=-
-ID: 
+ID: Juara 4
 >>> GENERAL.bin #1431 id=0x2F9BFB09 max=15 tags=-
-ID: 
+ID: Juara 5
 >>> GENERAL.bin #1432 id=0x2F9C3E12 max=15 tags=-
-ID: 
+ID: Juara 6
 >>> GENERAL.bin #1433 id=0x2FA0AF88 max=33 tags=-
-ID: 
+ID: Grand Prix - Balapan 1
 >>> GENERAL.bin #1434 id=0x2FA0AF89 max=33 tags=-
-ID: 
+ID: Grand Prix - Balapan 2
 >>> GENERAL.bin #1435 id=0x2FA0AF8A max=33 tags=-
-ID: 
+ID: Grand Prix - Balapan 3
 >>> GENERAL.bin #1436 id=0x2FA0AF8B max=33 tags=-
-ID: 
+ID: Grand Prix - Balapan 4
 >>> GENERAL.bin #1437 id=0x2FA0AF8C max=33 tags=-
-ID: 
+ID: Grand Prix - Balapan 5
 >>> GENERAL.bin #1438 id=0x2FA0AF8D max=33 tags=-
-ID: 
+ID: Grand Prix - Balapan 6
 >>> GENERAL.bin #1439 id=0x2FA0AF8E max=33 tags=-
-ID: 
+ID: Grand Prix - Balapan 7
 >>> GENERAL.bin #1440 id=0x2FA0AF8F max=33 tags=-
-ID: 
+ID: Grand Prix - Balapan 8
 >>> GENERAL.bin #1441 id=0x2FA0AF90 max=33 tags=-
-ID: 
+ID: Grand Prix - Balapan 9
 >>> GENERAL.bin #1442 id=0x2FC15C3F max=12 tags=-
 ID: 
 >>> GENERAL.bin #1443 id=0x2FC46CE3 max=6 tags=-
 ID: 
 >>> GENERAL.bin #1444 id=0x2FDB555F max=43 tags=-
-ID: 
+ID: Pendek Acak-acakan - Tembaga
 >>> GENERAL.bin #1445 id=0x2FDB5560 max=43 tags=-
-ID: 
+ID: Pendek Acak-acakan - Merah Kecokelatan
 >>> GENERAL.bin #1446 id=0x2FDB5561 max=46 tags=-
-ID: 
+ID: Pendek Acak-acakan - Cokelat Kemerahan
 >>> GENERAL.bin #1447 id=0x2FDB5562 max=48 tags=-
-ID: 
+ID: Pendek Acak-acakan - Cokelat
 >>> GENERAL.bin #1448 id=0x2FE68023 max=6 tags=-
 ID: 
 >>> GENERAL.bin #1449 id=0x3003910D max=6 tags=-
@@ -17458,13 +17458,13 @@ ID:
 >>> GENERAL.bin #1452 id=0x302B16C8 max=6 tags=-
 ID: 
 >>> GENERAL.bin #1453 id=0x30335B5A max=31 tags=-
-ID: 
+ID: Kamar Mandi Lantai 1
 >>> GENERAL.bin #1454 id=0x3036AF8C max=40 tags=-
-ID: 
+ID: Semua paket terkirim.
 >>> GENERAL.bin #1455 id=0x303DCB31 max=46 tags=-
-ID: 
+ID: Balapan ke semua pos pemeriksaan
 >>> GENERAL.bin #1456 id=0x303F7130 max=22 tags=~i~
-ID: 
+ID: Pukulan: ~i~ / 3
 >>> GENERAL.bin #1457 id=0x304C9E4F max=8 tags=-
 ID: 
 >>> GENERAL.bin #1458 id=0x306A7ADD max=6 tags=-
@@ -17476,31 +17476,31 @@ ID:
 >>> GENERAL.bin #1461 id=0x3091C22D max=6 tags=-
 ID: 
 >>> GENERAL.bin #1462 id=0x309F1A9D max=36 tags=~i~
-ID: 
+ID: ~i~ / 4 foto diambil.
 >>> GENERAL.bin #1463 id=0x30B5F9E9 max=34 tags=-
-ID: 
+ID: Kekerasan - Aparat
 >>> GENERAL.bin #1464 id=0x30C8626C max=71 tags=-
-ID: 
+ID: Kau bisa tenang sekarang. Lefty menjagamu.
 >>> GENERAL.bin #1465 id=0x30D2DDE4 max=15 tags=~a~ ~a~
-ID: 
+ID: ~a~ : ~a~
 >>> GENERAL.bin #1466 id=0x30F418FB max=22 tags=-
-ID: 
+ID: Lab Kimia
 >>> GENERAL.bin #1467 id=0x31106A3E max=6 tags=-
-ID: 
+ID: Band
 >>> GENERAL.bin #1468 id=0x3116A818 max=26 tags=-
-ID: 
+ID: Kekerasan Senjata
 >>> GENERAL.bin #1469 id=0x31170B0B max=6 tags=-
 ID: 
 >>> GENERAL.bin #1470 id=0x311AEEDF max=6 tags=-
 ID: 
 >>> GENERAL.bin #1471 id=0x312CFBD7 max=41 tags=-
-ID: 
+ID: Ambil foto seorang pembuat graffiti.
 >>> GENERAL.bin #1472 id=0x312DC1AE max=53 tags=-
-ID: 
+ID: Para Jock sekarang menjadi temanmu.
 >>> GENERAL.bin #1473 id=0x3134888C max=17 tags=-
-ID: 
+ID: Klub Catur
 >>> GENERAL.bin #1474 id=0x31375856 max=43 tags=~dleft~ ~dright~
-ID: 
+ID: ~dleft~ ~dright~ Arahkan
 >>> GENERAL.bin #1475 id=0x313A1804 max=6 tags=-
 ID: 
 >>> GENERAL.bin #1476 id=0x313A1A1B max=6 tags=-
@@ -17508,199 +17508,199 @@ ID:
 >>> GENERAL.bin #1477 id=0x313CBD9D max=6 tags=-
 ID: 
 >>> GENERAL.bin #1478 id=0x3159726F max=17 tags=-
-ID: 
+ID: Klub Drama
 >>> GENERAL.bin #1479 id=0x31673587 max=10 tags=-
-ID: 
+ID: Midway
 >>> GENERAL.bin #1480 id=0x316751F2 max=20 tags=-
-ID: 
+ID: Lindungi Bucky
 >>> GENERAL.bin #1481 id=0x316D3D75 max=99 tags=-
-ID: 
+ID: Jangan cari masalah, bocah. Lain kali aku tidak akan selembut ini.
 >>> GENERAL.bin #1482 id=0x3177D94E max=17 tags=-
-ID: 
+ID: Rumah Preppy
 >>> GENERAL.bin #1483 id=0x319D4BBB max=22 tags=-
-ID: 
+ID: Tim Sepak Bola
 >>> GENERAL.bin #1484 id=0x319F2D20 max=6 tags=-
 ID: 
 >>> GENERAL.bin #1485 id=0x31AAD74A max=27 tags=-
-ID: 
+ID: Asrama putri kena.
 >>> GENERAL.bin #1486 id=0x31BD7D79 max=41 tags=-
-ID: 
+ID: Tim Hoki Lapangan Putri
 >>> GENERAL.bin #1487 id=0x31BEB23A max=34 tags=~x~ ~n~ ~t~
-ID: 
+ID: ~x~ Mulai~n~~t~ Keluar
 >>> GENERAL.bin #1488 id=0x31C4E45D max=22 tags=-
-ID: 
+ID: Cinta dan Benci
 >>> GENERAL.bin #1489 id=0x31C783F8 max=19 tags=-
-ID: 
+ID: Helm Sepeda
 >>> GENERAL.bin #1490 id=0x31CB651F max=102 tags=-
-ID: 
+ID: Kamu perlu cat lebih banyak. Kamu bisa membelinya di toko kelontong.
 >>> GENERAL.bin #1491 id=0x31FBE691 max=31 tags=-
-ID: 
+ID: Paket Terkirim.
 >>> GENERAL.bin #1492 id=0x320725AA max=6 tags=-
 ID: 
 >>> GENERAL.bin #1493 id=0x321263B0 max=8 tags=-
 ID: 
 >>> GENERAL.bin #1494 id=0x32164D03 max=36 tags=~i~
-ID: 
+ID: Kamu membuat tanda di ~i~ titik.
 >>> GENERAL.bin #1495 id=0x321C0C6B max=24 tags=-
-ID: 
+ID: Foto diambil.
 >>> GENERAL.bin #1496 id=0x32482BAE max=31 tags=-
-ID: 
+ID: Api dipadamkan.
 >>> GENERAL.bin #1497 id=0x32578ECA max=12 tags=-
-ID: 
+ID: Kabur 
 >>> GENERAL.bin #1498 id=0x326FBE63 max=8 tags=-
-ID: 
+ID: TANTANGAN
 >>> GENERAL.bin #1499 id=0x327188C1 max=8 tags=-
-ID: 
+ID: Hari 1
 >>> GENERAL.bin #1500 id=0x327188C2 max=8 tags=-
-ID: 
+ID: Hari 2
 >>> GENERAL.bin #1501 id=0x327188C3 max=8 tags=-
-ID: 
+ID: Hari 3
 >>> GENERAL.bin #1502 id=0x327383F1 max=13 tags=-
-ID: 
+ID: Telur-telurnya
 >>> GENERAL.bin #1503 id=0x3281D3E4 max=62 tags=-
-ID: 
+ID: Ini peringatan terakhirmu, Hopkins.
 >>> GENERAL.bin #1504 id=0x328ACF25 max=26 tags=-
-ID: 
+ID: Klub Bengkel Logam
 >>> GENERAL.bin #1505 id=0x32956892 max=31 tags=-
-ID: 
+ID: Bola Dodge vs Preppy
 >>> GENERAL.bin #1506 id=0x32956893 max=36 tags=-
-ID: 
+ID: Bola Dodge vs Greaser
 >>> GENERAL.bin #1507 id=0x32956894 max=31 tags=-
-ID: 
+ID: Bola Dodge vs Jock
 >>> GENERAL.bin #1508 id=0x32956895 max=34 tags=-
-ID: 
+ID: Bola Dodge vs Townie
 >>> GENERAL.bin #1509 id=0x32956896 max=33 tags=-
-ID: 
+ID: Bola Dodge vs acak
 >>> GENERAL.bin #1510 id=0x32A19F94 max=50 tags=~i~
-ID: 
+ID: Lempar bola salju ke ~i~ orang.
 >>> GENERAL.bin #1511 id=0x32B960CF max=19 tags=-
-ID: 
+ID: Tikus terbunuh.
 >>> GENERAL.bin #1512 id=0x32C16214 max=64 tags=-
-ID: 
+ID: Telurmu habis. Coba lagi nanti.
 >>> GENERAL.bin #1513 id=0x32C33B9F max=33 tags=-
-ID: 
+ID: Topi Bodoh terbuka.
 >>> GENERAL.bin #1514 id=0x32D8633D max=34 tags=~t~
-ID: 
+ID: ~t~ Beli pakaian
 >>> GENERAL.bin #1515 id=0x32E66A1C max=15 tags=-
-ID: 
+ID: Hollywood
 >>> GENERAL.bin #1516 id=0x32E9150B max=22 tags=~i~
-ID: 
+ID: Pukulan: ~i~ / 3
 >>> GENERAL.bin #1517 id=0x32F1A3A1 max=80 tags=-
-ID: 
+ID: Kamu gagal memasukkan siapa pun ke tong sampah.
 >>> GENERAL.bin #1518 id=0x33014E90 max=20 tags=-
-ID: 
+ID: TOKO SEKOLAH
 >>> GENERAL.bin #1519 id=0x3305A5EC max=20 tags=-
-ID: 
+ID: Mobil dihancurkan.
 >>> GENERAL.bin #1520 id=0x333652A9 max=24 tags=-
-ID: 
+ID: Tim Gulat
 >>> GENERAL.bin #1521 id=0x333D71A7 max=45 tags=-
-ID: 
+ID: Pakaian Makanan Cepat Saji terbuka.
 >>> GENERAL.bin #1522 id=0x335D51C9 max=15 tags=-
-ID: 
+ID: Tim Renang
 >>> GENERAL.bin #1523 id=0x335DF7A3 max=26 tags=-
-ID: 
+ID: Pengantaran Selesai
 >>> GENERAL.bin #1524 id=0x336610AC max=6 tags=-
-ID: 
+ID: Lift
 >>> GENERAL.bin #1525 id=0x33783DF7 max=13 tags=~t~
-ID: 
+ID: ~t~ Buka
 >>> GENERAL.bin #1526 id=0x337AE4A0 max=13 tags=-
-ID: 
+ID: Guru
 >>> GENERAL.bin #1527 id=0x337ED7CB max=38 tags=-
-ID: 
+ID: Reputasi per Kelompok:
 >>> GENERAL.bin #1528 id=0x3382C7FA max=69 tags=-
-ID: 
+ID: Kenakan seragam gym untuk mengikuti kelas.
 >>> GENERAL.bin #1529 id=0x338781CD max=22 tags=-
-ID: 
+ID: Poin Pelanggaran +
 >>> GENERAL.bin #1530 id=0x338C0CE8 max=36 tags=~right~ ~left~
-ID: 
+ID: ~right~        ~left~
 >>> GENERAL.bin #1531 id=0x338D8D79 max=17 tags=-
-ID: 
+ID: Pemukul
 >>> GENERAL.bin #1532 id=0x33900807 max=17 tags=-
-ID: 
+ID: Bom Bau
 >>> GENERAL.bin #1533 id=0x33949596 max=85 tags=~dright~
-ID: 
+ID: Tekan ~dright~ untuk menggulir tugas yang tersedia.
 >>> GENERAL.bin #1534 id=0x33949597 max=88 tags=~dleft~
-ID: 
+ID: Tekan ~dleft~ untuk melihat kelas yang tersedia saat ini.
 >>> GENERAL.bin #1535 id=0x33AC7817 max=10 tags=-
 ID: 
 >>> GENERAL.bin #1536 id=0x33AF2560 max=19 tags=-
 ID: 
 >>> GENERAL.bin #1537 id=0x33B44433 max=26 tags=-
-ID: 
+ID: Menerobos Masuk
 >>> GENERAL.bin #1538 id=0x33C0A1D3 max=15 tags=-
-ID: 
+ID: Sepatu Gym
 >>> GENERAL.bin #1539 id=0x33C0A1D4 max=29 tags=-
-ID: 
+ID: Sepatu Formal Murah
 >>> GENERAL.bin #1540 id=0x33D3BCF8 max=17 tags=-
-ID: 
+ID: Kamu Gagal
 >>> GENERAL.bin #1541 id=0x33D6B4EE max=24 tags=-
-ID: 
+ID: Tanda nerd kecil
 >>> GENERAL.bin #1542 id=0x33F2721F max=6 tags=-
-ID: 
+ID: Dorong
 >>> GENERAL.bin #1543 id=0x33F9993F max=24 tags=-
-ID: 
+ID: Oi, bocah kecil!
 >>> GENERAL.bin #1544 id=0x340B7E64 max=45 tags=-
-ID: 
+ID: Kamu tidak membuat satu pun Bully KO.
 >>> GENERAL.bin #1545 id=0x3433EE22 max=15 tags=~t~
-ID: 
+ID: ~t~ Pergi
 >>> GENERAL.bin #1546 id=0x3434554B max=20 tags=-
-ID: 
+ID: Kunci Terbuka.
 >>> GENERAL.bin #1547 id=0x343A61A5 max=10 tags=-
 ID: 
 >>> GENERAL.bin #1548 id=0x343D3950 max=31 tags=-
-ID: 
+ID: Anak hilang dikembalikan.
 >>> GENERAL.bin #1549 id=0x345EF837 max=52 tags=-
-ID: 
+ID: Ugh... Aku merasa tidak enak badan.
 >>> GENERAL.bin #1550 id=0x348BA3CB max=62 tags=-
-ID: 
+ID: Ambil tisu toilet dari gudang petugas.
 >>> GENERAL.bin #1551 id=0x348C67D7 max=31 tags=-
-ID: 
+ID: Paket terkirim.
 >>> GENERAL.bin #1552 id=0x34AE22D1 max=53 tags=~t~ ~cent~
-ID: 
+ID: ~t~ Ramalan, hanya 25~cent~!
 >>> GENERAL.bin #1553 id=0x34C13457 max=13 tags=-
-ID: 
+ID: Perkelahian
 >>> GENERAL.bin #1554 id=0x34ED9666 max=8 tags=-
 ID: 
 >>> GENERAL.bin #1555 id=0x3505CCAC max=128 tags=-
-ID: 
+ID: Kamu tidak memakai helm. Kalau polisi melihatmu, kamu akan kena masalah.
 >>> GENERAL.bin #1556 id=0x3505CCAD max=113 tags=-
-ID: 
+ID: Cari helm dan pakailah saat naik moped agar tidak kena masalah.
 >>> GENERAL.bin #1557 id=0x351DEB0E max=22 tags=-
-ID: 
+ID: Membunyikan Alarm
 >>> GENERAL.bin #1558 id=0x352ACA2B max=17 tags=-
-ID: 
+ID: Kamu Lulus
 >>> GENERAL.bin #1559 id=0x3546C106 max=142 tags=-
-ID: 
+ID: Peringatan!  Fitur ini memerlukan perangkat keras yang kompatibel dengan DTS.  Lanjutkan?
 >>> GENERAL.bin #1560 id=0x35470395 max=293 tags=-
-ID: 
+ID: Peringatan!  Simpanan ini disetel untuk memakai DTS.  Ini memerlukan perangkat keras yang kompatibel dengan DTS.  Pilih apakah kamu ingin melanjutkan dengan DTS atau keluaran STEREO.
 >>> GENERAL.bin #1561 id=0x354D5765 max=15 tags=~t~
-ID: 
+ID: ~t~ Bersihkan
 >>> GENERAL.bin #1562 id=0x354E69A1 max=15 tags=~t~
-ID: 
+ID: ~t~ Panjat
 >>> GENERAL.bin #1563 id=0x354FFEEC max=15 tags=~t~
-ID: 
+ID: ~t~ Tutup
 >>> GENERAL.bin #1564 id=0x35711FE8 max=113 tags=~L1~ ~x~
-ID: 
+ID: Kamu membuatnya kesal. Tahan ~L1~ dan tekan ~x~ untuk ~s-sorry~ meminta maaf.
 >>> GENERAL.bin #1565 id=0x35882486 max=19 tags=-
-ID: 
+ID: Celana Pendek Sepeda
 >>> GENERAL.bin #1566 id=0x35B65C8B max=24 tags=~t~
-ID: 
+ID: ~t~ Baca komik
 >>> GENERAL.bin #1567 id=0x35D770A8 max=60 tags=-
-ID: 
+ID: Tenang, kawan... Aku pergi.
 >>> GENERAL.bin #1568 id=0x35E3C496 max=20 tags=-
-ID: 
+ID: Sarung Tinju
 >>> GENERAL.bin #1569 id=0x35E3C49C max=20 tags=-
-ID: 
+ID: Sarung Tinju
 >>> GENERAL.bin #1570 id=0x36236CDA max=19 tags=-
-ID: 
+ID: Peringkat Terakhir!
 >>> GENERAL.bin #1571 id=0x36751F28 max=36 tags=-
-ID: 
+ID: kentang bermuatan super
 >>> GENERAL.bin #1572 id=0x36CB25F0 max=156 tags=-
-ID: 
+ID: Saat kamu pingsan, tugasmu gagal dan kamu dibawa ke fasilitas medis terdekat.
 >>> GENERAL.bin #1573 id=0x36CB25F1 max=125 tags=-
-ID: 
+ID: Setelah pingsan, kamu akan mulai di fasilitas medis terdekat.
 >>> GENERAL.bin #1574 id=0x36CB25F2 max=118 tags=-
-ID: 
+ID: Pingsan di asrama putra akan membuatmu mulai lagi di kamarmu.
 >>> GENERAL.bin #1575 id=0x36D2A27D max=12 tags=~i~
 ID: 
 >>> GENERAL.bin #1576 id=0x36D2EE3E max=12 tags=~i~
@@ -17722,1165 +17722,1165 @@ ID:
 >>> GENERAL.bin #1584 id=0x36FC4088 max=5 tags=~x~
 ID: 
 >>> GENERAL.bin #1585 id=0x370D4032 max=26 tags=-
-ID: 
+ID: Waaah! <menangis>
 >>> GENERAL.bin #1586 id=0x373D16A1 max=64 tags=-
-ID: 
+ID: Telurmu habis. Coba lagi nanti.
 >>> GENERAL.bin #1587 id=0x373DA40C max=31 tags=-
-ID: 
+ID: Hollywood - Tembaga
 >>> GENERAL.bin #1588 id=0x373DA40D max=31 tags=-
-ID: 
+ID: Hollywood - Merah Kecokelatan
 >>> GENERAL.bin #1589 id=0x373DA40E max=34 tags=-
-ID: 
+ID: Hollywood - Cokelat Kemerahan
 >>> GENERAL.bin #1590 id=0x373DA40F max=36 tags=-
-ID: 
+ID: Hollywood - Cokelat
 >>> GENERAL.bin #1591 id=0x37513789 max=19 tags=-
 ID: 
 >>> GENERAL.bin #1592 id=0x375CECD2 max=20 tags=-
-ID: 
+ID: Stok Habis
 >>> GENERAL.bin #1593 id=0x375E4853 max=10 tags=-
-ID: 
+ID: TERTANGKAP
 >>> GENERAL.bin #1594 id=0x376530E2 max=29 tags=~i~
-ID: 
+ID: Bully KO: ~i~
 >>> GENERAL.bin #1595 id=0x3771BA9A max=19 tags=~t~
-ID: 
+ID: ~t~Serangan Balik
 >>> GENERAL.bin #1596 id=0x3772002F max=24 tags=-
-ID: 
+ID: Pengambilan Sampah
 >>> GENERAL.bin #1597 id=0x37873707 max=50 tags=~o~
-ID: 
+ID: Tekan ~o~ agar bola tetap di atas
 >>> GENERAL.bin #1598 id=0x378FA36C max=177 tags=-
-ID: 
+ID: Hopkins.  Kau lulus kelasku.  Kembalilah kapan pun kau ingin mengajari para cengeng ini sedikit pelajaran.
 >>> GENERAL.bin #1599 id=0x378FE6FD max=45 tags=-
-ID: 
+ID: Ini yang kau cari?
 >>> GENERAL.bin #1600 id=0x37902B0A max=41 tags=-
-ID: 
+ID: Terima kasih bantuannya, bocah.
 >>> GENERAL.bin #1601 id=0x37906C89 max=53 tags=-
-ID: 
+ID: Jaketkuuuuuu!  Mereka mengambilnya.
 >>> GENERAL.bin #1602 id=0x3790AF12 max=160 tags=-
-ID: 
+ID: Sebaiknya kau tidak ikut balapan jalan yang berbahaya.  Kudengar banyak yang begitu.
 >>> GENERAL.bin #1603 id=0x3790B016 max=156 tags=-
-ID: 
+ID: Dengan Russell sudah tenang, wajar aku mengira masalahku di Bullworth sudah selesai
 >>> GENERAL.bin #1604 id=0x3791339B max=120 tags=-
-ID: 
+ID: Temui prefek hukuman.  Mungkin dia bisa memperbaiki sikapmu.
 >>> GENERAL.bin #1605 id=0x379134A3 max=69 tags=-
-ID: 
+ID: "Kumohon, hanya kau harapanku satu-satunya."
 >>> GENERAL.bin #1606 id=0x379135A9 max=88 tags=-
-ID: 
+ID: Aku tidak ingin melihatmu kembali ke sini, dengan alasan apa pun.
 >>> GENERAL.bin #1607 id=0x379137AD max=222 tags=-
-ID: 
+ID: Aku tidak paham kenapa kau harus berkelahi dengan teman Johnny Vincent.  Kalian tampak begitu mirip.  Apa karena gadis itu... siapa namanya?
 >>> GENERAL.bin #1608 id=0x37A8396D max=125 tags=~R1~
-ID: 
+ID: Pakai kelerengmu dan tekan ~R1~ untuk melemparkannya ke lapangan sepak bola.
 >>> GENERAL.bin #1609 id=0x37B1F087 max=203 tags=-
-ID: 
+ID: Kau akan menghormati Harrington muda dan rekan-rekannya.  Keluarga Harrington  sudah menjadi pria Bullworth yang baik selama beberapa generasi.
 >>> GENERAL.bin #1610 id=0x37B27612 max=97 tags=-
-ID: 
+ID: Aku ingin kau memotret semua pembuat graffiti kotor itu.
 >>> GENERAL.bin #1611 id=0x37B279AA max=83 tags=-
-ID: 
+ID: Ini satu-satunya peringatanmu.  Jangan rusak lagi.
 >>> GENERAL.bin #1612 id=0x37B2B817 max=69 tags=-
-ID: 
+ID: Aku akan menyita perlengkapan berandal ini.
 >>> GENERAL.bin #1613 id=0x37B2B818 max=102 tags=-
-ID: 
+ID: Kau tampaknya sedang menuju vonis atas penyerangan.
 >>> GENERAL.bin #1614 id=0x37B2BA24 max=146 tags=-
-ID: 
+ID: Kalau kau bisa membatasi melukismu di kelas seni dan bukan di dinding, aku akan sangat berterima kasih.
 >>> GENERAL.bin #1615 id=0x37B2FC2B max=158 tags=-
-ID: 
+ID: Benarkah kau murid terbaik dalam memasukkan orang ke loker di Akademi ini?  Aku tidak yakin percaya.
 >>> GENERAL.bin #1616 id=0x37B34036 max=88 tags=-
-ID: 
+ID: Kuharap ini kunjungan kecil terakhirmu, Hopkins.
 >>> GENERAL.bin #1617 id=0x37B382BA max=102 tags=-
-ID: 
+ID: Lindungi meriam kentang!  Jangan biarkan dia mengarahkannya ke pintu!
 >>> GENERAL.bin #1618 id=0x37B3C6CC max=130 tags=-
-ID: 
+ID: Seorang Bullworth sepatutnya menjauhi sampah seperti anak-anak lokal itu.
 >>> GENERAL.bin #1619 id=0x37B3C8D6 max=160 tags=-
-ID: 
+ID: Jimmy... kekerasan bukan cara yang pantas untuk menyalurkan kekecewaanmu tentang ibumu.
 >>> GENERAL.bin #1620 id=0x37B407C9 max=86 tags=-
-ID: 
+ID: Membuat murid menangis bukan hal yang lucu, Hopkins.
 >>> GENERAL.bin #1621 id=0x37B408D1 max=170 tags=-
-ID: 
+ID: Ada tikus di mana-mana di gedung itu.  Sungguh sayang.  Maukah kau mengurusnya?
 >>> GENERAL.bin #1622 id=0x37B40956 max=53 tags=-
-ID: 
+ID: Ikuti aku, akan kucarikan atap untukmu.
 >>> GENERAL.bin #1623 id=0x37B40ADA max=135 tags=-
-ID: 
+ID: Nilai fotografimu buruk.  Jimmy... apa gunamu?  Ada?
 >>> GENERAL.bin #1624 id=0x37B44A4B max=130 tags=-
-ID: 
+ID: Bagaimana menurutmu sejauh ini, James?  Ini baru permulaan... muahahaha!
 >>> GENERAL.bin #1625 id=0x37B44B50 max=34 tags=-
-ID: 
+ID: Keren, Jimmy.  Terima kasih.
 >>> GENERAL.bin #1626 id=0x37C48C0F max=19 tags=-
-ID: 
+ID: Sepatu Badut
 >>> GENERAL.bin #1627 id=0x37D48024 max=90 tags=-
-ID: 
+ID: Kau harus menghentikan semua perkelahian yang kau lakukan.
 >>> GENERAL.bin #1628 id=0x37D482B0 max=99 tags=-
-ID: 
+ID: Kau tampak seperti anak baik... maukah kau mengeluarkanku dari sini?
 >>> GENERAL.bin #1629 id=0x37D4C63F max=74 tags=-
-ID: 
+ID: Semua perkelahian ini harus berhenti.
 >>> GENERAL.bin #1630 id=0x37D5905D max=104 tags=-
-ID: 
+ID: Kau pikir ini ide bagus untuk membuat ulah, Hopkins?  Saat ini?
 >>> GENERAL.bin #1631 id=0x37D654E1 max=114 tags=-
-ID: 
+ID: Aku tidak suka menyita barang, tapi kau tidak memberiku pilihan.
 >>> GENERAL.bin #1632 id=0x37D6996E max=154 tags=-
-ID: 
+ID: Vandalisme, perusakan, tidak hormat... kau akan masuk sekolah reformasi kalau tidak berubah.
 >>> GENERAL.bin #1633 id=0x37D7F5ED max=36 tags=-
-ID: 
+ID: Bentrok di Pabrik
 >>> GENERAL.bin #1634 id=0x37E52915 max=22 tags=-
-ID: 
+ID: Kencan di Karnival
 >>> GENERAL.bin #1635 id=0x37EACF0E max=15 tags=-
-ID: 
+ID: Bantu Gary
 >>> GENERAL.bin #1636 id=0x37F6D04C max=102 tags=-
-ID: 
+ID: Yah... siapa lagi kalau bukan James Hopkins muda.  Kena masalah lagi.
 >>> GENERAL.bin #1637 id=0x37F6D1D4 max=226 tags=-
-ID: 
+ID: Maksudku, aku tidak ingin bilang kita akan hidup bahagia selamanya atau semacam itu, tapi hidup pasti akan jadi lebih mudah
 >>> GENERAL.bin #1638 id=0x37F710CC max=123 tags=-
-ID: 
+ID: Kau pikir sangat lucu membunyikan alarm kebakaran, ya?
 >>> GENERAL.bin #1639 id=0x37F757EB max=114 tags=-
-ID: 
+ID: Dilaporkan bahwa kau melempar koran ke orang-orang.
 >>> GENERAL.bin #1640 id=0x37F79AF2 max=163 tags=-
-ID: 
+ID: Berkelahi dengan sampah sekolah?  Aku tidak terkejut, hanya kecewa, Jimmy.
 >>> GENERAL.bin #1641 id=0x37F86281 max=128 tags=-
-ID: 
+ID: Aku harus mengeluarkan temanku dari kelas, dia harus membantuku dengan pekerjaan rumah.
 >>> GENERAL.bin #1642 id=0x37F8630B max=120 tags=-
-ID: 
+ID: Kau tercatat karena vandalisme dan perusakan yang merajalela.  Mengesankan. 
 >>> GENERAL.bin #1643 id=0x37F8A27D max=208 tags=-
-ID: 
+ID: Seseorang menyalakan api kecil di mana-mana.  Padamkan, mau?  Aku perlu makan sesuatu.
 >>> GENERAL.bin #1644 id=0x37F8A589 max=118 tags=-
-ID: 
+ID: Tampaknya kau terlalu bodoh untuk berbicara dalam bahasa ibumu dengan benar.
 >>> GENERAL.bin #1645 id=0x37F8E790 max=86 tags=-
-ID: 
+ID: Catatan kejahatanmu makin panjang tiap menit.
 >>> GENERAL.bin #1646 id=0x3801E2A2 max=64 tags=~i~
-ID: 
+ID: Masukkan ~i~ murid ke tong sampah.
 >>> GENERAL.bin #1647 id=0x380B15D1 max=20 tags=~i~
-ID: 
+ID: Korban: ~i~
 >>> GENERAL.bin #1648 id=0x3818D9D9 max=95 tags=-
-ID: 
+ID: Bentrok dengan para prefek lagi?  Kapan kau akan belajar?
 >>> GENERAL.bin #1649 id=0x3819A16D max=48 tags=-
-ID: 
+ID: Terima kasih banyak, anak muda.
 >>> GENERAL.bin #1650 id=0x3819A480 max=33 tags=-
-ID: 
+ID: Oh, itu menjijikkan sekali!
 >>> GENERAL.bin #1651 id=0x381A6A03 max=133 tags=-
-ID: 
+ID: Aku terus mendengar namamu dikaitkan dengan perbuatan buruk, Jimmy.  Aku tidak suka.
 >>> GENERAL.bin #1652 id=0x381AB0A4 max=55 tags=-
-ID: 
+ID: Anjingku hilang, maukah kau membantuku?
 >>> GENERAL.bin #1653 id=0x381B33A6 max=38 tags=-
-ID: 
+ID: Hopkins.  Kau tamat.
 >>> GENERAL.bin #1654 id=0x381B3636 max=50 tags=-
-ID: 
+ID: Bisakah kau mencarikan anjingku?
 >>> GENERAL.bin #1655 id=0x381B373B max=149 tags=-
-ID: 
+ID: Petugas kesehatan jiwa harus didatangkan untuk mengendalikanmu?  Keterlaluan.
 >>> GENERAL.bin #1656 id=0x3828E715 max=19 tags=-
-ID: 
+ID: Tanda Nerd
 >>> GENERAL.bin #1657 id=0x382DD8E9 max=12 tags=-
-ID: 
+ID: Kamu Menang
 >>> GENERAL.bin #1658 id=0x383B26F6 max=149 tags=-
-ID: 
+ID: Kau harus menyingkirkan antena parabola itu untukku... kabel lebih bagus, kau tahu?
 >>> GENERAL.bin #1659 id=0x383BAD87 max=100 tags=-
-ID: 
+ID: Jadi inilah aku, di sekolah yang mungkin terburuk di negeri ini,
 >>> GENERAL.bin #1660 id=0x383BEE87 max=146 tags=-
-ID: 
+ID: Gedung tempatku tinggal baru saja dinyatakan tidak layak.  Semua orang di jalanan.  Mengerikan.
 >>> GENERAL.bin #1661 id=0x383BF114 max=104 tags=-
-ID: 
+ID: Hancurkan antena itu untukku dan kau akan kuberi imbalan.
 >>> GENERAL.bin #1662 id=0x383BF29F max=149 tags=-
-ID: 
+ID: Kuduga kau terlalu sibuk mencoba mencuri minuman Mr. Galloway sampai tidak memperhatikan?
 >>> GENERAL.bin #1663 id=0x383C7934 max=41 tags=-
-ID: 
+ID: Jangan lewat jalur yang salah!
 >>> GENERAL.bin #1664 id=0x383CBB37 max=74 tags=-
-ID: 
+ID: Hei!  Kau sedang mencari radio, bukan?
 >>> GENERAL.bin #1665 id=0x383CBC3A max=166 tags=-
-ID: 
+ID: Kuyakin ada harta di pulau-pulau dekat kapal bajak laut itu.  Kenapa tidak kau periksa?
 >>> GENERAL.bin #1666 id=0x383CFD35 max=60 tags=-
-ID: 
+ID: Jimmy, jangan jadi bocah nakal.  Pakai.
 >>> GENERAL.bin #1667 id=0x383CFE41 max=140 tags=-
-ID: 
+ID: Kukira kau akan bagus di kelas gulat, mengingat kesukaanmu pada kekerasan.  Ternyata tidak.
 >>> GENERAL.bin #1668 id=0x383D8139 max=158 tags=-
-ID: 
+ID: Pernah ke kapal bajak laut yang tenggelam?  Kuyakin ada sesuatu yang keren di sana.
 >>> GENERAL.bin #1669 id=0x383D81C3 max=248 tags=-
-ID: 
+ID: Kusarankan jangan terlalu sering bentrok dengan Johnny Vincent dan teman-temannya.  Suatu hari mereka bisa jadi rekan kerjamu di pekerjaan rendahan entah di mana.
 >>> GENERAL.bin #1670 id=0x383D834D max=67 tags=-
-ID: 
+ID: Sedikit latihan untukmu, eh Hopkins?
 >>> GENERAL.bin #1671 id=0x383D8557 max=116 tags=-
-ID: 
+ID: Begadang terlalu malam diketahui menyebabkan agresi dan perilaku buruk.
 >>> GENERAL.bin #1672 id=0x38404873 max=53 tags=-
-ID: 
+ID: Kamera digital yang sedikit terpakai.
 >>> GENERAL.bin #1673 id=0x3842C4A4 max=13 tags=-
-ID: 
+ID: BUKA KUNCI
 >>> GENERAL.bin #1674 id=0x3847DF3E max=22 tags=-
-ID: 
+ID: Celana Pendek Sekolah
 >>> GENERAL.bin #1675 id=0x3847DF41 max=46 tags=-
-ID: 
+ID: Celana Pendek Gym Bullworth - Biru
 >>> GENERAL.bin #1676 id=0x3847DF42 max=48 tags=-
-ID: 
+ID: Celana Pendek Gym Bullworth - Putih
 >>> GENERAL.bin #1677 id=0x3847DF43 max=45 tags=-
-ID: 
+ID: Celana Pendek Gym Bullworth - Merah
 >>> GENERAL.bin #1678 id=0x385DB717 max=74 tags=-
-ID: 
+ID: Terima kasih, jagoan, kau anak baik, tahu!
 >>> GENERAL.bin #1679 id=0x385DBAAA max=93 tags=-
-ID: 
+ID: Mereka terus mencuri.  Apa mereka tidak punya rasa hormat?
 >>> GENERAL.bin #1680 id=0x385E8344 max=160 tags=-
-ID: 
+ID: Aku ingin kau memakai kameramu untuk memotret berandal graffiti tak berguna itu.
 >>> GENERAL.bin #1681 id=0x385EC6CF max=196 tags=-
-ID: 
+ID: Mr Hopkins, menurutku beberapa perbuatan baik akan sangat menolongmu.  Temui prefek hukuman.
 >>> GENERAL.bin #1682 id=0x385F49CF max=80 tags=-
-ID: 
+ID: Kau mencuri sepeda? Apa selanjutnya, mobil?
 >>> GENERAL.bin #1683 id=0x385FCE55 max=33 tags=-
-ID: 
+ID: Sekop bagus, pecundang!
 >>> GENERAL.bin #1684 id=0x385FD062 max=78 tags=-
-ID: 
+ID: Kemampuan mengendalikan agresimu tidak akan menyelamatkanmu, Hopkins!
 >>> GENERAL.bin #1685 id=0x385FD2F5 max=88 tags=-
-ID: 
+ID: Aku belum mengerjakan pekerjaan rumah lagi, maukah kau membantuku?
 >>> GENERAL.bin #1686 id=0x387FC3AD max=99 tags=-
-ID: 
+ID: Jangan. Lawan. Para. Prefek.  Jelas?
 >>> GENERAL.bin #1687 id=0x387FC4B9 max=116 tags=-
-ID: 
+ID: Tidak menghormati guru tidak akan menguntungkanmu di Bullworth, anak muda.
 >>> GENERAL.bin #1688 id=0x3880063C max=90 tags=-
-ID: 
+ID: Kulihat tim sepak bola harus menjagamu tetap tertib.
 >>> GENERAL.bin #1689 id=0x38800841 max=53 tags=-
-ID: 
+ID: Kostummu, Jimmy.  Pakai.
 >>> GENERAL.bin #1690 id=0x388049C0 max=158 tags=-
-ID: 
+ID: Ayo bersenang-senang dengan balon air ini.  Lihat berapa orang yang bisa kau kena, oke?
 >>> GENERAL.bin #1691 id=0x38808D51 max=104 tags=-
-ID: 
+ID: Kau benar-benar membuat seseorang muntah.  Itu menjijikkan.
 >>> GENERAL.bin #1692 id=0x3880CD43 max=57 tags=-
-ID: 
+ID: Hei, aku tahu tempat kau bisa menginap.
 >>> GENERAL.bin #1693 id=0x3880CE4A max=78 tags=-
-ID: 
+ID: Mr. Watts bilang kau gagal total.
 >>> GENERAL.bin #1694 id=0x388113E8 max=99 tags=-
-ID: 
+ID: Hopkins, ya?  Kuharap tidak melihatmu untuk sementara.
 >>> GENERAL.bin #1695 id=0x3881535B max=66 tags=-
-ID: 
+ID: Semua orang membencimu, Jimmy.  Semua.
 >>> GENERAL.bin #1696 id=0x38815774 max=74 tags=-
-ID: 
+ID: Kuceritakan tentang radio yang pernah kulihat.
 >>> GENERAL.bin #1697 id=0x38819769 max=97 tags=-
-ID: 
+ID: Tidakkah kau tahu berjudi adalah jalan pasti menuju kehancuran?
 >>> GENERAL.bin #1698 id=0x388198F0 max=73 tags=-
-ID: 
+ID: Ada harga untuk perilaku buruk, Hopkins.
 >>> GENERAL.bin #1699 id=0x38821BF2 max=97 tags=-
-ID: 
+ID: Mungkin kerugian pribadi kecil akan membuatmu paham.
 >>> GENERAL.bin #1700 id=0x38927705 max=15 tags=-
-ID: 
+ID: Celupkan Dia!
 >>> GENERAL.bin #1701 id=0x389671D5 max=86 tags=-
-ID: 
+ID: Kalau bilah darahmu habis, kamu akan pingsan.
 >>> GENERAL.bin #1702 id=0x389671D6 max=132 tags=-
-ID: 
+ID: Kalau bilah darahmu habis, kamu akan pingsan dan dikirim ke ruang kesehatan.
 >>> GENERAL.bin #1703 id=0x3896B8F6 max=92 tags=-
-ID: 
+ID: Bilah Darahmu rendah. Minum soda untuk mengisinya.
 >>> GENERAL.bin #1704 id=0x3898C7A0 max=22 tags=~t~
-ID: 
+ID: ~t~ Main gim
 >>> GENERAL.bin #1705 id=0x38A210CC max=90 tags=-
-ID: 
+ID: Melempar telur ke mobil.  Sungguh, Jimmy?  Kekanak-kanakan.
 >>> GENERAL.bin #1706 id=0x38A251CB max=172 tags=-
-ID: 
+ID: Ms. Philips bilang kau tertinggal di kelas fotografi.  Ada yang ingin kau katakan?
 >>> GENERAL.bin #1707 id=0x38A2524D max=106 tags=-
-ID: 
+ID: Kameraku rusak dan aku perlu foto bertekstur dari wahana-wahana itu.
 >>> GENERAL.bin #1708 id=0x38A294CB max=135 tags=-
-ID: 
+ID: Hanya karena kau pikir kau 'jagoan' bukan berarti kau istimewa di mataku.
 >>> GENERAL.bin #1709 id=0x38A31B63 max=69 tags=-
-ID: 
+ID: Jim, kau pria yang bisa diandalkan. Terima kasih.
 >>> GENERAL.bin #1710 id=0x38A36076 max=133 tags=-
-ID: 
+ID: Pernah terpikir jadi maskot sekolah?  Maka kau akan jadi seseorang.
 >>> GENERAL.bin #1711 id=0x38B6B506 max=24 tags=~t~
-ID: 
+ID: ~t~ Bus Sekolah
 >>> GENERAL.bin #1712 id=0x38B8FFB4 max=90 tags=-
-ID: 
+ID: Hindari menggilas bunga atau kamu akan kehilangan uang.
 >>> GENERAL.bin #1713 id=0x38B8FFB5 max=121 tags=-
-ID: 
+ID: Hindari merusak tempat minum burung dan tanaman pot atau kamu akan kehilangan uang.
 >>> GENERAL.bin #1714 id=0x38BAD4F3 max=130 tags=~job~
-ID: 
+ID: Ikon ~job~ di radar menandakan sebuah pekerjaan. Ikuti untuk mendapat uang tambahan.
 >>> GENERAL.bin #1715 id=0x38BAD4F4 max=90 tags=~dleft~
-ID: 
+ID: Tekan ~dleft~ untuk menggulir pekerjaan yang tersedia.
 >>> GENERAL.bin #1716 id=0x38BAD4F5 max=73 tags=~job~
-ID: 
+ID: Perhatikan bahwa ~job~ di radar berkedip.
 >>> GENERAL.bin #1717 id=0x38E53880 max=126 tags=~t~
-ID: 
+ID: Tekan ~t~ untuk membuka buku simpan di mejamu dan menyimpan progresmu.
 >>> GENERAL.bin #1718 id=0x38E53881 max=95 tags=~save~
-ID: 
+ID: Buku simpanmu ditandai dengan ~save~ di radar.
 >>> GENERAL.bin #1719 id=0x38E53882 max=111 tags=-
-ID: 
+ID: Ada buku simpan di kantor kepala sekolah yang bisa kamu pakai.
 >>> GENERAL.bin #1720 id=0x392D9A6D max=34 tags=-
-ID: 
+ID: Kartu valentine terkirim.
 >>> GENERAL.bin #1721 id=0x392EE73A max=46 tags=-
-ID: 
+ID: Tantangan Bola Salju Selesai
 >>> GENERAL.bin #1722 id=0x39304741 max=59 tags=-
-ID: 
+ID: Kumpulkan Poin Trik Spesialmu
 >>> GENERAL.bin #1723 id=0x393A2B86 max=55 tags=-
-ID: 
+ID: Itu kecelakaan, aku minta maaf.
 >>> GENERAL.bin #1724 id=0x39462201 max=38 tags=-
-ID: 
+ID: Helm Pelindung terbuka.
 >>> GENERAL.bin #1725 id=0x3968CC0F max=62 tags=-
-ID: 
+ID: Hancurkan mobil itu sebisa mungkin.
 >>> GENERAL.bin #1726 id=0x396F3AA7 max=36 tags=-
-ID: 
+ID: Awww... Manis sekali.
 >>> GENERAL.bin #1727 id=0x3974C982 max=20 tags=~s~
-ID: 
+ID: ~s~ KAMERA 1
 >>> GENERAL.bin #1728 id=0x3974C983 max=20 tags=~s~
-ID: 
+ID: ~s~ KAMERA 2
 >>> GENERAL.bin #1729 id=0x3976E46B max=5 tags=~o~
 ID: 
 >>> GENERAL.bin #1730 id=0x397D080B max=5 tags=-
-ID: 
+ID: ~$~
 >>> GENERAL.bin #1731 id=0x39879D01 max=19 tags=-
-ID: 
+ID: Tugas selesai.
 >>> GENERAL.bin #1732 id=0x399947DF max=5 tags=-
-ID: 
+ID: Seni
 >>> GENERAL.bin #1733 id=0x399A51EA max=12 tags=-
-ID: 
+ID: Bahasa Inggris
 >>> GENERAL.bin #1734 id=0x399ADDA3 max=5 tags=-
-ID: 
+ID: Gym
 >>> GENERAL.bin #1735 id=0x399EFAE6 max=15 tags=-
-ID: 
+ID: Asrama Putra
 >>> GENERAL.bin #1736 id=0x39A284CD max=48 tags=-
-ID: 
+ID: Uangmu tidak cukup.
 >>> GENERAL.bin #1737 id=0x39A93B5E max=20 tags=-
-ID: 
+ID: Helm Pelindung
 >>> GENERAL.bin #1738 id=0x39B2BC85 max=38 tags=-
-ID: 
+ID: Kekerasan - Anak Kecil
 >>> GENERAL.bin #1739 id=0x39BF689E max=13 tags=~t~
-ID: 
+ID: ~t~ KELUAR
 >>> GENERAL.bin #1740 id=0x39D155D2 max=144 tags=-
-ID: 
+ID: Gerakkan Jimmy dengan stik analog kiri. Gerakkan kamera dengan stik analog kanan.
 >>> GENERAL.bin #1741 id=0x39D155D3 max=156 tags=-
-ID: 
+ID: Tergantung seberapa keras kamu mendorong stik analog kiri, Jimmy akan bergerak dengan kecepatan berbeda.
 >>> GENERAL.bin #1742 id=0x39D15656 max=76 tags=~dright~
-ID: 
+ID: Tekan ~dright~ untuk menampilkan sasaranmu saat ini.
 >>> GENERAL.bin #1743 id=0x39DEDDAE max=22 tags=-
-ID: 
+ID: POTONGAN TERAKHIR
 >>> GENERAL.bin #1744 id=0x39F08F2E max=19 tags=-
-ID: 
+ID: Pembunuh Gulma
 >>> GENERAL.bin #1745 id=0x3A0E2BC4 max=60 tags=-
-ID: 
+ID: Kamu tidak punya daging untuk Sparky.
 >>> GENERAL.bin #1746 id=0x3A0F3495 max=8 tags=-
 ID: 
 >>> GENERAL.bin #1747 id=0x3A174459 max=74 tags=-
-ID: 
+ID: Kamu tidak bisa bersembunyi di situ kalau mereka bisa melihatmu!
 >>> GENERAL.bin #1748 id=0x3A196DF4 max=45 tags=-
-ID: 
+ID: Balapan Sepeda Kota Bullworth 1
 >>> GENERAL.bin #1749 id=0x3A196DF5 max=45 tags=-
-ID: 
+ID: Balapan Sepeda Kota Bullworth 2
 >>> GENERAL.bin #1750 id=0x3A196DF6 max=45 tags=-
-ID: 
+ID: Balapan Sepeda Kota Bullworth 3
 >>> GENERAL.bin #1751 id=0x3A196DF7 max=45 tags=-
-ID: 
+ID: Balapan Sepeda Kota Bullworth 4
 >>> GENERAL.bin #1752 id=0x3A19751E max=41 tags=-
-ID: 
+ID: Balapan Sepeda New Coventry 1
 >>> GENERAL.bin #1753 id=0x3A19751F max=41 tags=-
-ID: 
+ID: Balapan Sepeda New Coventry 2
 >>> GENERAL.bin #1754 id=0x3A197624 max=45 tags=-
-ID: 
+ID: Balapan Sepeda Bullworth Vale 1
 >>> GENERAL.bin #1755 id=0x3A197625 max=45 tags=-
-ID: 
+ID: Balapan Sepeda Bullworth Vale 2
 >>> GENERAL.bin #1756 id=0x3A197626 max=45 tags=-
-ID: 
+ID: Balapan Sepeda Bullworth Vale 3
 >>> GENERAL.bin #1757 id=0x3A197627 max=45 tags=-
-ID: 
+ID: Balapan Sepeda Bullworth Vale 4
 >>> GENERAL.bin #1758 id=0x3A197628 max=45 tags=-
-ID: 
+ID: Balapan Sepeda Bullworth Vale 5
 >>> GENERAL.bin #1759 id=0x3A197629 max=45 tags=-
-ID: 
+ID: Balapan Sepeda Bullworth Vale 6
 >>> GENERAL.bin #1760 id=0x3A19762A max=45 tags=-
-ID: 
+ID: Balapan Sepeda Bullworth Vale 7
 >>> GENERAL.bin #1761 id=0x3A1976A7 max=50 tags=-
-ID: 
+ID: Balapan Sepeda Akademi Bullworth 1
 >>> GENERAL.bin #1762 id=0x3A3C1C60 max=17 tags=-
-ID: 
+ID: Helm BMX
 >>> GENERAL.bin #1763 id=0x3A3C6C24 max=43 tags=-
-ID: 
+ID: Pengantaran bunga selesai.
 >>> GENERAL.bin #1764 id=0x3A5A1AAF max=100 tags=-
-ID: 
+ID: Kamu lelah pukul 1 pagi. Tidurlah sebelum pukul 2 pagi atau kamu akan pingsan.
 >>> GENERAL.bin #1765 id=0x3A65B705 max=33 tags=~i~
-ID: 
+ID: Semprot ~i~ tanda preppy.
 >>> GENERAL.bin #1766 id=0x3A87298B max=50 tags=-
-ID: 
+ID: Ha ha ha - kau memang lucu!
 >>> GENERAL.bin #1767 id=0x3A96BAB5 max=59 tags=~o~
-ID: 
+ID: Tekan ~o~ untuk melompat dari pohon.
 >>> GENERAL.bin #1768 id=0x3AA438C3 max=15 tags=-
-ID: 
+ID: Siang
 >>> GENERAL.bin #1769 id=0x3AA914F9 max=10 tags=-
-ID: 
+ID: Membidik
 >>> GENERAL.bin #1770 id=0x3AA95982 max=13 tags=-
-ID: 
+ID: Gedung
 >>> GENERAL.bin #1771 id=0x3AAD296F max=13 tags=~x~
-ID: 
+ID: ~x~ KUNCI
 >>> GENERAL.bin #1772 id=0x3AAE1444 max=34 tags=-
-ID: 
+ID: Poin Keahlian Pemain:
 >>> GENERAL.bin #1773 id=0x3AC0BE4C max=90 tags=-
-ID: 
+ID: Bilah darahmu terletak di kiri radar.
 >>> GENERAL.bin #1774 id=0x3AC0BE4D max=93 tags=~t~
-ID: 
+ID: Dekati mesin soda dan tekan ~t~ saat diminta.
 >>> GENERAL.bin #1775 id=0x3AC0BE4E max=66 tags=-
-ID: 
+ID: Minum soda akan memulihkan darahmu.
 >>> GENERAL.bin #1776 id=0x3ACEE296 max=10 tags=-
-ID: 
+ID: Mengantuk
 >>> GENERAL.bin #1777 id=0x3AD0AD86 max=67 tags=-
-ID: 
+ID: Keadaan aman... Pimpin jalan, kapten!
 >>> GENERAL.bin #1778 id=0x3ADFB7BC max=17 tags=-
-ID: 
+ID: Grand Prix
 >>> GENERAL.bin #1779 id=0x3AE84FFF max=50 tags=-
-ID: 
+ID: Bawa sepeda ke Otto untuk uang.
 >>> GENERAL.bin #1780 id=0x3AEA1527 max=45 tags=~s~
-ID: 
+ID: Pakai ~s~ untuk memakai sekop.
 >>> GENERAL.bin #1781 id=0x3AEA1528 max=31 tags=~L1~
-ID: 
+ID: Pakai ~L1~ untuk menangkis.
 >>> GENERAL.bin #1782 id=0x3AFCC12D max=31 tags=-
-ID: 
+ID: Bagian Kota yang Salah
 >>> GENERAL.bin #1783 id=0x3AFE7A9A max=15 tags=-
-ID: 
+ID: KONTROL:
 >>> GENERAL.bin #1784 id=0x3AFE7A9B max=29 tags=~x~
-ID: 
+ID: ~x~ untuk mempercepat
 >>> GENERAL.bin #1785 id=0x3AFE7A9C max=29 tags=~lstick~
-ID: 
+ID: ~lstick~ untuk menyetir
 >>> GENERAL.bin #1786 id=0x3AFE7A9D max=43 tags=~R1~
-ID: 
+ID: ~R1~ untuk menembakkan roketmu
 >>> GENERAL.bin #1787 id=0x3AFE7A9E max=24 tags=~s~
-ID: 
+ID: ~s~ untuk mundur
 >>> GENERAL.bin #1788 id=0x3B145652 max=13 tags=~o~
-ID: 
+ID: ~o~ BUKA
 >>> GENERAL.bin #1789 id=0x3B1541D9 max=8 tags=-
-ID: 
+ID: Tengkorak
 >>> GENERAL.bin #1790 id=0x3B1ACA5F max=80 tags=-
-ID: 
+ID: SEMENTARA: Deskripsi Kembang Api Sekolah Terbakar
 >>> GENERAL.bin #1791 id=0x3B262CE7 max=50 tags=-
-ID: 
+ID: Kembali ke Pedro untuk hadiah.
 >>> GENERAL.bin #1792 id=0x3B2B07EF max=8 tags=-
-ID: 
+ID: Gym 1
 >>> GENERAL.bin #1793 id=0x3B2B07F0 max=8 tags=-
-ID: 
+ID: Gym 2
 >>> GENERAL.bin #1794 id=0x3B2B07F1 max=8 tags=-
-ID: 
+ID: Gym 3
 >>> GENERAL.bin #1795 id=0x3B2B07F2 max=8 tags=-
-ID: 
+ID: Gym 4
 >>> GENERAL.bin #1796 id=0x3B2B07F3 max=8 tags=-
-ID: 
+ID: Gym 5
 >>> GENERAL.bin #1797 id=0x3B335B53 max=17 tags=-
-ID: 
+ID: PINGSAN
 >>> GENERAL.bin #1798 id=0x3B35D27C max=45 tags=-
-ID: 
+ID: Kau pikir bisa mengalahkanku?
 >>> GENERAL.bin #1799 id=0x3B5CB39E max=24 tags=-
-ID: 
+ID: Merundung Anak Perempuan
 >>> GENERAL.bin #1800 id=0x3B76ED6C max=12 tags=-
 ID: 
 >>> GENERAL.bin #1801 id=0x3B873D8B max=8 tags=-
 ID: 
 >>> GENERAL.bin #1802 id=0x3B8FB85C max=38 tags=-
-ID: 
+ID: Beri gelandangan itu uang receh.
 >>> GENERAL.bin #1803 id=0x3B903B1D max=40 tags=-
-ID: 
+ID: Kamu tertinggal.
 >>> GENERAL.bin #1804 id=0x3B91CD51 max=12 tags=~i~ ~i~
-ID: 
+ID: ~i~/~i~
 >>> GENERAL.bin #1805 id=0x3B92E0A2 max=12 tags=~i~ ~i~
-ID: 
+ID: ~i~/~i~
 >>> GENERAL.bin #1806 id=0x3BAE9377 max=15 tags=~t~
-ID: 
+ID: ~t~ Atur Ulang
 >>> GENERAL.bin #1807 id=0x3BB864EE max=13 tags=-
 ID: 
 >>> GENERAL.bin #1808 id=0x3BBE6D95 max=15 tags=-
-ID: 
+ID: Ayo, kemari!
 >>> GENERAL.bin #1809 id=0x3BDE2D96 max=97 tags=-
-ID: 
+ID: Kamu memperoleh kemampuan meminta maaf dengan lebih efektif.
 >>> GENERAL.bin #1810 id=0x3BDE2D97 max=81 tags=~L1~ ~x~ ~s_sorry~
-ID: 
+ID: Tahan ~L1~ dan tekan ~x~ untuk ~s_sorry~ minta maaf.
 >>> GENERAL.bin #1811 id=0x3BE311EA max=8 tags=-
 ID: 
 >>> GENERAL.bin #1812 id=0x3C07BB20 max=26 tags=-
-ID: 
+ID: Topi Game Master
 >>> GENERAL.bin #1813 id=0x3C07BB2C max=29 tags=-
-ID: 
+ID: Tunik Game Master
 >>> GENERAL.bin #1814 id=0x3C2FEC42 max=52 tags=-
-ID: 
+ID: Bawa petugas kembali ke teater.
 >>> GENERAL.bin #1815 id=0x3C39E61C max=40 tags=-
-ID: 
+ID: Kau mau lawan aku!
 >>> GENERAL.bin #1816 id=0x3C3B4943 max=132 tags=-
-ID: 
+ID: Kamu bisa menyimpan gambar ke album fotomu, yang ada di menu jeda.
 >>> GENERAL.bin #1817 id=0x3C3B4944 max=158 tags=-
-ID: 
+ID: Sekarang kamu bisa memotret murid untuk Buku Tahunan, yang ada di menu jeda.
 >>> GENERAL.bin #1818 id=0x3C3B4945 max=83 tags=-
-ID: 
+ID: Sekarang kamu bisa menyimpan 15 foto di album fotomu.
 >>> GENERAL.bin #1819 id=0x3C3B4946 max=81 tags=-
-ID: 
+ID: Pakai kamera digitalmu untuk mengambil foto berwarna.
 >>> GENERAL.bin #1820 id=0x3C3B4947 max=95 tags=-
-ID: 
+ID: Sekarang kamu akan mendapat tiket dua kali lipat di permainan karnival.
 >>> GENERAL.bin #1821 id=0x3C44C2B2 max=19 tags=-
-ID: 
+ID: TEKAN START
 >>> GENERAL.bin #1822 id=0x3C450193 max=31 tags=-
-ID: 
+ID: Jarak Lompat Sepeda
 >>> GENERAL.bin #1823 id=0x3C4979CB max=26 tags=-
-ID: 
+ID: Pukulan Ketapel
 >>> GENERAL.bin #1824 id=0x3C49B52F max=38 tags=-
-ID: 
+ID: Total Poin Hukuman
 >>> GENERAL.bin #1825 id=0x3C57633D max=74 tags=~t~ ~x~ ~x~ ~x~ ~t~ ~x~
-ID: 
+ID: Tekan ~t~ ~x~ lalu (~x~ ~x~ ~t~ ~x~)
 >>> GENERAL.bin #1826 id=0x3C5E1B37 max=20 tags=-
-ID: 
+ID:  - Surat Izin
 >>> GENERAL.bin #1827 id=0x3C8CA352 max=33 tags=~i~
-ID: 
+ID: Kumpulkan ~i~ bunga.
 >>> GENERAL.bin #1828 id=0x3CB2B775 max=130 tags=-
-ID: 
+ID: Kalau ada yang menjadi agresif terhadapmu, kamu bisa mencoba meminta maaf.
 >>> GENERAL.bin #1829 id=0x3CB2B7FA max=81 tags=~L1~ ~x~ ~s_sorry~
-ID: 
+ID: Tahan ~L1~ dan tekan ~x~ untuk ~s_sorry~ minta maaf.
 >>> GENERAL.bin #1830 id=0x3CB2B87B max=106 tags=-
-ID: 
+ID: Sebagian besar perundung akan menginginkan sesuatu sebelum membiarkanmu.
 >>> GENERAL.bin #1831 id=0x3CB2B87D max=74 tags=~L1~ ~x~ ~s_pay~
-ID: 
+ID: Tahan ~L1~ dan tekan ~x~ untuk ~s_pay~ membayarnya.
 >>> GENERAL.bin #1832 id=0x3CB2B8FE max=114 tags=-
-ID: 
+ID: Permintaan maaf juga bisa dipakai pada orang dewasa, prefek, dan murid lain.
 >>> GENERAL.bin #1833 id=0x3CBB0EC0 max=20 tags=-
-ID: 
+ID: Hei Jimmy...
 >>> GENERAL.bin #1834 id=0x3CC77403 max=60 tags=-
-ID: 
+ID: Ambil petugas dari Panti Jompo.
 >>> GENERAL.bin #1835 id=0x3CD024B7 max=34 tags=~t~
-ID: 
+ID: ~t~ Campur minuman pendingin
 >>> GENERAL.bin #1836 id=0x3CE2A79C max=38 tags=-
-ID: 
+ID: Kamu membuka TBD.
 >>> GENERAL.bin #1837 id=0x3D28BC7E max=17 tags=-
-ID: 
+ID: Topeng Tengkorak
 >>> GENERAL.bin #1838 id=0x3D28BC82 max=24 tags=-
-ID: 
+ID: Celana Kerangka
 >>> GENERAL.bin #1839 id=0x3D28BC8A max=24 tags=-
-ID: 
+ID: Kemeja Kerangka
 >>> GENERAL.bin #1840 id=0x3D3664B8 max=6 tags=-
-ID: 
+ID: Fade
 >>> GENERAL.bin #1841 id=0x3D371698 max=40 tags=~t~
-ID: 
+ID: ~t~ Baca Papan Pengumuman
 >>> GENERAL.bin #1842 id=0x3D371D4B max=19 tags=~t~
-ID: 
+ID: ~t~ Nyalakan
 >>> GENERAL.bin #1843 id=0x3D788CC1 max=34 tags=-
-ID: 
+ID: Sirkuit Gokart Indoor
 >>> GENERAL.bin #1844 id=0x3D86F513 max=38 tags=-
-ID: 
+ID: Curi bola sepak Jock.
 >>> GENERAL.bin #1845 id=0x3D8D3741 max=114 tags=~n~ ~n~
-ID: 
+ID: Tempat/pelatup cakram~n~terbuka.~n~Tutup untuk melanjutkan.
 >>> GENERAL.bin #1846 id=0x3DA2954D max=20 tags=-
-ID: 
+ID: Celana Tidur
 >>> GENERAL.bin #1847 id=0x3DA29555 max=31 tags=-
-ID: 
+ID: Kemeja Tidur Tengkorak
 >>> GENERAL.bin #1848 id=0x3DA7FCC8 max=20 tags=-
-ID: 
+ID: Pergi ke Kelas
 >>> GENERAL.bin #1849 id=0x3DAB0311 max=31 tags=-
-ID: 
+ID: Kamu berhasil mengalahkan waktu.
 >>> GENERAL.bin #1850 id=0x3DBB7631 max=81 tags=~t~ ~x~ ~t~ ~o~ ~x~ ~t~ ~s~
-ID: 
+ID: Tekan ~t~ lalu (~x~ ~t~ ~o~ ~x~ ~t~ ~s~)
 >>> GENERAL.bin #1851 id=0x3DC63806 max=46 tags=-
-ID: 
+ID: Ha ha! Lari ke mamamu!
 >>> GENERAL.bin #1852 id=0x3E136E22 max=50 tags=~i~
-ID: 
+ID: Hancurkan ~i~ antena parabola.
 >>> GENERAL.bin #1853 id=0x3E4ED861 max=34 tags=-
-ID: 
+ID: Pelemparan Balon Selesai.
 >>> GENERAL.bin #1854 id=0x3E5ABCF8 max=17 tags=~i~
-ID: 
+ID: Api: ~i~
 >>> GENERAL.bin #1855 id=0x3E71B09D max=107 tags=-
-ID: 
+ID: Terima kasih sudah menemaniku, Jimmy... Tad tidak ada apa-apanya dibandingmu <Terkikih>
 >>> GENERAL.bin #1856 id=0x3E818C1B max=15 tags=-
-ID: 
+ID: Tanpa Helm
 >>> GENERAL.bin #1857 id=0x3E83E5D8 max=22 tags=-
-ID: 
+ID: Pakaian Kustom
 >>> GENERAL.bin #1858 id=0x3E9B7CA2 max=64 tags=-
-ID: 
+ID: Labu halloween yang diukir meriah.
 >>> GENERAL.bin #1859 id=0x3EA07599 max=5 tags=-
-ID: 
+ID: Jalan!
 >>> GENERAL.bin #1860 id=0x3EB86F77 max=22 tags=-
-ID: 
+ID: Waktu Curang
 >>> GENERAL.bin #1861 id=0x3EBABEDD max=29 tags=-
-ID: 
+ID: Murid dikurung di loker.
 >>> GENERAL.bin #1862 id=0x3EBADD8B max=13 tags=-
 ID: 
 >>> GENERAL.bin #1863 id=0x3ECD4B79 max=26 tags=~t~ ~s~ ~x~ ~o~
 ID: 
 >>> GENERAL.bin #1864 id=0x3ED2942D max=29 tags=-
-ID: 
+ID: Pengantar Rute Koran
 >>> GENERAL.bin #1865 id=0x3EE34FB4 max=24 tags=-
-ID: 
+ID: Topi Wisuda
 >>> GENERAL.bin #1866 id=0x3EEF38FA max=149 tags=~n~
-ID: 
+ID: Buat sumo-mu tumbuh sebesar mungkin~n~dengan makan makanan bagus dan menghindari makanan buruk.
 >>> GENERAL.bin #1867 id=0x3EEF38FB max=53 tags=-
-ID: 
+ID: Makanan Sehat - Menambah darah
 >>> GENERAL.bin #1868 id=0x3EEF38FC max=46 tags=-
-ID: 
+ID: Makanan Busuk - Mengurangi darah
 >>> GENERAL.bin #1869 id=0x3EEF38FD max=50 tags=-
-ID: 
+ID: Ikan Buntal - Hindari sama sekali
 >>> GENERAL.bin #1870 id=0x3EEF38FE max=43 tags=-
-ID: 
+ID: Sumo - Memantulkanmu
 >>> GENERAL.bin #1871 id=0x3F03B38B max=19 tags=-
-ID: 
+ID: Potong Rumput
 >>> GENERAL.bin #1872 id=0x3F67D88F max=13 tags=-
-ID: 
+ID: Keterangan :
 >>> GENERAL.bin #1873 id=0x3F79E759 max=76 tags=~x~ ~n~ ~n~ ~s~ ~n~ ~n~ ~o~
-ID: 
+ID: ~x~ - Gas~n~ ~n~~s~ - Rem~n~ ~n~~o~ - Klakson
 >>> GENERAL.bin #1874 id=0x3F7FB835 max=8 tags=-
-ID: 
+ID: Kaus Kaki
 >>> GENERAL.bin #1875 id=0x3F8AA088 max=26 tags=-
-ID: 
+ID: Penghancuran hebat.
 >>> GENERAL.bin #1876 id=0x3FC5FA13 max=41 tags=-
-ID: 
+ID: Ambil foto polisi korup.
 >>> GENERAL.bin #1877 id=0x3FC66BC4 max=13 tags=-
-ID: 
+ID: Kamu Kalah
 >>> GENERAL.bin #1878 id=0x3FDD90F6 max=34 tags=-
-ID: 
+ID: Antar paketnya.
 >>> GENERAL.bin #1879 id=0x3FE28EA1 max=125 tags=~t~
-ID: 
+ID: Dekati loker dan tekan ~t~ saat diminta untuk mulai membuka kunci.
 >>> GENERAL.bin #1880 id=0x3FE90C52 max=26 tags=-
-ID: 
+ID: Caesar - Tembaga
 >>> GENERAL.bin #1881 id=0x3FE90C53 max=26 tags=-
-ID: 
+ID: Caesar - Merah Kecokelatan
 >>> GENERAL.bin #1882 id=0x3FE90C54 max=29 tags=-
-ID: 
+ID: Caesar - Cokelat Kemerahan
 >>> GENERAL.bin #1883 id=0x3FE90C55 max=31 tags=-
-ID: 
+ID: Caesar - Cokelat
 >>> GENERAL.bin #1884 id=0x40119371 max=20 tags=-
-ID: 
+ID: Markas Preppy
 >>> GENERAL.bin #1885 id=0x403EF83E max=140 tags=~dright~
-ID: 
+ID: Kalau kamu lupa sasaranmu, tekan ~dright~ untuk menampilkannya di layar.
 >>> GENERAL.bin #1886 id=0x406E6651 max=19 tags=-
-ID: 
+ID: Balapan Lola
 >>> GENERAL.bin #1887 id=0x40850F03 max=19 tags=-
-ID: 
+ID: Tidur
 >>> GENERAL.bin #1888 id=0x40999936 max=158 tags=-
-ID: 
+ID: Perhatikan papan pengumuman yang menyala. Kamu bisa menemukan informasi berguna di sana.
 >>> GENERAL.bin #1889 id=0x409B7416 max=109 tags=~t~
-ID: 
+ID: Tekan ~t~ saat kamu berada di samping tong sampah atau loker untuk bersembunyi.
 >>> GENERAL.bin #1890 id=0x409B7417 max=90 tags=-
-ID: 
+ID: Bersembunyilah dengan berhasil dan meter masalahmu akan menyusut.
 >>> GENERAL.bin #1891 id=0x409B7418 max=116 tags=-
-ID: 
+ID: Kamu bisa melihat sekeliling dengan stik analog kanan saat bersembunyi.
 >>> GENERAL.bin #1892 id=0x409B7419 max=111 tags=-
-ID: 
+ID: Setelah meter masalahmu kosong, para prefek akan membiarkanmu.
 >>> GENERAL.bin #1893 id=0x409DC00D max=163 tags=~race~
-ID: 
+ID: Balapan sepeda dibuka dari tengah hari sampai pukul 11 malam. Cari ikon ~race~ di peta dunia untuk mendaftar.
 >>> GENERAL.bin #1894 id=0x409E9B11 max=93 tags=~bus~
-ID: 
+ID: Gunakan halte ~bus~ untuk kembali ke sekolah dengan cepat.
 >>> GENERAL.bin #1895 id=0x40BB6CA0 max=81 tags=-
-ID: 
+ID: Membunyikan alarm kebakaran melanggar peraturan sekolah.
 >>> GENERAL.bin #1896 id=0x40BBA8E6 max=93 tags=-
-ID: 
+ID: Kamu memperoleh kemampuan mengikuti kelas fotografi.
 >>> GENERAL.bin #1897 id=0x40BBA8E7 max=116 tags=~dup~ ~n~ ~n~ ~R1~
-ID: 
+ID: Tekan ~dup~ untuk masuk mode kamera.~n~ ~n~Tekan ~R1~ untuk mengambil foto.
 >>> GENERAL.bin #1898 id=0x40C021A3 max=116 tags=-
-ID: 
+ID: Sekolah tutup pukul 7 malam. Berada di sini setelah jam itu berarti masuk tanpa izin.
 >>> GENERAL.bin #1899 id=0x40CDFF06 max=17 tags=-
-ID: 
+ID: Kecepatan Lambat
 >>> GENERAL.bin #1900 id=0x40CDFF10 max=22 tags=-
-ID: 
+ID: Kayuhan Normal
 >>> GENERAL.bin #1901 id=0x40CDFF89 max=31 tags=-
-ID: 
+ID: Kecepatan Meningkat
 >>> GENERAL.bin #1902 id=0x40CDFF93 max=19 tags=-
-ID: 
+ID: Kayuhan Cepat
 >>> GENERAL.bin #1903 id=0x40DC7DD9 max=20 tags=-
-ID: 
+ID: Markas Nerd
 >>> GENERAL.bin #1904 id=0x40DDD36C max=15 tags=-
-ID: 
+ID: Vandalisme
 >>> GENERAL.bin #1905 id=0x40EA1301 max=31 tags=-
-ID: 
+ID: Mengganggu Murid
 >>> GENERAL.bin #1906 id=0x40F2326F max=116 tags=~t~
-ID: 
+ID: Dekati pohon dan tekan ~t~ saat diminta untuk mulai memanjat.
 >>> GENERAL.bin #1907 id=0x40F23270 max=109 tags=~n~ ~n~ ~o~
-ID: 
+ID: Panjat pohon dengan stik analog kiri.~n~ ~n~~o~ - Lompat turun
 >>> GENERAL.bin #1908 id=0x40F23271 max=111 tags=~t~ ~n~ ~n~ ~s~ ~n~ ~n~ ~o~
-ID: 
+ID: ~t~ - Duduk di dahan~n~ ~n~~s~ - Berbalik~n~ ~n~~o~ - Lompat turun
 >>> GENERAL.bin #1909 id=0x40FFC58D max=55 tags=-
-ID: 
+ID: Ganggu Galloway sampai masuk ke pancuran.
 >>> GENERAL.bin #1910 id=0x4104BA44 max=100 tags=-
-ID: 
+ID: Kadang orang ingin kamu menjalankan tugas untuk mereka.
 >>> GENERAL.bin #1911 id=0x4104BA45 max=146 tags=~ambient~
-ID: 
+ID: Mereka akan punya panah biru di atas kepala dan muncul sebagai ~ambient~ di radar.
 >>> GENERAL.bin #1912 id=0x4104BA46 max=76 tags=~L1~
-ID: 
+ID: Bidik Petey dengan ~L1~ untuk melihat apa yang dia mau.
 >>> GENERAL.bin #1913 id=0x4104BA47 max=111 tags=~x~
-ID: 
+ID: Rincian tugas muncul di bawah ikon ~x~ pada menu sosial.
 >>> GENERAL.bin #1914 id=0x4104BA48 max=93 tags=~L1~ ~x~ ~errand~
-ID: 
+ID: Tahan ~L1~ dan tekan ~x~ untuk menerima ~errand~ tugas itu.
 >>> GENERAL.bin #1915 id=0x4104BA49 max=100 tags=~ambient~
-ID: 
+ID: Untuk menyelesaikan tugas, ikuti ~ambient~ di radar.
 >>> GENERAL.bin #1916 id=0x411CCE7A max=43 tags=-
-ID: 
+ID: Mwha-ha-ha-ha! <tertawa>
 >>> GENERAL.bin #1917 id=0x41491180 max=20 tags=-
-ID: 
+ID: Pujaan Koki
 >>> GENERAL.bin #1918 id=0x414A8B4C max=12 tags=~i~
 ID: 
 >>> GENERAL.bin #1919 id=0x41657732 max=6 tags=~i~
 ID: 
 >>> GENERAL.bin #1920 id=0x41672C6A max=123 tags=~ambient~
-ID: 
+ID: Ikuti ~ambient~ untuk mendapat kejahilan yang bisa kamu mainkan pada murid lain.
 >>> GENERAL.bin #1921 id=0x416E669A max=10 tags=-
-ID: 
+ID: TATO
 >>> GENERAL.bin #1922 id=0x418A30B2 max=45 tags=-
-ID: 
+ID: Kamu mendapatkan Gokart.
 >>> GENERAL.bin #1923 id=0x41983161 max=166 tags=-
-ID: 
+ID: Agar gadis mau menciummu, kamu harus mencari bunga atau cokelat yang bisa kamu berikan pada mereka.
 >>> GENERAL.bin #1924 id=0x41B43093 max=8 tags=-
 ID: 
 >>> GENERAL.bin #1925 id=0x41B43096 max=8 tags=-
 ID: 
 >>> GENERAL.bin #1926 id=0x41B46D78 max=10 tags=-
-ID: 
+ID: Isi Kekuatan
 >>> GENERAL.bin #1927 id=0x41B5C034 max=6 tags=-
-ID: 
+ID: Tahan
 >>> GENERAL.bin #1928 id=0x41B84F2A max=22 tags=~R1~ ~R2~
 ID: 
 >>> GENERAL.bin #1929 id=0x41B89B79 max=10 tags=-
-ID: 
+ID: Gulir
 >>> GENERAL.bin #1930 id=0x41BA76D9 max=6 tags=-
-ID: 
+ID: Zoom
 >>> GENERAL.bin #1931 id=0x41DFD012 max=24 tags=-
-ID: 
+ID: Sepeda dikembalikan.
 >>> GENERAL.bin #1932 id=0x41E083E0 max=20 tags=-
-ID: 
+ID: Sepatu Bot Tinju
 >>> GENERAL.bin #1933 id=0x41E93BF5 max=15 tags=-
-ID: 
+ID: Tangki Celup
 >>> GENERAL.bin #1934 id=0x41F0978B max=86 tags=~L3~
-ID: 
+ID: Tahan ~L3~ untuk menoleh ke belakang dan melihat apa yang ada di belakangmu.
 >>> GENERAL.bin #1935 id=0x41F6E571 max=13 tags=-
-ID: 
+ID: Rumah Hiburan
 >>> GENERAL.bin #1936 id=0x41F8A823 max=22 tags=~x~ ~o~
-ID: 
+ID: Tekan ~x~ ~o~
 >>> GENERAL.bin #1937 id=0x42047D43 max=34 tags=~i~
-ID: 
+ID: Putar ~i~ murid.
 >>> GENERAL.bin #1938 id=0x420D819D max=20 tags=-
-ID: 
+ID: Makasih, kawan! 
 >>> GENERAL.bin #1939 id=0x420D819E max=36 tags=-
-ID: 
+ID: Terima kasih! Ini dia! 
 >>> GENERAL.bin #1940 id=0x42271EE8 max=43 tags=-
-ID: 
+ID: Semua Greaser pingsan.
 >>> GENERAL.bin #1941 id=0x4238ACA1 max=140 tags=-
-ID: 
+ID: Tempat tidurmu tersedia pukul 7 malam. Ikuti tulisan ZZZ untuk kembali ke kamar asramamu.
 >>> GENERAL.bin #1942 id=0x4238ACA2 max=102 tags=-
-ID: 
+ID: Pakai tempat tidurmu untuk tidur dan bangun segar tepat pukul 8 pagi.
 >>> GENERAL.bin #1943 id=0x4240F613 max=13 tags=-
-ID: 
+ID: Peta Utama
 >>> GENERAL.bin #1944 id=0x4279CD90 max=29 tags=~t~
-ID: 
+ID: ~t~ Miringkan lukisan
 >>> GENERAL.bin #1945 id=0x4289B301 max=17 tags=-
-ID: 
+ID: Pertunjukan Aneh
 >>> GENERAL.bin #1946 id=0x4291A675 max=20 tags=-
-ID: 
+ID: Kejahilan Gagal
 >>> GENERAL.bin #1947 id=0x42A3B7E1 max=19 tags=~t~
-ID: 
+ID: ~t~ untuk keluar
 >>> GENERAL.bin #1948 id=0x42A511C4 max=83 tags=-
-ID: 
+ID: Bajak laut itu mengalahkanmu. Coba lagi nanti.
 >>> GENERAL.bin #1949 id=0x42C36BE4 max=15 tags=-
-ID: 
+ID: Rambut Badut
 >>> GENERAL.bin #1950 id=0x42C3AF17 max=121 tags=-
-ID: 
+ID: Kamu bisa membobol loker mana pun yang di depannya ada ikon kunci merah.
 >>> GENERAL.bin #1951 id=0x42C3AF18 max=118 tags=-
-ID: 
+ID: Kamu bisa bersembunyi di loker mana pun yang di depannya ada ikon kunci biru.
 >>> GENERAL.bin #1952 id=0x42D54894 max=90 tags=-
-ID: 
+ID: Kamu masuk tanpa izin. Awas aparat.
 >>> GENERAL.bin #1953 id=0x42E56E80 max=85 tags=~objective~
-ID: 
+ID: Ikon ~objective~ di radar adalah tujuanmu.
 >>> GENERAL.bin #1954 id=0x42E56E82 max=83 tags=~objective~
-ID: 
+ID: Perhatikan bahwa ~objective~ di radar berkedip.
 >>> GENERAL.bin #1955 id=0x430594DE max=46 tags=-
-ID: 
+ID: Kamu gagal mendapatkan beruangnya.
 >>> GENERAL.bin #1956 id=0x430748E8 max=55 tags=~R1~
-ID: 
+ID: Tekan ~R1~ untuk melempar senjatamu.
 >>> GENERAL.bin #1957 id=0x43314B22 max=19 tags=-
-ID: 
+ID: Masuk Tanpa Izin
 >>> GENERAL.bin #1958 id=0x433C38EA max=24 tags=-
-ID: 
+ID: Lempar telur ke Preppy.
 >>> GENERAL.bin #1959 id=0x43418D95 max=26 tags=-
-ID: 
+ID: Hei, hentikan itu!
 >>> GENERAL.bin #1960 id=0x43418D96 max=24 tags=-
-ID: 
+ID: Berhenti berkelahi!
 >>> GENERAL.bin #1961 id=0x43418D97 max=60 tags=-
-ID: 
+ID: Hei, berhenti atau kupanggil polisi! 
 >>> GENERAL.bin #1962 id=0x4344E286 max=26 tags=-
-ID: 
+ID: Gelang - Emas
 >>> GENERAL.bin #1963 id=0x4344E287 max=29 tags=-
-ID: 
+ID: Gelang - Perak
 >>> GENERAL.bin #1964 id=0x4344E288 max=27 tags=-
-ID: 
+ID: Gelang - Baja
 >>> GENERAL.bin #1965 id=0x4344E289 max=26 tags=-
-ID: 
+ID: Gelang - Oniks
 >>> GENERAL.bin #1966 id=0x43508C55 max=26 tags=-
-ID: 
+ID: Murid masuk tong sampah.
 >>> GENERAL.bin #1967 id=0x4352A0BF max=43 tags=~n~ ~i~
-ID: 
+ID: Dilempari bola salju~n~Korban: ~i~
 >>> GENERAL.bin #1968 id=0x436F6E07 max=137 tags=~L2~ ~R2~
-ID: 
+ID: Tekan ~L2~ atau ~R2~ untuk menggulir roda senjatamu dan memakai ketapel.
 >>> GENERAL.bin #1969 id=0x437BDD00 max=74 tags=-
-ID: 
+ID: Naiki sepedamu ke garasi untuk menyimpannya.
 >>> GENERAL.bin #1970 id=0x4385C8FA max=17 tags=-
 ID: 
 >>> GENERAL.bin #1971 id=0x4385FE69 max=19 tags=-
-ID: 
+ID: Pakaian Bagus
 >>> GENERAL.bin #1972 id=0x438D336A max=99 tags=-
-ID: 
+ID: Kamu tidak bisa membeli pemulih darah saat darahmu penuh.
 >>> GENERAL.bin #1973 id=0x438D336B max=109 tags=-
-ID: 
+ID: Kamu tidak bisa membeli pemulih spesial saat meter spesialmu penuh!
 >>> GENERAL.bin #1974 id=0x438D4DDD max=163 tags=-
-ID: 
+ID: Lemparkan Kotoranmu untuk menjatuhkan Pisang agar bisa dimakan. Makan Pisang memberimu lebih banyak Kotoran. Hindari Laba-laba.
 >>> GENERAL.bin #1975 id=0x438D4DDE max=71 tags=-
-ID: 
+ID: Monyet - Tembak Pisang untuk lebih banyak Kotoran.
 >>> GENERAL.bin #1976 id=0x438D4DDF max=59 tags=-
-ID: 
+ID: Pisang - Tembak untuk lebih banyak Kotoran.
 >>> GENERAL.bin #1977 id=0x438D4DE0 max=64 tags=-
-ID: 
+ID: Laba-laba - Hindari menyentuh Laba-laba.
 >>> GENERAL.bin #1978 id=0x438D4DE1 max=29 tags=~x~
-ID: 
+ID: ~x~ untuk melempar Kotoran.
 >>> GENERAL.bin #1979 id=0x439B2861 max=50 tags=-
-ID: 
+ID: Kau benar-benar membuatku kesal!
 >>> GENERAL.bin #1980 id=0x43AE56C7 max=81 tags=-
-ID: 
+ID: Panah kuning dipakai untuk menandai sasaranmu.
 >>> GENERAL.bin #1981 id=0x43B40ED4 max=38 tags=-
-ID: 
+ID: Helm Pelindung terbuka.
 >>> GENERAL.bin #1982 id=0x43DA39B8 max=36 tags=-
-ID: 
+ID: Balapan Jalan Gokart 1
 >>> GENERAL.bin #1983 id=0x43DA39B9 max=36 tags=-
-ID: 
+ID: Balapan Jalan Gokart 2
 >>> GENERAL.bin #1984 id=0x43DA39BA max=36 tags=-
-ID: 
+ID: Balapan Jalan Gokart 3
 >>> GENERAL.bin #1985 id=0x43EB11D0 max=12 tags=-
-ID: 
+ID: Labu
 >>> GENERAL.bin #1986 id=0x43ECD93A max=31 tags=-
-ID: 
+ID: Tanda Dropout sedang
 >>> GENERAL.bin #1987 id=0x43F05AAE max=15 tags=-
-ID: 
+ID: Maafkan aku
 >>> GENERAL.bin #1988 id=0x43F15B97 max=46 tags=~i~
-ID: 
+ID: Hancurkan ~i~ antena parabola.
 >>> GENERAL.bin #1989 id=0x4420A4D2 max=6 tags=-
-ID: 
+ID: Toko
 >>> GENERAL.bin #1990 id=0x4420A4D3 max=10 tags=-
-ID: 
+ID: Batal
 >>> GENERAL.bin #1991 id=0x4420A4D4 max=13 tags=-
-ID: 
+ID: Beli
 >>> GENERAL.bin #1992 id=0x4420A4D5 max=43 tags=-
-ID: 
+ID: Ini yang kau mau?
 >>> GENERAL.bin #1993 id=0x4420A4D6 max=45 tags=-
-ID: 
+ID: Ada yang bisa kubantu, bocah?
 >>> GENERAL.bin #1994 id=0x4420A4D7 max=48 tags=-
-ID: 
+ID: Uangmu tidak cukup.
 >>> GENERAL.bin #1995 id=0x4420A4D8 max=34 tags=-
-ID: 
+ID: Nikmati pembelianmu.
 >>> GENERAL.bin #1996 id=0x4420A4D9 max=46 tags=-
-ID: 
+ID: Berubah pikiran, ya?
 >>> GENERAL.bin #1997 id=0x4420A4DA max=31 tags=-
-ID: 
+ID: Sampai jumpa lagi.
 >>> GENERAL.bin #1998 id=0x4420A554 max=45 tags=-
-ID: 
+ID: Silakan lihat-lihat.
 >>> GENERAL.bin #1999 id=0x4420A555 max=22 tags=-
-ID: 
+ID: Stok habis.
 >>> GENERAL.bin #2000 id=0x4420A556 max=57 tags=-
-ID: 
+ID: Maaf, itu hanya contoh pajangan.
 >>> GENERAL.bin #2001 id=0x4420A557 max=27 tags=~x~ ~t~
-ID: 
+ID: ~x~ Beli ~t~ Keluar
 >>> GENERAL.bin #2002 id=0x4420A558 max=38 tags=~x~ ~t~
-ID: 
+ID: ~x~ Beli ~t~Batal
 >>> GENERAL.bin #2003 id=0x4420A559 max=29 tags=~x~ ~o~
-ID: 
+ID: ~x~ Bicara ~o~ Keluar
 >>> GENERAL.bin #2004 id=0x4420A55A max=118 tags=-
-ID: 
+ID: Hei kau! Kau pikir sedang apa! Keluar dari tokoku!
 >>> GENERAL.bin #2005 id=0x4420A55B max=55 tags=-
-ID: 
+ID: Halo bocah, mau baju baru?
 >>> GENERAL.bin #2006 id=0x4420A55C max=88 tags=-
-ID: 
+ID: Halo bocah, sepertinya kau perlu pakaian baru?
 >>> GENERAL.bin #2007 id=0x4420A55D max=46 tags=-
-ID: 
+ID: Astaga, kau tampak memesona!
 >>> GENERAL.bin #2008 id=0x4420A5D7 max=69 tags=-
-ID: 
+ID: Halo bocah, mau potong rambut?
 >>> GENERAL.bin #2009 id=0x4420A5D8 max=48 tags=-
-ID: 
+ID: Karya seniman kelas satu!
 >>> GENERAL.bin #2010 id=0x4420A5D9 max=43 tags=-
-ID: 
+ID: Kamu tidak bisa membawa lebih banyak.
 >>> GENERAL.bin #2011 id=0x443A25D6 max=73 tags=-
-ID: 
+ID: Kerja bagus. Kamu sudah menanam cokelatnya.
 >>> GENERAL.bin #2012 id=0x44638901 max=24 tags=-
-ID: 
+ID: Rapi - Tembaga
 >>> GENERAL.bin #2013 id=0x44638902 max=24 tags=-
-ID: 
+ID: Rapi - Merah Kecokelatan
 >>> GENERAL.bin #2014 id=0x44638903 max=27 tags=-
-ID: 
+ID: Rapi - Cokelat Kemerahan
 >>> GENERAL.bin #2015 id=0x44638904 max=29 tags=-
-ID: 
+ID: Rapi - Cokelat
 >>> GENERAL.bin #2016 id=0x4477C76A max=15 tags=-
-ID: 
+ID: Cepat Saji
 >>> GENERAL.bin #2017 id=0x44923068 max=33 tags=-
-ID: 
+ID: Tikus di Perpustakaan
 >>> GENERAL.bin #2018 id=0x44CD3D76 max=50 tags=~t~
-ID: 
+ID: ~t~ Beli tiket masuk - $1
 >>> GENERAL.bin #2019 id=0x44ED10CB max=78 tags=-
-ID: 
+ID: Kamu gagal membunuh tikus apa pun. Coba lagi nanti.
 >>> GENERAL.bin #2020 id=0x44EE9B5D max=22 tags=-
-ID: 
+ID: Maskot Sekolah
 >>> GENERAL.bin #2021 id=0x44F517EE max=50 tags=-
-ID: 
+ID: Baiklah. Jangan ulangi lagi!
 >>> GENERAL.bin #2022 id=0x451D5258 max=45 tags=-
-ID: 
+ID: Kamu tidak mendapatkan fotonya.
 >>> GENERAL.bin #2023 id=0x4521C790 max=31 tags=-
-ID: 
+ID: BULLWORTH VALE LAMA
 >>> GENERAL.bin #2024 id=0x45264F97 max=27 tags=-
 ID: 
 >>> GENERAL.bin #2025 id=0x45284A6B max=33 tags=-
-ID: 
+ID: Respek Preppy +100
 >>> GENERAL.bin #2026 id=0x452FF069 max=13 tags=-
-ID: 
+ID: Harga ~$~
 >>> GENERAL.bin #2027 id=0x45513F19 max=20 tags=-
-ID: 
+ID: Juara BMX
 >>> GENERAL.bin #2028 id=0x45514332 max=5 tags=-
-ID: 
+ID: Beli
 >>> GENERAL.bin #2029 id=0x4552945F max=15 tags=-
-ID: 
+ID: Seragam Gym
 >>> GENERAL.bin #2030 id=0x4558CBB6 max=41 tags=-
-ID: 
+ID: Kamu keluar dari gokartmu.
 >>> GENERAL.bin #2031 id=0x45652940 max=24 tags=~t~
-ID: 
+ID: ~t~ Main panah
 >>> GENERAL.bin #2032 id=0x456E4093 max=69 tags=-
-ID: 
+ID: Kamu begadang terlalu malam. Tidurlah! 
 >>> GENERAL.bin #2033 id=0x4573DC64 max=50 tags=-
-ID: 
+ID: Semprot tanda di area sekolah.
 >>> GENERAL.bin #2034 id=0x4573DC6B max=52 tags=-
-ID: 
+ID: Semprot tanda di kawasan industri.
 >>> GENERAL.bin #2035 id=0x457A1FE2 max=13 tags=-
 ID: 
 >>> GENERAL.bin #2036 id=0x45824025 max=74 tags=~t~ ~x~ ~t~ ~s~ ~x~ ~o~
-ID: 
+ID: Tekan ~t~ ~x~ lalu (~t~ ~s~ ~x~ ~o~)
 >>> GENERAL.bin #2037 id=0x45C72572 max=15 tags=~i~
-ID: 
+ID: ~i~ Unit
 >>> GENERAL.bin #2038 id=0x45DEA102 max=12 tags=-
 ID: 
 >>> GENERAL.bin #2039 id=0x45E02B42 max=12 tags=-
-ID: 
+ID: Membolos
 >>> GENERAL.bin #2040 id=0x45F50FCF max=53 tags=-
-ID: 
+ID: Selamat datang di toko kembang api.
 >>> GENERAL.bin #2041 id=0x460A8D94 max=29 tags=~i~
-ID: 
+ID: Buka ~i~ loker.
 >>> GENERAL.bin #2042 id=0x462654B4 max=15 tags=~t~
-ID: 
+ID: ~t~ Minum
 >>> GENERAL.bin #2043 id=0x462EA23D max=5 tags=~a~
-ID: 
+ID: ~a~
 >>> GENERAL.bin #2044 id=0x464FC972 max=12 tags=-
-ID: 
+ID: Lab Biologi
 >>> GENERAL.bin #2045 id=0x4654BCDE max=118 tags=-
-ID: 
+ID: Figurin yang sangat layak dikoleksi, buatan entah republik rakyat mana.
 >>> GENERAL.bin #2046 id=0x466C6F2A max=78 tags=~x~ ~s_pay~ ~n~ ~n~ ~o~ ~s_shove~
-ID: 
+ID: ~x~ - ~s_pay~ Bayar~n~ ~n~~o~ - ~s_shove~ Dorong
 >>> GENERAL.bin #2047 id=0x46729490 max=20 tags=-
-ID: 
+ID: Bajak laut KO.
 >>> GENERAL.bin #2048 id=0x467684D5 max=20 tags=-
 ID: 
 >>> GENERAL.bin #2049 id=0x46941292 max=33 tags=-
-ID: 
+ID: Stok Habis : Gratis
 >>> GENERAL.bin #2050 id=0x46A33ABF max=38 tags=~i~
-ID: 
+ID: Kamu menghancurkan ~i~ titik.
 >>> GENERAL.bin #2051 id=0x46BFF0FC max=163 tags=-
-ID: 
+ID: Kostum ninja hitam memberimu kemampuan nyaris tak terlihat oleh aparat.
 >>> GENERAL.bin #2052 id=0x46C1AC43 max=22 tags=-
 ID: 
 >>> GENERAL.bin #2053 id=0x46E612EE max=38 tags=-
-ID: 
+ID: Bonus Ciuman terbuka
 >>> GENERAL.bin #2054 id=0x46E9A76F max=15 tags=~x~
-ID: 
+ID: ~x~ PENYIHIR
 >>> GENERAL.bin #2055 id=0x46FF20E9 max=10 tags=-
-ID: 
+ID: Banci!
 >>> GENERAL.bin #2056 id=0x47236EF3 max=38 tags=-
-ID: 
+ID: Jam Aquaberry - Emas
 >>> GENERAL.bin #2057 id=0x47236EF4 max=40 tags=-
-ID: 
+ID: Jam Aquaberry - Baja
 >>> GENERAL.bin #2058 id=0x47236EF5 max=41 tags=-
-ID: 
+ID: Jam Aquaberry - Perak
 >>> GENERAL.bin #2059 id=0x47236EF6 max=48 tags=-
-ID: 
+ID: Jam Aquaberry - Emas Putih
 >>> GENERAL.bin #2060 id=0x4742493B max=46 tags=~i~
-ID: 
+ID: KO ~i~ Bully berkaos putih.
 >>> GENERAL.bin #2061 id=0x4753AA38 max=34 tags=-
-ID: 
+ID: Kembali untuk Hadiah.
 >>> GENERAL.bin #2062 id=0x475A5A84 max=15 tags=-
-ID: 
+ID: Mohawk Palsu
 >>> GENERAL.bin #2063 id=0x4771F8D1 max=69 tags=-
-ID: 
+ID: Tempelkan tulisan "Tendang Aku" di punggung Casey
 >>> GENERAL.bin #2064 id=0x4775556A max=26 tags=~i~
-ID: 
+ID: Semprot ~i~ tanda.
 >>> GENERAL.bin #2065 id=0x47766432 max=34 tags=-
-ID: 
+ID: Topi Bajak Laut terbuka.
 >>> GENERAL.bin #2066 id=0x477F32FA max=10 tags=-
-ID: 
+ID: Pemain
 >>> GENERAL.bin #2067 id=0x4791FF04 max=22 tags=-
-ID: 
+ID: Benteng Nerd
 >>> GENERAL.bin #2068 id=0x47E3B466 max=26 tags=-
-ID: 
+ID: Kembalikan anjingnya.
 >>> GENERAL.bin #2069 id=0x48021A40 max=17 tags=-
-ID: 
+ID: Selamatkan Algie
 >>> GENERAL.bin #2070 id=0x480D7632 max=26 tags=-
-ID: 
+ID: Tugas Selesai
 >>> GENERAL.bin #2071 id=0x481CCC3F max=13 tags=-
-ID: 
+ID: Ruang Seni
 >>> GENERAL.bin #2072 id=0x482207B6 max=15 tags=-
-ID: 
+ID: Mohawk Datar
 >>> GENERAL.bin #2073 id=0x487B4424 max=26 tags=-
-ID: 
+ID: Tiket diperoleh.
 >>> GENERAL.bin #2074 id=0x4882D836 max=50 tags=-
-ID: 
+ID: Kamu sudah menyadarkan Galloway.
 >>> GENERAL.bin #2075 id=0x48C14B5B max=41 tags=-
-ID: 
+ID: Cari dan kembalikan anjingnya.
 >>> GENERAL.bin #2076 id=0x48C4A035 max=40 tags=-
-ID: 
+ID: Topi Penyamaran terbuka.
 >>> GENERAL.bin #2077 id=0x48F7A38D max=31 tags=-
-ID: 
+ID: Kerahasiaan Terjamin
 >>> GENERAL.bin #2078 id=0x490E4C3F max=34 tags=-
-ID: 
+ID: Belanja Menit Terakhir
 >>> GENERAL.bin #2079 id=0x490F8C83 max=26 tags=-
-ID: 
+ID: Rahasia Terbuka
 >>> GENERAL.bin #2080 id=0x4915396B max=8 tags=-
-ID: 
+ID: Seni 1
 >>> GENERAL.bin #2081 id=0x4915396C max=8 tags=-
-ID: 
+ID: Seni 2
 >>> GENERAL.bin #2082 id=0x4915396D max=8 tags=-
-ID: 
+ID: Seni 3
 >>> GENERAL.bin #2083 id=0x4915396E max=8 tags=-
-ID: 
+ID: Seni 4
 >>> GENERAL.bin #2084 id=0x4915396F max=8 tags=-
-ID: 
+ID: Seni 5
 >>> GENERAL.bin #2085 id=0x4949BE70 max=19 tags=-
-ID: 
+ID: Topeng Bandit
 >>> GENERAL.bin #2086 id=0x49693588 max=27 tags=-
-ID: 
+ID: Kembalikan sepedanya.
 >>> GENERAL.bin #2087 id=0x496BB742 max=15 tags=-
-ID: 
+ID: Rumah Susun
 >>> GENERAL.bin #2088 id=0x497F99FE max=17 tags=-
 ID: 
 >>> GENERAL.bin #2089 id=0x49835EDB max=19 tags=-
-ID: 
+ID: Topi Aneh
 >>> GENERAL.bin #2090 id=0x4991D962 max=50 tags=-
-ID: 
+ID: Blablabla... <obrolan ringan>
 >>> GENERAL.bin #2091 id=0x499C44AF max=22 tags=-
-ID: 
+ID: Galloway Kabur
 >>> GENERAL.bin #2092 id=0x499D5D0C max=15 tags=-
-ID: 
+ID: Bahasa Inggris 1
 >>> GENERAL.bin #2093 id=0x499D5D0D max=15 tags=-
-ID: 
+ID: Bahasa Inggris 2
 >>> GENERAL.bin #2094 id=0x499D5D0E max=15 tags=-
-ID: 
+ID: Bahasa Inggris 3
 >>> GENERAL.bin #2095 id=0x499D5D0F max=15 tags=-
-ID: 
+ID: Bahasa Inggris 4
 >>> GENERAL.bin #2096 id=0x499D5D10 max=15 tags=-
-ID: 
+ID: Bahasa Inggris 5
 >>> GENERAL.bin #2097 id=0x49A3B113 max=69 tags=-
-ID: 
+ID: Dipakai menandai makam orang meninggal.
 >>> GENERAL.bin #2098 id=0x49FA6C84 max=24 tags=-
-ID: 
+ID: Kejahilan Selesai
 >>> GENERAL.bin #2099 id=0x4A0F4CAF max=31 tags=-
-ID: 
+ID: Topi Soda terbuka.
 >>> GENERAL.bin #2100 id=0x4A11FA8C max=45 tags=-
-ID: 
+ID: Selamat datang di toko sepeda.
 >>> GENERAL.bin #2101 id=0x4A470325 max=13 tags=-
-ID: 
+ID: Gelandangan
 >>> GENERAL.bin #2102 id=0x4A6EF68B max=95 tags=~t~
-ID: 
+ID: Dekati sasaran dan tekan ~t~ saat diminta.
 >>> GENERAL.bin #2103 id=0x4A6EF68C max=66 tags=~x~
-ID: 
+ID: Tekan ~x~ untuk memakai kaleng semprot dan membuat tanda.
 >>> GENERAL.bin #2104 id=0x4A6EF68D max=81 tags=-
-ID: 
+ID: Pakai stik analog kiri untuk mengikuti polanya.
 >>> GENERAL.bin #2105 id=0x4A6EF68E max=116 tags=-
-ID: 
+ID: Kamu bisa membuat tanda di sasaran mana pun yang terlihat asal punya cat semprot.
 >>> GENERAL.bin #2106 id=0x4A77AE25 max=15 tags=-
 ID: 
 >>> GENERAL.bin #2107 id=0x4A8FF4F9 max=146 tags=~R1~
-ID: 
+ID: Pakai bom bau atau petasan dan ketuk ~R1~ saat berlari untuk melemparkannya ke belakang.
 >>> GENERAL.bin #2108 id=0x4A8FF4FA max=93 tags=~R1~
-ID: 
+ID: Ketuk ~R1~ untuk melempar senjatamu ke belakang saat berlari.
 >>> GENERAL.bin #2109 id=0x4A9E3A0A max=40 tags=-
-ID: 
+ID: Masuk ke rumah susun.
 >>> GENERAL.bin #2110 id=0x4AC3C9E1 max=15 tags=-
 ID: 
 >>> GENERAL.bin #2111 id=0x4ACD2FB6 max=26 tags=-
-ID: 
+ID: Paksa dia turun!
 >>> GENERAL.bin #2112 id=0x4AFB63F6 max=193 tags=-
-ID: 
+ID: Gerakkan stik analog kiri atau kanan ke arah panah agar bola tetap di udara.
 >>> GENERAL.bin #2113 id=0x4B0D2C32 max=20 tags=-
-ID: 
+ID: Tanda disemprot.
 >>> GENERAL.bin #2114 id=0x4B47D4D8 max=22 tags=-
-ID: 
+ID: Ruang Kebersihan
 >>> GENERAL.bin #2115 id=0x4B799729 max=20 tags=-
-ID: 
+ID: Pil ditemukan.
 >>> GENERAL.bin #2116 id=0x4BACA318 max=15 tags=-
-ID: 
+ID: Lengan kanan
 >>> GENERAL.bin #2117 id=0x4BB555AE max=50 tags=-
-ID: 
+ID: Sebaiknya kamu tetap di sepedamu.
 >>> GENERAL.bin #2118 id=0x4BF201FA max=24 tags=-
-ID: 
+ID: Mode curang MATI
 >>> GENERAL.bin #2119 id=0x4BF20202 max=22 tags=-
-ID: 
+ID: Mode curang HIDUP
 >>> GENERAL.bin #2120 id=0x4BFC4814 max=50 tags=-
-ID: 
+ID: Kamu tidak boleh masuk ke sini.
 >>> GENERAL.bin #2121 id=0x4C0A2629 max=153 tags=-
-ID: 
+ID: Melakukan kejahatan mengisi meter masalahmu. Kalau prefek melihatmu, dia akan mencoba menangkapmu.
 >>> GENERAL.bin #2122 id=0x4C0F3BA5 max=29 tags=-
-ID: 
+ID: Menerobos Masuk Bagian I
 >>> GENERAL.bin #2123 id=0x4C16EB8D max=20 tags=-
-ID: 
+ID: Foto diambil.
 >>> GENERAL.bin #2124 id=0x4C248BBA max=22 tags=-
-ID: 
+ID: Kaos Metal
 >>> GENERAL.bin #2125 id=0x4C248BBB max=34 tags=-
-ID: 
+ID: Kaos Badut Seram
 >>> GENERAL.bin #2126 id=0x4C248BBC max=26 tags=-
-ID: 
+ID: Kaos - Putih
 >>> GENERAL.bin #2127 id=0x4C248BBD max=24 tags=-
-ID: 
+ID: Kaos - Biru
 >>> GENERAL.bin #2128 id=0x4C248BBE max=33 tags=-
-ID: 
+ID: Kaos Fool Hammer
 >>> GENERAL.bin #2129 id=0x4C248BBF max=22 tags=-
-ID: 
+ID: Kaos - Merah
 >>> GENERAL.bin #2130 id=0x4C248BC0 max=27 tags=-
-ID: 
+ID: Kaos - Kuning
 >>> GENERAL.bin #2131 id=0x4C248BC1 max=26 tags=-
-ID: 
+ID: Kaos - Hijau
 >>> GENERAL.bin #2132 id=0x4C248BC2 max=26 tags=-
-ID: 
+ID: Kaos - Hitam
 >>> GENERAL.bin #2133 id=0x4C5AF2D7 max=13 tags=~t~
-ID: 
+ID: ~t~ Kembali
 >>> GENERAL.bin #2134 id=0x4C7A041F max=17 tags=-
-ID: 
+ID: Ivy League
 >>> GENERAL.bin #2135 id=0x4C86CC14 max=60 tags=-
-ID: 
+ID: Kembali ke Bucky dengan hadiah Eunice.
 >>> GENERAL.bin #2136 id=0x4C8803C7 max=29 tags=-
-ID: 
+ID: Turun dari sepeda.
 >>> GENERAL.bin #2137 id=0x4C8FE710 max=118 tags=~t~
-ID: 
+ID: Pakai papan luncurmu, dekati mobilnya, dan tekan ~t~ untuk ikut menempel.
 >>> GENERAL.bin #2138 id=0x4C9A45F9 max=13 tags=-
-ID: 
+ID: Perundungan
 >>> GENERAL.bin #2139 id=0x4C9C5D92 max=10 tags=-
 ID: 
 >>> GENERAL.bin #2140 id=0x4CA9D8E2 max=27 tags=-
-ID: 
+ID: Arena Tembak
 >>> GENERAL.bin #2141 id=0x4CB39FA1 max=13 tags=-
-ID: 
+ID: Pulau 3
 >>> GENERAL.bin #2142 id=0x4CB5A9AD max=118 tags=-
-ID: 
+ID: Selama kamu punya cat semprot, kamu bisa membuat tanda di sasaran mana pun.
 >>> GENERAL.bin #2143 id=0x4CB8F7D0 max=33 tags=-
-ID: 
+ID: Pengantar Galloway Kabur
 >>> GENERAL.bin #2144 id=0x4CB9854B max=151 tags=-
-ID: 
+ID: Membolos berarti kamu melewatkan kelas. Kalau prefek menangkapmu, dia akan mengirimmu ke kelas.
 >>> GENERAL.bin #2145 id=0x4CBE042C max=60 tags=-
-ID: 
+ID: Kamu terlalu dekat. Coba lagi nanti.
 >>> GENERAL.bin #2146 id=0x4CC34C80 max=22 tags=-
-ID: 
+ID: Fade - Tembaga
 >>> GENERAL.bin #2147 id=0x4CC34C81 max=22 tags=-
-ID: 
+ID: Fade - Merah Kecokelatan
 >>> GENERAL.bin #2148 id=0x4CC34C82 max=26 tags=-
-ID: 
+ID: Fade - Cokelat Kemerahan
 >>> GENERAL.bin #2149 id=0x4CC34C83 max=27 tags=-
-ID: 
+ID: Fade - Cokelat
 >>> GENERAL.bin #2150 id=0x4CC7E492 max=13 tags=~t~
-ID: 
+ID: ~t~ Keluar
 >>> GENERAL.bin #2151 id=0x4CCB211E max=26 tags=-
-ID: 
+ID: Curang diaktifkan
 >>> GENERAL.bin #2152 id=0x4CE45D81 max=5 tags=-
-ID: 
+ID: Mono
 >>> GENERAL.bin #2153 id=0x4CE7D855 max=5 tags=-
-ID: 
+ID: lama
 >>> GENERAL.bin #2154 id=0x4CE89DDB max=5 tags=-
-ID: 
+ID: merah
 >>> GENERAL.bin #2155 id=0x4CEC0C2A max=22 tags=-
-ID: 
+ID: Sepatu Italia
 >>> GENERAL.bin #2156 id=0x4CEC0C2B max=33 tags=-
-ID: 
+ID: Mokasin Kasual LS
 >>> GENERAL.bin #2157 id=0x4CEC0C2C max=31 tags=-
-ID: 
+ID: Sepatu Kasual LS
 >>> GENERAL.bin #2158 id=0x4CEC0C2D max=29 tags=-
-ID: 
+ID: Sepatu Lofer Aquaberry
 >>> GENERAL.bin #2159 id=0x4CEC0C2E max=31 tags=-
-ID: 
+ID: Sepatu Suede RnR
 >>> GENERAL.bin #2160 id=0x4D0A2779 max=17 tags=-
-ID: 
+ID: Foto Bagus
 >>> GENERAL.bin #2161 id=0x4D1B6DA4 max=20 tags=-
-ID: 
+ID: Selamatkan Russell
 >>> GENERAL.bin #2162 id=0x4D22044C max=20 tags=~i~
-ID: 
+ID: Korban: ~i~
 >>> GENERAL.bin #2163 id=0x4D27B569 max=8 tags=-
-ID: 
+ID: Hari ini
 >>> GENERAL.bin #2164 id=0x4D4A8156 max=33 tags=-
-ID: 
+ID: Tekan Lingkaran untuk Beli
 >>> GENERAL.bin #2165 id=0x4D59A9D9 max=1 tags=-
 ID: 
 >>> GENERAL.bin #2166 id=0x4D59A9DA max=1 tags=-
@@ -18888,469 +18888,469 @@ ID:
 >>> GENERAL.bin #2167 id=0x4D59A9DB max=1 tags=-
 ID: 
 >>> GENERAL.bin #2168 id=0x4D5FFF49 max=29 tags=~t~
-ID: 
+ID: ~t~ Semprot parfum
 >>> GENERAL.bin #2169 id=0x4D7AF9B1 max=15 tags=-
-ID: 
+ID: Batu Nisan
 >>> GENERAL.bin #2170 id=0x4DAC5FD4 max=12 tags=-
-ID: 
+ID: Garpu 1
 >>> GENERAL.bin #2171 id=0x4DAC5FD5 max=12 tags=-
-ID: 
+ID: Garpu 2
 >>> GENERAL.bin #2172 id=0x4DB5963A max=10 tags=-
-ID: 
+ID: Belati
 >>> GENERAL.bin #2173 id=0x4DC301EB max=29 tags=-
-ID: 
+ID: Membersihkan Graffiti
 >>> GENERAL.bin #2174 id=0x4DD5A14D max=41 tags=-
-ID: 
+ID: Kembali untuk mendapat Hadiah.
 >>> GENERAL.bin #2175 id=0x4DDE35BA max=41 tags=-
-ID: 
+ID: Kamu membunuh semua tikus.
 >>> GENERAL.bin #2176 id=0x4DE0F12E max=26 tags=-
-ID: 
+ID: Kamu pingsan.
 >>> GENERAL.bin #2177 id=0x4DF53125 max=13 tags=-
-ID: 
+ID: Topi Tentara
 >>> GENERAL.bin #2178 id=0x4DF53126 max=26 tags=-
-ID: 
+ID: Topi Bucket Tentara
 >>> GENERAL.bin #2179 id=0x4DF53127 max=22 tags=-
-ID: 
+ID: Topi Wol Tentara
 >>> GENERAL.bin #2180 id=0x4E277E9D max=17 tags=-
-ID: 
+ID: Mohawk Berduri
 >>> GENERAL.bin #2181 id=0x4E281EBD max=12 tags=-
-ID: 
+ID: Putri Duyung
 >>> GENERAL.bin #2182 id=0x4E3D49A2 max=26 tags=~R1~
-ID: 
+ID: ~R1~ Ambil Foto
 >>> GENERAL.bin #2183 id=0x4E3EBC90 max=10 tags=-
-ID: 
+ID: Senapan BB
 >>> GENERAL.bin #2184 id=0x4E446CF0 max=33 tags=-
-ID: 
+ID: Masuk ke taman BMX.
 >>> GENERAL.bin #2185 id=0x4E553ED6 max=92 tags=~R2~ ~s~
-ID: 
+ID: Setelah memberi hadiah pada seorang gadis, cium dia dengan ~R2~ + ~s~.
 >>> GENERAL.bin #2186 id=0x4E5BE4B5 max=6 tags=-
-ID: 
+ID: WAKTU
 >>> GENERAL.bin #2187 id=0x4E5BE4BF max=19 tags=~i~ ~z~ ~z~
 ID: 
 >>> GENERAL.bin #2188 id=0x4E72B797 max=24 tags=~i~
-ID: 
+ID: Kepiting: ~i~ / 6
 >>> GENERAL.bin #2189 id=0x4E85B99E max=52 tags=-
-ID: 
+ID: Christy berhenti mengikuti.
 >>> GENERAL.bin #2190 id=0x4E9DC14B max=15 tags=-
-ID: 
+ID: Lengan Kanan
 >>> GENERAL.bin #2191 id=0x4EA223D5 max=40 tags=~x~
-ID: 
+ID: ~x~ Simpan ke Album Foto
 >>> GENERAL.bin #2192 id=0x4EAA4E7C max=93 tags=-
-ID: 
+ID: Kamu memperoleh kemampuan memberi ejekan dorongan yang lebih baik.
 >>> GENERAL.bin #2193 id=0x4EAA4E7D max=85 tags=~L1~ ~o~ ~s_shove~
-ID: 
+ID: Tahan ~L1~ dan tekan ~o~ untuk ~s_shove~ ejekan dorong.
 >>> GENERAL.bin #2194 id=0x4EADD788 max=48 tags=-
-ID: 
+ID: Ketapelmu kembali!
 >>> GENERAL.bin #2195 id=0x4EADD789 max=59 tags=-
-ID: 
+ID: Ketapel Supermu kembali!
 >>> GENERAL.bin #2196 id=0x4EADD78A max=71 tags=-
-ID: 
+ID: Peluncur Roket Botolmu kembali!
 >>> GENERAL.bin #2197 id=0x4EADD78B max=46 tags=-
-ID: 
+ID: Senapan Kentangmu kembali!
 >>> GENERAL.bin #2198 id=0x4EBA5D05 max=173 tags=-
-ID: 
+ID: TAD: Kami tidak bisa membiarkanmu masuk tanpa kemeja Aquaberry yang benar.  Kembalilah kalau kau sudah berpakaian pantas
 >>> GENERAL.bin #2199 id=0x4EDD4591 max=74 tags=-
-ID: 
+ID: Alat transportasi yang berguna dan bergaya.
 >>> GENERAL.bin #2200 id=0x4EF79D1D max=41 tags=-
-ID: 
+ID: Hadiah Eunice terkirim.
 >>> GENERAL.bin #2201 id=0x4F0006A2 max=213 tags=-
-ID: 
+ID: Masukkan Kontroler Analog (DUALSHOCK) atau Kontroler Analog (DUALSHOCK2) ke port kontroler 1 untuk melanjutkan.
 >>> GENERAL.bin #2202 id=0x4F0660AC max=38 tags=-
-ID: 
+ID: Pasang petasan di toilet.
 >>> GENERAL.bin #2203 id=0x4F177BC1 max=52 tags=-
-ID: 
+ID: Kamu mau melawan orang ini?
 >>> GENERAL.bin #2204 id=0x4F177BC2 max=83 tags=-
-ID: 
+ID: Kau pikir itu lucu, ya, berandal?
 >>> GENERAL.bin #2205 id=0x4F177BC3 max=125 tags=-
-ID: 
+ID: Aku tidak tahu apa yang kau bicarakan, tapi aku suka parfum toiletmu!
 >>> GENERAL.bin #2206 id=0x4F177BC4 max=66 tags=-
-ID: 
+ID: Sudah cukup! Aku akan mengakhirinya! 
 >>> GENERAL.bin #2207 id=0x4F177BC5 max=22 tags=-
-ID: 
+ID: Jangan!
 >>> GENERAL.bin #2208 id=0x4F177BC6 max=41 tags=-
-ID: 
+ID: Kita harus bekerja sama!
 >>> GENERAL.bin #2209 id=0x4F177BC7 max=38 tags=-
-ID: 
+ID: Ayo, lawan aku, jagoan!
 >>> GENERAL.bin #2210 id=0x4F177BC8 max=154 tags=-
-ID: 
+ID: Temui aku di luar bengkel pukul 3:15 dan kutunjukkan bagaimana caranya di Bullworth!
 >>> GENERAL.bin #2211 id=0x4F177BC9 max=36 tags=-
-ID: 
+ID: Pergi sana, pecundang!
 >>> GENERAL.bin #2212 id=0x4F177BCA max=24 tags=-
-ID: 
+ID: Kurasa tidak
 >>> GENERAL.bin #2213 id=0x4F177C44 max=36 tags=-
-ID: 
+ID: Baiklah, sampai nanti
 >>> GENERAL.bin #2214 id=0x4F238AB2 max=26 tags=-
-ID: 
+ID: Peluncur Roket
 >>> GENERAL.bin #2215 id=0x4F361042 max=59 tags=-
-ID: 
+ID: Cari anak hilang di Karnival.
 >>> GENERAL.bin #2216 id=0x4F3F5C64 max=15 tags=~t~
-ID: 
+ID: ~t~ Masukkan
 >>> GENERAL.bin #2217 id=0x4F43F101 max=213 tags=~rtm~ ~rtm~
-ID: 
+ID: Masukkan kontroler analog DUALSHOCK~rtm~ atau kontroler analog DUALSHOCK~rtm~2 ke port kontroler 1 untuk melanjutkan.
 >>> GENERAL.bin #2218 id=0x4F6851FD max=31 tags=-
-ID: 
+ID: Respek Bully +100
 >>> GENERAL.bin #2219 id=0x4F90D846 max=121 tags=~L2~ ~R2~
-ID: 
+ID: Pakai telurmu dengan ~L2~ atau ~R2~ untuk menggulir roda senjata.
 >>> GENERAL.bin #2220 id=0x4F90D847 max=120 tags=~dup~
-ID: 
+ID: Untuk melempar telur lewat jendela, tekan ~dup~ untuk masuk mode membidik.
 >>> GENERAL.bin #2221 id=0x4F90D848 max=118 tags=~n~ ~n~ ~R1~
-ID: 
+ID: Pakai stik analog kiri untuk membidik.~n~ ~n~Tekan ~R1~ untuk melempar telurnya.
 >>> GENERAL.bin #2222 id=0x4F961E29 max=17 tags=~i~
-ID: 
+ID: Penghitung: ~i~
 >>> GENERAL.bin #2223 id=0x4F995985 max=31 tags=-
-ID: 
+ID: Area Balapan Arkade A
 >>> GENERAL.bin #2224 id=0x4F995986 max=31 tags=-
-ID: 
+ID: Area Balapan Arkade B
 >>> GENERAL.bin #2225 id=0x4F995987 max=31 tags=-
-ID: 
+ID: Area Balapan Arkade C
 >>> GENERAL.bin #2226 id=0x4F9B748B max=34 tags=~i~
-ID: 
+ID: Kumpulkan ~i~ bunga.
 >>> GENERAL.bin #2227 id=0x4FC191F8 max=40 tags=-
-ID: 
+ID: Topeng Manusia Serigala terbuka.
 >>> GENERAL.bin #2228 id=0x4FFB5FAB max=38 tags=-
-ID: 
+ID: Tunggu Christy di sini.
 >>> GENERAL.bin #2229 id=0x500798C3 max=36 tags=-
-ID: 
+ID: Tinju - Penantang 1
 >>> GENERAL.bin #2230 id=0x500798C4 max=36 tags=-
-ID: 
+ID: Tinju - Penantang 2
 >>> GENERAL.bin #2231 id=0x500798C5 max=36 tags=-
-ID: 
+ID: Tinju - Penantang 3
 >>> GENERAL.bin #2232 id=0x500798C6 max=36 tags=-
-ID: 
+ID: Tinju - Penantang 4
 >>> GENERAL.bin #2233 id=0x500798C7 max=45 tags=-
-ID: 
+ID: Tinju - Penantang Acak
 >>> GENERAL.bin #2234 id=0x5010B33B max=52 tags=~t~
-ID: 
+ID: ~t~ Naik Kincir Raksasa - $1
 >>> GENERAL.bin #2235 id=0x504C3F00 max=6 tags=-
-ID: 
+ID: Kaki
 >>> GENERAL.bin #2236 id=0x504C3F02 max=6 tags=-
-ID: 
+ID: Kepala
 >>> GENERAL.bin #2237 id=0x504C3F06 max=6 tags=-
-ID: 
+ID: Tungkai
 >>> GENERAL.bin #2238 id=0x50569CE7 max=6 tags=-
-ID: 
+ID: Aman
 >>> GENERAL.bin #2239 id=0x50792EFC max=27 tags=-
-ID: 
+ID: Sedikit Bantuan II
 >>> GENERAL.bin #2240 id=0x50792EFD max=29 tags=-
-ID: 
+ID: Sedikit Bantuan III
 >>> GENERAL.bin #2241 id=0x50792EFE max=27 tags=-
-ID: 
+ID: Sedikit Bantuan IV
 >>> GENERAL.bin #2242 id=0x50792EFF max=26 tags=-
-ID: 
+ID: Sedikit Bantuan V
 >>> GENERAL.bin #2243 id=0x50792F00 max=27 tags=-
-ID: 
+ID: Sedikit Bantuan VI
 >>> GENERAL.bin #2244 id=0x508B577C max=22 tags=-
-ID: 
+ID: Tiket Bioskop
 >>> GENERAL.bin #2245 id=0x509777CF max=52 tags=-
-ID: 
+ID: Beberapa foto buku tahunan ditambahkan
 >>> GENERAL.bin #2246 id=0x509B91F9 max=36 tags=~g~
-ID: 
+ID: ~g~Sepertinya akan hujan...
 >>> GENERAL.bin #2247 id=0x509CA52A max=102 tags=~g~
-ID: 
+ID: ~g~Setiap kali kamu mengalahkan rekormu sendiri untuk dua putaran
 >>> GENERAL.bin #2248 id=0x509CA52B max=71 tags=~g~ ~y~ ~g~
-ID: 
+ID: ~g~hadiah ~y~LEBIH BESAR ~g~akan kamu terima!
 >>> GENERAL.bin #2249 id=0x50A57F45 max=41 tags=-
-ID: 
+ID: Kamu meninggalkan lintasan balap.
 >>> GENERAL.bin #2250 id=0x50A8F757 max=31 tags=-
-ID: 
+ID: Christy sudah diantar.
 >>> GENERAL.bin #2251 id=0x50BA8538 max=86 tags=-
-ID: 
+ID: Melody: Kalau kau melakukannya, kuberi uang makan siangku.
 >>> GENERAL.bin #2252 id=0x50C76E43 max=22 tags=-
-ID: 
+ID: Jam Klasik
 >>> GENERAL.bin #2253 id=0x50C76E44 max=33 tags=-
-ID: 
+ID: Jam Digital Hitam
 >>> GENERAL.bin #2254 id=0x50C76E45 max=31 tags=-
-ID: 
+ID: Jam Olahraga Hitam
 >>> GENERAL.bin #2255 id=0x50C76E46 max=29 tags=-
-ID: 
+ID: Jam Olahraga Biru
 >>> GENERAL.bin #2256 id=0x50C76E47 max=29 tags=-
-ID: 
+ID: Jam Profil Rendah
 >>> GENERAL.bin #2257 id=0x50E93B8E max=24 tags=-
-ID: 
+ID: Adu Akhir
 >>> GENERAL.bin #2258 id=0x50F7A481 max=5 tags=~o~
 ID: 
 >>> GENERAL.bin #2259 id=0x51037106 max=19 tags=-
-ID: 
+ID: Setelan Maskot
 >>> GENERAL.bin #2260 id=0x5103710C max=19 tags=-
-ID: 
+ID: Kepala Maskot
 >>> GENERAL.bin #2261 id=0x511239AF max=17 tags=-
-ID: 
+ID: Kamu Gagal
 >>> GENERAL.bin #2262 id=0x5119100F max=20 tags=-
 ID: 
 >>> GENERAL.bin #2263 id=0x511F9695 max=24 tags=-
-ID: 
+ID: Tolong! Ada orang!
 >>> GENERAL.bin #2264 id=0x5129654E max=40 tags=-
-ID: 
+ID: Hoodie Bullworth - Abu-abu
 >>> GENERAL.bin #2265 id=0x5129654F max=40 tags=-
-ID: 
+ID: Hoodie Bullworth - Biru
 >>> GENERAL.bin #2266 id=0x51296550 max=19 tags=-
-ID: 
+ID: Jaket Ritsleting
 >>> GENERAL.bin #2267 id=0x51296551 max=41 tags=-
-ID: 
+ID: Jaket Ritsleting Bullworth - Hijau
 >>> GENERAL.bin #2268 id=0x5137C021 max=29 tags=-
-ID: 
+ID: Dapur Kantin
 >>> GENERAL.bin #2269 id=0x513C6155 max=5 tags=-
-ID: 
+ID: JALAN!
 >>> GENERAL.bin #2270 id=0x5144E3DC max=33 tags=-
-ID: 
+ID: Bunuh tikus dermaga.
 >>> GENERAL.bin #2271 id=0x516F2D6B max=43 tags=-
-ID: 
+ID: Detektif Jimmy selesai.
 >>> GENERAL.bin #2272 id=0x51742896 max=15 tags=-
-ID: 
+ID: Topi Bodoh
 >>> GENERAL.bin #2273 id=0x5180E0C9 max=19 tags=-
-ID: 
+ID: Hancurkan Semua
 >>> GENERAL.bin #2274 id=0x5197897B max=6 tags=-
-ID: 
+ID: Umpan
 >>> GENERAL.bin #2275 id=0x51B1A62F max=24 tags=-
 ID: 
 >>> GENERAL.bin #2276 id=0x51E408FA max=26 tags=-
-ID: 
+ID: Poin Pelanggaran Dihapus
 >>> GENERAL.bin #2277 id=0x51ECCF94 max=170 tags=~n~ ~n~
-ID: 
+ID: Lemparkan Kotoranmu untuk menjatuhkan Pisang agar bisa dimakan.~n~Makan Pisang memberimu lebih banyak kotoran.~n~Hindari Laba-laba.
 >>> GENERAL.bin #2278 id=0x51FA0689 max=59 tags=~i~
-ID: 
+ID: Lempar balon air ke ~i~ orang.
 >>> GENERAL.bin #2279 id=0x52094FD2 max=13 tags=-
 ID: 
 >>> GENERAL.bin #2280 id=0x52446C8D max=15 tags=-
-ID: 
+ID: Ruang Kesehatan
 >>> GENERAL.bin #2281 id=0x524A5998 max=5 tags=-
-ID: 
+ID: ~$~
 >>> GENERAL.bin #2282 id=0x525B5B32 max=153 tags=~g~ ~y~ ~g~ ~y~ ~g~
-ID: 
+ID: ~g~Lakukan dua putaran di lintasan tanah, ~y~melewati ~g~setiap ~y~POS PEMERIKSAAN ~g~selama kamu berlari!
 >>> GENERAL.bin #2283 id=0x525F8196 max=34 tags=~o~
-ID: 
+ID: ~o~ untuk petunjuk
 >>> GENERAL.bin #2284 id=0x526946E2 max=17 tags=-
-ID: 
+ID: Kamu Lulus
 >>> GENERAL.bin #2285 id=0x526E956A max=43 tags=-
-ID: 
+ID: Visor Bullworth - Klasik
 >>> GENERAL.bin #2286 id=0x526E956B max=40 tags=-
-ID: 
+ID: Visor Bullworth - Hijau
 >>> GENERAL.bin #2287 id=0x526E956C max=36 tags=-
-ID: 
+ID: Visor Bullworth - Merah
 >>> GENERAL.bin #2288 id=0x52942309 max=121 tags=-
-ID: 
+ID: Perhatikan bilah darah sekutumu di sisi kanan layar.
 >>> GENERAL.bin #2289 id=0x5294230A max=97 tags=-
-ID: 
+ID: Kalau Gary pingsan, tugasmu saat ini akan gagal.
 >>> GENERAL.bin #2290 id=0x52CFDE41 max=15 tags=-
-ID: 
+ID: Balapan Selesai
 >>> GENERAL.bin #2291 id=0x52E8FEA8 max=8 tags=-
 ID: 
 >>> GENERAL.bin #2292 id=0x532C6A1E max=27 tags=-
-ID: 
+ID: Pelemparan Telur Selesai.
 >>> GENERAL.bin #2293 id=0x53309195 max=15 tags=~t~
-ID: 
+ID: ~t~ Tidur
 >>> GENERAL.bin #2294 id=0x5332B298 max=40 tags=-
-ID: 
+ID: Kostum G & G terbuka.
 >>> GENERAL.bin #2295 id=0x5333F98F max=20 tags=~t~
-ID: 
+ID: ~t~ Matikan
 >>> GENERAL.bin #2296 id=0x5335462E max=12 tags=~t~
-ID: 
+ID: ~t~ Graffiti
 >>> GENERAL.bin #2297 id=0x5367D67B max=40 tags=~i~
-ID: 
+ID: ~i~ Swirly selesai.
 >>> GENERAL.bin #2298 id=0x53864C22 max=46 tags=~i~ ~i~
-ID: 
+ID: ~i~ dari ~i~ Gnome Dihancurkan
 >>> GENERAL.bin #2299 id=0x53889C55 max=12 tags=-
-ID: 
+ID: Townie
 >>> GENERAL.bin #2300 id=0x5392DF69 max=33 tags=-
-ID: 
+ID: Russell di Lubang
 >>> GENERAL.bin #2301 id=0x539850A0 max=41 tags=-
-ID: 
+ID: Topi Wol - Gaya Boarder
 >>> GENERAL.bin #2302 id=0x539850A1 max=38 tags=-
-ID: 
+ID: Topi Wol - Gaya Urban
 >>> GENERAL.bin #2303 id=0x53A65F2A max=81 tags=~t~ ~s~ ~x~ ~t~ ~o~ ~x~ ~s~
-ID: 
+ID: Tekan ~t~ lalu (~s~ ~x~ ~t~ ~o~ ~x~ ~s~)
 >>> GENERAL.bin #2304 id=0x53AD8521 max=36 tags=-
-ID: 
+ID: Ambil paket berikutnya.
 >>> GENERAL.bin #2305 id=0x53ADE0C8 max=60 tags=~i~
-ID: 
+ID: Lempar balon air ke ~i~ orang.
 >>> GENERAL.bin #2306 id=0x53B2CF48 max=24 tags=~t~
-ID: 
+ID: ~t~ Nonaktifkan
 >>> GENERAL.bin #2307 id=0x53D7FC0F max=29 tags=~t~
-ID: 
+ID: Tekan ~t~ untuk Keluar
 >>> GENERAL.bin #2308 id=0x53F3A7AB max=24 tags=-
-ID: 
+ID: Sekotak Telur
 >>> GENERAL.bin #2309 id=0x53F3A7AC max=8 tags=-
-ID: 
+ID: Apel
 >>> GENERAL.bin #2310 id=0x53F3A7AD max=13 tags=-
-ID: 
+ID: Bola Salju
 >>> GENERAL.bin #2311 id=0x53F3A7AE max=26 tags=-
-ID: 
+ID: Ketapel Super
 >>> GENERAL.bin #2312 id=0x53F3A7AF max=13 tags=-
-ID: 
+ID: Buku Teks
 >>> GENERAL.bin #2313 id=0x53F3A7B0 max=36 tags=-
-ID: 
+ID: Lembar Karakter "G&G"
 >>> GENERAL.bin #2314 id=0x53F3A7B3 max=15 tags=-
-ID: 
+ID: Ketapel
 >>> GENERAL.bin #2315 id=0x53F3A7B4 max=13 tags=-
-ID: 
+ID: Cincin Merah
 >>> GENERAL.bin #2316 id=0x53F3A82E max=15 tags=-
-ID: 
+ID: Cincin Biru
 >>> GENERAL.bin #2317 id=0x53F3A82F max=12 tags=-
-ID: 
+ID: Senapan Kentang
 >>> GENERAL.bin #2318 id=0x53F3A830 max=24 tags=-
-ID: 
+ID: Roket Botol
 >>> GENERAL.bin #2319 id=0x53F3A834 max=19 tags=-
-ID: 
+ID: Cat Semprot
 >>> GENERAL.bin #2320 id=0x53F3A835 max=17 tags=-
-ID: 
+ID: Soda Super
 >>> GENERAL.bin #2321 id=0x53F3A8B5 max=24 tags=-
-ID: 
+ID: Kantong Kelereng
 >>> GENERAL.bin #2322 id=0x53F3A8B6 max=17 tags=-
-ID: 
+ID: Permen Lelucon
 >>> GENERAL.bin #2323 id=0x53F3A8B7 max=29 tags=-
-ID: 
+ID: Jam Unik Besar
 >>> GENERAL.bin #2324 id=0x53F3A8B8 max=34 tags=-
-ID: 
+ID: Bando Tanduk Iblis
 >>> GENERAL.bin #2325 id=0x53F3A8B9 max=34 tags=-
-ID: 
+ID: Bando Halo Malaikat
 >>> GENERAL.bin #2326 id=0x53F3A8BA max=26 tags=-
-ID: 
+ID: Gelang Manik-manik
 >>> GENERAL.bin #2327 id=0x53F3A934 max=33 tags=-
-ID: 
+ID: Topi Pesta Kotak-kotak
 >>> GENERAL.bin #2328 id=0x53F3A935 max=15 tags=-
-ID: 
+ID: Rambut Badut
 >>> GENERAL.bin #2329 id=0x53F3A936 max=24 tags=-
-ID: 
+ID: Celana Badut
 >>> GENERAL.bin #2330 id=0x53F3A937 max=19 tags=-
-ID: 
+ID: Sepatu Badut
 >>> GENERAL.bin #2331 id=0x53F3A938 max=43 tags=-
-ID: 
+ID: Kaos "Aku Bersama Si Bodoh"
 >>> GENERAL.bin #2332 id=0x53F3A939 max=46 tags=-
-ID: 
+ID: Topi yang sangat aneh
 >>> GENERAL.bin #2333 id=0x53F3A93A max=33 tags=-
-ID: 
+ID: Poster Gadis / Mobil
 >>> GENERAL.bin #2334 id=0x53F3A93B max=27 tags=-
-ID: 
+ID: Poster band rock
 >>> GENERAL.bin #2335 id=0x53F3A93C max=12 tags=-
-ID: 
+ID: Skuter
 >>> GENERAL.bin #2336 id=0x53F3A93D max=29 tags=-
-ID: 
+ID: Kotak Cokelat
 >>> GENERAL.bin #2337 id=0x53F3A9B7 max=31 tags=-
-ID: 
+ID: Karangan Bunga
 >>> GENERAL.bin #2338 id=0x53F3A9B8 max=40 tags=-
-ID: 
+ID: Kembang Api "Volcano 4000"
 >>> GENERAL.bin #2339 id=0x53F3A9B9 max=24 tags=-
-ID: 
+ID: Bubuk Gatal
 >>> GENERAL.bin #2340 id=0x53F3A9BA max=17 tags=-
-ID: 
+ID: Buku Komik
 >>> GENERAL.bin #2341 id=0x53F3A9BB max=29 tags=-
-ID: 
+ID: Majalah "Sizzle"
 >>> GENERAL.bin #2342 id=0x53F3A9BC max=38 tags=-
-ID: 
+ID: Kartu Koleksi "G&G"
 >>> GENERAL.bin #2343 id=0x53F3A9BD max=27 tags=-
-ID: 
+ID: Boneka Beruang Hadiah
 >>> GENERAL.bin #2344 id=0x53F3A9BE max=46 tags=-
-ID: 
+ID: Kalung Mutiara Ms. Philips
 >>> GENERAL.bin #2345 id=0x53F3A9BF max=38 tags=-
-ID: 
+ID: Gaun Merah Ms. Philips
 >>> GENERAL.bin #2346 id=0x53F3A9C0 max=29 tags=-
-ID: 
+ID: Botol Parfum
 >>> GENERAL.bin #2347 id=0x53F3AA3A max=10 tags=-
 ID: 
 >>> GENERAL.bin #2348 id=0x53F3AA3B max=19 tags=-
-ID: 
+ID: Daging Edna
 >>> GENERAL.bin #2349 id=0x53F3AA3C max=24 tags=-
-ID: 
+ID: Kunci Gerbang Tad
 >>> GENERAL.bin #2350 id=0x53F3AA3D max=27 tags=-
-ID: 
+ID: Radio Transistor
 >>> GENERAL.bin #2351 id=0x53F3AA3E max=15 tags=-
-ID: 
+ID: Catatan Lab
 >>> GENERAL.bin #2352 id=0x53F3AA3F max=15 tags=-
 ID: 
 >>> GENERAL.bin #2353 id=0x53F3AA40 max=33 tags=-
-ID: 
+ID: Botol Resep
 >>> GENERAL.bin #2354 id=0x53F3AA41 max=29 tags=-
-ID: 
+ID: Botol Galloway
 >>> GENERAL.bin #2355 id=0x53F3AA42 max=12 tags=-
-ID: 
+ID: Celana Dalam
 >>> GENERAL.bin #2356 id=0x53F3AA43 max=10 tags=-
-ID: 
+ID: Foto
 >>> GENERAL.bin #2357 id=0x53F3AABD max=24 tags=-
-ID: 
+ID: Tulisan "Tendang Aku"
 >>> GENERAL.bin #2358 id=0x53F3AABE max=17 tags=-
-ID: 
+ID: Kantong Kotoran
 >>> GENERAL.bin #2359 id=0x53F3AABF max=22 tags=-
-ID: 
+ID: Senapan Kentang Super
 >>> GENERAL.bin #2360 id=0x53F3AAC0 max=24 tags=-
-ID: 
+ID: Jaket Algie
 >>> GENERAL.bin #2361 id=0x53F3AAC1 max=27 tags=-
-ID: 
+ID: Buku Harian Beatrice
 >>> GENERAL.bin #2362 id=0x53F3AAC2 max=6 tags=-
-ID: 
+ID: Kepiting
 >>> GENERAL.bin #2363 id=0x53F3AAC3 max=12 tags=-
-ID: 
+ID: Berkas
 >>> GENERAL.bin #2364 id=0x53F3AAC4 max=26 tags=-
-ID: 
+ID: Lipstik Lola
 >>> GENERAL.bin #2365 id=0x53F3AAC5 max=20 tags=-
-ID: 
+ID: Pisau Cukur Edna
 >>> GENERAL.bin #2366 id=0x53F3AAC6 max=26 tags=-
-ID: 
+ID: Tiket Hadiah
 >>> GENERAL.bin #2367 id=0x53F3AB40 max=20 tags=-
-ID: 
+ID: Trofi Hadiah
 >>> GENERAL.bin #2368 id=0x53F3AB41 max=19 tags=-
-ID: 
+ID: Pemotong Baut
 >>> GENERAL.bin #2369 id=0x53F3AB42 max=24 tags=-
-ID: 
+ID: Kantong Cucian
 >>> GENERAL.bin #2370 id=0x53F3AB43 max=22 tags=-
-ID: 
+ID: Pakaian Maskot
 >>> GENERAL.bin #2371 id=0x53F3AB44 max=19 tags=-
-ID: 
+ID: Sikat Cuci
 >>> GENERAL.bin #2372 id=0x53F3AB46 max=31 tags=-
-ID: 
+ID: Sepeda "Banana Seat"
 >>> GENERAL.bin #2373 id=0x53F3AB47 max=12 tags=-
-ID: 
+ID: BMX Merah
 >>> GENERAL.bin #2374 id=0x53F3AB48 max=15 tags=-
-ID: 
+ID: BMX Hijau
 >>> GENERAL.bin #2375 id=0x53F3AB49 max=15 tags=-
-ID: 
+ID: BMX Dasar
 >>> GENERAL.bin #2376 id=0x53F3ABC3 max=13 tags=-
-ID: 
+ID: BMX Biru
 >>> GENERAL.bin #2377 id=0x53F3ABC4 max=22 tags=-
-ID: 
+ID: Sepeda Gunung
 >>> GENERAL.bin #2378 id=0x53F3ABC5 max=38 tags=-
-ID: 
+ID: Sepeda Nenek (Edna)
 >>> GENERAL.bin #2379 id=0x53F3ABC6 max=8 tags=-
-ID: 
+ID: Pembalap
 >>> GENERAL.bin #2380 id=0x53F3ABC7 max=15 tags=-
-ID: 
+ID: BMX Retro
 >>> GENERAL.bin #2381 id=0x53F3ABC8 max=19 tags=-
-ID: 
+ID: Karet Gelang
 >>> GENERAL.bin #2382 id=0x53F3ABC9 max=33 tags=-
-ID: 
+ID: Buku Alamat Lola
 >>> GENERAL.bin #2383 id=0x53F3ABCA max=19 tags=-
-ID: 
+ID: Kunci Lola
 >>> GENERAL.bin #2384 id=0x53F3ABCB max=24 tags=-
-ID: 
+ID: Catatan Guru
 >>> GENERAL.bin #2385 id=0x53F3ABCC max=45 tags=-
-ID: 
+ID: Kunci Lobi Harrington House
 >>> GENERAL.bin #2386 id=0x5413D71E max=43 tags=-
-ID: 
+ID: Kembalikan Cokelat Eunice
 >>> GENERAL.bin #2387 id=0x544911E6 max=17 tags=-
-ID: 
+ID: Waktu Habis!
 >>> GENERAL.bin #2388 id=0x544A9D3D max=10 tags=-
-ID: 
+ID: Tertangkap
 >>> GENERAL.bin #2389 id=0x544A9D3E max=34 tags=-
-ID: 
+ID: Kapan kau akan belajar?
 >>> GENERAL.bin #2390 id=0x544A9D3F max=73 tags=-
-ID: 
+ID: Tenang... kau akan mendapat bantuan....
 >>> GENERAL.bin #2391 id=0x544A9D40 max=34 tags=-
-ID: 
+ID: Kau ditahan!
 >>> GENERAL.bin #2392 id=0x5465FF96 max=33 tags=-
-ID: 
+ID: Hoodie Ritsleting Hitam
 >>> GENERAL.bin #2393 id=0x5465FF97 max=34 tags=-
-ID: 
+ID: Hoodie Hitam Sevener
 >>> GENERAL.bin #2394 id=0x5465FF98 max=24 tags=-
-ID: 
+ID: Hoodie Conduct
 >>> GENERAL.bin #2395 id=0x54DBCB65 max=19 tags=~i~
-ID: 
+ID: Jimmy: $~i~
 >>> GENERAL.bin #2396 id=0x54DDC458 max=53 tags=-
-ID: 
+ID: Kamu sudah mengembalikan para pasien.
 >>> GENERAL.bin #2397 id=0x54E9A8EF max=29 tags=~i~
-ID: 
+ID: Dihancurkan ~i~ / 34.
 >>> GENERAL.bin #2398 id=0x54F549F7 max=85 tags=~x~ ~s_pay~ ~n~ ~n~ ~o~ ~s_humil~
-ID: 
+ID: ~x~ - ~s_pay~ Bayar~n~ ~n~~o~ - ~s_humil~ Permalukan
 >>> GENERAL.bin #2399 id=0x54F6D3F7 max=113 tags=~x~ ~s_pay~ ~n~ ~n~ ~o~ ~s_shove~
-ID: 
+ID: ~x~ - ~s_pay~ Bayar~n~ ~n~Dekati dan tekan ~o~ - ~s_shove~ Dorong
 >>> GENERAL.bin #2400 id=0x552260A3 max=19 tags=-
 ID: 
 >>> GENERAL.bin #2401 id=0x5536D077 max=43 tags=-

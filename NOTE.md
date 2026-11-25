@@ -169,7 +169,7 @@ supaya satu adegan/misi tidak terbelah ke dua penerjemah berbeda.
 |---|---|---|---|---|
 | 1 | 725 | `FRONTEND.bin` | seluruh menu, opsi, save/load, pesan sistem | ✅ selesai |
 | 2 | 1.200 | `GENERAL.bin` #0–1199 | item, pakaian, statistik, tips, pesan | ✅ selesai |
-| 3 | 1.200 | `GENERAL.bin` #1200–2399 | lanjutan: misi, lokasi, peringatan | ⬜ belum |
+| 3 | 1.200 | `GENERAL.bin` #1200–2399 | lanjutan: misi, lokasi, peringatan | ✅ selesai |
 | 4 | 933 | `GENERAL.bin` #2400–3332 | lanjutan: pakaian, harga, sisa GENERAL | ⬜ belum |
 | 5 | 1.192 | 38 file `1_*` dan `1-*_SUB` | **dialog Bab 1** | ⬜ belum |
 | 6 | 1.103 | 41 file `1_*`, `2_*`, `2-*_SUB` | sisa Bab 1 + **dialog Bab 2** | ⬜ belum |
@@ -354,6 +354,25 @@ diterjemahkan, minigame rusak total. `check` sekarang melaporkan kategori
 Pelajaran: **alat pemeriksa juga bisa salah**, dan kalau salah ia merusak
 data dengan percaya diri. Karena itu `tools/test_case.py` menguji bukan hanya
 "pelanggaran terdeteksi", tapi juga **"yang benar tidak diubah"**.
+
+**Dua bug yang ditemukan saat batch 3:**
+
+| Bug | Akibat |
+|---|---|
+| Aturan kata ganti berbasis **nama file** | 155 peringatan **palsu** di batch 2+3 (69 + 86). `GENERAL.bin` berisi campuran: `Kamu tertangkap.` (pesan sistem) dan `Kau bajingan!` (teriakan NPC) dalam satu file. Setelah diperiksa satu per satu: **0 dari 155 itu benar-benar salah** |
+| `inject` tidak memeriksa kesinkronan `work/` | `expand.py` dijalankan dua kali; yang kedua membesarkan `work/` jadi 2.401 blok sementara ISO tetap 1.377. `inject` melaporkan **"verifikasi OK"**, lalu `push` menolak. Penyebabnya baru ketahuan setelah memeriksa blok satu per satu |
+
+Yang kedua paling berbahaya karena **laporannya menyesatkan**: alat bilang
+sukses, padahal hasilnya tidak bisa dipakai. Sekarang `inject` memeriksa
+ukuran `work/` vs ISO **di awal** dan menyebutkan perbaikannya (`pull`),
+diuji di `tools/test_sinkron.py` (3/3).
+
+Untuk kata ganti, keputusannya bukan "matikan pemeriksaan" tapi **periksa
+hanya yang pasti**: file menu murni (`FRONTEND`) dan dialog murni (`*_SUB`,
+berawalan angka) tetap diperiksa; file campuran dilewati. Diuji dua arah di
+`tools/test_kata_ganti.py` (5/5) — termasuk memastikan pemeriksaan di file
+yang pasti **masih** menangkap pelanggaran, supaya "perbaikan" tidak berubah
+jadi mematikan fungsi.
 
 ---
 

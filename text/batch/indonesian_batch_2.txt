@@ -478,7 +478,7 @@ EN: High Striker
 ID: Pukul Kuat
 >>> GENERAL.bin #157 id=0x029D2981 max=41 tags=-
 EN: You fell too far behind.
-ID: Kau tertinggal terlalu jauh.
+ID: Kamu tertinggal terlalu jauh.
 >>> GENERAL.bin #158 id=0x02AB72C8 max=90 tags=~t~ ~w~
 EN: Press the ~t~" ~w~button to enter or exit a vehicle.
 ID: Tekan tombol ~t~" ~w~untuk masuk atau keluar kendaraan.
@@ -496,7 +496,7 @@ EN: There are eight different types of weapon.
 ID: Ada delapan jenis senjata berbeda.
 >>> GENERAL.bin #163 id=0x02AB73D4 max=166 tags=-
 EN: You can carry one of each type of weapon at a time - one type of pistol, one type of shotgun.   
-ID: Kau hanya bisa membawa satu senjata per jenis - satu jenis pistol, satu jenis senapan. 
+ID: Kamu hanya bisa membawa satu senjata per jenis - satu jenis pistol, satu jenis senapan. 
 >>> GENERAL.bin #164 id=0x02AB7450 max=95 tags=~h~ ~w~
 EN: Press the ~h~L1~w~ button to set the camera behind you.
 ID: Tekan tombol ~h~L1~w~ untuk menaruh kamera di belakangmu.
@@ -565,13 +565,13 @@ EN: Checkered Party Hat
 ID: Topi Pesta Kotak-kotak
 >>> GENERAL.bin #186 id=0x041D8FE4 max=83 tags=-
 EN: You've earned the ability to give better taunts.
-ID: Kau mendapat kemampuan mengejek lebih baik.
+ID: Kamu mendapat kemampuan mengejek lebih baik.
 >>> GENERAL.bin #187 id=0x041D8FE5 max=76 tags=~L1~ ~o~ ~s_taunt2~
 EN: Hold ~L1~ and press ~o~ to ~s_taunt2~ taunt.
 ID: Tahan ~L1~ dan tekan ~o~ untuk ~s_taunt2~ mengejek.
 >>> GENERAL.bin #188 id=0x041D8FE6 max=80 tags=-
 EN: You can now deal with bullies from a distance.
-ID: Kau sekarang bisa menghadapi bully dari jarak jauh.
+ID: Kamu sekarang bisa menghadapi bully dari jarak jauh.
 >>> GENERAL.bin #189 id=0x041F2111 max=83 tags=-
 EN: I'll bet those eggs would make a great omelette.
 ID: Telur itu pasti enak dibuat telur dadar.
@@ -607,7 +607,7 @@ EN: It's a blue ring
 ID: Ini cincin biru
 >>> GENERAL.bin #200 id=0x041F2195 max=93 tags=-
 EN: You could launch a spud into orbit with this spud gun!
-ID: Kau bisa meluncurkan kentang ke orbit dengan senapan kentang ini!
+ID: Kamu bisa meluncurkan kentang ke orbit dengan senapan kentang ini!
 >>> GENERAL.bin #201 id=0x041F2196 max=95 tags=-
 EN: This is the launcher that launched 1000 bottle rockets!
 ID: Ini peluncur yang telah meluncurkan 1000 roket botol!
@@ -616,7 +616,7 @@ EN: Looks like some medicine...
 ID: Sepertinya obat-obatan...
 >>> GENERAL.bin #203 id=0x041F2198 max=93 tags=-
 EN: Make sure you dodge if you see this ball coming at you
-ID: Pastikan kau menghindar kalau bola ini melesat ke arahmu
+ID: Pastikan kamu menghindar kalau bola ini melesat ke arahmu
 >>> GENERAL.bin #204 id=0x041F2199 max=177 tags=-
 EN: Franky Buchwitz's Rockin' Polka Party!  Banned in 30 states.  Parental Warning:  Contains polka music.
 ID: Pesta Polka Franky Buchwitz! Dilarang di 30 negara bagian. Peringatan Orang Tua: Mengandung musik polka.
@@ -649,7 +649,7 @@ EN: Small and round, don't leave them lying around or someone might slip.
 ID: Kecil dan bulat, jangan dibiarkan berserakan atau orang bisa terpeleset.
 >>> GENERAL.bin #214 id=0x041F221C max=52 tags=-
 EN: Don't eat this.  You'll vomit.
-ID: Jangan makan ini. Kau akan muntah.
+ID: Jangan makan ini. Kamu akan muntah.
 >>> GENERAL.bin #215 id=0x041F22A3 max=45 tags=-
 EN: It's true, candy is dandy.
 ID: Benar, permen itu menyenangkan.
@@ -706,7 +706,7 @@ EN: A bottle of prescription medication.
 ID: Sebotol obat resep.
 >>> GENERAL.bin #233 id=0x041F23A7 max=55 tags=-
 EN: You are too young to drink this.
-ID: Kau terlalu muda untuk minum ini.
+ID: Kamu terlalu muda untuk minum ini.
 >>> GENERAL.bin #234 id=0x041F23A8 max=34 tags=-
 EN: A load of "laundry".
 ID: Tumpukan "cucian".
@@ -784,7 +784,7 @@ EN: Speed: ~bullet~ ~bullet~~n~Accel: ~bullet~ ~bullet~~n~Handling: ~bullet~ ~bu
 ID: Kecepatan: ~bullet~ ~bullet~~n~Akselerasi: ~bullet~ ~bullet~~n~Kendali: ~bullet~ ~bullet~ ~bullet~
 >>> GENERAL.bin #259 id=0x041F252E max=132 tags=-
 EN: It's a rubber band.  It's in good condition.  What else do you need to know?
-ID: Ini karet gelang. Kondisinya bagus. Apa lagi yang perlu kau tahu?
+ID: Ini karet gelang. Kondisinya bagus. Apa lagi yang perlu kamu tahu?
 >>> GENERAL.bin #260 id=0x041F252F max=86 tags=-
 EN: Lola's little black book.  It looks pretty full...
 ID: Buku hitam kecil Lola. Isinya tampak penuh...
@@ -859,7 +859,7 @@ EN: Stitches
 ID: Jahitan
 >>> GENERAL.bin #284 id=0x04DF697C max=27 tags=-
 EN: You got Fake ID.
-ID: Kau mendapat KTP Palsu.
+ID: Kamu mendapat KTP Palsu.
 >>> GENERAL.bin #285 id=0x050323C7 max=27 tags=-
 EN: Get the package.
 ID: Ambil paketnya.
@@ -883,28 +883,28 @@ EN: Race Over
 ID: Balapan Selesai
 >>> GENERAL.bin #292 id=0x050ED6D3 max=29 tags=-
 EN: You won the race!
-ID: Kau memenangkan balapan!
+ID: Kamu memenangkan balapan!
 >>> GENERAL.bin #293 id=0x050ED6D4 max=24 tags=-
 EN: You placed 2nd
-ID: Kau finis ke-2
+ID: Kamu finis ke-2
 >>> GENERAL.bin #294 id=0x050ED6D5 max=24 tags=-
 EN: You placed 3rd
-ID: Kau finis ke-3
+ID: Kamu finis ke-3
 >>> GENERAL.bin #295 id=0x050ED6D6 max=24 tags=-
 EN: You placed 4th
-ID: Kau finis ke-4
+ID: Kamu finis ke-4
 >>> GENERAL.bin #296 id=0x050ED750 max=24 tags=-
 EN: You placed 5th
-ID: Kau finis ke-5
+ID: Kamu finis ke-5
 >>> GENERAL.bin #297 id=0x050ED751 max=26 tags=-
 EN: You placed last
-ID: Kau finis terakhir
+ID: Kamu finis terakhir
 >>> GENERAL.bin #298 id=0x050ED752 max=62 tags=-
 EN: You get to advance to the next race.
-ID: Kau maju ke balapan berikutnya.
+ID: Kamu maju ke balapan berikutnya.
 >>> GENERAL.bin #299 id=0x050ED753 max=64 tags=-
 EN: You failed to beat the Space Pirates!
-ID: Kau gagal mengalahkan Space Pirates!
+ID: Kamu gagal mengalahkan Space Pirates!
 >>> GENERAL.bin #300 id=0x050ED754 max=15 tags=-
 EN: Hurry Up!
 ID: Cepat!
@@ -1039,13 +1039,13 @@ EN: Eggs
 ID: Telur
 >>> GENERAL.bin #344 id=0x06E39E30 max=52 tags=-
 EN: You were robbed in your sleep!
-ID: Kau dirampok saat tidur!
+ID: Kamu dirampok saat tidur!
 >>> GENERAL.bin #345 id=0x06E39E31 max=43 tags=-
 EN: Someone stole your shoes!
 ID: Seseorang mencuri sepatumu!
 >>> GENERAL.bin #346 id=0x06E802A2 max=151 tags=-
 EN: Your trouble meter is located to the right of the radar and fills as you commit crimes.
-ID: Meter masalahmu ada di kanan radar dan terisi saat kau berbuat kejahatan.
+ID: Meter masalahmu ada di kanan radar dan terisi saat kamu berbuat kejahatan.
 >>> GENERAL.bin #347 id=0x06E802A4 max=95 tags=-
 EN: Prefects will try to bust you on sight if they see you.
 ID: Prefek akan berusaha menangkapmu begitu melihatmu.
@@ -1063,13 +1063,13 @@ EN: Swirly Successful
 ID: Swirly Berhasil
 >>> GENERAL.bin #352 id=0x07080446 max=83 tags=~n~ ~vendetta~
 EN: You've unlocked the~n~~vendetta~ Prep Challenge.
-ID: Kau membuka~n~~vendetta~ Tantangan Preppy.
+ID: Kamu membuka~n~~vendetta~ Tantangan Preppy.
 >>> GENERAL.bin #353 id=0x07113DC9 max=13 tags=-
 EN: Throwing
 ID: Melempar
 >>> GENERAL.bin #354 id=0x0712CA4B max=67 tags=-
 EN: You didn't hit anyone. Try again later.
-ID: Kau tidak mengenai siapa pun. Coba lagi nanti.
+ID: Kamu tidak mengenai siapa pun. Coba lagi nanti.
 >>> GENERAL.bin #355 id=0x072EAB00 max=67 tags=-
 EN: A bike is already stored in the garage.
 ID: Sudah ada sepeda di garasi.
@@ -1138,7 +1138,7 @@ EN: Knock Out
 ID: KO
 >>> GENERAL.bin #377 id=0x07C35910 max=12 tags=-
 EN: You Win
-ID: Kau Menang
+ID: Kamu Menang
 >>> GENERAL.bin #378 id=0x07C35911 max=5 tags=-
 EN: Tie
 ID: Seri
@@ -1156,7 +1156,7 @@ EN: Hold ~s~ to knock him out
 ID: Tahan ~s~ untuk melumpuhkannya
 >>> GENERAL.bin #383 id=0x07C3598F max=59 tags=~n~
 EN: You've earned~n~Extra Punch Damage
-ID: Kau mendapat~n~Tambahan Kerusakan Pukulan
+ID: Kamu mendapat~n~Tambahan Kerusakan Pukulan
 >>> GENERAL.bin #384 id=0x07CB3FEA max=17 tags=-
 EN: Skateboard
 ID: Papan Luncur
@@ -1195,7 +1195,7 @@ EN: Parker
 ID: 
 >>> GENERAL.bin #396 id=0x08E76442 max=153 tags=-
 EN: Bike stored successfully.  You must now save your game at a save point to save the bike.
-ID: Sepeda tersimpan. Kau harus menyimpan permainan di titik simpan agar sepeda tersimpan.
+ID: Sepeda tersimpan. Kamu harus menyimpan permainan di titik simpan agar sepeda tersimpan.
 >>> GENERAL.bin #397 id=0x08E92F6D max=13 tags=-
 EN: Arm Band
 ID: Gelang Lengan
@@ -1315,10 +1315,10 @@ EN: Pool
 ID: Kolam
 >>> GENERAL.bin #436 id=0x0ACE7B20 max=130 tags=-
 EN: Class has started. Get to class before 9:30am or you will be become truant.
-ID: Kelas dimulai. Masuk kelas sebelum 9:30 pagi atau kau dianggap membolos.
+ID: Kelas dimulai. Masuk kelas sebelum 9:30 pagi atau kamu dianggap membolos.
 >>> GENERAL.bin #437 id=0x0ACE7B21 max=130 tags=-
 EN: Class has started. Get to class before 1:30pm or you will be become truant.
-ID: Kelas dimulai. Masuk kelas sebelum 1:30 siang atau kau dianggap membolos.
+ID: Kelas dimulai. Masuk kelas sebelum 1:30 siang atau kamu dianggap membolos.
 >>> GENERAL.bin #438 id=0x0AD33E54 max=22 tags=-
 EN: Untrustworthy
 ID: Tak Dipercaya
@@ -1456,7 +1456,7 @@ EN: Green Ninja Outfit
 ID: Pakaian Ninja Hijau
 >>> GENERAL.bin #483 id=0x0B8E7ED8 max=62 tags=-
 EN: You failed to explore the shipwreck.
-ID: Kau gagal menjelajahi bangkai kapal.
+ID: Kamu gagal menjelajahi bangkai kapal.
 >>> GENERAL.bin #484 id=0x0B98E2E6 max=57 tags=-
 EN: The Bullies are now your friends.
 ID: Para Bully sekarang jadi temanmu.
@@ -1495,7 +1495,7 @@ EN: Set!
 ID: Sedia!
 >>> GENERAL.bin #496 id=0x0C26FE7A max=36 tags=-
 EN: You got Karen's bear.
-ID: Kau mendapat boneka Karen.
+ID: Kamu mendapat boneka Karen.
 >>> GENERAL.bin #497 id=0x0C273BD6 max=55 tags=-
 EN: Oi! Get away from her you bully!
 ID: Oi! Jauhi dia, dasar tukang bully!
@@ -1504,7 +1504,7 @@ EN: The prep challenge is represented by a ~vendetta~ on the radar.
 ID: Tantangan preppy ditandai ~vendetta~ di radar.
 >>> GENERAL.bin #499 id=0x0C60DAD3 max=106 tags=-
 EN: Complete the challenge and you will earn a new save location.
-ID: Selesaikan tantangan dan kau mendapat lokasi simpan baru.
+ID: Selesaikan tantangan dan kamu mendapat lokasi simpan baru.
 >>> GENERAL.bin #500 id=0x0C687540 max=17 tags=-
 EN: Very Tired
 ID: Sangat Lelah
@@ -1525,7 +1525,7 @@ EN: Collect some flowers.
 ID: Kumpulkan beberapa bunga.
 >>> GENERAL.bin #506 id=0x0CA4B49E max=88 tags=-
 EN: You can crawl through openings in walls and fences.
-ID: Kau bisa merangkak melalui celah di dinding dan pagar.
+ID: Kamu bisa merangkak melalui celah di dinding dan pagar.
 >>> GENERAL.bin #507 id=0x0CA4B49F max=121 tags=~R3~
 EN: Crawl under the fence by pressing ~R3~ when you are close to the hole.
 ID: Merangkak di bawah pagar dengan menekan ~R3~ saat dekat lubang.
@@ -1582,7 +1582,7 @@ EN: Apologize to prefects for small crimes and they will leave you alone.
 ID: Minta maaf pada prefek untuk kesalahan kecil dan mereka akan membiarkanmu.
 >>> GENERAL.bin #525 id=0x0D77B812 max=80 tags=-
 EN: You can now deal with bullies from a distance.
-ID: Kau sekarang bisa menghadapi bully dari jarak jauh.
+ID: Kamu sekarang bisa menghadapi bully dari jarak jauh.
 >>> GENERAL.bin #526 id=0x0D77B813 max=116 tags=-
 EN: Apologize to police for small crimes and they will leave you alone.
 ID: Minta maaf pada polisi untuk kesalahan kecil dan mereka akan membiarkanmu.
@@ -1660,10 +1660,10 @@ EN: Purchased bikes are stored in garages.~n~ ~n~Look for the ~bike~ on the rada
 ID: Sepeda yang dibeli disimpan di garasi.~n~ ~n~Cari ~bike~ di radar.
 >>> GENERAL.bin #551 id=0x0E9B9311 max=139 tags=~bike~
 EN: You can only store bikes that you have unlocked or bought in the ~bike~ garages.
-ID: Kau hanya bisa menyimpan sepeda yang telah kau buka atau beli di garasi ~bike~.
+ID: Kamu hanya bisa menyimpan sepeda yang telah kamu buka atau beli di garasi ~bike~.
 >>> GENERAL.bin #552 id=0x0EC133A8 max=116 tags=-
 EN: You are forced to attend class if you are busted during class time.
-ID: Kau dipaksa mengikuti kelas jika ditangkap saat jam kelas.
+ID: Kamu dipaksa mengikuti kelas jika ditangkap saat jam kelas.
 >>> GENERAL.bin #553 id=0x0EC133A9 max=97 tags=-
 EN: Getting busted can earn you a trip to see the principal.
 ID: Ditangkap bisa membuatmu dipanggil menghadap kepala sekolah.
@@ -1705,10 +1705,10 @@ EN: ~t~ Operate Reapers
 ID: ~t~ Operasikan Reaper
 >>> GENERAL.bin #566 id=0x0F4475AB max=147 tags=~bike~
 EN: Bikes you unlock in shop class are stored in garages. Follow the ~bike~ on the radar.
-ID: Sepeda yang kau buka di kelas pertukangan disimpan di garasi. Ikuti ~bike~ di radar.
+ID: Sepeda yang kamu buka di kelas pertukangan disimpan di garasi. Ikuti ~bike~ di radar.
 >>> GENERAL.bin #567 id=0x0F4475AC max=128 tags=-
 EN: A maximum of 2 bikes are stored in garages whether you buy or unlock them.
-ID: Maksimal 2 sepeda disimpan di garasi, baik kau membeli atau membukanya.
+ID: Maksimal 2 sepeda disimpan di garasi, baik kamu membeli atau membukanya.
 >>> GENERAL.bin #568 id=0x0F45C5D0 max=33 tags=-
 EN: Eat this, it's good
 ID: Makan ini, enak
@@ -1726,7 +1726,7 @@ EN: To New Students:~n~ ~n~The principal's~n~office is located on~n~the second f
 ID: Untuk Murid Baru:~n~ ~n~Kantor kepala sekolah~n~berada di lantai~n~dua gedung~n~sekolah.
 >>> GENERAL.bin #573 id=0x0F79FBF1 max=219 tags=~n~ ~n~ ~n~ ~n~ ~n~ ~n~
 EN: To all Students:~n~ ~n~Curfew is at 11pm.~n~ ~n~If you are caught after curfew, you will be~n~sent to your room~n~immediately.
-ID: Untuk Semua Murid:~n~ ~n~Jam malam pukul 11 malam.~n~ ~n~Jika tertangkap setelah jam malam, kau akan~n~langsung dikirim~n~ke kamarmu.
+ID: Untuk Semua Murid:~n~ ~n~Jam malam pukul 11 malam.~n~ ~n~Jika tertangkap setelah jam malam, kamu akan~n~langsung dikirim~n~ke kamarmu.
 >>> GENERAL.bin #574 id=0x0F79FBF2 max=255 tags=~n~ ~n~ ~n~ ~n~ ~n~ ~n~ ~n~ ~n~
 EN: Class Schedule~n~ ~n~Morning classes start~n~at 9am sharp and end~n~at 11:30am.~n~ ~n~Afternoon classes~n~resume after lunch~n~at 1pm until 3:30pm.
 ID: Jadwal Kelas~n~ ~n~Kelas pagi mulai~n~pukul 9 tepat dan berakhir~n~pukul 11:30.~n~ ~n~Kelas siang~n~dimulai setelah makan siang~n~pukul 1 sampai 3:30.
@@ -1747,10 +1747,10 @@ EN: Beware~n~ ~n~Crazy old man~n~behind the school.~n~May have rabies.~n~ ~n~Don
 ID: Waspada~n~ ~n~Orang tua gila~n~di belakang sekolah.~n~Mungkin rabies.~n~ ~n~Jangan beri makan!
 >>> GENERAL.bin #580 id=0x0F79FBF8 max=153 tags=~n~ ~n~ ~n~ ~n~ ~n~ ~n~
 EN: Cheerleading Tryouts~n~ ~n~Beatrice, you didn't make it.~n~ ~n~Again.~n~ ~n~Love - Mandy
-ID: Seleksi Pemandu Sorak~n~ ~n~Beatrice, kau tidak lolos.~n~ ~n~Lagi.~n~ ~n~Dengan cinta - Mandy
+ID: Seleksi Pemandu Sorak~n~ ~n~Beatrice, kamu tidak lolos.~n~ ~n~Lagi.~n~ ~n~Dengan cinta - Mandy
 >>> GENERAL.bin #581 id=0x0F79FC72 max=206 tags=~n~ ~n~ ~n~ ~n~ ~n~
 EN: Problem Teachers?~n~ ~n~If you see any English teachers behaving inappropriately,~n~please see me.~n~ ~n~- Mr. Hattrick
-ID: Guru Bermasalah?~n~ ~n~Jika kau melihat guru Bahasa Inggris berperilaku tidak pantas,~n~temui aku.~n~ ~n~- Mr. Hattrick
+ID: Guru Bermasalah?~n~ ~n~Jika kamu melihat guru Bahasa Inggris berperilaku tidak pantas,~n~temui aku.~n~ ~n~- Mr. Hattrick
 >>> GENERAL.bin #582 id=0x0F79FC73 max=179 tags=~n~ ~n~ ~n~ ~n~ ~n~ ~n~ ~n~ ~n~
 EN: Lost Pet Rat~n~ ~n~His name's George.~n~Last seen near~n~the cafeteria.~n~ ~n~I miss him.~n~ ~n~- Bucky
 ID: Tikus Peliharaan Hilang~n~ ~n~Namanya George.~n~Terakhir terlihat dekat~n~kantin.~n~ ~n~Aku merindukannya.~n~ ~n~- Bucky
@@ -1759,7 +1759,7 @@ EN: Roleplaying Guild~n~ ~n~Looking for new members.~n~ ~n~Especially girls.~n~ 
 ID: Perkumpulan Roleplay~n~ ~n~Mencari anggota baru.~n~ ~n~Terutama gadis.~n~ ~n~ - Hubungi Melvin.
 >>> GENERAL.bin #584 id=0x0F79FC75 max=170 tags=~n~ ~n~ ~n~ ~n~ ~n~ ~n~ ~n~ ~n~
 EN: Gym Class~n~ ~n~Tired of being a~n~wimp?~n~ ~n~Better get your butt~n~to gym class.~n~ ~n~- Burton
-ID: Kelas Gym~n~ ~n~Bosan jadi~n~pengecut?~n~ ~n~Sebaiknya kau datang~n~ke kelas gym.~n~ ~n~- Burton
+ID: Kelas Gym~n~ ~n~Bosan jadi~n~pengecut?~n~ ~n~Sebaiknya kamu datang~n~ke kelas gym.~n~ ~n~- Burton
 >>> GENERAL.bin #585 id=0x0F79FC76 max=144 tags=~n~ ~n~ ~n~ ~n~ ~job~ ~n~
 EN: Jobs~n~ ~n~Want to make extra cash?~n~ ~n~Follow the ~job~ icon~n~on the world map.
 ID: Pekerjaan~n~ ~n~Mau uang tambahan?~n~ ~n~Ikuti ikon ~job~ di~n~peta dunia.
@@ -1795,7 +1795,7 @@ EN: Bad Math Grades?~n~ ~n~See me and we can~n~work something out.~n~ ~n~- Mr. H
 ID: Nilai Matematika Jelek?~n~ ~n~Temui aku dan kita bisa~n~mencari jalan keluar.~n~ ~n~- Mr. Hattrick
 >>> GENERAL.bin #596 id=0x0F79FCFA max=205 tags=~n~ ~n~ ~n~ ~n~ ~n~ ~n~
 EN: Football Team~n~ ~n~If you miss practice, don't bother showing~n~up again. Broken~n~bones is no excuse.~n~ ~n~- Burton
-ID: Tim Sepak Bola~n~ ~n~Kalau kau bolos latihan, tak usah datang~n~lagi. Tulang~n~patah bukan alasan.~n~ ~n~- Burton
+ID: Tim Sepak Bola~n~ ~n~Kalau kamu bolos latihan, tak usah datang~n~lagi. Tulang~n~patah bukan alasan.~n~ ~n~- Burton
 >>> GENERAL.bin #597 id=0x0F79FCFB max=180 tags=~n~ ~n~ ~n~ ~n~
 EN: Lost Cat~n~ ~n~Black Cat, answers to name of "Malevich".~n~ ~n~Please return to Ms. Philips in Art Room.
 ID: Kucing Hilang~n~ ~n~Kucing hitam, bernama "Malevich".~n~ ~n~Kembalikan ke Ms. Philips di Ruang Seni.
@@ -1843,7 +1843,7 @@ EN: ~x~ - ~s_sorry~ Apologize
 ID: ~x~ - ~s_sorry~ Minta Maaf
 >>> GENERAL.bin #612 id=0x1079FC4B max=201 tags=~mission~ ~n~ ~n~
 EN: The Big Prank ~mission~ is only available on halloween night.~n~~n~Sleep and you'll lose your chance to complete it.
-ID: Kejahilan Besar ~mission~ hanya tersedia pada malam Halloween.~n~~n~Tidur dan kau kehilangan kesempatan menyelesaikannya.
+ID: Kejahilan Besar ~mission~ hanya tersedia pada malam Halloween.~n~~n~Tidur dan kamu kehilangan kesempatan menyelesaikannya.
 >>> GENERAL.bin #613 id=0x10996E87 max=48 tags=-
 EN: Use this to go skateboarding
 ID: Pakai ini untuk bermain papan luncur
@@ -1900,7 +1900,7 @@ EN: Spray greaser tags.
 ID: Semprot tanda greaser.
 >>> GENERAL.bin #631 id=0x110953EF max=118 tags=-
 EN: You've earned the ability to apologize to prefects for small crimes.
-ID: Kau mendapat kemampuan minta maaf pada prefek untuk kesalahan kecil.
+ID: Kamu mendapat kemampuan minta maaf pada prefek untuk kesalahan kecil.
 >>> GENERAL.bin #632 id=0x110953F0 max=85 tags=~L1~ ~o~ ~s_shove~
 EN: Hold ~L1~ and press ~o~ to ~s_shove~ shove taunt.
 ID: Tahan ~L1~ dan tekan ~o~ untuk ~s_shove~ ejekan dorong.
@@ -2236,7 +2236,7 @@ EN: Notice that the ~mission~ on the radar blinks.
 ID: Perhatikan bahwa ~mission~ di radar berkedip.
 >>> GENERAL.bin #743 id=0x129D78A9 max=116 tags=-
 EN: Remember - Once you start a task, you cannot access your save book.
-ID: Ingat - Setelah memulai tugas, kau tidak bisa membuka buku simpanmu.
+ID: Ingat - Setelah memulai tugas, kamu tidak bisa membuka buku simpanmu.
 >>> GENERAL.bin #744 id=0x12A3FAE8 max=22 tags=-
 EN: Incognito Hat
 ID: Topi Penyamaran
@@ -2380,10 +2380,10 @@ EN: Mr.Svenson
 ID: 
 >>> GENERAL.bin #791 id=0x144B034A max=50 tags=-
 EN: You dropped the Ball. Get it.
-ID: Kau menjatuhkan bola. Ambil.
+ID: Kamu menjatuhkan bola. Ambil.
 >>> GENERAL.bin #792 id=0x1485E7F2 max=48 tags=-
 EN: You did not make it in time.
-ID: Kau tidak sampai tepat waktu.
+ID: Kamu tidak sampai tepat waktu.
 >>> GENERAL.bin #793 id=0x148FA509 max=26 tags=~s~ ~s~ ~x~ ~o~
 EN: ~s~ ~s~ ~x~ ~o~
 ID: 
@@ -2416,7 +2416,7 @@ EN: Pajamas
 ID: Piama
 >>> GENERAL.bin #803 id=0x1514E46E max=59 tags=-
 EN: You already lockered that student.
-ID: Kau sudah memasukkan murid itu ke loker.
+ID: Kamu sudah memasukkan murid itu ke loker.
 >>> GENERAL.bin #804 id=0x15295022 max=36 tags=-
 EN: Inventory Full : Free
 ID: Inventaris Penuh : Gratis
@@ -2815,7 +2815,7 @@ EN: It's a brick.
 ID: Ini batu bata. 
 >>> GENERAL.bin #936 id=0x158713CF max=123 tags=-
 EN: They're marbles.  I'll bet you could get into some mischief with those.
-ID: Itu kelereng. Kau pasti bisa berbuat nakal dengan itu.
+ID: Itu kelereng. Kamu pasti bisa berbuat nakal dengan itu.
 >>> GENERAL.bin #937 id=0x158713D0 max=97 tags=-
 EN: These playful explosives are legal even for kids to own.
 ID: Petasan lucu ini legal bahkan untuk anak-anak.
@@ -2824,7 +2824,7 @@ EN: This can of spuds would be perfect for anyone with a spudgun.
 ID: Kaleng kentang ini sempurna untuk siapa pun yang punya senapan kentang.
 >>> GENERAL.bin #939 id=0x158713D2 max=88 tags=-
 EN: Really useful if you have a bottle rocket launcher.
-ID: Sangat berguna jika kau punya peluncur roket botol.
+ID: Sangat berguna jika kamu punya peluncur roket botol.
 >>> GENERAL.bin #940 id=0x158713D3 max=59 tags=-
 EN: Smells like the boys' locker room.
 ID: Baunya seperti ruang ganti putra.
@@ -2842,7 +2842,7 @@ EN: Checkpoints complete.
 ID: Pos pemeriksaan selesai.
 >>> GENERAL.bin #945 id=0x15D00442 max=109 tags=-
 EN: You didn't hit anyone with any Water Balloons. Try again later.
-ID: Kau tidak mengenai siapa pun dengan balon air. Coba lagi nanti.
+ID: Kamu tidak mengenai siapa pun dengan balon air. Coba lagi nanti.
 >>> GENERAL.bin #946 id=0x1610740A max=5 tags=~s~
 EN: ~s~
 ID: 
@@ -2986,7 +2986,7 @@ EN: Spikes! - Red
 ID: Spikes! - Merah
 >>> GENERAL.bin #993 id=0x17AAE539 max=64 tags=-
 EN: You failed to smash any grave stones.
-ID: Kau gagal menghancurkan batu nisan.
+ID: Kamu gagal menghancurkan batu nisan.
 >>> GENERAL.bin #994 id=0x17AF4415 max=19 tags=-
 EN: High Scores
 ID: Skor Tertinggi
@@ -3040,7 +3040,7 @@ EN: Tagging
 ID: Graffiti
 >>> GENERAL.bin #1011 id=0x180B6853 max=86 tags=-
 EN: You didn't get the crabs in time. Try again later.
-ID: Kau tidak mendapatkan kepiting tepat waktu. Coba lagi nanti.
+ID: Kamu tidak mendapatkan kepiting tepat waktu. Coba lagi nanti.
 >>> GENERAL.bin #1012 id=0x18167159 max=36 tags=-
 EN: Obstructing Authority
 ID: Menghalangi Aparat
@@ -3088,7 +3088,7 @@ EN: Asylum
 ID: Rumah Sakit Jiwa
 >>> GENERAL.bin #1027 id=0x19AAB1E6 max=55 tags=-
 EN: You already canned that student.
-ID: Kau sudah memasukkan murid itu ke tong sampah.
+ID: Kamu sudah memasukkan murid itu ke tong sampah.
 >>> GENERAL.bin #1028 id=0x19C9A96F max=27 tags=-
 EN: Banana Seat Bike
 ID: Sepeda Sadel Panjang
@@ -3145,7 +3145,7 @@ EN: Vandalism
 ID: Vandalisme
 >>> GENERAL.bin #1046 id=0x1AAC3BE9 max=71 tags=-
 EN: You failed to stuff anyone into a locker.
-ID: Kau gagal memasukkan siapa pun ke loker.
+ID: Kamu gagal memasukkan siapa pun ke loker.
 >>> GENERAL.bin #1047 id=0x1ACC89A4 max=22 tags=-
 EN: The Candidate
 ID: Sang Kandidat
@@ -3184,7 +3184,7 @@ EN: Make sure they're facing you. With ~L1~ held down, press ~R1~ to take a phot
 ID: Pastikan mereka menghadapmu. Dengan ~L1~ ditahan, tekan ~R1~ untuk memotret.
 >>> GENERAL.bin #1059 id=0x1B3A9F98 max=125 tags=~L1~
 EN: You are not targetting a student. Get close to a student and press ~L1~.
-ID: Kau tidak membidik murid. Dekati murid dan tekan ~L1~.
+ID: Kamu tidak membidik murid. Dekati murid dan tekan ~L1~.
 >>> GENERAL.bin #1060 id=0x1B3B9741 max=20 tags=-
 EN: Nerd Hideout
 ID: Markas Nerd
@@ -3214,7 +3214,7 @@ EN: Tad's House
 ID: Rumah Tad
 >>> GENERAL.bin #1069 id=0x1BECF83D max=85 tags=-
 EN: You cannot hold any more. Your inventory is full.
-ID: Kau tidak bisa membawa lagi. Inventarismu penuh.
+ID: Kamu tidak bisa membawa lagi. Inventarismu penuh.
 >>> GENERAL.bin #1070 id=0x1BEDEBE3 max=62 tags=-
 EN: A cleverly disguised trick football.
 ID: Bola sepak palsu yang disamarkan dengan cerdik.
@@ -3355,7 +3355,7 @@ EN: Toughness
 ID: Ketangguhan
 >>> GENERAL.bin #1116 id=0x1DA0F7A3 max=41 tags=-
 EN: You didn't get the Bike.
-ID: Kau tidak mendapatkan sepedanya.
+ID: Kamu tidak mendapatkan sepedanya.
 >>> GENERAL.bin #1117 id=0x1DA3F1BD max=10 tags=-
 EN: Muscle
 ID: Otot
@@ -3388,10 +3388,10 @@ EN: Swirly ~i~ student.
 ID: Putar ~i~ murid.
 >>> GENERAL.bin #1127 id=0x1DCF9EA1 max=12 tags=-
 EN: You Win
-ID: Kau Menang
+ID: Kamu Menang
 >>> GENERAL.bin #1128 id=0x1DCFA1B3 max=67 tags=-
 EN: You passed this Race! Congratulations! 
-ID: Kau lulus balapan ini! Selamat! 
+ID: Kamu lulus balapan ini! Selamat! 
 >>> GENERAL.bin #1129 id=0x1DD20776 max=40 tags=~t~
 EN: ~t~ Straighten painting
 ID: ~t~ Luruskan lukisan
@@ -3400,7 +3400,7 @@ EN: Damage:$~i~
 ID: Kerusakan:$~i~
 >>> GENERAL.bin #1131 id=0x1E0830D3 max=191 tags=~n~
 EN: Destroy the enemies on screen by shooting Nuts at them.~n~Avoid flying into the trees or you will lose a life.
-ID: Hancurkan musuh di layar dengan menembakkan Kacang.~n~Hindari menabrak pohon atau kau kehilangan nyawa.
+ID: Hancurkan musuh di layar dengan menembakkan Kacang.~n~Hindari menabrak pohon atau kamu kehilangan nyawa.
 >>> GENERAL.bin #1132 id=0x1E0830D4 max=76 tags=-
 EN: Hornets - Destroy 10 Hornets to fight a Bat.
 ID: Tawon - Hancurkan 10 Tawon untuk melawan Kelelawar.
@@ -3427,7 +3427,7 @@ EN: This is the second set of forks
 ID: Ini set garpu kedua
 >>> GENERAL.bin #1140 id=0x1EAEA923 max=74 tags=~i~
 EN: Times Up. You KO'd ~i~ White Shirt Bullies.
-ID: Waktu Habis. Kau KO ~i~ Bully Berkaos Putih.
+ID: Waktu Habis. Kamu KO ~i~ Bully Berkaos Putih.
 >>> GENERAL.bin #1141 id=0x1EB3C2F1 max=33 tags=-
 EN: Edna Mask unlocked.
 ID: Topeng Edna terbuka.
@@ -3487,10 +3487,10 @@ EN: Trevor
 ID: 
 >>> GENERAL.bin #1160 id=0x1F883FD5 max=156 tags=~s_humil~
 EN: Remember - When you see the ~s_humil~ on the social menu, you can humiliate your opponent.
-ID: Ingat - Saat melihat ~s_humil~ di menu sosial, kau bisa mempermalukan lawanmu.
+ID: Ingat - Saat melihat ~s_humil~ di menu sosial, kamu bisa mempermalukan lawanmu.
 >>> GENERAL.bin #1161 id=0x1F887390 max=60 tags=-
 EN: You failed to get the bike to Otto.
-ID: Kau gagal mengantar sepeda ke Otto.
+ID: Kamu gagal mengantar sepeda ke Otto.
 >>> GENERAL.bin #1162 id=0x20092E9A max=13 tags=~i~ ~a~
 EN: x~i~ ~a~
 ID: 
@@ -3514,13 +3514,13 @@ EN: Pumpkin Head
 ID: Kepala Labu
 >>> GENERAL.bin #1169 id=0x20609F2F max=92 tags=-
 EN: Pass out outside and you'll wake up in the same spot.
-ID: Pingsan di luar, kau akan bangun di tempat yang sama.
+ID: Pingsan di luar, kamu akan bangun di tempat yang sama.
 >>> GENERAL.bin #1170 id=0x20609F30 max=123 tags=-
 EN: You are getting tired. Be in bed by 2am or you'll pass out on the spot.
-ID: Kau mulai lelah. Tidurlah sebelum pukul 2 pagi atau kau akan pingsan di tempat.
+ID: Kamu mulai lelah. Tidurlah sebelum pukul 2 pagi atau kamu akan pingsan di tempat.
 >>> GENERAL.bin #1171 id=0x20609F31 max=113 tags=-
 EN: Pass out indoors and you'll start at the nearest bed or hospital.
-ID: Pingsan di dalam, kau akan mulai di kasur atau rumah sakit terdekat.
+ID: Pingsan di dalam, kamu akan mulai di kasur atau rumah sakit terdekat.
 >>> GENERAL.bin #1172 id=0x20765760 max=24 tags=-
 EN: Greaser egged.
 ID: Greaser dilempari telur.
@@ -3550,13 +3550,13 @@ EN: THE HAPPY MULLET
 ID: 
 >>> GENERAL.bin #1181 id=0x20C766A7 max=31 tags=-
 EN: You've got a Book.
-ID: Kau mendapat Buku.
+ID: Kamu mendapat Buku.
 >>> GENERAL.bin #1182 id=0x20CDCCE2 max=26 tags=~o~ ~s~ ~o~ ~s~
 EN: ~o~ ~s~ ~o~ ~s~
 ID: 
 >>> GENERAL.bin #1183 id=0x20DF2AD6 max=45 tags=-
 EN: You failed to do any tags.
-ID: Kau gagal membuat tanda apa pun.
+ID: Kamu gagal membuat tanda apa pun.
 >>> GENERAL.bin #1184 id=0x20E2078F max=8 tags=-
 EN: Cards
 ID: Kartu
@@ -3604,5 +3604,5 @@ EN: ~t~ Buy drink
 ID: ~t~ Beli minuman
 >>> GENERAL.bin #1199 id=0x21F90599 max=71 tags=-
 EN: You didn't get the greasers off the roof.
-ID: Kau tidak berhasil mengusir greaser dari atap.
+ID: Kamu tidak berhasil mengusir greaser dari atap.
 

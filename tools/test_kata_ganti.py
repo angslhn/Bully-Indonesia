@@ -1,0 +1,107 @@
+# -*- coding: utf-8 -*-
+"""
+Uji regresi aturan kata ganti (kau/kamu).
+
+Aturan lama berbasis NAMA FILE: "FRONTEND = menu (kamu), sisanya dialog (kau)".
+Itu menghasilkan 155 peringatan PALSU di batch 2 dan 3 (69 + 86) karena
+GENERAL.bin berisi CAMPURAN pesan sistem dan ucapan NPC.
+
+Uji ini mengunci dua hal sekaligus:
+  1. file campuran TIDAK diperiksa otomatis (tidak ada tuduhan palsu);
+  2. file yang jenisnya pasti MASIH diperiksa (deteksinya tidak dimatikan).
+
+Poin 2 sama pentingnya dengan poin 1: mematikan pemeriksaan seluruhnya juga
+akan membuat uji ini lolos, padahal itu regresi yang berbeda.
+"""
+import os
+import shutil
+import subprocess
+import sys
+
+sys.path.insert(0, "tools")
+import batch as B
+
+TMP = "text/_uji_kata"
+os.makedirs(TMP, exist_ok=True)
+
+ASLI = {(b["name"], b["idx"]): b for b in B.parse_blocks("text/english.txt")}
+
+
+def blok(nama, idx, idn):
+    """Bangun blok dengan EN dan id ASLI, supaya check tidak melaporkan EN-BERGESER."""
+    a = ASLI[(nama, idx)]
+    return (">>> %s #%d id=0x%s max=400 tags=-\nEN: %s\nID: %s\n\n"
+            % (nama, idx, a["id"], a["en"], idn))
+
+
+def tulis(nama, isi):
+    p = os.path.join(TMP, nama)
+    with open(p, "w", encoding="utf-8", newline="\n") as f:
+        f.write("; uji - %d baris - file: %s\n; komentar\n\n"
+                % (len(isi), isi[0].split()[1] if isi else "-"))
+        for s in isi:
+            f.write(s)
+    return p
+
+
+def run(path):
+    p = subprocess.run([sys.executable, "tools/batch.py", "check", path],
+                       capture_output=True, text=True, encoding="utf-8",
+                       errors="surrogateescape")
+    return p.returncode, (p.stdout or "") + (p.stderr or "")
+
+
+def ada_kategori(out, nama):
+    return any(l.strip().startswith(nama + " ") for l in out.split("\n"))
+
+
+hasil = []
+
+# 1. GENERAL.bin (campuran): 'kau' pada ucapan NPC TIDAK boleh ditandai.
+#    Ini kasus nyata #1362 "Kau bajingan!" -- teriakan NPC, bukan menu.
+p = tulis("campur_kau.txt", [blok("GENERAL.bin", 1362, "Kau bajingan!")])
+rc, out = run(p)
+kena = ada_kategori(out, "kau_menu")
+hasil.append(("GENERAL 'kau' bebas", rc == 0 and not kena,
+              "tidak ditandai" if not kena else "SALAH ditandai"))
+
+# 2. GENERAL.bin: 'kamu' pada pesan sistem juga tidak boleh ditandai.
+#    Ini kasus nyata #1226 "Kamu tertangkap." -- pesan sistem, bukan dialog.
+p = tulis("campur_kamu.txt", [blok("GENERAL.bin", 1226, "Kamu tertangkap.")])
+rc, out = run(p)
+kena = ada_kategori(out, "kamu_dialog")
+hasil.append(("GENERAL 'kamu' bebas", rc == 0 and not kena,
+              "tidak ditandai" if not kena else "SALAH ditandai"))
+
+# 3. file dialog murni: 'kamu' HARUS tetap ditangkap.
+#    Kalau ini lolos juga, berarti pemeriksaannya dimatikan, bukan diperbaiki.
+p = tulis("dialog_salah.txt", [blok("1_01.bin", 0, "Kamu lihat anak itu?")])
+rc, out = run(p)
+kena = ada_kategori(out, "kamu_dialog")
+hasil.append(("dialog 'kamu' ditandai", rc == 0 and kena,
+              "ditandai" if kena else "TIDAK ditandai"))
+
+# 4. FRONTEND (menu murni): 'kau' HARUS tetap ditangkap.
+p = tulis("menu_salah.txt", [blok("FRONTEND.bin", 0, "Kau yakin ingin keluar?")])
+rc, out = run(p)
+kena = ada_kategori(out, "kau_menu")
+hasil.append(("menu 'kau' ditandai", rc == 0 and kena,
+              "ditandai" if kena else "TIDAK ditandai"))
+
+# 5. klasifikasi file itu sendiri
+harap = {"1_01.bin": "dialog", "1-02B_SUB.bin": "dialog",
+         "FRONTEND.bin": "ui", "GENERAL.bin": "campur",
+         "CREDITS.bin": "campur", "CLASSENGLISH.bin": "campur"}
+salah = [n for n, j in harap.items() if B.jenis_file(n) != j]
+hasil.append(("klasifikasi file", not salah,
+              "benar semua" if not salah else "salah: " + ", ".join(salah)))
+
+print("%-22s %-8s %s" % ("KASUS", "LULUS", "KETERANGAN"))
+ok = True
+for nama, lulus, ket in hasil:
+    print("%-22s %-8s %s" % (nama, "YA" if lulus else "TIDAK", ket))
+    ok = ok and lulus
+print()
+print("SEMUA UJI LOLOS" if ok else "ADA UJI GAGAL")
+shutil.rmtree(TMP, ignore_errors=True)
+sys.exit(0 if ok else 1)

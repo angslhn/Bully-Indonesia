@@ -36,6 +36,7 @@ bahasa dan `RULES.md` untuk soal prosedur.
 ```
 text/batch/indonesian_batch_1.txt    725 baris   menu / FRONTEND      [selesai]
 text/batch/indonesian_batch_2.txt   1200 baris   GENERAL #0-1199      [selesai]
+text/batch/indonesian_batch_3.txt   1200 baris   GENERAL #1200-2399   [selesai]
 text/batch/indonesian_batch_3.txt   1200 baris   GENERAL #1200-2399
 text/batch/indonesian_batch_4.txt    933 baris   GENERAL #2400-3332
 text/batch/indonesian_batch_5.txt   1192 baris   dialog Bab 1
@@ -137,8 +138,22 @@ bukan bahasa chat, bukan bahasa sekolah.
 Cara menentukan: apakah kalimat itu **diucapkan karakter** (→ `kau`) atau
 **dibaca pemain sebagai antarmuka** (→ `kamu`)?
 
-Hampir seluruh `indonesian_batch_1.txt` adalah `FRONTEND.bin` → pakai
-**`kamu`**. Batch 5–9 sebagian besar dialog → pakai **`kau`**.
+**Nama file tidak menentukan.** `GENERAL.bin` (batch 2–4) berisi DUA register
+sekaligus dalam satu file:
+
+```
+#1226  Kamu tertangkap.        <- pesan sistem, pakai 'kamu'
+#1362  Kau bajingan!           <- teriakan NPC, pakai 'kau'
+```
+
+Keduanya benar. Karena itu putuskan **per baris**, dari `EN:`-nya: apakah itu
+ucapan orang (→ `kau`) atau informasi untuk pemain (→ `kamu`).
+
+`FRONTEND.bin` seluruhnya menu → `kamu`. Batch 5–9 seluruhnya dialog → `kau`.
+
+Alat **tidak** memeriksa kata ganti di file campuran, karena tidak ada
+petunjuk mekanis yang bisa memisahkannya dengan andal. Di file yang jenisnya
+pasti (menu murni / dialog murni) pemeriksaan tetap jalan.
 
 ### 3.4 Konsistensi
 
