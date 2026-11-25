@@ -449,7 +449,8 @@ panjang dari Inggrisnya selama total keseluruhan masih muat.
 
 ```bash
 python tools/batch.py split --prio     # pecah per file, menu dulu
-# ...isi text/batch/batch_001.txt, batch_002.txt, dst...
+# ...isi text/batch/indonesian_batch_1.txt, indonesian_batch_2.txt, dst...
+python tools/batch.py check            # validasi mekanis semua batch
 python tools/batch.py merge            # gabung ke indonesian.txt
 python tools/batch.py status           # progres per file
 ```

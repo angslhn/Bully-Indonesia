@@ -1,0 +1,126 @@
+; ============================================================================
+; Bully (PS2 / SLUS-212.69) — teks hardcoded di SCRIPTS.IMG
+; 27 baris. Fase 2, terpisah dari bank teks AMERICAN.IMG.
+; ============================================================================
+;
+; ATURAN PALING PENTING: terjemahan TIDAK BOLEH lebih panjang dari
+; teks Inggris (dihitung per byte). Ini bukan saran gaya, tapi batas
+; teknis: bytecode Lua menyimpan offset absolut, jadi panjang string
+; tidak boleh berubah. Kalau kelebihan, inject akan menolak baris itu.
+; Sisa tempat otomatis diisi spasi oleh tool, jadi tidak perlu
+; menambahkan spasi sendiri dan tidak perlu menghapus spasi asli.
+;
+;   'ID:' kosong  = tetap teks Inggris (aman, boleh dicicil)
+;   'ID: -'       = string dikosongkan (jarang perlu)
+;   ASCII saja, tanpa tanda kutip keriting / aksen / em dash
+;   tag ~x~ ~n~ dsb. kalau ada wajib dipertahankan
+; ============================================================================
+
+>>> 1_02.lur @0x4D9F len=25 tags=-
+EN: Hey you two, break it up!
+ID: 
+
+>>> 1_02.lur @0x4DD6 len=55 tags=-
+EN: And you, go into the dorm and change into your uniform!
+ID: 
+
+>>> 2_01.lur @0x0DD3 len=20 tags=-
+EN: Go Find Edna's Bike.
+ID: 
+
+>>> 3_G3.lur @0x18CE len=37 tags=-
+EN: LOLA: Wow Jimmy, you really are FAST.
+ID: 
+
+>>> 3_G3.lur @0x1916 len=27 tags=-
+EN: LOLA: Here's your reward...
+ID: 
+
+>>> 3_G3.lur @0x1B64 len=39 tags=-
+EN: JOHNNY: What do you think you're doing?
+ID: 
+
+>>> 3_G3.lur @0x1C01 len=44 tags=-
+EN: JIMMY: Don't hate the player, hate the game.
+ID: 
+
+>>> 3_G3.lur @0x31AC len=28 tags=-
+EN: Try to stay out of the water
+ID: 
+
+>>> 5_06.lur @0x337D len=71 tags=-
+EN: Jimmy: Maybe we can steal that bike and crash it against the barricade!
+ID: 
+
+>>> 5_06.lur @0x33CA len=31 tags=-
+EN: Russell: Sure, I like crushing!
+ID: 
+
+>>> 5_06.lur @0x33EF len=49 tags=-
+EN: Jimmy: I'll distract the cop, you drive the bike!
+ID: 
+
+>>> 5_06.lur @0x3456 len=15 tags=-
+EN: Get to the Bike
+ID: 
+
+>>> 5_07a.lur @0x6A83 len=30 tags=-
+EN:  Now we can open the main door
+ID: 
+
+>>> LibDelivery.lur @0x1CF0 len=11 tags=-
+EN: Your made $
+ID: 
+
+>>> LibDelivery.lur @0x1D41 len=10 tags=-
+EN:  in profit
+ID: 
+
+>>> MGArcade.lur @0x0639 len=8 tags=-
+EN: You win!
+ID: 
+
+>>> MGFend.lur @0x0D15 len=8 tags=-
+EN: You win!
+ID: 
+
+>>> MGFling.lur @0x09B7 len=8 tags=-
+EN: You win!
+ID: 
+
+>>> MGLock.lur @0x03BC len=8 tags=-
+EN: You win!
+ID: 
+
+>>> MGLock.lur @0x03CF len=21 tags=-
+EN: You lose.  GAME OVER.
+ID: 
+
+>>> PhotoFilters.lur @0x02F9 len=42 tags=-
+EN: Excellent job, now return to the classroom
+ID: 
+
+>>> PhotoFilters.lur @0x103F len=61 tags=-
+EN: Ms. Phillips: Nice work Jimmy, you're quite the photographer.
+ID: 
+
+>>> PhotoFilters.lur @0x12FA len=62 tags=-
+EN: Ms. Phillips: Welcome to photography class, I'm Miss Phillips.
+ID: 
+
+>>> PhotoFilters.lur @0x134D len=80 tags=-
+EN: Ms. Phillips: I'll be handing out your cameras and first assignment in a moment.
+ID: 
+
+>>> PhotoFilters.lur @0x13A3 len=77 tags=-
+EN: Ms. Phillips: Welcome back everybody. I hope none of you forgot your cameras.
+ID: 
+
+>>> StaffRoom.lur @0x0489 len=70 tags=-
+EN: Hey you ! What the hell you think you are doing ! Get out of my here !
+ID: 
+
+>>> STimeCycle.lur @0x04C6 len=31 tags=-
+EN: You got home in time for curfew
+ID: 
+

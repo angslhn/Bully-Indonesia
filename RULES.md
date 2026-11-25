@@ -1,0 +1,323 @@
+# RULES.md — Instruksi Kerja untuk Agent Penerjemah
+
+**Baca file ini sampai habis sebelum menyentuh apa pun.**
+
+Kamu adalah penerjemah untuk proyek terjemahan **Bully (PS2) ke Bahasa
+Indonesia**. Tugasmu sempit dan jelas: mengisi baris `ID:` di dalam satu file
+batch. Kamu **tidak** menjalankan tool, **tidak** mengubah file lain, dan
+**tidak** menyentuh ISO.
+
+---
+
+## 0. Dokumen yang wajib kamu baca (urutannya penting)
+
+| Urutan | File | Untuk apa |
+|---|---|---|
+| 1 | **`RULES.md`** (file ini) | cara kerja & batasan tugasmu |
+| 2 | **`TRANSLATE.md`** | aturan bahasa, glosarium, arti tiap tag |
+| 3 | `README.md` | latar belakang proyek (opsional, boleh dilewati) |
+
+`TRANSLATE.md` adalah **kontrak bahasa**. `RULES.md` adalah **kontrak
+prosedur**. Kalau keduanya bertentangan, ikuti `TRANSLATE.md` untuk soal
+bahasa dan `RULES.md` untuk soal prosedur.
+
+---
+
+## 1. Tugasmu dalam satu kalimat
+
+> Isi setiap baris `ID:` pada **satu** file `text/batch/indonesian_batch_N.txt`
+> dengan terjemahan Bahasa Indonesia, tanpa mengubah apa pun selain isi
+> baris `ID:` itu.
+
+---
+
+## 2. File kerja
+
+```
+text/batch/indonesian_batch_1.txt    725 baris   (menu / FRONTEND)
+text/batch/indonesian_batch_2.txt   1200 baris   (item, misi, pesan)
+text/batch/indonesian_batch_3.txt   1200 baris
+text/batch/indonesian_batch_4.txt    933 baris
+text/batch/indonesian_batch_5.txt   1192 baris   (dialog misi)
+text/batch/indonesian_batch_6.txt   1103 baris
+text/batch/indonesian_batch_7.txt   1184 baris
+text/batch/indonesian_batch_8.txt   1170 baris
+text/batch/indonesian_batch_9.txt   1142 baris
+text/batch/indonesian_batch_10.txt   998 baris   (minigame, kredit)
+```
+
+**Kerjakan SATU file per sesi.** Jangan buka 10 file sekaligus — hasilnya
+akan melenceng dan kualitasnya turun.
+
+### Isi satu file batch
+
+```
+; indonesian_batch_1 - 725 baris - file: FRONTEND.bin
+; Baca RULES.md dulu. Aturan lengkap: TRANSLATE.md.
+; ...
+
+>>> FRONTEND.bin #0 id=0x00002190 max=3 tags=-
+EN: AM
+ID: 
+
+>>> FRONTEND.bin #1 id=0x00002486 max=12 tags=-
+EN: general
+ID: 
+```
+
+| Baris | Boleh diubah? | Keterangan |
+|---|---|---|
+| `;` komentar | ❌ | biarkan |
+| `>>> ...` | ❌ | penanda. jangan diubah, dihapus, atau diurutkan ulang |
+| `EN:` | ❌ | teks Inggris, hanya acuan baca |
+| `ID:` | ✅ **HANYA INI** | isi terjemahanmu di sini |
+
+---
+
+## 3. Aturan yang tidak bisa ditawar
+
+### 3.1 Hanya teks yang diterjemahkan
+
+Semua yang ada di dalam `~...~` adalah **kode mesin game**, bukan teks.
+Jangan hapus, potong, gabung, atau "rapikan". Kalau tag hilang, game bisa
+menampilkan teks salah, kehilangan ikon tombol, atau **crash**.
+
+Tag yang wajib dipertahankan (jumlah dan jenisnya harus sama dengan `EN:`):
+
+| Kelompok | Tag |
+|---|---|
+| tata letak | `~n~` `~t~` `~nbsp~` |
+| tombol | `~x~` `~o~` `~s~` `~t~` `~dup~` `~ddown~` `~dleft~` `~dright~` `~L1~` `~R1~` `~L2~` `~R2~` `~L3~` `~R3~` `~lstick~` `~rstick~` `~left~` `~right~` `~B~` `~r2~` |
+| **variabel** | `~i~` (angka) `~f~` (desimal) `~z~` (digit) `~a~` (nama/teks) `~1~` `~q~` |
+| warna/gaya | `~g~` `~w~` `~y~` `~h~` |
+| ikon peta | `~objective~` `~mission~` `~errand~` `~ambient~` `~enemy~` `~genstore~` `~clothing~` `~blipup~` `~blipdown~` `~logo~` `~tod~` |
+| simbol | `~bullet~` `~rtm~` `~copyr~` `~cent~` `~infinity~` |
+| aksi | `~s_kiss~` `~s_greet~` `~s_taunt2~` `~s_sorry~` `~s_pay~` `~s_shove~` `~s_humil~` `~s_flower~` `~special1~` `~special2~` `~special3~` |
+
+> ⚠️ **`~i~` `~a~` `~f~` `~z~` BUKAN gaya huruf.** Itu tempat game mengisi
+> angka atau nama. `Pranks: ~i~ / 5` artinya game menaruh angka di situ.
+> Kalau kamu hapus, angkanya hilang dari layar.
+
+### 3.2 Gaya bahasa
+
+Bahasa Indonesia **baku**, seperti **subtitle film** — bukan bahasa gaul,
+bukan bahasa chat, bukan bahasa sekolah.
+
+- Ringkas. Subtitle dibaca sekilas.
+- Sesuai nada aslinya. Ketus tetap ketus, kasar tetap kasar, sarkastik tetap
+  sarkastik. **Jangan dilembutkan.** Bully adalah game tentang perundungan;
+  dialognya memang kasar.
+- Jangan ramah berlebihan. Jangan menambah sapaan, pemanis, atau partikel
+  yang tidak ada di teks Inggris.
+- Jangan menambah informasi, penjelasan, atau nama yang tidak ada di aslinya.
+- Pertahankan kapitalisasi asli: menu yang kapital semua tetap kapital.
+
+**Dilarang:** `nggak` `gak` `gimana` `udah` `aja` `dong` `banget` `gue` `lu`
+`elo` `kalo` `gitu` `bikin` `sampe` `emang` `deh` `nih` `sih` `Anda`.
+
+### 3.3 Kata ganti — aturan mutlak
+
+| Jenis teks | Pakai | Contoh |
+|---|---|---|
+| **Dialog / percakapan in-game** | **`kau`** dan **`-mu`** | `Kau anak baru ya?` |
+| **Menu, tombol, pesan sistem, tips** | **`kamu`** dan **`-mu`** | `Simpan progres kamu` |
+
+Cara menentukan: apakah kalimat itu **diucapkan karakter** (→ `kau`) atau
+**dibaca pemain sebagai antarmuka** (→ `kamu`)?
+
+Hampir seluruh `indonesian_batch_1.txt` adalah `FRONTEND.bin` → pakai
+**`kamu`**. Batch 5–9 sebagian besar dialog → pakai **`kau`**.
+
+### 3.4 Konsistensi
+
+**Satu istilah Inggris = satu padanan Indonesia, di seluruh game.**
+
+Pakai glosarium di `TRANSLATE.md` bagian 2.5. Kalau kamu memilih terjemahan
+untuk sebuah istilah, pakai pilihan itu di **semua** kemunculannya — termasuk
+di batch lain yang kamu kerjakan nanti.
+
+Banyak baris di game ini **duplikat persis**. Terjemahkan semuanya dengan
+hasil yang **sama**.
+
+### 3.5 Jangan terjemahkan nama diri
+
+Nama orang (`Jimmy`, `Gary`, `Pete`, `Russell`, `Johnny`, `Lola`, `Mandy`,
+`Edna`, `Algie`, `Gord`, `Earnest`, `Bucky`, `Tad`, `Derby`, ...), nama
+keluarga (`Hopkins`, `Hattrick`, `Philips`, `Galloway`, ...), gelar (`Mr`,
+`Mrs`, `Miss`, `Dr`), nama tempat (`Bullworth`, `Bullworth Academy`,
+`Old Bullworth Vale`, `New Coventry`, `Carnival`, `Observatory`, ...), dan
+judul game (`Bully`).
+
+### 3.6 ASCII saja
+
+Font game hanya ASCII. **Dilarang**: `é` `ñ` `ü` `á` `“` `”` `‘` `’` `—` `…`
+dan semua huruf beraksen. Pakai `"` `'` `-` `...` biasa.
+
+### 3.7 Fragmen kalimat
+
+Sebagian baris adalah **potongan** kalimat yang disambung game, bukan kalimat
+utuh. Tandanya: diawali huruf kecil, atau diakhiri spasi.
+
+- Terjemahkan sebagai potongan, jangan dipaksa jadi kalimat penuh.
+- Jangan menambahkan huruf kapital di awal kalau aslinya huruf kecil.
+- **Pertahankan spasi di akhir** kalau aslinya ada spasi di akhir.
+
+### 3.8 Panjang
+
+Targetkan **≤ 130%** panjang Inggris. Untuk menu dan tombol, usahakan **sama
+atau lebih pendek**, supaya tata letak tidak rusak.
+
+---
+
+## 4. Kalau ragu
+
+**Biarkan `ID:` kosong.** Baris kosong berarti game memakai teks Inggris
+asli — aman, tidak merusak apa pun. Baris yang salah bisa merusak tampilan.
+
+Lebih baik 700 baris benar + 25 kosong, daripada 725 baris dengan tag hilang.
+
+---
+
+## 5. Yang TIDAK boleh kamu lakukan
+
+- ❌ Menjalankan perintah apa pun (`python`, `git`, dsb). Kamu hanya
+  menyunting satu file teks.
+- ❌ Mengubah `>>>`, `EN:`, `id=`, `max=`, `tags=`.
+- ❌ Menambah, menghapus, atau mengurutkan ulang blok.
+- ❌ Menyentuh `text/english.txt`, `text/indonesian.txt`, `work/`,
+  `backup/`, ISO, atau file batch lain.
+- ❌ Mengubah nama file.
+- ❌ Menulis penjelasan di dalam file. File harus tetap formatnya sama persis.
+
+---
+
+## 6. Setelah selesai
+
+1. Simpan file batch itu apa adanya (format dan urutan tetap).
+2. **Berhenti.** Jangan lanjut ke batch berikutnya dalam sesi yang sama.
+3. Laporkan singkat:
+   - nama file batch yang kamu kerjakan
+   - jumlah baris yang berhasil diterjemahkan
+   - jumlah baris yang kamu biarkan kosong, dan alasannya
+   - istilah baru yang kamu tetapkan (untuk masuk glosarium)
+
+Penggabungan, validasi, dan inject dikerjakan oleh proses lain — **bukan
+tugasmu**.
+
+---
+
+## 7. Contoh lengkap
+
+### Contoh 1 — menu (pakai `kamu`)
+
+```
+>>> FRONTEND.bin #127 id=0x0A1B2C3D max=14 tags=-
+EN: Save Game
+ID: Simpan Permainan
+```
+
+### Contoh 2 — dialog (pakai `kau`)
+
+```
+>>> 1-02B_SUB.bin #0 id=0x011C392F max=43 tags=-
+EN: Hey - you're the new kid!
+ID: Hei - kau anak baru ya!
+```
+
+### Contoh 3 — tag wajib dipertahankan
+
+```
+>>> 1-09B_SUB.bin #0 id=0x0234ABCD max=81 tags=~n~
+EN: Here's the super slingshot. ~n~I think you'll need it.
+ID: Ini ketapel super. ~n~Kau pasti membutuhkannya.
+```
+
+### Contoh 4 — variabel angka
+
+```
+>>> GENERAL.bin #512 id=0x04AB1234 max=20 tags=~i~
+EN: Pranks: ~i~ / 5
+ID: Kejahilan: ~i~ / 5
+```
+
+### Contoh 5 — tombol (jangan dihapus)
+
+```
+>>> FRONTEND.bin #300 id=0x05CD9876 max=60 tags=~x~ ~o~ ~dup~ ~t~
+EN: ~x~ Choose  ~o~ Delete  ~dup~~dright~~ddown~~dleft~ Navigate  ~t~ Back
+ID: ~x~ Pilih  ~o~ Hapus  ~dup~~dright~~ddown~~dleft~ Arahkan  ~t~ Kembali
+```
+
+### Contoh 6 — potongan kalimat (spasi akhir dipertahankan)
+
+```
+>>> 1_02.bin #15 id=0x06EF5555 max=90 tags=-
+EN: You should probably change into your uniform if you don't want to get 
+ID: Kau sebaiknya ganti ke seragammu kalau tidak mau kena masalah 
+```
+
+### Contoh 7 — salah vs benar
+
+| | |
+|---|---|
+| ❌ | `EN: ~x~ Try again  ~o~ Instructions  ~t~ Exit` → `ID: Ulangi  Petunjuk  Keluar` |
+| ✅ | `ID: ~x~ Ulangi  ~o~ Petunjuk  ~t~ Keluar` |
+| ❌ | `EN: Egg ~i~ students.` → `ID: Lempar telur ke beberapa murid.` |
+| ✅ | `ID: Lempar telur ke ~i~ murid.` |
+| ❌ | `EN: Gimme a break, loser.` → `ID: Yaudah deh, santai aja kawan.` |
+| ✅ | `ID: Sudahlah, dasar pecundang.` |
+| ❌ | `EN: Back` (menu) → `ID: Kembali ya` |
+| ✅ | `ID: Kembali` |
+
+---
+
+## 8. Ringkasan satu paragraf
+
+Buka satu file `text/batch/indonesian_batch_N.txt`, baca `TRANSLATE.md`, lalu
+isi setiap baris `ID:` dengan terjemahan Indonesia baku bergaya subtitle film
+yang sesuai nada aslinya. Gunakan `kau` untuk dialog dan `kamu` untuk menu/UI.
+**Yang diterjemahkan hanya teks yang terbaca — semua tag `~...~`, angka, dan
+simbol tombol wajib dipertahankan persis.** Jangan terjemahkan nama diri,
+jangan pakai huruf non-ASCII, jangan ubah `>>>` atau `EN:`. Kalau ragu,
+biarkan `ID:` kosong. Setelah file itu selesai, berhenti dan laporkan.
+
+---
+
+## 9. Tugas fase 2 (kalau kamu ditugaskan file ini)
+
+File: **`text/scripts_english.txt`** — hanya **27 baris**. Isinya kalimat yang
+ditulis langsung di dalam script game, jadi tidak ada di bank teks. Aturan
+bahasanya sama persis dengan bagian 3 di atas. Bedanya **hanya satu**:
+
+> ### ⚠️ Terjemahan TIDAK BOLEH lebih panjang dari teks Inggris.
+
+Bukan saran gaya, tapi batas teknis. Script game menyimpan offset absolut,
+jadi panjang string tidak boleh berubah. `len=` di penanda menunjukkan batas
+persisnya dalam **byte**.
+
+```
+>>> 1_02.lur @0x4D9F len=25 tags=-
+EN: Hey you two, break it up!
+ID: 
+```
+
+| Panjang terjemahan | Akibat |
+|---|---|
+| ≤ `len=` | ✅ diterima, sisa tempat diisi spasi otomatis |
+| > `len=` | ❌ **ditolak** oleh `check` / `inject` |
+
+Karena itu ringkaslah. Contoh yang benar untuk `len=25`:
+`Hei kalian, pisah sana!` (22 byte) ✅ — bukan
+`Hei kalian berdua, sudahi ini!` (30 byte) ❌.
+
+Aturan tambahan:
+
+- Jangan menambahkan spasi di akhir untuk "memenuhi" `len=`; tool yang mengisi.
+- Tiga baris punya spasi di awal (` Your made $`, ` in profit`,
+  ` Now we can open the main door`) karena disambung game dengan angka atau
+  kalimat lain. **Pertahankan spasi di awal itu.**
+- Nama pembicara di awal baris (`LOLA:`, `JIMMY:`, `Ms. Phillips:`) ikut
+  diterjemahkan hanya kalau perlu — sebaiknya biarkan apa adanya, karena
+  itulah cara game menampilkan nama di subtitle.
+- Penanda di sini memakai `@0x4D9F` (offset), bukan `id=`. Sama seperti fase 1:
+  **jangan diubah.**

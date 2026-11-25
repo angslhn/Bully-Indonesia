@@ -28,6 +28,16 @@ BATCH = os.path.join(TEXT, "batch")
 PRIO = {"FRONTEND.bin": 0, "GENERAL.bin": 1, "CREDITS.bin": 90}
 
 HEADER_RE = re.compile(r">>>\s+(\S+)\s+#(\d+)\s+id=0x([0-9A-Fa-f]+)")
+TAG_RE = re.compile(r"~[A-Za-z0-9_]+~")
+
+# bentuk non-baku yang paling sering muncul kalau model "melunak" ke bahasa gaul
+NONBAKU = [
+    "nggak", "ngga", "gak", "gimana", "gimane", "udah", "udh", "aja", "ajah",
+    "dong", "banget", "bgt", "gue", "gw", "lu", "lo", "elu", "elo", "kalo",
+    "kalo", "gitu", "gini", "bikin", "dibikin", "sampe", "sampai", "emang",
+    "memang", "udahan", "bener", "beneran", "tuh", "deh", "nih", "sih",
+    "andа", "anda",
+]
 
 
 def parse_blocks(path):
@@ -120,16 +130,17 @@ def cmd_split(a):
 
     total = 0
     for i, batch in enumerate(batches, 1):
-        p = os.path.join(BATCH, "batch_%03d.txt" % i)
+        p = os.path.join(BATCH, "indonesian_batch_%d.txt" % i)
         n = sum(len(c) for _name, c in batch)
         with open(p, "w", encoding="utf-8", errors="surrogateescape", newline="\n") as f:
             w = f.write
-            w("; batch %d - %d baris - file: %s\n"
+            w("; indonesian_batch_%d - %d baris - file: %s\n"
               % (i, n, ", ".join(name for name, _c in batch)))
-            w("; Aturan lengkap: TRANSLATE.md. Isi baris 'ID:' saja.\n")
-            w("; 'ID:' kosong = tetap teks Inggris. 'EN:' hanya acuan, jangan diubah.\n")
+            w("; Baca RULES.md dulu. Aturan lengkap: TRANSLATE.md.\n")
+            w("; Isi HANYA baris 'ID:'. '>>>' dan 'EN:' jangan diubah.\n")
+            w("; 'ID:' kosong = tetap teks Inggris. 'EN:' hanya acuan baca.\n")
             w("; Tag ~n~ ~i~ ~t~ ~R1~ dan simbol tombol WAJIB dipertahankan.\n")
-            w("; Selesai: python tools/batch.py merge\n\n")
+            w("; Selesai: serahkan file ini apa adanya ke penggabung.\n\n")
             for name, chunk in batch:
                 for b in chunk:
                     w(b["header"] + "\n")
@@ -140,7 +151,90 @@ def cmd_split(a):
                 w("\n")
         total += n
     print("split %d baris -> %d batch di %s" % (total, len(batches), BATCH))
-    print("selesai terjemah: python tools/batch.py merge")
+    print("nama file: indonesian_batch_1.txt .. indonesian_batch_%d.txt" % len(batches))
+    print("gabung: python tools/batch.py merge")
+
+
+def cmd_check(a):
+    """
+    Periksa satu atau semua batch tanpa menggabungkannya.
+
+    Ini yang dipakai untuk menilai hasil agent lain: laporan berupa angka dan
+    nomor baris saja, jadi tidak perlu membaca ulang seluruh isi teks. Yang
+    diperiksa: header utuh, jumlah baris, tag, huruf non-ASCII, kata ganti,
+    bentuk non-baku, dan teks yang masih kosong.
+
+    Keluar dengan kode 1 kalau ada masalah keras (header/tag/ASCII), supaya
+    bisa dipakai di skrip otomatis.
+    """
+    english = load_english()
+    targets = []
+    if a.file:
+        targets = [a.file]
+    else:
+        if not os.path.isdir(BATCH):
+            raise SystemExit("folder batch belum ada. Jalankan 'split' dulu.")
+        targets = [os.path.join(BATCH, f) for f in sorted(os.listdir(BATCH))
+                   if f.endswith(".txt")]
+
+    total_rows = total_done = total_bad = 0
+    all_lines = []
+    for path in targets:
+        blocks = parse_blocks(path)
+        name = os.path.basename(path)
+        done = bad_tag = bad_ascii = empty = 0
+        soft = {"kamu_dialog": [], "kau_menu": [], "nonbaku": [], "panjang": []}
+        for b in blocks:
+            key = (b["name"], b["idx"])
+            en = english.get(key, b["en"] or "")
+            tr = b["idn"] or ""
+            if not tr.strip():
+                empty += 1
+                continue
+            done += 1
+            if sorted(TAG_RE.findall(tr)) != sorted(TAG_RE.findall(en)):
+                bad_tag += 1
+                all_lines.append("  [TAG] %s #%d" % (b["name"], b["idx"]))
+            if any(ord(c) > 127 for c in tr):
+                bad_ascii += 1
+                all_lines.append("  [ASCII] %s #%d" % (b["name"], b["idx"]))
+            for w in NONBAKU:
+                if re.search(r"\b" + re.escape(w) + r"\b", tr, re.I):
+                    soft["nonbaku"].append("%s #%d: %s" % (b["name"], b["idx"], w))
+                    break
+            # UI (FRONTEND) wajib 'kamu'; dialog wajib 'kau'
+            if b["name"] == "FRONTEND.bin":
+                if re.search(r"\bkau\b", tr, re.I):
+                    soft["kau_menu"].append("%s #%d" % (b["name"], b["idx"]))
+            else:
+                if re.search(r"\bkamu\b", tr, re.I):
+                    soft["kamu_dialog"].append("%s #%d" % (b["name"], b["idx"]))
+            if en and len(tr) > len(en) * 1.6:
+                soft["panjang"].append("%s #%d (%d->%d)"
+                                       % (b["name"], b["idx"], len(en), len(tr)))
+
+        total_rows += len(blocks)
+        total_done += done
+        total_bad += bad_tag + bad_ascii
+        pct = 100.0 * done / len(blocks) if blocks else 0
+        print("%-24s %5d baris  terisi %4d (%5.1f%%)  tag_salah %d  nonascii %d"
+              % (name, len(blocks), done, pct, bad_tag, bad_ascii))
+        for label, items in soft.items():
+            if items:
+                print("   %-12s %d  contoh: %s" % (label, len(items), items[0]))
+        if empty:
+            print("   %-12s %d baris masih kosong (akan pakai teks Inggris)" % ("kosong", empty))
+
+    print("-" * 78)
+    print("TOTAL: %d baris, %d terisi, masalah keras: %d" % (total_rows, total_done, total_bad))
+    if all_lines:
+        print("MASALAH KERAS (harus diperbaiki):")
+        for line in all_lines[:40]:
+            print(line)
+        if len(all_lines) > 40:
+            print("  ... dan %d lagi" % (len(all_lines) - 40))
+    if total_bad:
+        raise SystemExit("batch bermasalah, jangan digabung dulu")
 
 
 def cmd_merge(a):
@@ -225,10 +319,14 @@ def main():
                    help="batas baris per batch (default 1200)")
     s.add_argument("--prio", action="store_true",
                    help="urutkan: menu, item/misi, dialog, kredit")
+    c = sub.add_parser("check")
+    c.add_argument("file", nargs="?", default=None,
+                   help="satu file batch; kosong = semua batch")
     sub.add_parser("merge")
     sub.add_parser("status")
     args = ap.parse_args()
-    {"split": cmd_split, "merge": cmd_merge, "status": cmd_status}[args.cmd](args)
+    {"split": cmd_split, "merge": cmd_merge, "status": cmd_status,
+     "check": cmd_check}[args.cmd](args)
 
 
 if __name__ == "__main__":

@@ -4,11 +4,15 @@ Tool untuk menerjemahkan **seluruh teks** Bully PS2 (`SLUS-212.69`): menu,
 percakapan/subtitle, nama item, misi, tips loading. Audio tetap Inggris
 (suara ada di `AUDIO/PLAYLIST/SPEECH.BIN`, file terpisah).
 
-Semua teks game ada di **satu tempat**: `CONFIG/TEXT/AMERICAN.DIR` +
-`AMERICAN.IMG` (730 KB dari ISO 4,6 GB) — plus 11 kalimat kecil yang
-hardcoded di script, lihat [`COVERAGE.md`](COVERAGE.md).
+Teks game ada di **dua tempat**, dan dua-duanya ditangani:
+
+| Fase | Sumber | Baris | Tool |
+|---|---|---|---|
+| 1 | `CONFIG/TEXT/AMERICAN.{DIR,IMG}` — bank teks | **10.847** | `tools/bully_text.py` |
+| 2 | `SCRIPTS/SCRIPTS.IMG` — teks di bytecode Lua | **27** | `tools/scripts_text.py` |
 
 - **Aturan terjemahan untuk agent:** [`TRANSLATE.md`](TRANSLATE.md)
+- **Prosedur kerja (kontrak batch):** [`RULES.md`](RULES.md)
 - **Prompt siap pakai:** [`PROMPT.md`](PROMPT.md)
 - **Cakupan teks (apa yang sudah & belum):** [`COVERAGE.md`](COVERAGE.md)
 
@@ -82,11 +86,30 @@ python tools/bully_text.py verify   # 6. cek ISO vs txt
 `work/` sudah ada isinya, langkah ini boleh dilewati — tapi jalankan sekali di
 awal supaya ada acuan.
 
+### Fase 2: teks di dalam script
+
+27 kalimat ditulis langsung di bytecode Lua, jadi tidak ada di bank teks.
+Tool terpisah, bisa dikerjakan kapan saja:
+
+```
+python tools/scripts_text.py list      # lihat 27 baris + panjang aslinya
+python tools/scripts_text.py pull      # ISO -> work/SCRIPTS.{DIR,IMG}
+python tools/scripts_text.py dump      # -> text/scripts_english.txt
+python tools/scripts_text.py check     # validasi mekanis
+python tools/scripts_text.py inject    # tulis ke ISO
+```
+
+Batasnya beda dari fase 1: **terjemahan tidak boleh lebih panjang** dari teks
+Inggris, karena bytecode Lua menyimpan offset absolut. Lebih pendek diisi spasi
+otomatis; lebih panjang ditolak. Ukuran file tidak berubah, jadi fase 2 **tidak
+perlu `expand.py`**. Detail: [`COVERAGE.md`](COVERAGE.md).
+
 ### Kerja bertahap (disarankan)
 
 ```
 python tools/batch.py split --prio   # pecah per file, menu dulu
-#  ...isi text/batch/batch_001.txt, batch_002.txt, dst...
+#  ...isi text/batch/indonesian_batch_1.txt, indonesian_batch_2.txt, dst...
+python tools/batch.py check          # validasi mekanis semua batch
 python tools/batch.py merge          # gabung ke indonesian.txt
 python tools/batch.py status         # progres per file
 python tools/bully_text.py inject
@@ -194,12 +217,15 @@ game tidak menemukan string-nya.
 
 ```
 bully_text.py    tool utama: pull / dump / inject / push / verify / restore / stats
+scripts_text.py  teks hardcoded di SCRIPTS.IMG: pull / dump / check / list / inject
 expand.py        pindahkan IMG ke ruang kosong ISO + patch record ISO9660
 batch.py         pecah & gabung indonesian.txt untuk kerja bertahap
-text/english.txt     bahan (teks Inggris asli, ber-penanda)
-text/indonesian.txt  hasil terjemahan (siap inject)
-text/batch/          batch kerja opsional
-work/            AMERICAN.DIR + AMERICAN.IMG yang sedang dikerjakan
+selftest.py      uji 7 tahap di salinan ISO
+text/english.txt        bahan fase 1 (teks Inggris asli, ber-penanda)
+text/indonesian.txt     hasil fase 1 (siap inject)
+text/scripts_english.txt bahan + hasil fase 2 (27 baris)
+text/batch/             batch kerja: indonesian_batch_1..10.txt
+work/            AMERICAN.{DIR,IMG} + SCRIPTS.{DIR,IMG} yang sedang dikerjakan
 backup/          ISO asli + file teks asli (jangan dihapus)
 ```
 
@@ -222,8 +248,11 @@ backup/          ISO asli + file teks asli (jangan dihapus)
 - [x] Kapasitas diuji (x3 muat setelah `expand`)
 - [x] Uji end-to-end di salinan ISO (`tools/selftest.py`, 7 tahap)
 - [x] Aturan terjemahan untuk agent (`TRANSLATE.md` + `PROMPT.md`)
+- [x] Prosedur batch (`RULES.md`) + `batch.py check` untuk menilai hasil model lain
 - [x] Cakupan teks dipetakan (`COVERAGE.md`): 10.847 baris di bank teks +
-      11 kalimat hardcoded di script
-- [ ] Terjemahan 10.847 baris
+       **27 kalimat hardcoded** di script (bukan 11 — hasil pemilahan ulang)
+- [x] Tool fase 2 (`scripts_text.py`) + uji alur di salinan kerja (lolos,
+       hanya isi string yang berubah: 0 byte di luar area string)
+- [ ] Terjemahan fase 1: 10.847 baris (`text/batch/indonesian_batch_1..10.txt`)
+- [ ] Terjemahan fase 2: 27 baris (`text/scripts_english.txt`)
 - [ ] Uji main di PCSX2
-- [ ] (opsional) 11 kalimat hardcoded di `SCRIPTS.IMG`

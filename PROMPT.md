@@ -1,153 +1,197 @@
-# PROMPT.md — Prompt siap pakai untuk agent penerjemah
+# PROMPT.md — Prompt siap pakai
 
-Salin blok di bawah ini ke agent. Ganti bagian `TUGAS` sesuai batch yang
-dikerjakan. Aturan lengkap ada di `TRANSLATE.md`; prompt ini hanya ringkasan
-yang memaksa agent membacanya lebih dulu.
+Tiga prompt untuk tiga peran berbeda:
+
+| Peran | Siapa | Tugas |
+|---|---|---|
+| **A. Penerjemah** | model lain (mis. Nemotron 3 Ultra) | isi `ID:` di satu batch |
+| **B. Penggabung** | agent di sesi ini | validasi + merge + inject |
+| **C. Pemeriksa** | model lain, opsional | audit hasil terjemahan |
+| **D. Penerjemah fase 2** | model lain | 27 baris di `SCRIPTS.IMG` |
+
+Aturan lengkap ada di `RULES.md` (prosedur) dan `TRANSLATE.md` (bahasa).
+Prompt di bawah sengaja pendek supaya hemat token — detailnya sudah ada di
+file, jadi tidak perlu diulang di prompt.
 
 ---
 
-## Prompt utama (salin mulai dari sini)
+## A. Prompt penerjemah (untuk model lain)
+
+Salin apa adanya. Ganti hanya `N` pada baris tugas.
 
 ```
-Kamu penerjemah subtitle game untuk proyek terjemahan Bully (PS2) ke Bahasa
+Kamu penerjemah subtitle game. Proyek: terjemahan Bully (PS2) ke Bahasa
 Indonesia.
 
-LANGKAH PERTAMA — WAJIB, jangan dilewati:
-Baca file `TRANSLATE.md` di root proyek sampai habis. Itu kontrak kerjamu.
-Kalau kamu melanggar aturan di sana, hasilmu ditolak dan harus diulang.
+BACA DULU, WAJIB, berurutan:
+1. RULES.md    -> prosedur kerja & batasan tugasmu
+2. TRANSLATE.md -> aturan bahasa, glosarium, arti tiap tag
 
-FILE KERJA:
-- Acuan  : `text/english.txt`  (teks Inggris asli) — JANGAN diubah
-- Output : `text/indonesian.txt` — HANYA file ini yang kamu ubah
-- Batch  : `text/batch/batch_NNN.txt` kalau tugasmu per batch
+TUGAS: isi semua baris "ID:" di file text/batch/indonesian_batch_N.txt
 
-TUGAS:
-Terjemahkan semua baris `ID:` pada <FILE BATCH / RENTANG FILE> dari bahasa
-Inggris ke Bahasa Indonesia. Baris `ID:` yang sudah terisi jangan diubah.
+CARA KERJA:
+- Baca seluruh isi file itu dulu untuk memahami konteks adegannya, baru
+  terjemahkan. Jangan menerjemah baris per baris terpisah tanpa konteks.
+- Ubah HANYA isi baris "ID:". Baris ">>>", "EN:", dan ";" jangan disentuh.
+- Jangan mengubah urutan, jumlah baris, atau nama file.
+- Jangan menjalankan perintah apa pun. Jangan menyentuh file lain.
 
-ATURAN INTI (rinciannya di TRANSLATE.md):
+RINGKASAN ATURAN (detail di RULES.md + TRANSLATE.md):
+- Yang diterjemahkan hanya teks terbaca. Semua tag ~...~ dan simbol tombol
+  wajib dipertahankan, jumlah & jenisnya sama dengan "EN:".
+- ~i~ ~a~ ~f~ ~z~ adalah variabel angka/nama, bukan gaya huruf. Jangan hapus.
+- Bahasa Indonesia baku, gaya subtitle film. Sesuai nada aslinya, jangan
+  dilembutkan, jangan ditambah sapaan.
+- "kau"/-mu untuk dialog, "kamu"/-mu untuk menu/UI.
+- ASCII saja. Dilarang é ñ ü, kutip keriting, em dash.
+- Jangan terjemahkan nama orang/tempat (Jimmy, Bullworth, dll).
+- Konsisten dengan glosarium. Teks kembar = terjemahan sama.
+- Ragu? Biarkan "ID:" kosong. Baris kosong = pakai teks Inggris, aman.
 
-1. YANG DITERJEMAHKAN HANYA TEKS YANG TERBACA PEMAIN.
-   Semua kode di dalam `~...~` adalah mesin game, bukan teks. Jangan hapus,
-   potong, gabung, atau "rapikan". Kalau tag hilang, game bisa salah tampil
-   atau crash.
+SETELAH SELESAI:
+- Simpan file apa adanya.
+- BERHENTI. Jangan lanjut ke batch lain.
+- Laporkan: nama file, jumlah baris diterjemahkan, jumlah yang dikosongkan
+  beserta alasannya, dan istilah baru yang kamu tetapkan.
+```
 
-2. Tag yang wajib dipertahankan persis (jumlah dan jenisnya sama):
-   - tata letak : ~n~ ~t~ ~nbsp~
-   - tombol     : ~x~ ~o~ ~s~ ~t~ ~dup~ ~ddown~ ~dleft~ ~dright~
-                  ~L1~ ~R1~ ~L2~ ~R2~ ~L3~ ~R3~ ~lstick~ ~rstick~
-                  ~left~ ~right~ ~B~ ~r2~
-   - variabel   : ~i~ (angka) ~f~ (desimal) ~z~ (digit) ~a~ (nama/teks)
-                  ~1~ ~q~ — ini BUKAN gaya huruf, ini data yang diisi game
-   - warna/gaya : ~g~ ~w~ ~y~ ~h~
-   - ikon peta  : ~objective~ ~mission~ ~errand~ ~ambient~ ~enemy~
-                  ~genstore~ ~clothing~ ~blipup~ ~blipdown~ ~logo~ ~tod~
-   - simbol     : ~bullet~ ~rtm~ ~copyr~ ~cent~ ~infinity~ ~dup~
-   - aksi       : ~s_kiss~ ~s_greet~ ~s_taunt2~ ~s_sorry~ ~s_pay~ ~s_shove~
-                  ~s_humil~ ~s_flower~ ~special1~ ~special2~ ~special3~
+### Kalau ingin 10 batch sekaligus
 
-3. Gaya bahasa: bahasa Indonesia BAKU, seperti subtitle film.
-   - Ringkas, sesuai nada aslinya. Jangan ramah berlebihan, jangan
-     melembutkan makian, jangan menambah sapaan yang tidak ada.
-   - Dilarang: nggak, gimana, udah, aja, dong, banget, gue, lu, Anda.
-   - Pertahankan kapitalisasi asli (menu kapital tetap kapital).
+Jalankan prompt di atas **10 kali terpisah** (satu per batch, sesi baru tiap
+kali). Jangan menyuruh satu sesi mengerjakan 10 file — kualitas turun dan
+konteks hilang di tengah jalan.
 
-4. Kata ganti:
-   - Dialog / percakapan in-game -> `kau` dan `-mu`
-   - Menu, tombol, pesan sistem, tips, info UI -> `kamu` dan `-mu`
+---
 
-5. Konsistensi: satu istilah Inggris = satu padanan Indonesia di SELURUH
-   game. Pakai glosarium di TRANSLATE.md. Kalau ada teks kembar, terjemahan
-   harus sama persis.
+## B. Prompt penggabung (untuk agent di sesi ini)
 
-6. Jangan terjemahkan nama orang, nama tempat, nama sekolah, dan judul game
-   (Jimmy, Gary, Bullworth, Bullworth Academy, Carnival, Bully, dll).
+Pakai ini setelah semua batch selesai. Ini yang menghemat token: agent tidak
+perlu membaca isi terjemahan, cukup membaca **laporan validasi**.
 
-7. Hanya ASCII. Dilarang é ñ ü, tanda kutip keriting, em dash, elipsis “…”.
-   Pakai " ' - ...
+```
+Batch terjemahan sudah selesai dikerjakan model lain dan ada di
+text/batch/indonesian_batch_*.txt.
 
-8. Jangan ubah penanda `>>>`, `id=`, `max=`, `tags=`, jangan ubah urutan
-   baris, jangan tambah/hapus baris.
+Lakukan berurutan, hentikan kalau ada yang gagal:
 
-9. Spasi tepi dan fragmen kalimat: 330 baris diawali huruf kecil dan 294
-   diakhiri spasi karena itu potongan kalimat yang disambung game.
-   Pertahankan spasi tepinya, jangan paksa jadi kalimat penuh.
+1. python tools/batch.py check
+   -> menampilkan per batch: jumlah terisi, tag salah, non-ASCII, non-baku,
+      kata ganti salah, dan baris kosong.
+   -> kalau ada "MASALAH KERAS", JANGAN lanjut. Laporkan nomor entrinya saja
+      (format: FILE #NOMOR), jangan tempel isi teksnya.
 
-10. Panjang: targetkan <= 130% panjang Inggris. Untuk menu/tombol usahakan
-    sama atau lebih pendek.
+2. python tools/batch.py merge
+   -> menggabungkan semua batch ke text/indonesian.txt.
+   -> hanya baris yang terisi yang ditimpa, jadi batch kosong tidak
+      menghapus hasil yang sudah ada.
 
-SETELAH SELESAI — WAJIB:
-Jalankan `python tools/bully_text.py inject --dry-run`.
-Kalau muncul `MASALAH txt`, perbaiki dan ulangi sampai bersih. Jangan
-menyerahkan hasil yang masih bermasalah.
+3. python tools/bully_text.py inject --dry-run
+   -> validasi akhir terhadap data game asli.
 
-LAPORKAN:
-- jumlah baris yang kamu terjemahkan
-- istilah baru yang kamu tetapkan (untuk masuk glosarium)
-- hasil akhir `inject --dry-run`
+4. Kalau bersih: python tools/bully_text.py inject
+   lalu python tools/bully_text.py push
+   lalu python tools/bully_text.py verify
+
+5. Laporkan ringkas: berapa baris terisi, berapa yang masih kosong, dan
+   hasil akhir tiap perintah. Jangan tampilkan isi terjemahan.
 ```
 
 ---
 
-## Prompt per batch (kalau kerja dibagi banyak agent)
+## C. Prompt pemeriksa (opsional, untuk audit kualitas)
+
+Jalankan hanya kalau ingin memeriksa kualitas bahasa, bukan cuma format.
+Beri satu batch saja, jangan semuanya.
 
 ```
-Kamu menerjemahkan SATU batch saja dari proyek terjemahan Bully (PS2).
+Kamu pemeriksa kualitas terjemahan. JANGAN menerjemahkan ulang dari nol.
 
-WAJIB dibaca dulu: `TRANSLATE.md` (aturan lengkap) dan `text/english.txt`
-(acuan teks Inggris).
+Baca RULES.md dan TRANSLATE.md. Lalu periksa file
+text/batch/indonesian_batch_N.txt terhadap baris "EN:" di file yang sama.
 
-FILE KERJA: `text/batch/batch_<NNN>.txt`
-- Isi HANYA baris `ID:`. Baris `>>>` dan `EN:` jangan diubah.
-- Jangan menyentuh batch lain, `indonesian.txt`, `work/`, `backup/`, ISO.
+Laporkan HANYA masalah nyata, dengan format: NOMOR BARIS - masalah - usulan.
+Kategori yang diperiksa:
+1. Tag ~...~ hilang, tertambah, atau berubah jenis/jumlah
+2. Huruf non-ASCII
+3. Kata ganti salah jenis teks (kau di menu, atau kamu di dialog)
+4. Istilah tidak konsisten dengan glosarium
+5. Nama diri / tempat yang ikut diterjemahkan
+6. Makna bergeser, nada dilembutkan, atau ada informasi ditambahkan
+7. Bentuk non-baku (nggak, gimana, udah, aja, dong, gue, lu)
+8. Fragmen kalimat dipaksa jadi kalimat penuh, atau spasi tepi hilang
 
-Batch ini berisi file: <NAMA FILE>. Baca semua barisnya dulu untuk memahami
-konteks adegan, baru terjemahkan — jangan menerjemah baris per baris secara
-terpisah tanpa konteks.
-
-Aturan inti: hanya teks yang diterjemahkan; semua tag `~...~` dan simbol
-tombol wajib utuh (jumlah & jenis sama); bahasa Indonesia baku gaya subtitle
-film; `kau`/`-mu` untuk dialog, `kamu`/`-mu` untuk menu/UI; konsisten dengan
-glosarium; ASCII saja; jangan terjemahkan nama diri.
-
-Selesai: laporkan jumlah baris dan istilah baru yang kamu pakai.
-```
-
----
-
-## Prompt pemeriksa (review batch hasil agent lain)
-
-```
-Kamu pemeriksa kualitas terjemahan Bully (PS2). JANGAN menerjemahkan ulang
-dari nol — tugasmu menemukan kesalahan.
-
-Baca `TRANSLATE.md`, lalu periksa `text/batch/batch_<NNN>.txt` terhadap
-`text/english.txt`. Laporkan HANYA masalah nyata, dengan nomor baris:
-
-1. Tag `~...~` hilang, tertambah, atau berubah jenis/jumlah.
-2. Huruf non-ASCII.
-3. Kata ganti salah jenis teks (kau di menu, atau kamu di dialog).
-4. Istilah tidak konsisten dengan glosarium atau dengan kemunculan lain.
-5. Nama diri / nama tempat yang ikut diterjemahkan.
-6. Makna bergeser, nada dilembutkan, atau ada informasi yang ditambahkan.
-7. Fragmen kalimat yang dipaksa jadi kalimat penuh, atau spasi tepi hilang.
-8. Bentuk non-baku (nggak, gimana, udah, aja, dong, gue, lu).
-
-Untuk tiap temuan tulis: nomor baris, masalahnya, dan usulan perbaikan.
-Jangan mengubah file; cukup laporkan.
+Jangan mengubah file. Cukup laporkan.
 ```
 
 ---
 
-## Catatan untuk pemberi tugas
+## D. Prompt penerjemah fase 2 (27 baris di `SCRIPTS.IMG`)
 
-- **Pecah per file, jangan per jumlah baris acak.** Satu batch = satu file
-  utuh supaya konteks adegan tidak terbelah. Pakai `batch.py split --prio`.
-- **Urutan prioritas**: `FRONTEND.bin` (725 baris, menu) → `GENERAL.bin`
-  (3.333 baris, item/misi/pesan) → dialog misi → `CREDITS.bin` (643 baris).
-- Setelah semua batch selesai: `python tools/batch.py merge`, lalu
-  `inject --dry-run`, `inject`, `push`, `verify`.
-- Sebelum push pertama, jalankan `python tools/expand.py` sekali — tanpa itu
-  teks Indonesia yang lebih panjang dari Inggris tidak akan muat.
-- ISO asli otomatis dibackup ke `backup/Bully.iso.original` sebelum ada
-  penulisan ke ISO.
+Pakai hanya kalau fase 1 sudah jalan. Bisa juga dikerjakan lebih dulu karena
+tidak bergantung pada fase 1.
+
+```
+Kamu penerjemah subtitle game. Proyek: terjemahan Bully (PS2) ke Bahasa
+Indonesia, fase 2.
+
+BACA DULU, WAJIB: RULES.md bagian 9 (aturan khusus fase 2) dan TRANSLATE.md.
+
+TUGAS: isi semua baris "ID:" di file text/scripts_english.txt (27 baris).
+
+BATAS TEKNIS YANG PALING PENTING:
+Terjemahan TIDAK BOLEH lebih panjang dari teks Inggris. Lihat len= di tiap
+penanda; itu batas byte. Lebih panjang = ditolak. Ringkaslah.
+Contoh benar untuk len=25: "Hei kalian, pisah sana!" (22 byte).
+Contoh salah: "Hei kalian berdua, sudahi ini!" (30 byte).
+
+Aturan bahasa sama dengan fase 1: baku gaya subtitle film, "kau" untuk
+dialog, ASCII saja, nama diri jangan diterjemahkan, tag ~...~ dipertahankan.
+
+Tiga baris punya spasi di awal ( Your made $ / in profit / Now we can open
+the main door) karena disambung game. Pertahankan spasi itu.
+
+Setelah selesai: simpan file apa adanya, lalu berhenti dan laporkan jumlah
+baris yang terisi dan yang dikosongkan.
+```
+
+Validasi hasilnya:
+
+```
+python tools/scripts_text.py check     # menangkap yang kepanjangan / non-ASCII
+python tools/scripts_text.py inject --dry-run
+python tools/scripts_text.py inject    # tulis ke ISO, ukuran tidak berubah
+```
+
+---
+
+## Kenapa cara ini aman
+
+Kekhawatiran wajar: "kalau model lain mengerjakan, bagaimana kalau hasilnya
+rusak?" Yang melindungi bukan kualitas modelnya, tapi **tiga lapis
+pemeriksaan** yang tidak bergantung pada model mana pun:
+
+| Lapis | Alat | Menangkap |
+|---|---|---|
+| 1 | `batch.py check` | tag hilang, non-ASCII, bentuk non-baku, kata ganti salah, baris kosong |
+| 2 | `bully_text.py inject --dry-run` | tag beda dari data game asli, id tidak cocok, IMG meluap |
+| 3 | `push` + `verify` | hasil tulis di ISO tidak sesuai |
+
+Lapis 1 dan 2 membandingkan hasil **terhadap data game asli**, bukan terhadap
+teks Inggris di file batch. Jadi kalau model lain mengubah `EN:` atau
+`>>>` sekalipun, tetap ketahuan.
+
+Dan yang terpenting: **baris yang rusak selalu bisa dibiarkan kosong.**
+Baris `ID:` kosong berarti game memakai teks Inggris — tidak merusak apa pun.
+Kamu bisa mengulang batch tertentu kapan saja tanpa kehilangan pekerjaan lain.
+
+### Batas aman yang perlu kamu tahu
+
+- `batch.py check` **tidak menilai mutu bahasa.** Ia hanya memastikan format
+  dan aturan mekanis. Terjemahan yang tata bahasanya aneh tetap lolos.
+- Untuk mutu bahasa, pakai prompt **C** (pemeriksa) atau periksa sendiri
+  beberapa baris secara acak.
+- Model yang lebih kecil/cepat lebih sering melanggar aturan tag. Kalau
+  `check` menunjukkan `tag_salah` tinggi, pertimbangkan model lain atau
+  pecah batch lebih kecil.
+- Belum ada yang diuji di PCSX2. Setelah batch 1 digabung dan di-push,
+  jalankan game dan buka menu — itu uji nyata pertama.
