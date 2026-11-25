@@ -1,0 +1,238 @@
+# NOTE.md — Catatan kegagalan batch 1 & pencegahan untuk batch berikutnya
+
+Dokumen ini untuk **penggabung** (agent di sesi ini) dan **penerjemah** (model
+lain). Isinya bukan teori: semua yang tertulis di sini benar-benar terjadi di
+batch 1 dan sempat masuk ke ISO.
+
+Baca ini sebelum mengerjakan batch 2.
+
+> Uji regresinya ada di `tools/test_check.py`. Jalankan kapan saja untuk
+> memastikan `batch.py check` masih menangkap keenam jenis kerusakan di bawah.
+> Hasil terakhir: **6/6 lolos**.
+
+---
+
+## 1. Ringkasan: apa yang terjadi
+
+Batch 1 (FRONTEND, 725 baris) dikerjakan model lain dan hasilnya **tampak
+beres**: semua 725 baris `ID:` terisi, tidak ada error. Kenyataannya rusak di
+tiga lapis.
+
+| # | Kerusakan | Akibat kalau lolos | Ketahuan dari |
+|---|---|---|---|
+| 1 | 111 entri **hilang**, 12 entri terjemahannya **menempel di entri salah** | menu berisi teks yang tidak nyambung | jumlah `>>>` 614, bukan 725 |
+| 2 | 4 baris mengandung `®`, 2 baris kehilangan `~nbsp~` | karakter tidak tampil / tata letak rusak | `batch.py check` |
+| 3 | `work/AMERICAN.IMG` sudah tercemar terjemahan lama | inject memakai acuan yang salah | `inject` melaporkan 460, bukan 684 |
+
+Yang paling berbahaya adalah **#1**, karena `batch.py check` versi lama
+**meloloskannya**. Semua tag benar, semua ASCII benar — yang salah hanya
+posisinya. Pemeriksaan lama memeriksa isi tiap baris, tapi tidak pernah
+memeriksa **apakah barisnya masih di tempat yang benar**.
+
+---
+
+## 2. Akar masalahnya: nomor urut dipakai sebagai kunci
+
+Model penerjemah membuat skrip bantu `apply_translations.py` seperti ini:
+
+```python
+translations = {
+    0: "AM",
+    1: "umum",
+    2: "pertarungan",
+    ...
+    724: "Gym",
+}
+```
+
+Lalu menulis ulang file batch dari dict itu. **Kuncinya nomor urut `0..724`,
+bukan `id=` hash.** Begitu satu entri tidak ikut ditulis, semua nomor
+sesudahnya bergeser satu, dan terjemahan mulai menempel di entri yang salah.
+
+Bukti dari data: pada 12 entri, teks `EN:` tidak cocok dengan `id=`-nya.
+
+```
+id=0x262A9A12   EN seharusnya: Food Fights Started
+                EN yang tertulis: Hit By Car
+id=0x262A9A13   EN seharusnya: Snowball Fights Started
+                EN yang tertulis: Food Fights Started
+```
+
+Pergeseran seperti ini tidak terlihat kalau kamu hanya membaca file. Ia baru
+kelihatan kalau `EN:` dibandingkan dengan `id=`.
+
+**Aturan:** kunci sebuah entri adalah `id=0x...` pada header `>>>`, **bukan**
+nomor `#N` dan **bukan** posisi baris. Nomor `#N` hanya untuk memudahkan
+manusia membaca.
+
+---
+
+## 3. Kenapa penerjemah tidak boleh menulis ulang file
+
+Penerjemah hanya boleh **mengisi baris `ID:`**. Tidak menambah blok, tidak
+menghapus blok, tidak mengurutkan ulang, tidak membuat skrip yang menulis
+ulang file.
+
+Alasannya bukan soal kepercayaan, tapi soal sifat pekerjaan: menulis ulang
+file berarti menyalin 1.200 baris. Setiap penyalinan punya peluang menghilangkan
+baris, dan **tidak ada satu pun pemeriksaan yang bisa membedakan "baris hilang"
+dari "baris belum diterjemahkan"** kalau jumlah totalnya tidak dibandingkan
+dengan acuan.
+
+Skrip bantu yang mengunci nomor urut **dilarang**. Kalau perlu otomatisasi,
+kuncinya harus `id=`:
+
+```python
+# BENAR: kunci = id hash, tidak terpengaruh urutan
+translations = {
+    "0x00002190": "AM",
+    "0x00002486": "umum",
+}
+
+# SALAH: kunci = nomor urut, hancur kalau ada satu baris hilang
+translations = {
+    0: "AM",
+    1: "umum",
+}
+```
+
+---
+
+## 4. Yang sudah diperbaiki di tool (supaya tidak terulang)
+
+### 4.1 `batch.py check` sekarang memeriksa STRUKTUR
+
+Sebelumnya hanya memeriksa isi per baris. Sekarang juga:
+
+| Pemeriksaan | Menangkap |
+|---|---|
+| `[HEADER]` | header `>>>` yang nomornya tidak ada di `english.txt` |
+| `[DUP]` | entri yang muncul dua kali |
+| `[EN-BERGESER]` | `EN:` tidak cocok dengan `id=` → terjemahan nyasar |
+| `[HILANG]` | entri hilang di antara dua posisi yang ada |
+
+Diuji dengan lima kasus palsu, semuanya tertangkap:
+
+```
+KASUS              exit benar terdeteksi   pesan
+utuh (kontrol)     YA         YA
+entri hilang       YA         YA           [HILANG] 50 entri hilang (header bilang 725, terbaca 675)
+EN bergeser        YA         YA           [EN-BERGESER] FRONTEND.bin #5: EN tidak cocok dengan id-nya
+duplikat           YA         YA           [DUP] FRONTEND.bin #3 muncul dua kali
+header asing       YA         YA           [HEADER] FRONTEND.bin #9999 tidak ada di english.txt
+tag dihapus        YA         YA           [TAG] FRONTEND.bin #9
+```
+
+Uji ini disimpan permanen sebagai `tools/test_check.py`, bukan skrip sekali
+pakai, supaya kalau `check` diubah nanti kerusakan ini tidak diam-diam lolos
+lagi.
+
+Jadi kalau batch 1 yang rusak tadi diberikan ke `check` versi sekarang, ia
+akan **berhenti sebelum merge**, bukan masuk ke ISO.
+
+### 4.2 Pemeriksaan struktur wajib dijalankan sebelum merge
+
+Urutannya tidak boleh dibalik:
+
+```
+python tools/batch.py check text/batch/indonesian_batch_N.txt
+python tools/batch.py merge
+python tools/bully_text.py inject --dry-run
+python tools/bully_text.py inject
+python tools/bully_text.py push
+python tools/bully_text.py verify
+```
+
+Kalau `check` keluar dengan kode 1, **berhenti**. Jangan merge.
+
+### 4.3 `work/` harus bersih sebelum inject
+
+`inject` memakai isi `work/AMERICAN.IMG` sebagai acuan teks Inggris dan sebagai
+fallback untuk baris kosong. Kalau folder itu sudah berisi terjemahan lama,
+acuannya tercemar dan hasilnya mewarisi kesalahan lama.
+
+Gejalanya mudah dikenali: **angka "baris diterjemah" dari `inject` tidak sama
+dengan jumlah baris terisi di batch.** Waktu itu 460 lawan 684.
+
+Kalau itu terjadi, `work/` harus disusun ulang dari teks asli (`backup/`)
+dengan alokasi blok dari ISO, lalu dipastikan **0 entri berbeda dari asli**
+sebelum inject dijalankan lagi.
+
+---
+
+## 5. Checklist untuk batch 2 (dan seterusnya)
+
+### Sebelum menyerahkan tugas ke penerjemah
+
+- [ ] Batch masih utuh: jumlah `>>>` = jumlah di `english.txt` untuk file itu
+- [ ] `python tools/batch.py check text/batch/indonesian_batch_N.txt` → exit 0
+- [ ] Penerjemah diberi tahu: **hanya isi `ID:`**, jangan tulis ulang file,
+      jangan pakai nomor urut sebagai kunci
+
+### Setelah penerjemah selesai
+
+- [ ] `check` lagi → harus exit 0 dan `masalah keras: 0`
+- [ ] Jumlah entri **tidak berubah** dari sebelum tugas
+- [ ] Baris `STRUKTUR` tidak muncul di laporan (header_asing/duplikat/
+      en_bergeser/hilang semuanya 0)
+
+### Sebelum push
+
+- [ ] `inject --dry-run`: jumlah baris diterjemah **sama** dengan jumlah baris
+      terisi di batch
+- [ ] `inject`: `verifikasi baca-ulang: OK`
+- [ ] `push`: `verifikasi ISO: OK`
+- [ ] `verify`: `OK, semua cocok`
+
+### Sesudah push
+
+- [ ] Baca beberapa entri **langsung dari ISO**, bukan dari `work/`
+- [ ] Pastikan teks yang muncul sesuai dengan yang diminta batch
+
+---
+
+## 6. Kalau penerjemah tetap merusak file
+
+Jangan memperbaiki manual baris per baris. Pulihkan dari git:
+
+```
+git show HEAD:text/batch/indonesian_batch_N.txt > text/batch/indonesian_batch_N.txt
+```
+
+Lalu minta penerjemah mengulang, atau salin terjemahan yang masih bisa dipakai
+dengan **kunci `id=`**, bukan nomor urut.
+
+Kalau hanya sebagian yang rusak dan terjemahannya masih ingin diselamatkan,
+petakan `id= → ID:` dari file rusak, lalu tulis ulang batch dari `HEAD`
+(struktur benar) sambil mengisi `ID:` berdasarkan `id=`. **Jangan** memetakan
+berdasarkan posisi.
+
+---
+
+## 7. Batas yang perlu diketahui
+
+- `check` **tidak menilai mutu bahasa.** Ia hanya memastikan struktur dan
+  aturan mekanis. Terjemahan yang tata bahasanya aneh tetap lolos.
+- Untuk mutu bahasa, pakai prompt **C** di `PROMPT.md` atau periksa sendiri
+  beberapa baris secara acak.
+- **Risiko terbuka di batch 1:** pemulihan memakai dict `apply_translations.py`
+  sebagai sumber terjemahan. Kalau model sempat merevisi hasilnya setelah dict
+  itu dibuat, revisi tersebut mungkin tertimpa versi lama. Untuk 292 posisi
+  yang ada di kedua versi, isinya berbeda. Tidak bisa diukur lagi karena file
+  pembanding sudah dihapus. **Periksa hasil batch 1 di PCSX2** — kalau ada menu
+  yang terjemahannya terasa lebih kaku daripada yang lain, itu kemungkinan
+  sumbernya.
+- Belum ada satu pun uji di PCSX2 sampai dokumen ini ditulis.
+
+---
+
+## 8. Ringkasan satu paragraf
+
+Kegagalan batch 1 bukan karena model menerjemahkan dengan buruk, tapi karena
+model **menulis ulang file** dengan kunci nomor urut sehingga 111 entri hilang
+dan 12 terjemahan menempel di entri salah — dan `check` versi lama tidak bisa
+melihatnya karena hanya memeriksa isi per baris. Perbaikannya: `check` sekarang
+membandingkan struktur terhadap `english.txt` (header asing, duplikat, entri
+hilang, `EN` bergeser), penerjemah hanya boleh mengisi `ID:`, kunci entri
+selalu `id=` hash, dan jumlah baris `inject` wajib sama dengan jumlah baris
+terisi di batch.

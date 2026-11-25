@@ -43,7 +43,7 @@ ID: Muat gagal
 
 >>> FRONTEND.bin #9 id=0x01D89B61 max=179 tags=~a~ ~n~ ~rtm~
 EN: ~a~!~n~Not all files on memory card (8MB)(for PlayStation~rtm~2) in MEMORY CARD slot 1 could be deleted
-ID: ~a~!~n~Tidak semua file di memory card (8MB)(untuk PlayStation~rtm~2) di slot MEMORY CARD 1 dapat dihapus
+ID: ~a~!~n~Tidak semua file di kartu memori (8MB)(untuk PlayStation~rtm~2) di slot KARTU MEMORI 1 dapat dihapus
 
 >>> FRONTEND.bin #10 id=0x01FA5084 max=12 tags=~i~ ~i~
 EN: ~i~/~i~
@@ -299,7 +299,7 @@ ID: Siklus Senjata Kanan
 
 >>> FRONTEND.bin #73 id=0x0DD0FCEC max=274 tags=~rtm~ ~n~ ~i~
 EN: Insufficient space to save a picture on memory card (8MB)(for PlayStation~rtm~2) in MEMORY CARD slot 1.~n~At least ~i~KB of space is required to save a photo.
-ID: Ruang tidak cukup untuk menyimpan foto di memory card (8MB)(untuk PlayStation~rtm~2) di slot MEMORY CARD 1.~n~Minimal diperlukan ~i~KB ruang untuk menyimpan foto.
+ID: Ruang tidak cukup untuk menyimpan foto di kartu memori (8MB)(untuk PlayStation~rtm~2) di slot KARTU MEMORI 1.~n~Minimal diperlukan ~i~KB ruang untuk menyimpan foto.
 
 >>> FRONTEND.bin #74 id=0x0E1960F1 max=31 tags=-
 EN: Cycle Weapon Right
@@ -327,15 +327,15 @@ ID: Greasers
 
 >>> FRONTEND.bin #80 id=0x0F058845 max=222 tags=~rtm~ ~n~ ~i~
 EN: No memory card (8MB)(for PlayStation~rtm~2) in MEMORY CARD slot 1.~n~At least ~i~KB of free space is required to save game data.
-ID: Tidak ada memory card (8MB)(untuk PlayStation~rtm~2) di slot MEMORY CARD 1.~n~Minimal diperlukan ~i~KB ruang bebas untuk menyimpan data permainan.
+ID: Tidak ada kartu memori (8MB)(untuk PlayStation~rtm~2) di slot KARTU MEMORI 1.~n~Minimal diperlukan ~i~KB ruang bebas untuk menyimpan data permainan.
 
 >>> FRONTEND.bin #81 id=0x0F05884F max=280 tags=~rtm~ ~n~ ~i~
 EN: Insufficient space to save a new game on memory card (8MB)(for PlayStation~rtm~2) in MEMORY CARD slot 1.~n~At least ~i~KB of space is required to save game data.
-ID: Ruang tidak cukup untuk menyimpan permainan baru di memory card (8MB)(untuk PlayStation~rtm~2) di slot MEMORY CARD 1.~n~Minimal diperlukan ~i~KB ruang untuk menyimpan data permainan.
+ID: Ruang tidak cukup untuk menyimpan permainan baru di kartu memori (8MB)(untuk PlayStation~rtm~2) di slot KARTU MEMORI 1.~n~Minimal diperlukan ~i~KB ruang untuk menyimpan data permainan.
 
 >>> FRONTEND.bin #82 id=0x0F058855 max=180 tags=~rtm~
 EN: No save data for this game is present on memory card (8MB)(for PlayStation~rtm~2) in MEMORY CARD slot 1.
-ID: Tidak ada data simpan untuk permainan ini di memory card (8MB)(untuk PlayStation~rtm~2) di slot MEMORY CARD 1.
+ID: Tidak ada data simpan untuk permainan ini di kartu memori (8MB)(untuk PlayStation~rtm~2) di slot KARTU MEMORI 1.
 
 >>> FRONTEND.bin #83 id=0x1001F99E max=12 tags=-
 EN: CONTENT
@@ -359,7 +359,7 @@ ID: ~o~ Ulangi  ~dup~~dright~~ddown~~dleft~ Arahkan  ~t~ Keluar
 
 >>> FRONTEND.bin #88 id=0x11BE7242 max=293 tags=~a~ ~n~ ~nbsp~ ~rtm~ ~i~
 EN: ~a~!~n~There is insufficient space on the memory card (8MB)(for~nbsp~PlayStation~rtm~2) in MEMORY CARD slot 1.  An additional ~i~KB is required to create a further save.
-ID: ~a~!~n~Ruang tidak cukup di memory card (8MB)(untuk~nbsp~PlayStation~rtm~2) di slot MEMORY CARD 1.  Diperlukan ~i~KB tambahan untuk membuat simpanan baru.
+ID: ~a~!~n~Ruang tidak cukup di kartu memori (8MB)(untuk~nbsp~PlayStation~rtm~2) di slot KARTU MEMORI 1.  Diperlukan ~i~KB tambahan untuk membuat simpanan baru.
 
 >>> FRONTEND.bin #89 id=0x120A4AC1 max=36 tags=~n~
 EN: Weapon Fire /~n~Punch
@@ -1995,11 +1995,11 @@ ID: Endless Summer : ~a~
 
 >>> FRONTEND.bin #497 id=0x28DFC720 max=154 tags=-
 EN: Data may be corrupted. Check memory card (8MB)(for PlayStation®2) in MEMORY CARD slot 1.
-ID: Data mungkin rusak. Periksa memory card (8MB)(untuk PlayStation2) di slot MEMORY CARD 1.
+ID: Data mungkin rusak. Periksa kartu memori (8MB)(untuk PlayStation2) di slot KARTU MEMORI 1.
 
 >>> FRONTEND.bin #498 id=0x293A31B1 max=132 tags=~a~ ~n~ ~rtm~
 EN: ~a~!~n~Check memory card (8MB)(for PlayStation~rtm~2) in MEMORY CARD slot 1.
-ID: ~a~!~n~Periksa memory card (8MB)(untuk PlayStation~rtm~2) di slot MEMORY CARD 1.
+ID: ~a~!~n~Periksa kartu memori (8MB)(untuk PlayStation~rtm~2) di slot KARTU MEMORI 1.
 
 >>> FRONTEND.bin #499 id=0x2948D7F0 max=24 tags=~L3~
 EN: Look Back ~L3~
@@ -2031,7 +2031,7 @@ ID: Setir Sepeda
 
 >>> FRONTEND.bin #506 id=0x2C1262B9 max=154 tags=-
 EN: Data may be corrupted. Check memory card (8MB)(for PlayStation®2) in MEMORY CARD slot 1.
-ID: Data mungkin rusak. Periksa memory card (8MB)(untuk PlayStation2) di slot MEMORY CARD 1.
+ID: Data mungkin rusak. Periksa kartu memori (8MB)(untuk PlayStation2) di slot KARTU MEMORI 1.
 
 >>> FRONTEND.bin #507 id=0x2C146B31 max=5 tags=-
 EN: ~$~
@@ -2039,7 +2039,7 @@ ID: ~$~
 
 >>> FRONTEND.bin #508 id=0x2C168C23 max=142 tags=~rtm~
 EN: Save this photo to memory card (8MB)(for PlayStation~rtm~2) in MEMORY CARD slot 1?
-ID: Simpan foto ini ke memory card (8MB)(untuk PlayStation~rtm~2) di slot MEMORY CARD 1?
+ID: Simpan foto ini ke kartu memori (8MB)(untuk PlayStation~rtm~2) di slot KARTU MEMORI 1?
 
 >>> FRONTEND.bin #509 id=0x2C5EFB91 max=13 tags=-
 EN: Movement
@@ -2055,11 +2055,11 @@ ID: ~f~%
 
 >>> FRONTEND.bin #512 id=0x2D1122ED max=306 tags=~a~ ~n~ ~nbsp~ ~rtm~ ~i~
 EN: ~a~!~n~There is insufficient space on the memory card (8MB)(for~nbsp~PlayStation~rtm~2) in MEMORY CARD slot 1. To save the data, at least ~i~KB of free space must be available.
-ID: ~a~!~n~Ruang di memory card (8MB)(untuk~nbsp~PlayStation~rtm~2) di slot MEMORY CARD 1 tidak cukup. Untuk menyimpan data, diperlukan ruang bebas minimal ~i~KB.
+ID: ~a~!~n~Ruang di kartu memori (8MB)(untuk~nbsp~PlayStation~rtm~2) di slot KARTU MEMORI 1 tidak cukup. Untuk menyimpan data, diperlukan ruang bebas minimal ~i~KB.
 
 >>> FRONTEND.bin #513 id=0x2D5E3FE7 max=15 tags=-
 EN: Basic BMX
-ID: BMX Basic
+ID: BMX Dasar
 
 >>> FRONTEND.bin #514 id=0x2D5E3FE8 max=15 tags=-
 EN: Retro BMX
@@ -2083,7 +2083,7 @@ ID: ~x~ Konfirmasi  ~dup~~dright~~ddown~~dleft~ Arahkan  ~t~ Batal
 
 >>> FRONTEND.bin #519 id=0x2E448AA0 max=177 tags=~a~ ~n~ ~rtm~
 EN: ~a~!~n~Too many files currently open on memory card (8MB)(for PlayStation~rtm~2) in MEMORY CARD slot 1
-ID: ~a~!~n~Terlalu banyak file yang dibuka di memory card (8MB)(untuk PlayStation~rtm~2) di slot MEMORY CARD 1
+ID: ~a~!~n~Terlalu banyak file yang dibuka di kartu memori (8MB)(untuk PlayStation~rtm~2) di slot KARTU MEMORI 1
 
 >>> FRONTEND.bin #520 id=0x2E5B6B8D max=34 tags=~x~
 EN: Press ~x~ to confirm
@@ -2095,7 +2095,7 @@ ID: Apakah kamu ingin melanjutkan?
 
 >>> FRONTEND.bin #522 id=0x2E8AD939 max=278 tags=~nbsp~ ~rtm~ ~i~
 EN: There is insufficient space on the memory card (8MB)(for~nbsp~PlayStation~rtm~2) in MEMORY CARD slot 1. An additional ~i~KB is required to save a further photo.
-ID: Ruang di memory card (8MB)(untuk~nbsp~PlayStation~rtm~2) di slot MEMORY CARD 1 tidak cukup. Diperlukan ~i~KB tambahan untuk menyimpan foto lain.
+ID: Ruang di kartu memori (8MB)(untuk~nbsp~PlayStation~rtm~2) di slot KARTU MEMORI 1 tidak cukup. Diperlukan ~i~KB tambahan untuk menyimpan foto lain.
 
 >>> FRONTEND.bin #523 id=0x2EE7A9BF max=8 tags=-
 EN: Nerds
@@ -2147,7 +2147,7 @@ ID: Koleksi
 
 >>> FRONTEND.bin #535 id=0x3601E307 max=398 tags=~n~
 EN: Your photo album is full.~n~You will need to delete photos from your photo album in order to save more photos. To do this, please insert a memory card (8MB)(for PlayStation®2) in MEMORY CARD slot 1 that contains photo save data.
-ID: Album fotomu penuh.~n~Kamu harus menghapus foto dari album foto untuk menyimpan foto lagi. Untuk itu, masukkan memory card (8MB)(untuk PlayStation2) di slot MEMORY CARD 1 yang berisi data simpan foto.
+ID: Album fotomu penuh.~n~Kamu harus menghapus foto dari album foto untuk menyimpan foto lagi. Untuk itu, masukkan kartu memori (8MB)(untuk PlayStation2) di slot KARTU MEMORI 1 yang berisi data simpan foto.
 
 >>> FRONTEND.bin #536 id=0x36122C26 max=19 tags=-
 EN: PHOTO ALBUM
@@ -2175,15 +2175,15 @@ ID: ~dup~~dright~~ddown~~dleft~ Arahkan  ~t~ Kembali
 
 >>> FRONTEND.bin #542 id=0x39004190 max=154 tags=~a~ ~n~ ~rtm~
 EN: ~a~!~n~Unknown Error with memory card (8MB)(for PlayStation~rtm~2) in MEMORY CARD slot 1 
-ID: ~a~!~n~Error tidak diketahui pada memory card (8MB)(untuk PlayStation~rtm~2) di slot MEMORY CARD 1
+ID: ~a~!~n~Error tidak diketahui pada kartu memori (8MB)(untuk PlayStation~rtm~2) di slot KARTU MEMORI 1
 
 >>> FRONTEND.bin #543 id=0x398671E2 max=172 tags=~a~ ~n~ ~rtm~
 EN: ~a~!~n~Data may be corrupted. Check memory card (8MB)(for PlayStation~rtm~2) in MEMORY CARD slot 1.
-ID: ~a~!~n~Data mungkin rusak. Periksa memory card (8MB)(untuk PlayStation~rtm~2) di slot MEMORY CARD 1.
+ID: ~a~!~n~Data mungkin rusak. Periksa kartu memori (8MB)(untuk PlayStation~rtm~2) di slot KARTU MEMORI 1.
 
 >>> FRONTEND.bin #544 id=0x39C64D19 max=170 tags=~a~ ~n~ ~rtm~
 EN: ~a~!~n~Data could not be written to memory card (8MB)(for PlayStation~rtm~2) in MEMORY CARD slot 1
-ID: ~a~!~n~Data tidak dapat ditulis ke memory card (8MB)(untuk PlayStation~rtm~2) di slot MEMORY CARD 1
+ID: ~a~!~n~Data tidak dapat ditulis ke kartu memori (8MB)(untuk PlayStation~rtm~2) di slot KARTU MEMORI 1
 
 >>> FRONTEND.bin #545 id=0x39D73600 max=13 tags=-
 EN: Surround
@@ -2287,7 +2287,7 @@ ID: Halaman ~i~/~i~
 
 >>> FRONTEND.bin #570 id=0x491C7BB4 max=153 tags=~a~ ~n~ ~rtm~
 EN: ~a~!~n~File not found on memory card (8MB)(for PlayStation~rtm~2) in MEMORY CARD slot 1 
-ID: ~a~!~n~File tidak ditemukan pada memory card (8MB)(untuk PlayStation~rtm~2) di slot MEMORY CARD 1
+ID: ~a~!~n~File tidak ditemukan pada kartu memori (8MB)(untuk PlayStation~rtm~2) di slot KARTU MEMORI 1
 
 >>> FRONTEND.bin #571 id=0x4926ED29 max=15 tags=-
 EN: Chemistry
@@ -2295,7 +2295,7 @@ ID: Kimia
 
 >>> FRONTEND.bin #572 id=0x49BC8069 max=154 tags=~rtm~
 EN: Do you want to format the memory card (8MB)(for PlayStation~rtm~2) in MEMORY CARD slot 1?
-ID: Apakah kamu ingin memformat memory card (8MB)(untuk PlayStation~rtm~2) di slot MEMORY CARD 1?
+ID: Apakah kamu ingin memformat kartu memori (8MB)(untuk PlayStation~rtm~2) di slot KARTU MEMORI 1?
 
 >>> FRONTEND.bin #573 id=0x49D444E8 max=17 tags=-
 EN: Hobo Moves
@@ -2343,7 +2343,7 @@ ID: ~x~ Konfirmasi
 
 >>> FRONTEND.bin #584 id=0x4CA11E18 max=135 tags=~rtm~
 EN: Memory card (8MB)(for PlayStation~rtm~2) in MEMORY CARD slot 1 is unformatted.
-ID: Memory card (8MB)(untuk PlayStation~rtm~2) di slot MEMORY CARD 1 belum diformat.
+ID: Kartu memori (8MB)(untuk PlayStation~rtm~2) di slot KARTU MEMORI 1 belum diformat.
 
 >>> FRONTEND.bin #585 id=0x4CE33A91 max=24 tags=~L3~
 EN: Look Back ~L3~
@@ -2363,7 +2363,7 @@ ID: Hadiah:
 
 >>> FRONTEND.bin #589 id=0x4F0416B4 max=212 tags=~n~ ~rtm~
 EN: Deleting save data.~n~Do not remove memory card (8MB)(for PlayStation~rtm~2), controller, or reset/switch off the console.
-ID: Menghapus data simpan.~n~Jangan lepaskan memory card (8MB)(untuk PlayStation~rtm~2), kontroler, atau matikan/reset konsol.
+ID: Menghapus data simpan.~n~Jangan lepaskan kartu memori (8MB)(untuk PlayStation~rtm~2), kontroler, atau matikan/reset konsol.
 
 >>> FRONTEND.bin #590 id=0x4F0416B5 max=64 tags=-
 EN: Do you want to delete your save data?
@@ -2399,7 +2399,7 @@ ID: tugas tersedia
 
 >>> FRONTEND.bin #598 id=0x52D1D297 max=146 tags=~a~ ~n~ ~rtm~
 EN: ~a~!~n~Memory card (8MB)(for PlayStation~rtm~2) in MEMORY CARD slot 1 is unformatted
-ID: ~a~!~n~Memory card (8MB)(untuk PlayStation~rtm~2) di slot MEMORY CARD 1 belum diformat
+ID: ~a~!~n~Kartu memori (8MB)(untuk PlayStation~rtm~2) di slot KARTU MEMORI 1 belum diformat
 
 >>> FRONTEND.bin #599 id=0x535A26F1 max=80 tags=~dup~ ~dright~ ~ddown~ ~dleft~ ~t~
 EN: ~dup~~dright~~ddown~~dleft~ Navigate  ~t~ Back
@@ -2543,7 +2543,7 @@ ID: MULAI ULANG
 
 >>> FRONTEND.bin #634 id=0x676B780B max=203 tags=~n~ ~rtm~
 EN: Deleting data.~n~Do not remove memory card (8MB)(for PlayStation~rtm~2), controller, or reset/switch off the console.
-ID: Menghapus data.~n~Jangan lepaskan memory card (8MB)(untuk PlayStation~rtm~2), kontroler, atau matikan/reset konsol.
+ID: Menghapus data.~n~Jangan lepaskan kartu memori (8MB)(untuk PlayStation~rtm~2), kontroler, atau matikan/reset konsol.
 
 >>> FRONTEND.bin #635 id=0x67A0E2DD max=6 tags=-
 EN: Jump
@@ -2579,7 +2579,7 @@ ID: Pusatkan Kembali
 
 >>> FRONTEND.bin #643 id=0x6AFB917E max=149 tags=~a~ ~n~ ~rtm~
 EN: ~a~!~n~Access to memory card (8MB)(for PlayStation~rtm~2) in MEMORY CARD slot 1 denied
-ID: ~a~!~n~Akses ke memory card (8MB)(untuk PlayStation~rtm~2) di slot MEMORY CARD 1 ditolak
+ID: ~a~!~n~Akses ke kartu memori (8MB)(untuk PlayStation~rtm~2) di slot KARTU MEMORI 1 ditolak
 
 >>> FRONTEND.bin #644 id=0x6D3421B1 max=13 tags=-
 EN: Uppercut
@@ -2679,11 +2679,11 @@ ID: Lanjutkan menimpa permainan tersimpan ini?
 
 >>> FRONTEND.bin #668 id=0x70996233 max=139 tags=~rtm~
 EN: Save data to the memory card (8MB)(for PlayStation~rtm~2) in MEMORY CARD slot 1?
-ID: Simpan data ke memory card (8MB)(untuk PlayStation~rtm~2) di slot MEMORY CARD 1?
+ID: Simpan data ke kartu memori (8MB)(untuk PlayStation~rtm~2) di slot KARTU MEMORI 1?
 
 >>> FRONTEND.bin #669 id=0x70996544 max=245 tags=~n~ ~rtm~
 EN: Saving data.~n~Do not remove memory card (8MB)(for PlayStation~rtm~2), controller, or reset/switch off the console, as data may be corrupted.
-ID: Menyimpan data.~n~Jangan lepaskan memory card (8MB)(untuk PlayStation~rtm~2), kontroler, atau matikan/reset konsol, data bisa rusak.
+ID: Menyimpan data.~n~Jangan lepaskan kartu memori (8MB)(untuk PlayStation~rtm~2), kontroler, atau matikan/reset konsol, data bisa rusak.
 
 >>> FRONTEND.bin #670 id=0x70E45090 max=12 tags=-
 EN: English
@@ -2695,11 +2695,11 @@ ID: Keluar~n~Peta
 
 >>> FRONTEND.bin #672 id=0x713D8B97 max=307 tags=~rtm~ ~n~ ~rtm~
 EN: Formatting memory card (8MB)(for PlayStation~rtm~2) in MEMORY CARD slot 1.~n~Do not remove memory card (8MB)(for PlayStation~rtm~2), controller, or reset/switch off the console.
-ID: Memformat memory card (8MB)(untuk PlayStation~rtm~2) di slot MEMORY CARD 1.~n~Jangan lepaskan memory card (8MB)(untuk PlayStation~rtm~2), kontroler, atau matikan/reset konsol.
+ID: Memformat kartu memori (8MB)(untuk PlayStation~rtm~2) di slot KARTU MEMORI 1.~n~Jangan lepaskan kartu memori (8MB)(untuk PlayStation~rtm~2), kontroler, atau matikan/reset konsol.
 
 >>> FRONTEND.bin #673 id=0x7140718B max=114 tags=~rtm~
 EN: No memory card (8MB)(for PlayStation~rtm~2) in MEMORY CARD slot 1.
-ID: Tidak ada memory card (8MB)(untuk PlayStation~rtm~2) di slot MEMORY CARD 1.
+ID: Tidak ada kartu memori (8MB)(untuk PlayStation~rtm~2) di slot KARTU MEMORI 1.
 
 >>> FRONTEND.bin #674 id=0x71E1D215 max=6 tags=-
 EN: Jobs
@@ -2711,15 +2711,15 @@ ID: Blip~n~Menu
 
 >>> FRONTEND.bin #676 id=0x72C6B37C max=224 tags=~n~ ~rtm~
 EN: Load failed!~n~ Data may be corrupted. Check memory card (8MB)(for PlayStation~rtm~2) in MEMORY CARD slot 1 and please try again.
-ID: Memuat gagal!~n~ Data mungkin rusak. Periksa memory card (8MB)(untuk PlayStation~rtm~2) di slot MEMORY CARD 1 dan coba lagi.
+ID: Memuat gagal!~n~ Data mungkin rusak. Periksa kartu memori (8MB)(untuk PlayStation~rtm~2) di slot KARTU MEMORI 1 dan coba lagi.
 
 >>> FRONTEND.bin #677 id=0x72C6B912 max=180 tags=~rtm~
 EN: No save data for this game is present on memory card (8MB)(for PlayStation~rtm~2) in MEMORY CARD slot 1.
-ID: Tidak ada data simpan untuk game ini pada memory card (8MB)(untuk PlayStation~rtm~2) di slot MEMORY CARD 1.
+ID: Tidak ada data simpan untuk game ini pada kartu memori (8MB)(untuk PlayStation~rtm~2) di slot KARTU MEMORI 1.
 
 >>> FRONTEND.bin #678 id=0x72C6BDBB max=201 tags=~n~ ~rtm~
 EN: Loading data.~n~Do not remove memory card (8MB)(for PlayStation~rtm~2), controller, or reset/switch off the console.
-ID: Memuat data.~n~Jangan lepaskan memory card (8MB)(untuk PlayStation~rtm~2), kontroler, atau matikan/reset konsol.
+ID: Memuat data.~n~Jangan lepaskan kartu memori (8MB)(untuk PlayStation~rtm~2), kontroler, atau matikan/reset konsol.
 
 >>> FRONTEND.bin #679 id=0x736FFA16 max=20 tags=-
 EN: Music Volume
@@ -2851,7 +2851,7 @@ ID: Apakah kamu ingin mencoba lagi?
 
 >>> FRONTEND.bin #711 id=0x79DEA8B4 max=280 tags=~nbsp~ ~rtm~ ~i~
 EN: There is insufficient space on the memory card (8MB)(for~nbsp~PlayStation~rtm~2) in MEMORY CARD slot 1. An additional ~i~KB is required to create a further save.
-ID: Ruang tidak cukup di memory card (8MB)(untuk ~nbsp~PlayStation~rtm~2) di slot MEMORY CARD 1. Tambahan ~i~KB diperlukan untuk membuat simpanan baru.
+ID: Ruang tidak cukup di kartu memori (8MB)(untuk ~nbsp~PlayStation~rtm~2) di slot KARTU MEMORI 1. Tambahan ~i~KB diperlukan untuk membuat simpanan baru.
 
 >>> FRONTEND.bin #712 id=0x79E02B96 max=67 tags=-
 EN: Do you wish to continue without saving?
@@ -2879,7 +2879,7 @@ ID: Volume Suara
 
 >>> FRONTEND.bin #718 id=0x7B60590B max=166 tags=~a~ ~n~
 EN: ~a~!~n~Data may be corrupted. Check memory card (8MB)(for PlayStation®2) in MEMORY CARD slot 1.
-ID: ~a~!~n~Data mungkin rusak. Periksa memory card (8MB)(untuk PlayStation2) di slot MEMORY CARD 1.
+ID: ~a~!~n~Data mungkin rusak. Periksa kartu memori (8MB)(untuk PlayStation2) di slot KARTU MEMORI 1.
 
 >>> FRONTEND.bin #719 id=0x7C0B27E9 max=29 tags=-
 EN: Mission Objects: 
@@ -2891,7 +2891,7 @@ ID: ~a~ (~infinity~)
 
 >>> FRONTEND.bin #721 id=0x7D265081 max=288 tags=~nbsp~ ~rtm~ ~n~ ~i~
 EN: Insufficient space to save a new game on memory card (8MB)(for~nbsp~PlayStation~rtm~2) in MEMORY CARD slot 1.~n~At least ~i~KB of space is required to save game data.
-ID: Ruang tidak cukup untuk menyimpan permainan baru di memory card (8MB)(untuk ~nbsp~PlayStation~rtm~2) di slot MEMORY CARD 1.~n~Minimal ~i~KB ruang diperlukan untuk menyimpan data permainan.
+ID: Ruang tidak cukup untuk menyimpan permainan baru di kartu memori (8MB)(untuk ~nbsp~PlayStation~rtm~2) di slot KARTU MEMORI 1.~n~Minimal ~i~KB ruang diperlukan untuk menyimpan data permainan.
 
 >>> FRONTEND.bin #722 id=0x7F921FB1 max=36 tags=~right~ ~left~
 EN: ~right~        ~left~

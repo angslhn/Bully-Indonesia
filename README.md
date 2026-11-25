@@ -13,6 +13,7 @@ Teks game ada di **dua tempat**, dan dua-duanya ditangani:
 
 - **Aturan terjemahan untuk agent:** [`TRANSLATE.md`](TRANSLATE.md)
 - **Prosedur kerja (kontrak batch):** [`RULES.md`](RULES.md)
+- **Catatan kegagalan batch 1 & pencegahan:** [`NOTE.md`](NOTE.md)
 - **Prompt siap pakai:** [`PROMPT.md`](PROMPT.md)
 - **Cakupan teks (apa yang sudah & belum):** [`COVERAGE.md`](COVERAGE.md)
 
@@ -109,12 +110,16 @@ perlu `expand.py`**. Detail: [`COVERAGE.md`](COVERAGE.md).
 ```
 python tools/batch.py split --prio   # pecah per file, menu dulu
 #  ...isi text/batch/indonesian_batch_1.txt, indonesian_batch_2.txt, dst...
-python tools/batch.py check          # validasi mekanis semua batch
+python tools/batch.py check          # WAJIB: periksa struktur + tag + ASCII
 python tools/batch.py merge          # gabung ke indonesian.txt
 python tools/batch.py status         # progres per file
 python tools/bully_text.py inject
 python tools/bully_text.py push
 ```
+
+`check` sekarang juga memeriksa **struktur** (entri hilang, duplikat, `EN`
+bergeser, header asing), bukan cuma tag dan ASCII. Kalau `check` keluar dengan
+kode 1, jangan merge. Lihat [`NOTE.md`](NOTE.md) untuk alasannya.
 
 `--prio` mengurutkan: `FRONTEND.bin` (menu/setting/save) → `GENERAL.bin`
 (item/misi/pesan) → dialog misi → `CREDITS.bin`. Jadi hasil yang paling
@@ -253,6 +258,11 @@ backup/          ISO asli + file teks asli (jangan dihapus)
        **27 kalimat hardcoded** di script (bukan 11 — hasil pemilahan ulang)
 - [x] Tool fase 2 (`scripts_text.py`) + uji alur di salinan kerja (lolos,
        hanya isi string yang berubah: 0 byte di luar area string)
-- [ ] Terjemahan fase 1: 10.847 baris (`text/batch/indonesian_batch_1..10.txt`)
+- [x] **Batch 1 (FRONTEND, 725 baris) diterjemah & masuk ISO** — diverifikasi
+       langsung dari ISO
+- [x] `batch.py check` memeriksa struktur (entri hilang, duplikat, EN bergeser,
+       header asing) + uji regresi permanen `tools/test_check.py` (6/6 lolos)
+- [x] Catatan kegagalan & pencegahan: [`NOTE.md`](NOTE.md)
+- [ ] Terjemahan fase 1: batch 2–10 (10.122 baris sisa)
 - [ ] Terjemahan fase 2: 27 baris (`text/scripts_english.txt`)
-- [ ] Uji main di PCSX2
+- [ ] Uji main di PCSX2 (belum pernah sama sekali)

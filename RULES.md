@@ -182,6 +182,10 @@ Lebih baik 700 baris benar + 25 kosong, daripada 725 baris dengan tag hilang.
 
 - ❌ Menjalankan perintah apa pun (`python`, `git`, dsb). Kamu hanya
   menyunting satu file teks.
+- ❌ **Menulis ulang file batch dari skrip/dict.** Ini pernah menghancurkan
+  batch 1: 111 entri hilang dan 12 terjemahan menempel di entri salah.
+  Kunci sebuah entri adalah `id=0x...`, **bukan** nomor urut. Baca
+  [`NOTE.md`](NOTE.md).
 - ❌ Mengubah `>>>`, `EN:`, `id=`, `max=`, `tags=`.
 - ❌ Menambah, menghapus, atau mengurutkan ulang blok.
 - ❌ Menyentuh `text/english.txt`, `text/indonesian.txt`, `work/`,

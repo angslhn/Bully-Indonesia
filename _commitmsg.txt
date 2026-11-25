@@ -1,0 +1,24 @@
+Rapikan istilah kartu memori di batch 1 + inject ulang ke ISO
+
+Perubahan terjemahan (35 baris):
+- "memory card" -> "kartu memori", "MEMORY CARD" -> "KARTU MEMORI",
+  "Memory card" -> "Kartu memori" (kapitalisasi mengikuti teks Inggris)
+- Termasuk 4 baris yang belum ikut berubah sebelumnya (#80, #535, #598, #673)
+
+Verifikasi langsung dari ISO (FRONTEND.bin):
+  memory card 0 | MEMORY CARD 0 | KARTU MEMORY 0
+  KARTU MEMORI 30 | kartu memori 33 | Kartu memori 2
+  tag bermasalah 0, non-ASCII 0
+
+Pencegahan kerusakan batch 1 (lihat NOTE.md):
+- batch.py check kini memeriksa STRUKTUR: [HILANG] (jumlah entri beda dari
+  yang tercatat di header batch), [EN-BERGESER] (EN tidak cocok dengan id),
+  [DUP], [HEADER] (nomor tidak ada di english.txt)
+- tools/test_check.py: uji regresi permanen 6 kasus (utuh + 5 kerusakan),
+  semuanya lolos. Dulu kelima kerusakan itu lolos tanpa terdeteksi.
+- NOTE.md: akar masalah (nomor urut dipakai sebagai kunci, bukan id= hash),
+  larangan menulis ulang file batch, checklist batch 2, dan risiko terbuka
+  di batch 1 (sebagian terjemahan mungkin versi lama, bukan revisi model).
+
+inject: 35 baris berubah, 0 file blok digeser, ukuran IMG tetap 2820096.
+push + verify: OK.

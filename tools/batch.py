@@ -161,11 +161,16 @@ def cmd_check(a):
 
     Ini yang dipakai untuk menilai hasil agent lain: laporan berupa angka dan
     nomor baris saja, jadi tidak perlu membaca ulang seluruh isi teks. Yang
-    diperiksa: header utuh, jumlah baris, tag, huruf non-ASCII, kata ganti,
-    bentuk non-baku, dan teks yang masih kosong.
+    diperiksa: STRUKTUR (header asing, duplikat, entri hilang, EN bergeser),
+    tag, huruf non-ASCII, kata ganti, bentuk non-baku, dan teks yang masih
+    kosong.
 
-    Keluar dengan kode 1 kalau ada masalah keras (header/tag/ASCII), supaya
-    bisa dipakai di skrip otomatis.
+    Pemeriksaan struktur itu penting: batch yang kehilangan entri tetap bisa
+    punya tag dan ASCII yang benar, tapi nomor urutnya sudah bergeser dan
+    terjemahan menempel di entri yang salah. Itu pernah terjadi dan lolos.
+
+    Keluar dengan kode 1 kalau ada masalah keras, supaya bisa dipakai di skrip
+    otomatis.
     """
     english = load_english()
     targets = []
@@ -177,6 +182,13 @@ def cmd_check(a):
         targets = [os.path.join(BATCH, f) for f in sorted(os.listdir(BATCH))
                    if f.endswith(".txt")]
 
+    # urutan resmi seluruh entri, dipakai untuk memeriksa STRUKTUR batch.
+    # Tanpa ini, batch yang kehilangan entri tetap lolos: tag dan ASCII-nya
+    # benar, tapi nomor urutnya sudah bergeser dan terjemahan menempel di
+    # entri yang salah.
+    eng_order = [(b["name"], b["idx"]) for b in parse_blocks(ENGLISH)]
+    eng_pos = {k: i for i, k in enumerate(eng_order)}
+    eng_en = {(b["name"], b["idx"]): b["en"] for b in parse_blocks(ENGLISH)}
     total_rows = total_done = total_bad = 0
     all_lines = []
     for path in targets:
@@ -184,6 +196,54 @@ def cmd_check(a):
         name = os.path.basename(path)
         done = bad_tag = bad_ascii = empty = 0
         soft = {"kamu_dialog": [], "kau_menu": [], "nonbaku": [], "panjang": []}
+        unknown = dup = shifted = 0
+        seen = set()
+        posisi = []
+        for b in blocks:
+            key = (b["name"], b["idx"])
+            # --- pemeriksaan struktur: header harus ada di english.txt ---
+            if key not in eng_pos:
+                unknown += 1
+                all_lines.append("  [HEADER] %s #%d tidak ada di english.txt"
+                                 % (b["name"], b["idx"]))
+            else:
+                posisi.append(eng_pos[key])
+                # EN harus sama dengan acuan asli
+                if b["en"] is not None and b["en"] != eng_en.get(key):
+                    shifted += 1
+                    all_lines.append(
+                        "  [EN-BERGESER] %s #%d: EN tidak cocok dengan id-nya"
+                        % (b["name"], b["idx"]))
+            if key in seen:
+                dup += 1
+                all_lines.append("  [DUP] %s #%d muncul dua kali"
+                                 % (b["name"], b["idx"]))
+            seen.add(key)
+        # --- deteksi entri HILANG ---
+        # Batch mencatat jumlah barisnya di baris komentar pertama, mis.
+        #   ; indonesian_batch_2 - 1200 baris - file: GENERAL.bin
+        # Jumlah itu jadi acuan: kalau blok yang terbaca lebih sedikit, ada
+        # entri yang terhapus. Pemeriksaan ini tidak bisa dikelabui dengan
+        # memindahkan nomor urut, dan tetap berlaku untuk batch yang isinya
+        # hanya sebagian file (posisi memang melompat antar file).
+        harap = None
+        try:
+            with open(path, encoding="utf-8", errors="surrogateescape") as fh:
+                for line in fh:
+                    m = re.match(r";\s+\S+\s+-\s+(\d+)\s+baris", line)
+                    if m:
+                        harap = int(m.group(1))
+                    if line.startswith(">>>"):
+                        break
+        except OSError:
+            pass
+        hilang = 0
+        if harap is not None and harap != len(blocks):
+            hilang = abs(harap - len(blocks))
+            all_lines.append(
+                "  [HILANG] %s: %d entri %s (header bilang %d, terbaca %d)"
+                % (name, hilang, "hilang" if harap > len(blocks) else "berlebih",
+                   harap, len(blocks)))
         for b in blocks:
             key = (b["name"], b["idx"])
             en = english.get(key, b["en"] or "")
@@ -215,10 +275,13 @@ def cmd_check(a):
 
         total_rows += len(blocks)
         total_done += done
-        total_bad += bad_tag + bad_ascii
+        total_bad += bad_tag + bad_ascii + unknown + dup + shifted + hilang
         pct = 100.0 * done / len(blocks) if blocks else 0
         print("%-24s %5d baris  terisi %4d (%5.1f%%)  tag_salah %d  nonascii %d"
               % (name, len(blocks), done, pct, bad_tag, bad_ascii))
+        if unknown or dup or shifted or hilang:
+            print("   %-12s header_asing %d  duplikat %d  en_bergeser %d  hilang %d"
+                  % ("STRUKTUR", unknown, dup, shifted, hilang))
         for label, items in soft.items():
             if items:
                 print("   %-12s %d  contoh: %s" % (label, len(items), items[0]))
