@@ -69,8 +69,9 @@ sekolahan, bukan bahasa chat.
 - **Ringkas.** Subtitle dibaca sekilas. Buang kata yang tidak menambah makna.
 - **Jangan menambah informasi** yang tidak ada di teks Inggris (tidak
   menjelaskan, tidak menambahkan nama, tidak menambahkan konteks).
-- **Pertahankan gaya aslinya**: kalau Inggrisnya pakai huruf kapital semua
-  (tombol/menu), Indonesia juga kapital semua.
+- **Pertahankan bentuk aslinya**: kalau Inggrisnya KAPITAL SEMUA (tombol/menu),
+  Indonesia juga KAPITAL SEMUA. Tapi untuk kalimat dan judul, kapitalisasi
+  mengikuti EYD — lihat §2.6.
 
 Contoh nada:
 
@@ -253,6 +254,71 @@ Nama diri tetap memakai huruf kapital awal seperti aslinya.
 
 Kalau menemukan istilah penting yang belum ada di tabel ini, **catat
 pilihannya** dan pakai konsisten sampai akhir.
+
+### 2.6 Kapitalisasi — ikuti EYD, bukan huruf Inggris
+
+Bahasa Indonesia **tidak punya Title Case**. Huruf kapital dipakai untuk huruf
+pertama kalimat dan untuk nama diri; kata depan dan kata sambung tetap huruf
+kecil, termasuk di tengah judul.
+
+Tiga tingkat, ditentukan oleh **jenis teksnya**:
+
+**a. KAPITAL SEMUA dipertahankan.** Ini desain UI, bukan bahasa.
+
+```
+EN: SAVE              ID: SIMPAN
+EN: CHAPTER II        ID: BAB II
+EN: OFF               ID: MATI
+EN: STATUS            ID: STATUS
+```
+
+**b. Judul, label menu, nama statistik — Title Case boleh.** Ini bukan
+kalimat, jadi EYD tidak mengikat. Ikuti bentuk aslinya supaya seragam dengan
+label lain di layar yang sama.
+
+```
+EN: No Pictures Available      ID: Tidak Ada Gambar Tersedia
+EN: Distance Travelled On Foot ID: Jarak Tempuh Kaki
+EN: Money Spent In The Store   ID: Uang Dibelanjakan di Toko
+```
+
+**c. Kalimat penuh — kata depan & sambung WAJIB huruf kecil.**
+
+```
+EN: Restart Game From The Beginning
+ID: Mulai Ulang Permainan dari Awal        ← "dari" kecil
+EN: Escaped From Teacher
+ID: Kabur dari Guru                        ← "dari" kecil
+EN: Knocked Out By Nerd
+ID: Dibuat Pingsan oleh Nerd               ← "oleh" kecil
+```
+
+Kata yang wajib huruf kecil kalau bukan kata pertama:
+
+> `di` `ke` `dari` `pada` `untuk` `dengan` `dalam` `oleh` `terhadap` `tentang`
+> `antara` `tanpa` `bagi` `demi` `guna` `sampai` `hingga` `sejak` `selama`
+> `menurut` `melalui` `sebagai` `dan` `atau` `yang` `tetapi` `tapi` `karena`
+> `jika` `kalau` `saat` `ketika` `setelah` `sebelum` `serta` `bahwa` `agar`
+> `supaya` `sehingga` `meskipun` `walaupun` `sebab`
+
+Kata pertama tiap baris tetap kapital, juga setelah tag yang memulai baris
+baru seperti `~n~`:
+
+```
+ID: ~a~!~n~Tidak semua file di kartu memori ... di slot KARTU MEMORI 1
+                 ↑ "di" kecil                    ↑ "di" kecil
+```
+
+**Pemeriksaan otomatis:** `python tools/batch.py check` melaporkan baris yang
+melanggar sebagai peringatan lunak `eyd`. Untuk memperbaiki sekaligus:
+
+```
+python tools/batch.py case            # lihat saja
+python tools/batch.py case --write    # perbaiki di file
+```
+
+Alat itu hanya mengubah baris `ID:`, tidak menyentuh header, `EN:`, tag, atau
+urutan blok, dan aman dijalankan berulang.
 
 ---
 

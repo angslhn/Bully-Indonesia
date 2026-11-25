@@ -30,6 +30,23 @@ PRIO = {"FRONTEND.bin": 0, "GENERAL.bin": 1, "CREDITS.bin": 90}
 HEADER_RE = re.compile(r">>>\s+(\S+)\s+#(\d+)\s+id=0x([0-9A-Fa-f]+)")
 TAG_RE = re.compile(r"~[A-Za-z0-9_]+~")
 
+# Kata depan (preposisi) dan kata sambung (konjungsi). Menurut EYD keduanya
+# ditulis dengan huruf kecil, termasuk di tengah judul. Ini yang dipakai untuk
+# memeriksa kapitalisasi terjemahan; sengaja TIDAK memuat kata seperti "ini",
+# "itu", "akan", atau "juga", karena EYD tidak mewajibkan huruf kecil untuk
+# kata tunjuk dan kata bantu.
+KATA_FUNGSI = [
+    # kata depan
+    "di", "ke", "dari", "pada", "untuk", "dengan", "dalam", "oleh",
+    "terhadap", "tentang", "antara", "tanpa", "bagi", "demi", "guna",
+    "sampai", "hingga", "sejak", "selama", "menurut", "melalui", "sebagai",
+    # kata sambung
+    "dan", "atau", "yang", "tetapi", "tapi", "karena", "jika", "kalau",
+    "saat", "ketika", "setelah", "sebelum", "serta", "bahwa", "agar",
+    "supaya", "sehingga", "meskipun", "walaupun", "sebab",
+]
+KATA_FUNGSI_SET = set(KATA_FUNGSI)
+
 # bentuk non-baku yang paling sering muncul kalau model "melunak" ke bahasa gaul
 NONBAKU = [
     "nggak", "ngga", "gak", "gimana", "gimane", "udah", "udh", "aja", "ajah",
@@ -74,6 +91,41 @@ def load_english():
     if not os.path.exists(ENGLISH):
         return {}
     return {(b["name"], b["idx"]): b["en"] for b in parse_blocks(ENGLISH)}
+
+
+def semua_kapital(teks):
+    """True kalau seluruh huruf teks kapital (mis. 'SIMPAN', 'BAB II')."""
+    huruf = [c for c in TAG_RE.sub("", teks or "") if c.isalpha()]
+    return len(huruf) > 1 and all(c.isupper() for c in huruf)
+
+
+def kata_bermasalah_eyd(teks):
+    """
+    Kembalikan kata fungsi yang salah kapital di tengah teks, menurut EYD.
+
+    Aturan yang dipakai:
+      - teks KAPITAL SEMUA dilewati: itu desain UI, bukan kalimat;
+      - kata pertama tiap segmen boleh kapital (awal kalimat, atau awal baris
+        baru setelah tag seperti ~n~);
+      - selebihnya, kata depan dan kata sambung wajib huruf kecil.
+
+    Sengaja mengembalikan daftar kata, bukan bool, supaya laporan bisa
+    menyebut kata mana yang salah dan alat perbaikan bisa memakainya.
+    """
+    if not teks or semua_kapital(teks):
+        return []
+    salah = []
+    # tag seperti ~n~ memulai baris baru, jadi kata sesudahnya boleh kapital
+    for segmen in re.split(r"~[A-Za-z0-9_]+~", teks):
+        for i, w in enumerate(segmen.split()):
+            if i == 0:
+                continue
+            bersih = re.sub(r"[^A-Za-z]", "", w)
+            if not bersih:
+                continue
+            if bersih.lower() in KATA_FUNGSI_SET and bersih[0].isupper():
+                salah.append(w)
+    return salah
 
 
 def group_by_file(blocks):
@@ -155,6 +207,75 @@ def cmd_split(a):
     print("gabung: python tools/batch.py merge")
 
 
+def perbaiki_eyd(teks):
+    """
+    Kecilkan kata depan/sambung yang salah kapital, tanpa menyentuh yang lain.
+
+    Mengembalikan teks baru. Kalau tidak ada yang perlu diperbaiki, hasilnya
+    sama persis dengan masukan (termasuk spasi dan tag).
+    """
+    if not teks or semua_kapital(teks):
+        return teks
+    # pisahkan berdasarkan tag, perbaiki tiap segmen, lalu sambung lagi
+    bagian = re.split(r"(~[A-Za-z0-9_]+~)", teks)
+    for i, seg in enumerate(bagian):
+        if TAG_RE.fullmatch(seg or ""):
+            continue
+        kata = seg.split(" ")
+        for j, w in enumerate(kata):
+            if j == 0:
+                continue
+            bersih = re.sub(r"[^A-Za-z]", "", w)
+            if bersih and bersih.lower() in KATA_FUNGSI_SET and bersih[0].isupper():
+                # kecilkan hanya huruf pertama, sisanya biarkan
+                pos = w.index(bersih[0])
+                kata[j] = w[:pos] + w[pos].lower() + w[pos + 1:]
+        bagian[i] = " ".join(kata)
+    return "".join(bagian)
+
+
+def cmd_case(a):
+    """
+    Laporkan (dan opsional perbaiki) kapitalisasi kata fungsi menurut EYD.
+
+    Tanpa --write hanya melapor. Dengan --write, baris 'ID:' diperbaiki di
+    tempat; header, 'EN:', urutan, dan jumlah blok tidak disentuh, jadi aman
+    dijalankan berkali-kali (idempoten).
+    """
+    targets = [a.file] if a.file else [
+        os.path.join(BATCH, f) for f in sorted(os.listdir(BATCH))
+        if f.endswith(".txt")] if os.path.isdir(BATCH) else []
+    if not targets:
+        raise SystemExit("tidak ada batch. Jalankan 'split' dulu.")
+
+    total = 0
+    for path in targets:
+        baris = open(path, encoding="utf-8",
+                     errors="surrogateescape").read().split("\n")
+        kena = 0
+        for i, line in enumerate(baris):
+            if not line.startswith("ID:"):
+                continue
+            isi = line[3:][1:] if line[3:4] == " " else line[3:]
+            if not kata_bermasalah_eyd(isi):
+                continue
+            kena += 1
+            if a.write:
+                baris[i] = "ID: " + perbaiki_eyd(isi)
+            elif kena <= 5:
+                print("  %-22s %s" % (os.path.basename(path), isi[:88]))
+        if kena:
+            print("%-24s %d baris ID: perlu diperbaiki" % (os.path.basename(path), kena))
+        if a.write and kena:
+            open(path, "w", encoding="utf-8", errors="surrogateescape",
+                 newline="\n").write("\n".join(baris))
+        total += kena
+    print("-" * 78)
+    print("TOTAL: %d baris %s" % (total, "diperbaiki" if a.write else "perlu diperbaiki"))
+    if total and not a.write:
+        print("jalankan dengan --write untuk memperbaiki")
+
+
 def cmd_check(a):
     """
     Periksa satu atau semua batch tanpa menggabungkannya.
@@ -195,7 +316,8 @@ def cmd_check(a):
         blocks = parse_blocks(path)
         name = os.path.basename(path)
         done = bad_tag = bad_ascii = empty = 0
-        soft = {"kamu_dialog": [], "kau_menu": [], "nonbaku": [], "panjang": []}
+        soft = {"kamu_dialog": [], "kau_menu": [], "nonbaku": [], "panjang": [],
+                "eyd": []}
         unknown = dup = shifted = 0
         seen = set()
         posisi = []
@@ -272,6 +394,11 @@ def cmd_check(a):
             if en and len(tr) > len(en) * 1.6:
                 soft["panjang"].append("%s #%d (%d->%d)"
                                        % (b["name"], b["idx"], len(en), len(tr)))
+            # kapitalisasi EYD: kata depan/sambung huruf kecil di tengah kalimat
+            salah_eyd = kata_bermasalah_eyd(tr)
+            if salah_eyd:
+                soft["eyd"].append("%s #%d: %s"
+                                   % (b["name"], b["idx"], ", ".join(salah_eyd)))
 
         total_rows += len(blocks)
         total_done += done
@@ -385,11 +512,16 @@ def main():
     c = sub.add_parser("check")
     c.add_argument("file", nargs="?", default=None,
                    help="satu file batch; kosong = semua batch")
+    k = sub.add_parser("case")
+    k.add_argument("file", nargs="?", default=None,
+                   help="satu file batch; kosong = semua batch")
+    k.add_argument("--write", action="store_true",
+                   help="perbaiki langsung di file (default: hanya lapor)")
     sub.add_parser("merge")
     sub.add_parser("status")
     args = ap.parse_args()
     {"split": cmd_split, "merge": cmd_merge, "status": cmd_status,
-     "check": cmd_check}[args.cmd](args)
+     "check": cmd_check, "case": cmd_case}[args.cmd](args)
 
 
 if __name__ == "__main__":

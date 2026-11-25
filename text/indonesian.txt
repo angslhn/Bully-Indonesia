@@ -13202,7 +13202,7 @@ ID: Lingkungan
 >>> FRONTEND.bin #49 id=0x09B30291 max=27 tags=-
 ID: Pertarungan Umum
 >>> FRONTEND.bin #50 id=0x09B30292 max=27 tags=-
-ID: Tinju Tanpa Senjata
+ID: Tinju tanpa Senjata
 >>> FRONTEND.bin #51 id=0x09B30293 max=26 tags=-
 ID: Pertarungan Senjata
 >>> FRONTEND.bin #52 id=0x09B3459A max=12 tags=-
@@ -13418,7 +13418,7 @@ ID: Tanaman Dihancurkan
 >>> FRONTEND.bin #157 id=0x262A9A16 max=17 tags=-
 ID: Mobil Dilempar Telur
 >>> FRONTEND.bin #158 id=0x262A9A17 max=41 tags=-
-ID: Petasan Di Toilet
+ID: Petasan di Toilet
 >>> FRONTEND.bin #159 id=0x262A9A18 max=20 tags=-
 ID: Mobil Rusak
 >>> FRONTEND.bin #160 id=0x262A9A19 max=29 tags=-
@@ -13478,7 +13478,7 @@ ID: Bola Sepak Ditendang
 >>> FRONTEND.bin #187 id=0x262A9BA1 max=27 tags=-
 ID: Bola Football Dilempar
 >>> FRONTEND.bin #188 id=0x262A9BA2 max=50 tags=-
-ID: Fakta Dari Globe Dunia
+ID: Fakta dari Globe Dunia
 >>> FRONTEND.bin #189 id=0x262A9BA3 max=33 tags=-
 ID: Model Sepeda Favorit
 >>> FRONTEND.bin #190 id=0x262A9BA4 max=20 tags=-
@@ -13486,7 +13486,7 @@ ID: Sepeda Dirampok
 >>> FRONTEND.bin #191 id=0x262A9C1E max=36 tags=-
 ID: Kali Tabrak Sepeda
 >>> FRONTEND.bin #192 id=0x262A9C1F max=26 tags=-
-ID: Didorong Dari Sepeda
+ID: Didorong dari Sepeda
 >>> FRONTEND.bin #193 id=0x262A9C20 max=13 tags=-
 ID: Wheelie
 >>> FRONTEND.bin #194 id=0x262A9C23 max=29 tags=-
@@ -13576,43 +13576,43 @@ ID: Gerak Bertarung Terbuka
 >>> FRONTEND.bin #236 id=0x262ADC1E max=29 tags=-
 ID: Nerd Dibuat Pingsan
 >>> FRONTEND.bin #237 id=0x262ADC98 max=34 tags=-
-ID: Dibuat Pingsan Oleh Nerd
+ID: Dibuat Pingsan oleh Nerd
 >>> FRONTEND.bin #238 id=0x262ADC99 max=27 tags=-
 ID: Keberhasilan vs Nerd
 >>> FRONTEND.bin #239 id=0x262ADC9A max=33 tags=-
 ID: Preman Dibuat Pingsan
 >>> FRONTEND.bin #240 id=0x262ADC9B max=38 tags=-
-ID: Dibuat Pingsan Oleh Preman
+ID: Dibuat Pingsan oleh Preman
 >>> FRONTEND.bin #241 id=0x262ADC9C max=31 tags=-
 ID: Keberhasilan vs Preman
 >>> FRONTEND.bin #242 id=0x262ADC9D max=29 tags=-
 ID: Preps Dibuat Pingsan
 >>> FRONTEND.bin #243 id=0x262ADC9E max=33 tags=-
-ID: Dibuat Pingsan Oleh Preps
+ID: Dibuat Pingsan oleh Preps
 >>> FRONTEND.bin #244 id=0x262ADC9F max=27 tags=-
 ID: Keberhasilan vs Preps
 >>> FRONTEND.bin #245 id=0x262ADCA0 max=34 tags=-
 ID: Greasers Dibuat Pingsan
 >>> FRONTEND.bin #246 id=0x262ADCA1 max=38 tags=-
-ID: Dibuat Pingsan Oleh Greasers
+ID: Dibuat Pingsan oleh Greasers
 >>> FRONTEND.bin #247 id=0x262ADD1B max=33 tags=-
 ID: Keberhasilan vs Greasers
 >>> FRONTEND.bin #248 id=0x262ADD1C max=29 tags=-
 ID: Jock Dibuat Pingsan
 >>> FRONTEND.bin #249 id=0x262ADD1D max=33 tags=-
-ID: Dibuat Pingsan Oleh Jock
+ID: Dibuat Pingsan oleh Jock
 >>> FRONTEND.bin #250 id=0x262ADD1E max=27 tags=-
 ID: Sukses vs Jock
 >>> FRONTEND.bin #251 id=0x262ADD1F max=33 tags=-
 ID: Townie Dikalahkan
 >>> FRONTEND.bin #252 id=0x262ADD20 max=36 tags=-
-ID: Dikalahkan Oleh Townie
+ID: Dikalahkan oleh Townie
 >>> FRONTEND.bin #253 id=0x262ADD21 max=31 tags=-
 ID: Sukses vs Townie
 >>> FRONTEND.bin #254 id=0x262ADD22 max=34 tags=-
 ID: Prefek Dikalahkan
 >>> FRONTEND.bin #255 id=0x262ADD23 max=29 tags=-
-ID: Ditangkap Oleh Prefek
+ID: Ditangkap oleh Prefek
 >>> FRONTEND.bin #256 id=0x262ADD24 max=33 tags=-
 ID: Sukses vs Prefek
 >>> FRONTEND.bin #257 id=0x262ADD9F max=19 tags=-
@@ -13712,21 +13712,21 @@ ID: Ciuman Diterima
 >>> FRONTEND.bin #304 id=0x262AE030 max=26 tags=-
 ID: Bokong Dikibas
 >>> FRONTEND.bin #305 id=0x262AE031 max=36 tags=-
-ID: Hadiah Diberi Ke Orang
+ID: Hadiah Diberi ke Orang
 >>> FRONTEND.bin #306 id=0x262AE033 max=22 tags=-
 ID: Ditepak
 >>> FRONTEND.bin #307 id=0x262AE034 max=20 tags=-
 ID: Ditendang
 >>> FRONTEND.bin #308 id=0x262AE035 max=34 tags=-
-ID: Paling Bermusuhan Ke
+ID: Paling Bermusuhan ke
 >>> FRONTEND.bin #309 id=0x262AE036 max=22 tags=-
-ID: Paling Dibenci Oleh
+ID: Paling Dibenci oleh
 >>> FRONTEND.bin #310 id=0x262AE0B0 max=15 tags=-
 ID: Sapaan
 >>> FRONTEND.bin #311 id=0x262AE0B1 max=10 tags=-
 ID: Ejekan
 >>> FRONTEND.bin #312 id=0x262AE0B2 max=52 tags=-
-ID: Permintaan Maaf Berhasil Ke Otoritas
+ID: Permintaan Maaf Berhasil ke Otoritas
 >>> FRONTEND.bin #313 id=0x262AE0B3 max=22 tags=-
 ID: Nerd Disapa
 >>> FRONTEND.bin #314 id=0x262AE0B4 max=22 tags=-
@@ -13770,7 +13770,7 @@ ID: Satpam Diejek
 >>> FRONTEND.bin #333 id=0x262B1FA4 max=45 tags=-
 ID: Poin Masalah Terkumpul
 >>> FRONTEND.bin #334 id=0x262B1FA5 max=55 tags=-
-ID: Dipanggil Ke Ruang Kepala Sekolah
+ID: Dipanggil ke Ruang Kepala Sekolah
 >>> FRONTEND.bin #335 id=0x262B1FA6 max=27 tags=-
 ID: Waktu Tidur Paling Awal
 >>> FRONTEND.bin #336 id=0x262B1FA7 max=24 tags=-
@@ -13778,27 +13778,27 @@ ID: Waktu Tidur Paling Akhir
 >>> FRONTEND.bin #337 id=0x262B1FA8 max=26 tags=-
 ID: Rata-rata Waktu Tidur
 >>> FRONTEND.bin #338 id=0x262B1FA9 max=36 tags=-
-ID: Waktu Habis Setelah Jam Malam
+ID: Waktu Habis setelah Jam Malam
 >>> FRONTEND.bin #339 id=0x262B1FAA max=33 tags=-
-ID: Tertangkap Setelah Jam Malam
+ID: Tertangkap setelah Jam Malam
 >>> FRONTEND.bin #340 id=0x262B2024 max=52 tags=-
-ID: Kabur Dari Otoritas
+ID: Kabur dari Otoritas
 >>> FRONTEND.bin #341 id=0x262B2025 max=29 tags=-
-ID: Tertangkap Oleh Guru
+ID: Tertangkap oleh Guru
 >>> FRONTEND.bin #342 id=0x262B2026 max=34 tags=-
-ID: Kabur Dari Guru
+ID: Kabur dari Guru
 >>> FRONTEND.bin #343 id=0x262B2027 max=29 tags=-
-ID: Tertangkap Oleh Prefek
+ID: Tertangkap oleh Prefek
 >>> FRONTEND.bin #344 id=0x262B2028 max=34 tags=-
-ID: Kabur Dari Prefek
+ID: Kabur dari Prefek
 >>> FRONTEND.bin #345 id=0x262B2029 max=22 tags=-
-ID: Tertangkap Oleh Polisi
+ID: Tertangkap oleh Polisi
 >>> FRONTEND.bin #346 id=0x262B202A max=27 tags=-
-ID: Kabur Dari Polisi
+ID: Kabur dari Polisi
 >>> FRONTEND.bin #347 id=0x262B202B max=29 tags=-
-ID: Tertangkap Oleh Satpam
+ID: Tertangkap oleh Satpam
 >>> FRONTEND.bin #348 id=0x262B202C max=34 tags=-
-ID: Kabur Dari Satpam
+ID: Kabur dari Satpam
 >>> FRONTEND.bin #349 id=0x262B202D max=27 tags=-
 ID: Kelas Diikuti
 >>> FRONTEND.bin #350 id=0x262B20A7 max=26 tags=-
@@ -13864,7 +13864,7 @@ ID: Anjing Tertabrak Koran
 >>> FRONTEND.bin #380 id=0x262B2230 max=27 tags=-
 ID: Waktu Rute Koran
 >>> FRONTEND.bin #381 id=0x262B2231 max=48 tags=-
-ID: Uang Dari Rute Koran
+ID: Uang dari Rute Koran
 >>> FRONTEND.bin #382 id=0x262B2232 max=27 tags=-
 ID: Memotong Rumput Dicoba
 >>> FRONTEND.bin #383 id=0x262B2233 max=27 tags=-
@@ -13876,7 +13876,7 @@ ID: Keberhasilan Memotong Rumput
 >>> FRONTEND.bin #386 id=0x262B2236 max=19 tags=-
 ID: Waktu Memotong Rumput
 >>> FRONTEND.bin #387 id=0x262B2237 max=33 tags=-
-ID: Uang Dari Memotong Rumput
+ID: Uang dari Memotong Rumput
 >>> FRONTEND.bin #388 id=0x262B2238 max=41 tags=-
 ID: Menyapu Salju Dicoba
 >>> FRONTEND.bin #389 id=0x262B2239 max=41 tags=-
@@ -13888,7 +13888,7 @@ ID: Keberhasilan Menyapu Salju
 >>> FRONTEND.bin #392 id=0x262B22B5 max=33 tags=-
 ID: Waktu Menyapu Salju
 >>> FRONTEND.bin #393 id=0x262B22B6 max=46 tags=-
-ID: Uang Dari Menyapu Salju
+ID: Uang dari Menyapu Salju
 >>> FRONTEND.bin #394 id=0x262B22B7 max=31 tags=-
 ID: Balapan Sepeda Diikuti
 >>> FRONTEND.bin #395 id=0x262B22B8 max=24 tags=-
@@ -13946,7 +13946,7 @@ ID: Tag Greaser Disemprot
 >>> FRONTEND.bin #421 id=0x262B622D max=29 tags=-
 ID: Tag Jock Disemprot
 >>> FRONTEND.bin #422 id=0x262B622F max=48 tags=-
-ID: Tagging Di Depan Otoritas
+ID: Tagging di Depan Otoritas
 >>> FRONTEND.bin #423 id=0x262B6230 max=34 tags=-
 ID: Percobaan Buka Kunci
 >>> FRONTEND.bin #424 id=0x262B62AA max=36 tags=-
@@ -13954,7 +13954,7 @@ ID: Buka Kunci Berhasil
 >>> FRONTEND.bin #425 id=0x262B62AB max=29 tags=-
 ID: Buka Kunci Gagal
 >>> FRONTEND.bin #426 id=0x262B62AC max=41 tags=-
-ID: Item Diambil Dari Loker
+ID: Item Diambil dari Loker
 >>> FRONTEND.bin #427 id=0x262B62AE max=38 tags=-
 ID: Permainan Bola Dodge Dimainkan
 >>> FRONTEND.bin #428 id=0x262B62AF max=33 tags=-
@@ -13990,35 +13990,35 @@ ID: Tugas Berhasil
 >>> FRONTEND.bin #443 id=0x262B63B3 max=24 tags=-
 ID: Keberhasilan Tugas
 >>> FRONTEND.bin #444 id=0x262B63B4 max=40 tags=-
-ID: Item Didapat Dari Tugas
+ID: Item Didapat dari Tugas
 >>> FRONTEND.bin #445 id=0x262B63B5 max=40 tags=-
-ID: Uang Didapat Dari Tugas
+ID: Uang Didapat dari Tugas
 >>> FRONTEND.bin #446 id=0x262B63B6 max=34 tags=-
 ID: Permainan ConSumo Dimainkan
 >>> FRONTEND.bin #447 id=0x262B63B7 max=31 tags=-
 ID: Skor Tertinggi ConSumo
 >>> FRONTEND.bin #448 id=0x262B63B8 max=38 tags=-
-ID: Uang Dibelanjakan Di ConSumo
+ID: Uang Dibelanjakan di ConSumo
 >>> FRONTEND.bin #449 id=0x262B63B9 max=43 tags=-
 ID: Permainan Monkey Fling Dimainkan
 >>> FRONTEND.bin #450 id=0x262B6433 max=40 tags=-
 ID: Skor Tertinggi Monkey Fling
 >>> FRONTEND.bin #451 id=0x262B6434 max=46 tags=-
-ID: Uang Dibelanjakan Di Monkey Fling
+ID: Uang Dibelanjakan di Monkey Fling
 >>> FRONTEND.bin #452 id=0x262B6435 max=38 tags=-
 ID: Permainan Nut Shots Dimainkan
 >>> FRONTEND.bin #453 id=0x262B6436 max=34 tags=-
 ID: Skor Tertinggi Nut Shots
 >>> FRONTEND.bin #454 id=0x262B6437 max=41 tags=-
-ID: Uang Dibelanjakan Di Nut Shots
+ID: Uang Dibelanjakan di Nut Shots
 >>> FRONTEND.bin #455 id=0x262B6438 max=45 tags=-
 ID: Permainan FS Racer 2165 Dimainkan
 >>> FRONTEND.bin #456 id=0x262B6439 max=48 tags=-
-ID: Uang Dibelanjakan Di FS Racer 2165
+ID: Uang Dibelanjakan di FS Racer 2165
 >>> FRONTEND.bin #457 id=0x262B643A max=41 tags=-
 ID: Permainan FS Racer 3D Dimainkan
 >>> FRONTEND.bin #458 id=0x262B643B max=45 tags=-
-ID: Uang Dibelanjakan Di FS Racer 3D
+ID: Uang Dibelanjakan di FS Racer 3D
 >>> FRONTEND.bin #459 id=0x262B643C max=29 tags=-
 ID: Tiket Terkumpul
 >>> FRONTEND.bin #460 id=0x262B64B6 max=20 tags=-
@@ -14092,7 +14092,7 @@ ID: Soda Dibeli
 >>> FRONTEND.bin #494 id=0x262B6644 max=31 tags=-
 ID: Perjalanan Roda Feris
 >>> FRONTEND.bin #495 id=0x266F3449 max=55 tags=-
-ID: Jarak Tempuh Di Papan Luncur
+ID: Jarak Tempuh di Papan Luncur
 >>> FRONTEND.bin #496 id=0x28BE0D66 max=34 tags=~a~
 ID: Endless Summer : ~a~
 >>> FRONTEND.bin #497 id=0x28DFC720 max=154 tags=-
@@ -14126,7 +14126,7 @@ ID: ~i~
 >>> FRONTEND.bin #511 id=0x2C7F437E max=6 tags=~f~
 ID: ~f~%
 >>> FRONTEND.bin #512 id=0x2D1122ED max=306 tags=~a~ ~n~ ~nbsp~ ~rtm~ ~i~
-ID: ~a~!~n~Ruang di kartu memori (8MB)(untuk~nbsp~PlayStation~rtm~2) di slot KARTU MEMORI 1 tidak cukup. Untuk menyimpan data, diperlukan ruang bebas minimal ~i~KB.
+ID: ~a~!~n~Ruang di kartu memori (8MB)(untuk~nbsp~PlayStation~rtm~2) di slot KARTU MEMORI 1 tidak cukup. untuk menyimpan data, diperlukan ruang bebas minimal ~i~KB.
 >>> FRONTEND.bin #513 id=0x2D5E3FE7 max=15 tags=-
 ID: BMX Dasar
 >>> FRONTEND.bin #514 id=0x2D5E3FE8 max=15 tags=-
@@ -14172,7 +14172,7 @@ ID: Bahasa
 >>> FRONTEND.bin #534 id=0x348116B5 max=20 tags=-
 ID: Koleksi
 >>> FRONTEND.bin #535 id=0x3601E307 max=398 tags=~n~
-ID: Album fotomu penuh.~n~Kamu harus menghapus foto dari album foto untuk menyimpan foto lagi. Untuk itu, masukkan kartu memori (8MB)(untuk PlayStation2) di slot KARTU MEMORI 1 yang berisi data simpan foto.
+ID: Album fotomu penuh.~n~Kamu harus menghapus foto dari album foto untuk menyimpan foto lagi. untuk itu, masukkan kartu memori (8MB)(untuk PlayStation2) di slot KARTU MEMORI 1 yang berisi data simpan foto.
 >>> FRONTEND.bin #536 id=0x36122C26 max=19 tags=-
 ID: ALBUM FOTO
 >>> FRONTEND.bin #537 id=0x374654FA max=26 tags=-
@@ -14182,7 +14182,7 @@ ID: Hapus gagal
 >>> FRONTEND.bin #539 id=0x37D11FB7 max=20 tags=-
 ID: Serangan Tempur
 >>> FRONTEND.bin #540 id=0x3817CAA6 max=36 tags=-
-ID: Simpan Progres Saat Ini
+ID: Simpan Progres saat Ini
 >>> FRONTEND.bin #541 id=0x38717FE7 max=80 tags=~dup~ ~dright~ ~ddown~ ~dleft~ ~t~
 ID: ~dup~~dright~~ddown~~dleft~ Arahkan  ~t~ Kembali
 >>> FRONTEND.bin #542 id=0x39004190 max=154 tags=~a~ ~n~ ~rtm~
@@ -14340,7 +14340,7 @@ ID: ~x~ Zoom  ~dup~~dright~~ddown~~dleft~ Arahkan  ~t~ Kembali
 >>> FRONTEND.bin #618 id=0x5ECD3AA6 max=15 tags=-
 ID: Senjata:
 >>> FRONTEND.bin #619 id=0x602E75B2 max=53 tags=-
-ID: Mulai Ulang Permainan Dari Awal
+ID: Mulai Ulang Permainan dari Awal
 >>> FRONTEND.bin #620 id=0x610A272B max=85 tags=~x~ ~dup~ ~dright~ ~ddown~ ~dleft~
 ID: ~x~ Konfirmasi  ~dup~~dright~~ddown~~dleft~ Arahkan
 >>> FRONTEND.bin #621 id=0x62AEE0FB max=19 tags=-

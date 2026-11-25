@@ -111,6 +111,8 @@ perlu `expand.py`**. Detail: [`COVERAGE.md`](COVERAGE.md).
 python tools/batch.py split --prio   # pecah per file, menu dulu
 #  ...isi text/batch/indonesian_batch_1.txt, indonesian_batch_2.txt, dst...
 python tools/batch.py check          # WAJIB: periksa struktur + tag + ASCII
+python tools/batch.py case           # laporan kapitalisasi EYD (lunak)
+python tools/batch.py case --write   # rapikan kapitalisasi di file batch
 python tools/batch.py merge          # gabung ke indonesian.txt
 python tools/batch.py status         # progres per file
 python tools/bully_text.py inject
@@ -225,6 +227,8 @@ bully_text.py    tool utama: pull / dump / inject / push / verify / restore / st
 scripts_text.py  teks hardcoded di SCRIPTS.IMG: pull / dump / check / list / inject
 expand.py        pindahkan IMG ke ruang kosong ISO + patch record ISO9660
 batch.py         pecah & gabung indonesian.txt untuk kerja bertahap
+test_check.py    uji regresi batch.py check (struktur, tag, EYD)
+test_case.py     uji regresi batch.py case (aman menulis ke file)
 selftest.py      uji 7 tahap di salinan ISO
 text/english.txt        bahan fase 1 (teks Inggris asli, ber-penanda)
 text/indonesian.txt     hasil fase 1 (siap inject)
@@ -261,7 +265,9 @@ backup/          ISO asli + file teks asli (jangan dihapus)
 - [x] **Batch 1 (FRONTEND, 725 baris) diterjemah & masuk ISO** — diverifikasi
        langsung dari ISO
 - [x] `batch.py check` memeriksa struktur (entri hilang, duplikat, EN bergeser,
-       header asing) + uji regresi permanen `tools/test_check.py` (6/6 lolos)
+       header asing) + uji regresi permanen `tools/test_check.py` (7/7 lolos)
+- [x] Kapitalisasi ikut EYD (`TRANSLATE.md` §2.6) + `batch.py case --write`
+       + uji regresi permanen `tools/test_case.py` (6/6 lolos)
 - [x] Catatan kegagalan & pencegahan: [`NOTE.md`](NOTE.md)
 - [ ] Terjemahan fase 1: batch 2–10 (10.122 baris sisa)
 - [ ] Terjemahan fase 2: 27 baris (`text/scripts_english.txt`)

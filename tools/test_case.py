@@ -1,0 +1,98 @@
+# -*- coding: utf-8 -*-
+"""
+Uji regresi batch.py case: alat ini MENULIS ke file batch, jadi harus
+dibuktikan aman sebelum dipakai pada hasil terjemahan sungguhan.
+
+Yang diuji pada salinan (bukan batch asli):
+  1. hanya baris 'ID:' yang berubah
+  2. header, 'EN:', urutan, dan jumlah blok tidak berubah
+  3. tag tidak berubah
+  4. idempoten (jalan dua kali hasilnya sama)
+  5. setelah perbaikan, tidak ada lagi pelanggaran EYD
+  6. KAPITAL SEMUA tidak ikut diubah
+"""
+import os
+import shutil
+import subprocess
+import sys
+
+sys.path.insert(0, "tools")
+import batch as B
+
+ASLI = "text/batch/indonesian_batch_1.txt"
+TMP = "text/_uji_case"
+
+
+def baca(p):
+    return open(p, encoding="utf-8", errors="surrogateescape").read().split("\n")
+
+
+def jalankan(path):
+    return subprocess.run([sys.executable, "tools/batch.py", "case", path, "--write"],
+                          capture_output=True, text=True, encoding="utf-8",
+                          errors="surrogateescape")
+
+
+def main():
+    os.makedirs(TMP, exist_ok=True)
+    salin = os.path.join(TMP, "salinan.txt")
+    shutil.copyfile(ASLI, salin)
+
+    asli = baca(ASLI)
+    blok_asli = B.parse_blocks(ASLI)
+
+    p = jalankan(salin)
+    hasil = baca(salin)
+    blok_baru = B.parse_blocks(salin)
+
+    kasus = []
+
+    # 1. hanya baris ID: yang berubah
+    beda_lain = sum(1 for a, b in zip(asli, hasil)
+                    if a != b and not (a.startswith("ID:") and b.startswith("ID:")))
+    kasus.append(("hanya baris ID berubah", beda_lain == 0, "%d baris lain berubah" % beda_lain))
+
+    # 2. struktur utuh
+    ok_struktur = (len(asli) == len(hasil) and len(blok_asli) == len(blok_baru)
+                   and all(x["header"] == y["header"] for x, y in zip(blok_asli, blok_baru))
+                   and all(x["en"] == y["en"] for x, y in zip(blok_asli, blok_baru)))
+    kasus.append(("header/EN/urutan utuh", ok_struktur,
+                  "%d -> %d baris, %d -> %d blok"
+                  % (len(asli), len(hasil), len(blok_asli), len(blok_baru))))
+
+    # 3. tag utuh
+    tag_beda = sum(1 for x, y in zip(blok_asli, blok_baru)
+                   if sorted(B.TAG_RE.findall(x["idn"] or ""))
+                   != sorted(B.TAG_RE.findall(y["idn"] or "")))
+    kasus.append(("tag utuh", tag_beda == 0, "%d entri tag berubah" % tag_beda))
+
+    # 4. idempoten
+    jalankan(salin)
+    kasus.append(("idempoten", baca(salin) == hasil,
+                  "jalan kedua %s mengubah hasil" % ("tidak" if baca(salin) == hasil else "masih")))
+
+    # 5. tidak ada sisa pelanggaran
+    sisa = sum(1 for b in blok_baru if B.kata_bermasalah_eyd(b["idn"] or ""))
+    kasus.append(("sisa pelanggaran 0", sisa == 0, "%d sisa" % sisa))
+
+    # 6. KAPITAL SEMUA tidak diubah
+    kapital_berubah = 0
+    for x, y in zip(blok_asli, blok_baru):
+        if B.semua_kapital(x["idn"] or "") and x["idn"] != y["idn"]:
+            kapital_berubah += 1
+    kasus.append(("KAPITAL SEMUA utuh", kapital_berubah == 0,
+                  "%d baris kapital berubah" % kapital_berubah))
+
+    print("%-24s %-8s %s" % ("KASUS", "LULUS", "KETERANGAN"))
+    ok = True
+    for nama, lulus, ket in kasus:
+        print("%-24s %-8s %s" % (nama, "YA" if lulus else "TIDAK", ket))
+        ok = ok and lulus
+    print()
+    print("SEMUA UJI LOLOS" if ok else "ADA UJI GAGAL")
+    shutil.rmtree(TMP, ignore_errors=True)
+    return 0 if ok else 1
+
+
+if __name__ == "__main__":
+    sys.exit(main())

@@ -111,6 +111,10 @@ bukan bahasa chat, bukan bahasa sekolah.
   yang tidak ada di teks Inggris.
 - Jangan menambah informasi, penjelasan, atau nama yang tidak ada di aslinya.
 - Pertahankan kapitalisasi asli: menu yang kapital semua tetap kapital.
+- Kapitalisasi lain ikuti EYD, bukan huruf Inggris: kata depan dan kata
+  sambung (`di`, `ke`, `dari`, `oleh`, `dan`, `yang`, dst.) huruf kecil di
+  tengah kalimat, walaupun Inggrisnya Title Case. Contoh:
+  `Escaped From Teacher` → `Kabur dari Guru`, bukan `Kabur Dari Guru`.
 
 **Dilarang:** `nggak` `gak` `gimana` `udah` `aja` `dong` `banget` `gue` `lu`
 `elo` `kalo` `gitu` `bikin` `sampe` `emang` `deh` `nih` `sih` `Anda`.
@@ -161,6 +165,19 @@ utuh. Tandanya: diawali huruf kecil, atau diakhiri spasi.
 - Terjemahkan sebagai potongan, jangan dipaksa jadi kalimat penuh.
 - Jangan menambahkan huruf kapital di awal kalau aslinya huruf kecil.
 - **Pertahankan spasi di akhir** kalau aslinya ada spasi di akhir.
+
+### 3.7a Kapitalisasi
+
+Tiga tingkat, sesuai jenis teksnya (lengkap di `TRANSLATE.md` §2.6):
+
+| Jenis | Aturan | Contoh |
+|---|---|---|
+| KAPITAL SEMUA (tombol/menu) | pertahankan | `SAVE` → `SIMPAN` |
+| Judul / label / nama statistik | Title Case boleh | `No Pictures Available` → `Tidak Ada Gambar Tersedia` |
+| Kalimat penuh | kata depan & sambung huruf kecil | `Kabur dari Guru`, bukan `Kabur Dari Guru` |
+
+Periksa: `python tools/batch.py check` (laporan `eyd`).
+Perbaiki: `python tools/batch.py case --write`.
 
 ### 3.8 Panjang
 

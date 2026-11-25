@@ -207,7 +207,7 @@ ID: Pertarungan Umum
 
 >>> FRONTEND.bin #50 id=0x09B30292 max=27 tags=-
 EN: Unarmed Fighting
-ID: Tinju Tanpa Senjata
+ID: Tinju tanpa Senjata
 
 >>> FRONTEND.bin #51 id=0x09B30293 max=26 tags=-
 EN: Weapon Fighting
@@ -639,7 +639,7 @@ ID: Mobil Dilempar Telur
 
 >>> FRONTEND.bin #158 id=0x262A9A17 max=41 tags=-
 EN: Fire Crackers In Toilets
-ID: Petasan Di Toilet
+ID: Petasan di Toilet
 
 >>> FRONTEND.bin #159 id=0x262A9A18 max=20 tags=-
 EN: Cars Damaged
@@ -759,7 +759,7 @@ ID: Bola Football Dilempar
 
 >>> FRONTEND.bin #188 id=0x262A9BA2 max=50 tags=-
 EN: Facts Gained From World Globe
-ID: Fakta Dari Globe Dunia
+ID: Fakta dari Globe Dunia
 
 >>> FRONTEND.bin #189 id=0x262A9BA3 max=33 tags=-
 EN: Favorite Bike Model
@@ -775,7 +775,7 @@ ID: Kali Tabrak Sepeda
 
 >>> FRONTEND.bin #192 id=0x262A9C1F max=26 tags=-
 EN: Pushed Off Bike
-ID: Didorong Dari Sepeda
+ID: Didorong dari Sepeda
 
 >>> FRONTEND.bin #193 id=0x262A9C20 max=13 tags=-
 EN: Wheelies
@@ -955,7 +955,7 @@ ID: Nerd Dibuat Pingsan
 
 >>> FRONTEND.bin #237 id=0x262ADC98 max=34 tags=-
 EN: Knocked Out By Nerds
-ID: Dibuat Pingsan Oleh Nerd
+ID: Dibuat Pingsan oleh Nerd
 
 >>> FRONTEND.bin #238 id=0x262ADC99 max=27 tags=-
 EN: Success vs Nerds
@@ -967,7 +967,7 @@ ID: Preman Dibuat Pingsan
 
 >>> FRONTEND.bin #240 id=0x262ADC9B max=38 tags=-
 EN: Knocked Out By Bullies
-ID: Dibuat Pingsan Oleh Preman
+ID: Dibuat Pingsan oleh Preman
 
 >>> FRONTEND.bin #241 id=0x262ADC9C max=31 tags=-
 EN: Success vs Bullies
@@ -979,7 +979,7 @@ ID: Preps Dibuat Pingsan
 
 >>> FRONTEND.bin #243 id=0x262ADC9E max=33 tags=-
 EN: Knocked Out By Prep
-ID: Dibuat Pingsan Oleh Preps
+ID: Dibuat Pingsan oleh Preps
 
 >>> FRONTEND.bin #244 id=0x262ADC9F max=27 tags=-
 EN: Success vs Preps
@@ -991,7 +991,7 @@ ID: Greasers Dibuat Pingsan
 
 >>> FRONTEND.bin #246 id=0x262ADCA1 max=38 tags=-
 EN: Knocked Out By Greaser
-ID: Dibuat Pingsan Oleh Greasers
+ID: Dibuat Pingsan oleh Greasers
 
 >>> FRONTEND.bin #247 id=0x262ADD1B max=33 tags=-
 EN: Success vs Greasers
@@ -1003,7 +1003,7 @@ ID: Jock Dibuat Pingsan
 
 >>> FRONTEND.bin #249 id=0x262ADD1D max=33 tags=-
 EN: Knocked Out By Jock
-ID: Dibuat Pingsan Oleh Jock
+ID: Dibuat Pingsan oleh Jock
 
 >>> FRONTEND.bin #250 id=0x262ADD1E max=27 tags=-
 EN: Success vs Jocks
@@ -1015,7 +1015,7 @@ ID: Townie Dikalahkan
 
 >>> FRONTEND.bin #252 id=0x262ADD20 max=36 tags=-
 EN: Knocked Out By Townie
-ID: Dikalahkan Oleh Townie
+ID: Dikalahkan oleh Townie
 
 >>> FRONTEND.bin #253 id=0x262ADD21 max=31 tags=-
 EN: Success vs Townies
@@ -1027,7 +1027,7 @@ ID: Prefek Dikalahkan
 
 >>> FRONTEND.bin #255 id=0x262ADD23 max=29 tags=-
 EN: Busted By Prefect
-ID: Ditangkap Oleh Prefek
+ID: Ditangkap oleh Prefek
 
 >>> FRONTEND.bin #256 id=0x262ADD24 max=33 tags=-
 EN: Success vs Prefects
@@ -1227,7 +1227,7 @@ ID: Bokong Dikibas
 
 >>> FRONTEND.bin #305 id=0x262AE031 max=36 tags=-
 EN: Gifts Given To People
-ID: Hadiah Diberi Ke Orang
+ID: Hadiah Diberi ke Orang
 
 >>> FRONTEND.bin #306 id=0x262AE033 max=22 tags=-
 EN: Times Slapped
@@ -1239,11 +1239,11 @@ ID: Ditendang
 
 >>> FRONTEND.bin #308 id=0x262AE035 max=34 tags=-
 EN: Most Hostile Towards
-ID: Paling Bermusuhan Ke
+ID: Paling Bermusuhan ke
 
 >>> FRONTEND.bin #309 id=0x262AE036 max=22 tags=-
 EN: Hated Most By
-ID: Paling Dibenci Oleh
+ID: Paling Dibenci oleh
 
 >>> FRONTEND.bin #310 id=0x262AE0B0 max=15 tags=-
 EN: Greetings
@@ -1255,7 +1255,7 @@ ID: Ejekan
 
 >>> FRONTEND.bin #312 id=0x262AE0B2 max=52 tags=-
 EN: Successful Authority Apologies
-ID: Permintaan Maaf Berhasil Ke Otoritas
+ID: Permintaan Maaf Berhasil ke Otoritas
 
 >>> FRONTEND.bin #313 id=0x262AE0B3 max=22 tags=-
 EN: Nerds Greeted
@@ -1343,7 +1343,7 @@ ID: Poin Masalah Terkumpul
 
 >>> FRONTEND.bin #334 id=0x262B1FA5 max=55 tags=-
 EN: Called To The Principal's Office
-ID: Dipanggil Ke Ruang Kepala Sekolah
+ID: Dipanggil ke Ruang Kepala Sekolah
 
 >>> FRONTEND.bin #335 id=0x262B1FA6 max=27 tags=-
 EN: Earliest Bedtime
@@ -1359,47 +1359,47 @@ ID: Rata-rata Waktu Tidur
 
 >>> FRONTEND.bin #338 id=0x262B1FA9 max=36 tags=-
 EN: Time Out After Curfew
-ID: Waktu Habis Setelah Jam Malam
+ID: Waktu Habis setelah Jam Malam
 
 >>> FRONTEND.bin #339 id=0x262B1FAA max=33 tags=-
 EN: Busted After Curfew
-ID: Tertangkap Setelah Jam Malam
+ID: Tertangkap setelah Jam Malam
 
 >>> FRONTEND.bin #340 id=0x262B2024 max=52 tags=-
 EN: Escaped From Authority Figures
-ID: Kabur Dari Otoritas
+ID: Kabur dari Otoritas
 
 >>> FRONTEND.bin #341 id=0x262B2025 max=29 tags=-
 EN: Busted By Teacher
-ID: Tertangkap Oleh Guru
+ID: Tertangkap oleh Guru
 
 >>> FRONTEND.bin #342 id=0x262B2026 max=34 tags=-
 EN: Escaped From Teacher
-ID: Kabur Dari Guru
+ID: Kabur dari Guru
 
 >>> FRONTEND.bin #343 id=0x262B2027 max=29 tags=-
 EN: Busted By Prefect
-ID: Tertangkap Oleh Prefek
+ID: Tertangkap oleh Prefek
 
 >>> FRONTEND.bin #344 id=0x262B2028 max=34 tags=-
 EN: Escaped From Prefect
-ID: Kabur Dari Prefek
+ID: Kabur dari Prefek
 
 >>> FRONTEND.bin #345 id=0x262B2029 max=22 tags=-
 EN: Busted By Cop
-ID: Tertangkap Oleh Polisi
+ID: Tertangkap oleh Polisi
 
 >>> FRONTEND.bin #346 id=0x262B202A max=27 tags=-
 EN: Escaped From Cop
-ID: Kabur Dari Polisi
+ID: Kabur dari Polisi
 
 >>> FRONTEND.bin #347 id=0x262B202B max=29 tags=-
 EN: Busted By Orderly
-ID: Tertangkap Oleh Satpam
+ID: Tertangkap oleh Satpam
 
 >>> FRONTEND.bin #348 id=0x262B202C max=34 tags=-
 EN: Escaped From Orderly
-ID: Kabur Dari Satpam
+ID: Kabur dari Satpam
 
 >>> FRONTEND.bin #349 id=0x262B202D max=27 tags=-
 EN: Classes Attended
@@ -1531,7 +1531,7 @@ ID: Waktu Rute Koran
 
 >>> FRONTEND.bin #381 id=0x262B2231 max=48 tags=-
 EN: Money Earned On Paper Routes
-ID: Uang Dari Rute Koran
+ID: Uang dari Rute Koran
 
 >>> FRONTEND.bin #382 id=0x262B2232 max=27 tags=-
 EN: Mowing Attempted
@@ -1555,7 +1555,7 @@ ID: Waktu Memotong Rumput
 
 >>> FRONTEND.bin #387 id=0x262B2237 max=33 tags=-
 EN: Money Earned Mowing
-ID: Uang Dari Memotong Rumput
+ID: Uang dari Memotong Rumput
 
 >>> FRONTEND.bin #388 id=0x262B2238 max=41 tags=-
 EN: Snow Shoveling Attempted
@@ -1579,7 +1579,7 @@ ID: Waktu Menyapu Salju
 
 >>> FRONTEND.bin #393 id=0x262B22B6 max=46 tags=-
 EN: Money Earned Snow Shoveling
-ID: Uang Dari Menyapu Salju
+ID: Uang dari Menyapu Salju
 
 >>> FRONTEND.bin #394 id=0x262B22B7 max=31 tags=-
 EN: Bike Races Entered
@@ -1695,7 +1695,7 @@ ID: Tag Jock Disemprot
 
 >>> FRONTEND.bin #422 id=0x262B622F max=48 tags=-
 EN: Tagging In View Of Authority
-ID: Tagging Di Depan Otoritas
+ID: Tagging di Depan Otoritas
 
 >>> FRONTEND.bin #423 id=0x262B6230 max=34 tags=-
 EN: Attempted Lock Picks
@@ -1711,7 +1711,7 @@ ID: Buka Kunci Gagal
 
 >>> FRONTEND.bin #426 id=0x262B62AC max=41 tags=-
 EN: Items Taken From Lockers
-ID: Item Diambil Dari Loker
+ID: Item Diambil dari Loker
 
 >>> FRONTEND.bin #427 id=0x262B62AE max=38 tags=-
 EN: Dodgeball Games Played
@@ -1783,11 +1783,11 @@ ID: Keberhasilan Tugas
 
 >>> FRONTEND.bin #444 id=0x262B63B4 max=40 tags=-
 EN: Items Earned On Errands
-ID: Item Didapat Dari Tugas
+ID: Item Didapat dari Tugas
 
 >>> FRONTEND.bin #445 id=0x262B63B5 max=40 tags=-
 EN: Money Earned On Errands
-ID: Uang Didapat Dari Tugas
+ID: Uang Didapat dari Tugas
 
 >>> FRONTEND.bin #446 id=0x262B63B6 max=34 tags=-
 EN: ConSumo Games Played
@@ -1799,7 +1799,7 @@ ID: Skor Tertinggi ConSumo
 
 >>> FRONTEND.bin #448 id=0x262B63B8 max=38 tags=-
 EN: Money Spent On ConSumo
-ID: Uang Dibelanjakan Di ConSumo
+ID: Uang Dibelanjakan di ConSumo
 
 >>> FRONTEND.bin #449 id=0x262B63B9 max=43 tags=-
 EN: Monkey Fling Games Played
@@ -1811,7 +1811,7 @@ ID: Skor Tertinggi Monkey Fling
 
 >>> FRONTEND.bin #451 id=0x262B6434 max=46 tags=-
 EN: Money Spent On Monkey Fling
-ID: Uang Dibelanjakan Di Monkey Fling
+ID: Uang Dibelanjakan di Monkey Fling
 
 >>> FRONTEND.bin #452 id=0x262B6435 max=38 tags=-
 EN: Nut Shots Games Played
@@ -1823,7 +1823,7 @@ ID: Skor Tertinggi Nut Shots
 
 >>> FRONTEND.bin #454 id=0x262B6437 max=41 tags=-
 EN: Money Spent On Nut Shots
-ID: Uang Dibelanjakan Di Nut Shots
+ID: Uang Dibelanjakan di Nut Shots
 
 >>> FRONTEND.bin #455 id=0x262B6438 max=45 tags=-
 EN: FS Racer 2165 Games Played
@@ -1831,7 +1831,7 @@ ID: Permainan FS Racer 2165 Dimainkan
 
 >>> FRONTEND.bin #456 id=0x262B6439 max=48 tags=-
 EN: Money Spent On FS Racer 2165
-ID: Uang Dibelanjakan Di FS Racer 2165
+ID: Uang Dibelanjakan di FS Racer 2165
 
 >>> FRONTEND.bin #457 id=0x262B643A max=41 tags=-
 EN: FS Racer 3D Games Played
@@ -1839,7 +1839,7 @@ ID: Permainan FS Racer 3D Dimainkan
 
 >>> FRONTEND.bin #458 id=0x262B643B max=45 tags=-
 EN: Money Spent On FS Racer 3D
-ID: Uang Dibelanjakan Di FS Racer 3D
+ID: Uang Dibelanjakan di FS Racer 3D
 
 >>> FRONTEND.bin #459 id=0x262B643C max=29 tags=-
 EN: Tickets Collected
@@ -1987,7 +1987,7 @@ ID: Perjalanan Roda Feris
 
 >>> FRONTEND.bin #495 id=0x266F3449 max=55 tags=-
 EN: Distance Travelled On Skateboard
-ID: Jarak Tempuh Di Papan Luncur
+ID: Jarak Tempuh di Papan Luncur
 
 >>> FRONTEND.bin #496 id=0x28BE0D66 max=34 tags=~a~
 EN: Endless Summer : ~a~
@@ -2055,7 +2055,7 @@ ID: ~f~%
 
 >>> FRONTEND.bin #512 id=0x2D1122ED max=306 tags=~a~ ~n~ ~nbsp~ ~rtm~ ~i~
 EN: ~a~!~n~There is insufficient space on the memory card (8MB)(for~nbsp~PlayStation~rtm~2) in MEMORY CARD slot 1. To save the data, at least ~i~KB of free space must be available.
-ID: ~a~!~n~Ruang di kartu memori (8MB)(untuk~nbsp~PlayStation~rtm~2) di slot KARTU MEMORI 1 tidak cukup. Untuk menyimpan data, diperlukan ruang bebas minimal ~i~KB.
+ID: ~a~!~n~Ruang di kartu memori (8MB)(untuk~nbsp~PlayStation~rtm~2) di slot KARTU MEMORI 1 tidak cukup. untuk menyimpan data, diperlukan ruang bebas minimal ~i~KB.
 
 >>> FRONTEND.bin #513 id=0x2D5E3FE7 max=15 tags=-
 EN: Basic BMX
@@ -2147,7 +2147,7 @@ ID: Koleksi
 
 >>> FRONTEND.bin #535 id=0x3601E307 max=398 tags=~n~
 EN: Your photo album is full.~n~You will need to delete photos from your photo album in order to save more photos. To do this, please insert a memory card (8MB)(for PlayStation®2) in MEMORY CARD slot 1 that contains photo save data.
-ID: Album fotomu penuh.~n~Kamu harus menghapus foto dari album foto untuk menyimpan foto lagi. Untuk itu, masukkan kartu memori (8MB)(untuk PlayStation2) di slot KARTU MEMORI 1 yang berisi data simpan foto.
+ID: Album fotomu penuh.~n~Kamu harus menghapus foto dari album foto untuk menyimpan foto lagi. untuk itu, masukkan kartu memori (8MB)(untuk PlayStation2) di slot KARTU MEMORI 1 yang berisi data simpan foto.
 
 >>> FRONTEND.bin #536 id=0x36122C26 max=19 tags=-
 EN: PHOTO ALBUM
@@ -2167,7 +2167,7 @@ ID: Serangan Tempur
 
 >>> FRONTEND.bin #540 id=0x3817CAA6 max=36 tags=-
 EN: Save Current Progress
-ID: Simpan Progres Saat Ini
+ID: Simpan Progres saat Ini
 
 >>> FRONTEND.bin #541 id=0x38717FE7 max=80 tags=~dup~ ~dright~ ~ddown~ ~dleft~ ~t~
 EN: ~dup~~dright~~ddown~~dleft~ Navigate  ~t~ Back
@@ -2483,7 +2483,7 @@ ID: Senjata:
 
 >>> FRONTEND.bin #619 id=0x602E75B2 max=53 tags=-
 EN: Restart Game From The Beginning
-ID: Mulai Ulang Permainan Dari Awal
+ID: Mulai Ulang Permainan dari Awal
 
 >>> FRONTEND.bin #620 id=0x610A272B max=85 tags=~x~ ~dup~ ~dright~ ~ddown~ ~dleft~
 EN: ~x~ Confirm  ~dup~~dright~~ddown~~dleft~ Navigate

@@ -95,6 +95,25 @@ rc, out = run(tulis("tag.txt", pembuka + "\n" + "\n".join(b)))
 hasil.append(("tag dihapus", rc == 1, "TAG" in out,
               [l.strip() for l in out.split("\n") if "[TAG]" in l][:1]))
 
+# 6. kapitalisasi EYD: peringatan LUNAK, tidak boleh menggagalkan check
+#    Pelanggaran dipaksakan langsung, bukan dicari di file (kalau batch sudah
+#    benar, tidak ada teks salah yang bisa dijadikan bahan uji).
+b = list(body)
+lines = b[0].split("\n")
+for i, l in enumerate(lines):
+    if l.startswith("ID:"):
+        lines[i] = "ID: Kabur Dari Guru"
+        break
+b[0] = "\n".join(lines)
+rc, out = run(tulis("eyd.txt", pembuka + "\n" + "\n".join(b)))
+# check hanya mencetak SATU contoh per kategori, jadi yang diperiksa adalah
+# baris ringkasannya: kategori 'eyd' muncul, exit tetap 0 (lunak), dan kata
+# yang dilaporkan adalah kata fungsi berkapital.
+baris_eyd = [l.strip() for l in out.split("\n") if l.strip().startswith("eyd ")]
+hasil.append(("EYD (lunak)", rc == 0 and bool(baris_eyd) and "Dari" in baris_eyd[0],
+              baris_eyd[0] if baris_eyd else ""))
+hasil[-1] = ("EYD (lunak)", hasil[-1][1], hasil[-1][1], hasil[-1][2])
+
 print("%-18s %-10s %-12s %s" % ("KASUS", "exit benar", "terdeteksi", "pesan"))
 ok = True
 for nama, exit_ok, ketemu, pesan in hasil:

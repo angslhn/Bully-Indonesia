@@ -168,6 +168,8 @@ sebelum inject dijalankan lagi.
 - [ ] `python tools/batch.py check text/batch/indonesian_batch_N.txt` → exit 0
 - [ ] Penerjemah diberi tahu: **hanya isi `ID:`**, jangan tulis ulang file,
       jangan pakai nomor urut sebagai kunci
+- [ ] Penerjemah diberi tahu aturan kapitalisasi (TRANSLATE.md §2.6):
+      KAPITAL SEMUA dipertahankan, kalimat penuh ikut EYD
 
 ### Setelah penerjemah selesai
 
@@ -175,6 +177,11 @@ sebelum inject dijalankan lagi.
 - [ ] Jumlah entri **tidak berubah** dari sebelum tugas
 - [ ] Baris `STRUKTUR` tidak muncul di laporan (header_asing/duplikat/
       en_bergeser/hilang semuanya 0)
+- [ ] `python tools/batch.py case` → tinjau daftar, lalu
+      `python tools/batch.py case --write` untuk merapikan kapitalisasi
+      (lihat §7a)
+- [ ] `python tools/batch.py case` → tinjau daftar, lalu
+      `python tools/batch.py case --write` untuk merapikan kapitalisasi
 
 ### Sebelum push
 
@@ -209,7 +216,46 @@ berdasarkan posisi.
 
 ---
 
-## 7. Batas yang perlu diketahui
+## 7a. Keputusan kapitalisasi (batch 1 & seterusnya)
+
+**Masalah.** Batch 1 memakai Title Case mengikuti Inggris, sehingga muncul
+`Kabur Dari Guru`, `Petasan Di Toilet`, `Dibuat Pingsan Oleh Nerd`. Bahasa
+Indonesia tidak mengenal Title Case; menurut EYD kata depan dan kata sambung
+ditulis huruf kecil.
+
+**Keputusan:** tiga tingkat, ditentukan oleh **jenis teksnya**
+(`TRANSLATE.md` §2.6).
+
+| Jenis teks | Aturan | Contoh |
+|---|---|---|
+| KAPITAL SEMUA (tombol/menu) | pertahankan | `SAVE` → `SIMPAN` |
+| Judul / label / nama statistik | Title Case boleh | `Tidak Ada Gambar Tersedia` |
+| Kalimat penuh | kata depan & sambung huruf kecil | `Kabur dari Guru` |
+
+Alasan memilih EYD, bukan menyalin Inggris: teks ini dibaca sebagai bahasa
+Indonesia, dan campuran `Dari`/`dari` dalam satu layar terlihat seperti salah
+ketik, bukan gaya.
+
+**Alat yang dipasang:**
+
+```
+python tools/batch.py check          # laporan: baris 'eyd' (peringatan LUNAK)
+python tools/batch.py case           # lihat saja, tidak menulis
+python tools/batch.py case --write   # rapikan langsung di file batch
+```
+
+`case --write` hanya mengubah baris `ID:`. Header, `EN:`, tag, urutan, dan
+jumlah blok tidak disentuh, dan aman dijalankan berulang. Diuji permanen di
+`tools/test_case.py` (6/6 lolos), termasuk bukti bahwa `KAPITAL SEMUA` tidak
+ikut diubah.
+
+`check` sengaja hanya **memperingatkan**, tidak menggagalkan: kapitalisasi
+adalah soal mutu bahasa, bukan kerusakan teknis, jadi tidak boleh menghalangi
+merge.
+
+---
+
+## 7b. Batas yang perlu diketahui
 
 - `check` **tidak menilai mutu bahasa.** Ia hanya memastikan struktur dan
   aturan mekanis. Terjemahan yang tata bahasanya aneh tetap lolos.
