@@ -284,6 +284,9 @@ backup/          ISO asli + file teks asli (jangan dihapus)
 - [x] **Batch 3 (GENERAL, 1.200 baris) diterjemah & masuk ISO** — 1.102 terisi,
        98 kosong (83 nama diri, 15 tag/angka). Diverifikasi langsung dari ISO:
        1.102/1.102 cocok, 0 gagal.
-- [ ] Terjemahan fase 1: batch 4–10 (7.775 baris sisa)
+- [x] **Batch 4 (GENERAL, 933 baris) diterjemah & masuk ISO** — 881 terisi,
+       52 kosong (semuanya nama diri/tag/angka). Diverifikasi langsung dari ISO:
+       881/881 cocok, 0 gagal. Batch 1–3 dicek ulang: tetap utuh.
+- [ ] Terjemahan fase 1: batch 5–10 (6.894 baris sisa)
 - [ ] Terjemahan fase 2: 27 baris (`text/scripts_english.txt`)
 - [ ] Uji main di PCSX2 (belum pernah sama sekali)

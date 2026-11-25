@@ -37,8 +37,7 @@ bahasa dan `RULES.md` untuk soal prosedur.
 text/batch/indonesian_batch_1.txt    725 baris   menu / FRONTEND      [selesai]
 text/batch/indonesian_batch_2.txt   1200 baris   GENERAL #0-1199      [selesai]
 text/batch/indonesian_batch_3.txt   1200 baris   GENERAL #1200-2399   [selesai]
-text/batch/indonesian_batch_3.txt   1200 baris   GENERAL #1200-2399
-text/batch/indonesian_batch_4.txt    933 baris   GENERAL #2400-3332
+text/batch/indonesian_batch_4.txt    933 baris   GENERAL #2400-3332   [selesai]
 text/batch/indonesian_batch_5.txt   1192 baris   dialog Bab 1
 text/batch/indonesian_batch_6.txt   1103 baris   sisa Bab 1 + Bab 2
 text/batch/indonesian_batch_7.txt   1184 baris   sisa Bab 2 + Bab 3
