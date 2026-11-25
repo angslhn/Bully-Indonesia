@@ -98,11 +98,13 @@ hasil.append(("tag dihapus", rc == 1, "TAG" in out,
 # 6. kapitalisasi EYD: peringatan LUNAK, tidak boleh menggagalkan check
 #    Pelanggaran dipaksakan langsung, bukan dicari di file (kalau batch sudah
 #    benar, tidak ada teks salah yang bisa dijadikan bahan uji).
+#    Harus berupa KALIMAT (>= 5 kata / bertanda baca), bukan label pendek,
+#    karena label pendek memang dibebaskan dari aturan EYD.
 b = list(body)
 lines = b[0].split("\n")
 for i, l in enumerate(lines):
     if l.startswith("ID:"):
-        lines[i] = "ID: Kabur Dari Guru"
+        lines[i] = "ID: Ia kabur Dari Guru lalu pergi Ke rumah."
         break
 b[0] = "\n".join(lines)
 rc, out = run(tulis("eyd.txt", pembuka + "\n" + "\n".join(b)))
@@ -111,8 +113,20 @@ rc, out = run(tulis("eyd.txt", pembuka + "\n" + "\n".join(b)))
 # yang dilaporkan adalah kata fungsi berkapital.
 baris_eyd = [l.strip() for l in out.split("\n") if l.strip().startswith("eyd ")]
 hasil.append(("EYD (lunak)", rc == 0 and bool(baris_eyd) and "Dari" in baris_eyd[0],
-              baris_eyd[0] if baris_eyd else ""))
-hasil[-1] = ("EYD (lunak)", hasil[-1][1], hasil[-1][1], hasil[-1][2])
+              bool(baris_eyd), baris_eyd[0] if baris_eyd else ""))
+
+# 7. label pendek TIDAK boleh ditandai (judul menu memang Title Case)
+b = list(body)
+lines = b[0].split("\n")
+for i, l in enumerate(lines):
+    if l.startswith("ID:"):
+        lines[i] = "ID: Masuk Tanpa Izin"
+        break
+b[0] = "\n".join(lines)
+rc, out = run(tulis("label.txt", pembuka + "\n" + "\n".join(b)))
+tidak_kena = not any(l.strip().startswith("eyd ") for l in out.split("\n"))
+hasil.append(("label pendek bebas", rc == 0 and tidak_kena, rc == 0 and tidak_kena,
+              "tidak ditandai" if tidak_kena else "salah ditandai"))
 
 print("%-18s %-10s %-12s %s" % ("KASUS", "exit benar", "terdeteksi", "pesan"))
 ok = True

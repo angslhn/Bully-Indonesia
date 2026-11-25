@@ -274,13 +274,17 @@ EN: STATUS            ID: STATUS
 
 **b. Judul, label menu, nama statistik — Title Case boleh.** Ini bukan
 kalimat, jadi EYD tidak mengikat. Ikuti bentuk aslinya supaya seragam dengan
-label lain di layar yang sama.
+label lain di layar yang sama. Batas praktisnya: **≤ 4 kata** dan tanpa tanda
+baca akhir kalimat.
 
 ```
 EN: No Pictures Available      ID: Tidak Ada Gambar Tersedia
 EN: Distance Travelled On Foot ID: Jarak Tempuh Kaki
+EN: Trespassing                ID: Masuk Tanpa Izin
 EN: Money Spent In The Store   ID: Uang Dibelanjakan di Toko
 ```
+
+Perhatikan baris terakhir: begitu jadi kalimat/lebih panjang, `di` huruf kecil.
 
 **c. Kalimat penuh — kata depan & sambung WAJIB huruf kecil.**
 
@@ -307,6 +311,20 @@ baru seperti `~n~`:
 ```
 ID: ~a~!~n~Tidak semua file di kartu memori ... di slot KARTU MEMORI 1
                  ↑ "di" kecil                    ↑ "di" kecil
+```
+
+**Awal kalimat tetap kapital**, juga setelah `.` `!` `?` `:` `-`:
+
+```
+ID: ...tidak cukup. Untuk menyimpan data, diperlukan ~i~KB ruang.
+                    ↑ kapital: awal kalimat baru
+```
+
+**Kata majemuk bukan preposisi** — jangan dikecilkan:
+
+```
+ID: Celana Dalam Putih     ← "Dalam" bagian kata benda
+ID: Pakaian Dalam
 ```
 
 **Pemeriksaan otomatis:** `python tools/batch.py check` melaporkan baris yang

@@ -269,6 +269,9 @@ backup/          ISO asli + file teks asli (jangan dihapus)
 - [x] Kapitalisasi ikut EYD (`TRANSLATE.md` §2.6) + `batch.py case --write`
        + uji regresi permanen `tools/test_case.py` (6/6 lolos)
 - [x] Catatan kegagalan & pencegahan: [`NOTE.md`](NOTE.md)
-- [ ] Terjemahan fase 1: batch 2–10 (10.122 baris sisa)
+- [x] **Batch 2 (GENERAL, 1.200 baris) diterjemah & masuk ISO** — 1.147 terisi,
+       53 kosong (38 nama diri, 14 tag/simbol, 1 nama internal). Diverifikasi
+       langsung dari ISO: 1.147/1.147 cocok, 0 gagal.
+- [ ] Terjemahan fase 1: batch 3–10 (8.975 baris sisa)
 - [ ] Terjemahan fase 2: 27 baris (`text/scripts_english.txt`)
 - [ ] Uji main di PCSX2 (belum pernah sama sekali)

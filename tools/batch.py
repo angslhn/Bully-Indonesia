@@ -47,13 +47,23 @@ KATA_FUNGSI = [
 ]
 KATA_FUNGSI_SET = set(KATA_FUNGSI)
 
-# bentuk non-baku yang paling sering muncul kalau model "melunak" ke bahasa gaul
+# Kata majemuk: kata fungsi yang di sini BUKAN preposisi, melainkan bagian
+# dari satu kata benda. "Celana Dalam" bukan "celana di dalam", jadi huruf
+# kapitalnya tidak boleh dikecilkan.
+KATA_MAJEMUK = {
+    ("celana", "dalam"), ("pakaian", "dalam"), ("dalam", "negeri"),
+    ("luar", "negeri"), ("dalam", "hati"), ("dalam", "pikiran"),
+    ("ke", "luar"), ("di", "dalam"), ("oleh", "oleh"),
+}
+
+# Bentuk non-baku yang paling sering muncul kalau model "melunak" ke bahasa
+# gaul. Hanya kata yang TIDAK ADA dalam bahasa Indonesia baku; kata baku
+# seperti "sampai", "memang", "bikin", atau "anda" tidak boleh ada di sini.
 NONBAKU = [
     "nggak", "ngga", "gak", "gimana", "gimane", "udah", "udh", "aja", "ajah",
     "dong", "banget", "bgt", "gue", "gw", "lu", "lo", "elu", "elo", "kalo",
-    "kalo", "gitu", "gini", "bikin", "dibikin", "sampe", "sampai", "emang",
-    "memang", "udahan", "bener", "beneran", "tuh", "deh", "nih", "sih",
-    "andа", "anda",
+    "gitu", "gini", "dibikin", "sampe", "emang", "udahan", "bener", "beneran",
+    "tuh", "deh", "nih", "sih",
 ]
 
 
@@ -99,32 +109,76 @@ def semua_kapital(teks):
     return len(huruf) > 1 and all(c.isupper() for c in huruf)
 
 
+# tanda yang mengakhiri kalimat: kata sesudahnya boleh (bahkan harus) kapital
+AKHIR_KALIMAT = ".!?:-"
+
+
+def label_pendek(teks):
+    """
+    True kalau teks ini label/judul pendek, bukan kalimat.
+
+    Dipakai untuk membebaskan label menu dari aturan EYD: "Masuk Tanpa Izin"
+    dan "Tidak Ada Gambar Tersedia" adalah judul, bukan kalimat, jadi Title
+    Case di dalamnya sah. Batasnya: paling banyak 4 kata DAN tidak memuat
+    tanda baca akhir kalimat.
+    """
+    bersih = TAG_RE.sub(" ", teks or "").strip()
+    if not bersih:
+        return True
+    if any(c in bersih for c in ".!?"):
+        return False
+    return len(bersih.split()) <= 4
+
+
 def kata_bermasalah_eyd(teks):
     """
-    Kembalikan kata fungsi yang salah kapital di tengah teks, menurut EYD.
+    Kembalikan kata fungsi yang salah kapital di tengah kalimat, menurut EYD.
 
     Aturan yang dipakai:
       - teks KAPITAL SEMUA dilewati: itu desain UI, bukan kalimat;
-      - kata pertama tiap segmen boleh kapital (awal kalimat, atau awal baris
-        baru setelah tag seperti ~n~);
+      - label pendek (<= 4 kata, tanpa tanda baca kalimat) dilewati: itu judul
+        menu, dan EYD tidak mengikat judul;
+      - kata pertama teks boleh kapital;
+      - kata setelah tag yang memulai baris baru (mis. ~n~) boleh kapital;
+      - kata setelah tanda akhir kalimat (. ! ? : -) boleh kapital;
       - selebihnya, kata depan dan kata sambung wajib huruf kecil.
+
+    Pemeriksaan batas kalimat itu penting: tanpa itu, "Kau tahu apa yang
+    keren? Kalau kau melempar..." akan salah ditandai, karena 'Kalau'
+    memang harus kapital sebagai awal kalimat baru.
 
     Sengaja mengembalikan daftar kata, bukan bool, supaya laporan bisa
     menyebut kata mana yang salah dan alat perbaikan bisa memakainya.
     """
     if not teks or semua_kapital(teks):
         return []
+    if label_pendek(teks):
+        return []
     salah = []
     # tag seperti ~n~ memulai baris baru, jadi kata sesudahnya boleh kapital
     for segmen in re.split(r"~[A-Za-z0-9_]+~", teks):
-        for i, w in enumerate(segmen.split()):
-            if i == 0:
+        kata = segmen.split()
+        awal_segmen = True
+        for i, w in enumerate(kata):
+            if awal_segmen:
+                # kata pertama segmen selalu boleh kapital
+                awal_segmen = False
+                if w and w[-1] in AKHIR_KALIMAT:
+                    awal_segmen = True
                 continue
             bersih = re.sub(r"[^A-Za-z]", "", w)
-            if not bersih:
-                continue
-            if bersih.lower() in KATA_FUNGSI_SET and bersih[0].isupper():
-                salah.append(w)
+            if bersih and bersih.lower() in KATA_FUNGSI_SET and bersih[0].isupper():
+                # lewati kalau ini bagian kata majemuk (mis. "Celana Dalam")
+                sebelum = re.sub(r"[^A-Za-z]", "", kata[i - 1]).lower()
+                sesudah = re.sub(r"[^A-Za-z]", "", kata[i + 1]).lower() if i + 1 < len(kata) else ""
+                if (sebelum, bersih.lower()) in KATA_MAJEMUK or \
+                        (bersih.lower(), sesudah) in KATA_MAJEMUK:
+                    pass
+                else:
+                    salah.append(w)
+            # kata berikutnya boleh kapital kalau kata ini mengakhiri kalimat
+            if w and w[-1] in AKHIR_KALIMAT:
+                awal_segmen = True
     return salah
 
 
@@ -211,10 +265,17 @@ def perbaiki_eyd(teks):
     """
     Kecilkan kata depan/sambung yang salah kapital, tanpa menyentuh yang lain.
 
+    Memakai aturan yang SAMA dengan kata_bermasalah_eyd: kata pertama teks,
+    kata setelah tag baris baru, dan kata setelah tanda akhir kalimat tidak
+    disentuh. Kalau keduanya berbeda pendapat, hasil perbaikan bisa lebih
+    rusak daripada aslinya.
+
     Mengembalikan teks baru. Kalau tidak ada yang perlu diperbaiki, hasilnya
     sama persis dengan masukan (termasuk spasi dan tag).
     """
     if not teks or semua_kapital(teks):
+        return teks
+    if label_pendek(teks):
         return teks
     # pisahkan berdasarkan tag, perbaiki tiap segmen, lalu sambung lagi
     bagian = re.split(r"(~[A-Za-z0-9_]+~)", teks)
@@ -222,14 +283,29 @@ def perbaiki_eyd(teks):
         if TAG_RE.fullmatch(seg or ""):
             continue
         kata = seg.split(" ")
+        awal_segmen = True
         for j, w in enumerate(kata):
-            if j == 0:
+            if not w:
+                continue
+            if awal_segmen:
+                awal_segmen = False
+                if w[-1] in AKHIR_KALIMAT:
+                    awal_segmen = True
                 continue
             bersih = re.sub(r"[^A-Za-z]", "", w)
             if bersih and bersih.lower() in KATA_FUNGSI_SET and bersih[0].isupper():
-                # kecilkan hanya huruf pertama, sisanya biarkan
-                pos = w.index(bersih[0])
-                kata[j] = w[:pos] + w[pos].lower() + w[pos + 1:]
+                # lewati kata majemuk, sama seperti di kata_bermasalah_eyd
+                sebelum = re.sub(r"[^A-Za-z]", "", kata[j - 1]).lower()
+                sesudah = re.sub(r"[^A-Za-z]", "", kata[j + 1]).lower() if j + 1 < len(kata) else ""
+                if (sebelum, bersih.lower()) in KATA_MAJEMUK or \
+                        (bersih.lower(), sesudah) in KATA_MAJEMUK:
+                    pass
+                else:
+                    # kecilkan hanya huruf pertama, sisanya biarkan
+                    pos = w.index(bersih[0])
+                    kata[j] = w[:pos] + w[pos].lower() + w[pos + 1:]
+            if w[-1] in AKHIR_KALIMAT:
+                awal_segmen = True
         bagian[i] = " ".join(kata)
     return "".join(bagian)
 

@@ -173,8 +173,11 @@ Tiga tingkat, sesuai jenis teksnya (lengkap di `TRANSLATE.md` §2.6):
 | Jenis | Aturan | Contoh |
 |---|---|---|
 | KAPITAL SEMUA (tombol/menu) | pertahankan | `SAVE` → `SIMPAN` |
-| Judul / label / nama statistik | Title Case boleh | `No Pictures Available` → `Tidak Ada Gambar Tersedia` |
+| Label / judul ≤ 4 kata | Title Case boleh | `Masuk Tanpa Izin` |
 | Kalimat penuh | kata depan & sambung huruf kecil | `Kabur dari Guru`, bukan `Kabur Dari Guru` |
+
+Pengecualian: kata majemuk (`Celana Dalam`, `Pakaian Dalam`) bukan preposisi;
+awal kalimat dan kata setelah `~n~` tetap kapital.
 
 Periksa: `python tools/batch.py check` (laporan `eyd`).
 Perbaiki: `python tools/batch.py case --write`.

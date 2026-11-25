@@ -2055,7 +2055,7 @@ ID: ~f~%
 
 >>> FRONTEND.bin #512 id=0x2D1122ED max=306 tags=~a~ ~n~ ~nbsp~ ~rtm~ ~i~
 EN: ~a~!~n~There is insufficient space on the memory card (8MB)(for~nbsp~PlayStation~rtm~2) in MEMORY CARD slot 1. To save the data, at least ~i~KB of free space must be available.
-ID: ~a~!~n~Ruang di kartu memori (8MB)(untuk~nbsp~PlayStation~rtm~2) di slot KARTU MEMORI 1 tidak cukup. untuk menyimpan data, diperlukan ruang bebas minimal ~i~KB.
+ID: ~a~!~n~Ruang di kartu memori (8MB)(untuk~nbsp~PlayStation~rtm~2) di slot KARTU MEMORI 1 tidak cukup. Untuk menyimpan data, diperlukan ruang bebas minimal ~i~KB.
 
 >>> FRONTEND.bin #513 id=0x2D5E3FE7 max=15 tags=-
 EN: Basic BMX
@@ -2147,7 +2147,7 @@ ID: Koleksi
 
 >>> FRONTEND.bin #535 id=0x3601E307 max=398 tags=~n~
 EN: Your photo album is full.~n~You will need to delete photos from your photo album in order to save more photos. To do this, please insert a memory card (8MB)(for PlayStation®2) in MEMORY CARD slot 1 that contains photo save data.
-ID: Album fotomu penuh.~n~Kamu harus menghapus foto dari album foto untuk menyimpan foto lagi. untuk itu, masukkan kartu memori (8MB)(untuk PlayStation2) di slot KARTU MEMORI 1 yang berisi data simpan foto.
+ID: Album fotomu penuh.~n~Kamu harus menghapus foto dari album foto untuk menyimpan foto lagi. Untuk itu, masukkan kartu memori (8MB)(untuk PlayStation2) di slot KARTU MEMORI 1 yang berisi data simpan foto.
 
 >>> FRONTEND.bin #536 id=0x36122C26 max=19 tags=-
 EN: PHOTO ALBUM

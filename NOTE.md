@@ -229,8 +229,16 @@ ditulis huruf kecil.
 | Jenis teks | Aturan | Contoh |
 |---|---|---|
 | KAPITAL SEMUA (tombol/menu) | pertahankan | `SAVE` → `SIMPAN` |
-| Judul / label / nama statistik | Title Case boleh | `Tidak Ada Gambar Tersedia` |
+| Label/judul ≤ 4 kata | Title Case boleh | `Masuk Tanpa Izin` |
 | Kalimat penuh | kata depan & sambung huruf kecil | `Kabur dari Guru` |
+
+Pengecualian yang harus diingat:
+
+- **Kata majemuk** bukan preposisi: `Celana Dalam`, `Pakaian Dalam`,
+  `Luar Negeri`. Huruf kapitalnya jangan dikecilkan.
+- **Awal kalimat tetap kapital**, juga setelah `.` `!` `?` `:` `-`:
+  `...tidak cukup. Untuk menyimpan data...` — `Untuk` kapital.
+- **Setelah tag yang memulai baris** (`~n~`), kata pertama juga kapital.
 
 Alasan memilih EYD, bukan menyalin Inggris: teks ini dibaca sebagai bahasa
 Indonesia, dan campuran `Dari`/`dari` dalam satu layar terlihat seperti salah
@@ -252,6 +260,19 @@ ikut diubah.
 `check` sengaja hanya **memperingatkan**, tidak menggagalkan: kapitalisasi
 adalah soal mutu bahasa, bukan kerusakan teknis, jadi tidak boleh menghalangi
 merge.
+
+**Bug yang ditemukan saat batch 2** (semua sudah diperbaiki + diuji):
+
+| Bug | Akibat |
+|---|---|
+| Detektor tidak mengenali batas kalimat | `Untuk` di awal kalimat ikut dikecilkan — **2 baris batch 1 sempat rusak di ISO** (`#512`, `#535`), sudah dipulihkan |
+| `KATA_MAJEMUK` tidak ada | `Celana Dalam`, `Pakaian Dalam` mau dikecilkan padahal itu kata benda |
+| `label_pendek` tidak ada | `Masuk Tanpa Izin` (judul menu) ditandai salah |
+| `NONBAKU` memuat kata baku | `sampai`, `memang`, `bikin`, `anda` dilaporkan non-baku padahal baku |
+
+Pelajaran: **alat pemeriksa juga bisa salah**, dan kalau salah ia merusak
+data dengan percaya diri. Karena itu `tools/test_case.py` menguji bukan hanya
+"pelanggaran terdeteksi", tapi juga **"yang benar tidak diubah"**.
 
 ---
 

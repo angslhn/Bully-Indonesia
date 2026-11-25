@@ -83,6 +83,36 @@ def main():
     kasus.append(("KAPITAL SEMUA utuh", kapital_berubah == 0,
                   "%d baris kapital berubah" % kapital_berubah))
 
+    # 7. kata di AWAL KALIMAT tidak boleh dikecilkan (bug nyata batch 1)
+    #    "...tidak cukup. Untuk menyimpan..." -> 'Untuk' harus tetap kapital
+    uji_awal = [
+        ("Ruang tidak cukup. Untuk menyimpan data, perlu ruang.",
+         "Ruang tidak cukup. Untuk menyimpan data, perlu ruang."),
+        ("Kau tahu? Kalau kau melempar, awas.", "Kau tahu? Kalau kau melempar, awas."),
+        ("Ingat - Setelah memulai, kau tak bisa kembali.",
+         "Ingat - Setelah memulai, kau tak bisa kembali."),
+    ]
+    gagal_awal = [t for t, harap in uji_awal if B.perbaiki_eyd(t) != harap]
+    kasus.append(("awal kalimat utuh", not gagal_awal,
+                  "%d kasus salah dikecilkan" % len(gagal_awal)))
+
+    # 8. kata majemuk tidak boleh diubah ("Celana Dalam", bukan preposisi)
+    uji_majemuk = ["Celana Dalam Putih", "Pakaian Dalam", "Masuk Tanpa Izin"]
+    gagal_majemuk = [t for t in uji_majemuk if B.perbaiki_eyd(t) != t]
+    kasus.append(("kata majemuk utuh", not gagal_majemuk,
+                  "%d kasus berubah: %s" % (len(gagal_majemuk), gagal_majemuk)))
+
+    # 9. pelanggaran NYATA tetap harus diperbaiki
+    uji_perbaiki = [
+        ("Ia kabur Dari Guru lalu pergi Ke rumah.",
+         "Ia kabur dari Guru lalu pergi ke rumah."),
+        ("Uang Dibelanjakan Di Toko Umum.", "Uang Dibelanjakan di Toko Umum."),
+    ]
+    gagal_perbaiki = [(t, B.perbaiki_eyd(t)) for t, harap in uji_perbaiki
+                      if B.perbaiki_eyd(t) != harap]
+    kasus.append(("pelanggaran nyata diperbaiki", not gagal_perbaiki,
+                  "%d gagal" % len(gagal_perbaiki)))
+
     print("%-24s %-8s %s" % ("KASUS", "LULUS", "KETERANGAN"))
     ok = True
     for nama, lulus, ket in kasus:
