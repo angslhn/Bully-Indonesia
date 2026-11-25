@@ -5,9 +5,12 @@ percakapan/subtitle, nama item, misi, tips loading. Audio tetap Inggris
 (suara ada di `AUDIO/PLAYLIST/SPEECH.BIN`, file terpisah).
 
 Semua teks game ada di **satu tempat**: `CONFIG/TEXT/AMERICAN.DIR` +
-`AMERICAN.IMG` (730 KB dari ISO 4,6 GB).
+`AMERICAN.IMG` (730 KB dari ISO 4,6 GB) — plus 11 kalimat kecil yang
+hardcoded di script, lihat [`COVERAGE.md`](COVERAGE.md).
 
-**Aturan terjemahan untuk agent: [`TRANSLATE.md`](TRANSLATE.md)**
+- **Aturan terjemahan untuk agent:** [`TRANSLATE.md`](TRANSLATE.md)
+- **Prompt siap pakai:** [`PROMPT.md`](PROMPT.md)
+- **Cakupan teks (apa yang sudah & belum):** [`COVERAGE.md`](COVERAGE.md)
 
 ---
 
@@ -217,7 +220,10 @@ backup/          ISO asli + file teks asli (jangan dihapus)
 - [x] Format teks di-reverse-engineer & tool dibuat
 - [x] Rebuild identik byte-per-byte dengan asli
 - [x] Kapasitas diuji (x3 muat setelah `expand`)
-- [x] Uji end-to-end di salinan ISO
-- [x] Aturan terjemahan untuk agent (`TRANSLATE.md`)
+- [x] Uji end-to-end di salinan ISO (`tools/selftest.py`, 7 tahap)
+- [x] Aturan terjemahan untuk agent (`TRANSLATE.md` + `PROMPT.md`)
+- [x] Cakupan teks dipetakan (`COVERAGE.md`): 10.847 baris di bank teks +
+      11 kalimat hardcoded di script
 - [ ] Terjemahan 10.847 baris
 - [ ] Uji main di PCSX2
+- [ ] (opsional) 11 kalimat hardcoded di `SCRIPTS.IMG`
