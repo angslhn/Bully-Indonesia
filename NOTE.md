@@ -8,7 +8,7 @@ Baca ini sebelum mengerjakan batch 2.
 
 > Uji regresinya ada di `tools/test_check.py`. Jalankan kapan saja untuk
 > memastikan `batch.py check` masih menangkap keenam jenis kerusakan di bawah.
-> Hasil terakhir: **6/6 lolos**.
+> Hasil terakhir: **8/8 lolos**.
 
 ---
 
@@ -28,6 +28,8 @@ tiga lapis.
 | 6 | Skrip sekali pakai menulis ulang batch hanya dari daftar blok, membuang baris komentar pembuka | deteksi entri HILANG kehilangan acuan; percobaan perbaikan berikutnya menghapus **entri pertama** batch | `test_check` gagal pada kasus "entri hilang" |
 | 7 | Penulis batch menambahkan baris kosong pemisah ke semua batch, padahal tata letaknya tidak seragam | diff batch 2–5 membengkak 3.600 baris padahal hanya 48 ID berubah | `git diff --numstat` |
 | 8 | `PESAN_SISTEM` hanya mengenal 20 bentuk pesan sistem, lalu diperluas dengan menambah awalan `You` — terlalu sempit **dan** terlalu luas sekaligus | 46 baris benar dilaporkan salah, **13 baris salah lolos** (`Kau terlihat.`), dan `You blew it Jimmy.` nyaris dianggap pesan sistem | audit batch 7; `test_kata_ganti` kasus 10–12 |
+| 9 | `PESAN_SISTEM` belum mengenal pesan misi bentuk panjang (`You are too far away…`, `You didn't reach…`, `You let too many…`, `You have the <barang>.`, `You've been spotted.`, `You do NOT have permission…`) | 9 pesan sistem di batch 8 sudah memakai `kamu`, tapi dilaporkan sebagai `kamu_dialog` | audit batch 8; `test_kata_ganti` kasus 13–14 |
+| 10 | `check` hanya memeriksa struktur, tag, dan ejaan — **bukan makna** | 8 baris batch 8 lolos `check` padahal salah arti atau kaku (`Oh yeah they do` → `Oh tidak`, `fearless leader` → `pemimpin tak takut`, `Dah` nonbaku) | audit manual batch 8 |
 
 Yang paling berbahaya adalah **#1**, karena `batch.py check` versi lama
 **meloloskannya**. Semua tag benar, semua ASCII benar — yang salah hanya
@@ -179,7 +181,7 @@ supaya satu adegan/misi tidak terbelah ke dua penerjemah berbeda.
 | 5 | 1.192 | 38 file `1_*` dan `1-*_SUB` | **dialog Bab 1** | ✅ selesai |
 | 6 | 1.103 | 41 file `1_*`, `2_*`, `2-*_SUB` | sisa Bab 1 + **dialog Bab 2** | ✅ selesai |
 | 7 | 1.184 | 44 file `2_*`, `3_*`, `4-*_SUB` | sisa Bab 2 + **dialog Bab 3** | ✅ selesai |
-| 8 | 1.170 | 41 file `4_*`, `5_*`, `5-*_SUB` | sisa Bab 3 + **dialog Bab 4** | ⬜ belum |
+| 8 | 1.170 | 41 file `4_*`, `5_*`, `5-*_SUB` | sisa Bab 3 + **dialog Bab 4** | ✅ selesai |
 | 9 | 1.142 | 32 file `5_*`, `6_*`, `CLASS*`, `CHAPT*` | sisa Bab 5–6 + **pelajaran kelas** | ⬜ belum |
 | 10 | 998 | 21 file minigame + `CREDITS` | **kredit** (643 baris) + minigame | ⬜ belum |
 
@@ -245,7 +247,26 @@ struktural — pesan sistem selalu **deklaratif**, jadi kalimat bertanya tidak
 pernah dianggap pesan sistem. Aturan ini menangkap `Got the eggs, Hopkins?`
 yang awalannya sama dengan `Got the Candy.` tetapi sebenarnya ucapan tokoh.
 
-**Batch 9 — jebakan `CLASSENGLISH.bin`.** Berisi 369 entri, dan **344 di
+**Audit batch 8 menambah tujuh bentuk lagi**, semuanya deklaratif dan memberi
+tahu status pemain: `You are too far away…`, `You didn't reach…`, `You let too
+many…`, `You have the <barang>.`, `You've been spotted.`, `You do NOT have
+permission…`, dan `You don't have permission…`. Pola `You have the <kata>.`
+sengaja dibatasi sampai titik akhir supaya tidak menangkap kalimat panjang
+seperti `You have the nerve to say that.` **Jangan** menambah awalan `You`
+polos: `You can't beat all of us!` dan `You can't keep me locked up!` adalah
+dialog, dan itu dikunci di `test_kata_ganti` kasus 14.
+
+**Batch 8 — pesan misi & dialog campur.** 41 file, 1.165 terisi (99,6%).
+Audit menemukan 9 pesan sistem yang sudah `kamu` tetapi dilaporkan salah
+karena bentuknya belum dikenal `PESAN_SISTEM` (semuanya deklaratif), plus 8
+koreksi makna/ragam yang tidak bisa ditangkap `check`: `Oh yeah they do`
+diterjemahkan `Oh tidak` (polaritas terbalik), `fearless leader` jadi
+`pemimpin tak takut`, `para gadis` kaku, `di atas sini`, `Dah` (nonbaku), dan
+satu kata sambung Inggris tertinggal. Satu kapital lanjutan di batch 7 juga
+dikoreksi ulang. **`check` hanya memeriksa struktur/tag/ejaan — makna dan
+polaritas kalimat harus dibaca manual.**
+
+**Batch 9 — jebakan `CLASSENGLISH.bin`.** Berisi 369 entri, dan **340 di
 antaranya adalah kata bahasa Inggris untuk minigame menyusun kata**:
 
 ```
@@ -254,8 +275,9 @@ antaranya adalah kata bahasa Inggris untuk minigame menyusun kata**:
 
 Kata-kata itu **tidak boleh diterjemahkan**. Kalau diubah, minigame pelajaran
 bahasa Inggris rusak total — pemain diminta menyusun kata Inggris, jadi
-jawabannya harus tetap Inggris. Hanya **25 entri** (dialog guru, `#0–5`,
-`#77–80`, `#170–178`, `#253–254`, `#312–316`) yang diterjemahkan.
+jawabannya harus tetap Inggris. Ada **29 entri** yang mengandung spasi: 22
+dialog guru (`#0–5`, `#77–80`, `#172–178`, `#312–316`) dan 7 label/petunjuk
+(`#163–164`, `#170`, `#252–254`, `#368`) — semuanya boleh diterjemahkan.
 
 Cara cepat memisahkannya: kalau `EN:` tidak mengandung spasi, itu kata
 minigame — kosongkan `ID:`.

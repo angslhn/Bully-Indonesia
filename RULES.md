@@ -41,7 +41,7 @@ text/batch/indonesian_batch_4.txt    933 baris   GENERAL #2400-3332   [selesai]
 text/batch/indonesian_batch_5.txt   1192 baris   dialog Bab 1         [selesai]
 text/batch/indonesian_batch_6.txt   1103 baris   sisa Bab 1 + Bab 2   [selesai]
 text/batch/indonesian_batch_7.txt   1184 baris   sisa Bab 2 + Bab 3   [selesai]
-text/batch/indonesian_batch_8.txt   1170 baris   sisa Bab 3 + Bab 4
+text/batch/indonesian_batch_8.txt   1170 baris   sisa Bab 3 + Bab 4   [selesai]
 text/batch/indonesian_batch_9.txt   1142 baris   sisa Bab 5-6 + pelajaran kelas
 text/batch/indonesian_batch_10.txt   998 baris  kredit + minigame
 ```
@@ -52,8 +52,9 @@ akan melenceng dan kualitasnya turun.
 Rincian isi tiap batch (file apa saja, jebakan apa) ada di
 [`NOTE.md`](NOTE.md) §5. Dua yang paling mudah merusak:
 
-- **Batch 9** — `CLASSENGLISH.bin` berisi 339 kata Inggris untuk minigame
-  menyusun kata. **Jangan diterjemahkan** (§3.5a).
+- **Batch 9** — `CLASSENGLISH.bin` berisi 340 kata Inggris tanpa spasi untuk
+  minigame menyusun kata. **Jangan diterjemahkan** (§3.5a). 29 entri lain
+  berisi dialog guru serta label/petunjuk dan boleh diterjemahkan.
 - **Batch 10** — `CREDITS.bin` berisi nama orang, jabatan, dan angka mentah.
   Nama dan angka **jangan disentuh** (§3.5b).
 

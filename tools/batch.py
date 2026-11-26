@@ -107,17 +107,30 @@ EJAAN_SALAH = {
 # Pola di bawah sengaja TIDAK memuat '^You' sendirian, dan tidak memuat
 # bentuk yang lazim dipakai berdialog ('You're ', 'You'll ', 'You know',
 # 'You think', 'You want', 'You better', 'You and me', 'You can't reach').
+#
+# Tambahan audit batch 8: pesan misi juga memakai bentuk yang tidak ada di
+# daftar pertama ('You are too far away to help the nerds.', 'You didn't
+# reach the Observatory in time.', 'You let too many jocks escape.',
+# 'You have the dress.', "You've been spotted.", 'You do NOT have
+# permission to be here.'). Semuanya deklaratif dan memberi tahu status
+# pemain, jadi masuk kategori sistem.
+#
+# 'You have the <kata>.' sengaja dibatasi sampai titik akhir supaya hanya
+# menangkap kalimat pendek berisi status barang. Di seluruh bank teks pola
+# ini hanya cocok 3 kali (gaun, parfum, kalung) -- semuanya pesan misi.
 PESAN_SISTEM = re.compile(
     # --- perolehan & kehilangan barang ---
     r"^(Got the |You got the |You got [A-Z]|You got busted|"
     r"You have hit |You hit |You knocked out |You harassed |You angered |"
     r"You alerted |You missed |You ruined |You used the wrong |"
-    r"You pissed off |You failed |"
+    r"You pissed off |You failed |You have the [a-z]+\.|"
     # --- kondisi & status pemain ---
     r"You were spotted|You were late |You ran from |You ran out of |"
-    r"You lost |"
+    r"You lost |You are too far away|You didn't reach |You let too many |"
     r"You have lost |You left |You already have |You didn't take |"
     r"You did not |You're losing |You're supposed to |You shouldn't |"
+    r"You've been spotted|You do NOT have permission|"
+    r"You don't have permission|"
     # --- petunjuk & sasaran misi ---
     r"You can now buy |You can't buy |You can buy |You need |"
     r"You can fill up |You can restart |"

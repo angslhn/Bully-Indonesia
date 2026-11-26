@@ -328,11 +328,25 @@ backup/          ISO asli + file teks asli (jangan dihapus)
        baris salah lolos. Pola diperluas memakai bentuk kalimat + aturan
        deklaratif (kalimat bertanya tidak pernah pesan sistem), supaya
        `You blew it Jimmy.` tetap dialog. 13 baris `kau`→`kamu`; uji
-       `test_kata_ganti.py` bertambah 8 kasus (17/17).
+       `test_kata_ganti.py` bertambah 8 kasus (17/17 saat itu, kini 25/25).
 - [x] **Normalisasi lintas batch:** `Makasih`→`Terima kasih`, `Mr. Big`→`Tuan
        Besar`, `Grottos and Gremlins`→`Grottos dan Gremlins` (4 baris),
        `ngomong-omong`→`omong-omong`, kapital awal `4-02_SUB #13`, dan
        `Apa masalahmu, sih?`→`Apa masalahmu?`. `makasih` masuk `NONBAKU`.
-- [ ] Terjemahan fase 1: batch 8–10 (3.310 baris sisa)
+- [x] **Batch 8 (sisa Bab 3 + dialog Bab 4, 1.170 baris) diterjemah & masuk
+       ISO** — 1.165 terisi (99,6%), 5 kosong (nama pembicara/placeholder).
+       41 file, register `kau` 207 / `kamu` 28 / `aku` 196, tanpa `saya`/`anda`.
+       Diverifikasi langsung dari ISO: 1.165/1.165 cocok, batch 1–7 tetap utuh
+       (total 8.486/8.486).
+- [x] **Audit batch 8:** `PESAN_SISTEM` diperluas untuk 7 bentuk pesan misi
+       baru (`You are too far away…`, `You didn't reach…`, `You let too many…`,
+       `You have the <barang>.`, `You've been spotted.`, `You do NOT/don't have
+       permission…`), sehingga 9 baris `kamu` yang sudah benar tidak lagi
+       dilaporkan salah. 8 koreksi makna/ragam: `Oh yeah they do` yang menjadi
+       `Oh tidak`, `fearless leader` → `pemimpin pemberani`, `para gadis`,
+       `di atas sini`, `Dah` nonbaku, kata sambung Inggris tertinggal, dan
+       kapital lanjutan; plus koreksi kapital `4-02_SUB #13`.
+       `test_kata_ganti.py` kini 25/25.
+- [ ] Terjemahan fase 1: batch 9–10 (2.140 baris sisa)
 - [ ] Terjemahan fase 2: 27 baris (`text/scripts_english.txt`)
 - [ ] Uji main di PCSX2 (belum pernah sama sekali)

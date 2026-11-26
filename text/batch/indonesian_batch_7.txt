@@ -3219,7 +3219,7 @@ EN: Yeah. Think of everything
 ID: Ya. Pikirkan semua
 >>> 4-02_SUB.bin #13 id=0x0BDCD720 max=60 tags=-
 EN: I've done for you since I got here!
-ID: Yang sudah kulakukan untukmu sejak aku tiba!
+ID: yang sudah kulakukan untukmu sejak aku tiba!
 >>> 4-02_SUB.bin #14 id=0x0BDCD721 max=46 tags=-
 EN: You? You're like a bouncer.
 ID: Kau? Kau itu cuma tukang pukul.

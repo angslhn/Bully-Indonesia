@@ -174,6 +174,36 @@ for i, (nm, ix, en, idn) in enumerate([
     hasil.append(("dialog 'You %d' bebas" % (i + 1), rc == 0 and not kena,
                   "tidak ditandai" if not kena else "SALAH ditandai"))
 
+# 13. pesan misi bentuk baru (audit batch 8). Semuanya deklaratif dan
+#     memberi tahu status pemain, jadi harus ditandai kalau masih 'kau'.
+#     'You have the <kata>.' dibatasi sampai titik akhir supaya tidak
+#     menangkap kalimat panjang seperti 'You have the nerve to say that.'
+for i, (nm, ix) in enumerate([
+        ("4_03.bin", 21),    # You are too far away to help the nerds.
+        ("4_03.bin", 36),    # You didn't reach the Observatory in time.
+        ("4_04.bin", 45),    # You let too many jocks escape.
+        ("4_S12.bin", 3),    # You have the dress.
+        ("5_02.bin", 37),    # You've been spotted.
+        ("5_03.bin", 34),    # You do NOT have permission to be here.
+]):
+    p = tulis("sistem_misi_%d.txt" % i, [blok(nm, ix, "Kau melakukannya.")])
+    rc, out = run(p)
+    kena = ada_kategori(out, "kau_sistem")
+    hasil.append(("sistem misi %d" % (i + 1), rc == 0 and kena,
+                  "ditandai" if kena else "TIDAK ditandai"))
+
+# 14. penjaga: 'You can't ...' yang MENYAPA lawan bicara tetap dialog.
+#     Kalau pola diperluas asal-asalan, dua baris ini ikut tertangkap.
+for i, (nm, ix) in enumerate([
+        ("4_02.bin", 38),    # You can't beat all of us!
+        ("5_03.bin", 19),    # You can't keep me locked up! ...
+]):
+    p = tulis("dialog_cant_%d.txt" % i, [blok(nm, ix, "Kau tidak bisa!")])
+    rc, out = run(p)
+    kena = ada_kategori(out, "kau_sistem")
+    hasil.append(("dialog 'You can't %d'" % (i + 1), rc == 0 and not kena,
+                  "tidak ditandai" if not kena else "SALAH ditandai"))
+
 print("%-22s %-8s %s" % ("KASUS", "LULUS", "KETERANGAN"))
 ok = True
 for nama, lulus, ket in hasil:
