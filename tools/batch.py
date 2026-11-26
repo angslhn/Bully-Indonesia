@@ -66,6 +66,41 @@ NONBAKU = [
     "tuh", "deh", "nih", "sih",
 ]
 
+# Ejaan yang tidak ada di KBBI beserta bentuk bakunya. Ini beda dari NONBAKU:
+# NONBAKU itu bahasa gaul, ini murni salah eja yang sulit terlihat karena
+# bentuknya mirip kata baku. 'karnival' dipakai sejak batch 1 dan baru
+# ketahuan saat audit batch 6; KBBI menulis 'karnaval'.
+EJAAN_SALAH = {
+    "karnival": "karnaval",
+}
+
+# Pola PESAN SISTEM: kalimat pemberitahuan/sasaran misi yang ditujukan ke
+# pemain, bukan ucapan tokoh. Register-nya 'kamu' (informasi), bukan 'kau'
+# (percakapan) -- sama seperti menu.
+#
+# Kenapa perlu dipisahkan: jenis_file() hanya bisa membedakan berdasarkan
+# nama file, padahal file misi (*_SUB.bin) berisi DUA jenis teks sekaligus:
+#
+#     1_11XP.bin  #11  Kamu sudah mengenai orang itu.   <- pesan sistem
+#     1_S01.bin   #14  Kau cukup berguna, ya?           <- ucapan tokoh
+#
+# Keduanya di file yang sama. Tanpa pola ini, audit batch 6 melaporkan 9
+# peringatan PALSU (pesan sistem dianggap dialog) sekaligus melewatkan 38
+# baris yang benar-benar salah (pesan sistem ditulis 'kau').
+#
+# Sengaja hanya pola yang TIDAK ambigu. 'You need ...' dan 'You can buy ...'
+# ikut dimasukkan karena di file misi keduanya selalu sasaran misi/petunjuk;
+# di GENERAL.bin pola itu bisa berupa ejekan NPC ("You need a haircut."),
+# tapi GENERAL.bin berjenis 'campur' dan tidak pernah diperiksa.
+PESAN_SISTEM = re.compile(
+    r"^(You attacked |You got the |You've earned the |You've earned \d|"
+    r"You have earned the |You will now earn |You were caught |You lost |"
+    r"You left |You abandoned |You ran out of |You wandered |"
+    r"You were knocked out|You already hit |You have already hit |"
+    r"You dropped |You've unlocked|You have unlocked|You were too violent|"
+    r"You are not supposed to|You have gone far enough|You can restart |"
+    r"You can buy |You need )")
+
 
 def parse_blocks(path):
     """
@@ -94,6 +129,64 @@ def parse_blocks(path):
             elif line.startswith("ID:"):
                 cur["idn"] = line[3:][1:] if line[3:4] == " " else line[3:]
     return out
+
+
+def baca_pembuka(path):
+    """
+    Ambil baris pembuka (komentar dan baris kosong) sebelum blok '>>>' pertama.
+
+    Wajib dipertahankan saat menulis balik: baris komentar pertama memuat
+    jumlah baris resmi batch, dan 'check' memakainya untuk mendeteksi entri
+    yang HILANG. Tanpa ini, batch yang kehilangan entri tetap lolos
+    pemeriksaan. Itu pernah terjadi: penulisan ulang membuang pembuka, lalu
+    test_check gagal pada kasus 'entri hilang'.
+    """
+    pembuka = []
+    with open(path, encoding="utf-8", errors="surrogateescape") as fh:
+        for line in fh:
+            if line.startswith(">>>"):
+                break
+            pembuka.append(line)
+    return "".join(pembuka)
+
+
+def tulis_blocks(path, blocks):
+    """
+    Tulis ulang berkas batch dengan mengganti HANYA isi baris 'ID:'.
+
+    Semua baris lain (pembuka, header '>>>', 'EN:', dan pemisah antar blok)
+    ditulis kembali apa adanya. Ini penting karena tata letak antar batch
+    tidak seragam: batch 1 dan 6 memakai baris kosong pemisah, batch 2-5
+    tidak. Penulis lama menambahkan baris kosong ke semua batch, sehingga
+    diff-nya membengkak ribuan baris padahal hanya puluhan ID yang berubah.
+
+    Cara kerjanya: berkas asli dibaca baris demi baris; setiap kali bertemu
+    baris 'ID:', nilainya diganti dengan ID dari blok yang bersesuaian
+    (urutannya sama karena parse_blocks membaca berurutan).
+    """
+    with open(path, encoding="utf-8", errors="surrogateescape") as fh:
+        baris_asli = fh.read().split("\n")
+
+    out = []
+    i = 0          # indeks blok
+    sudah_header = False
+    for baris in baris_asli:
+        if baris.startswith(">>>"):
+            sudah_header = True
+            out.append(baris)
+            continue
+        if sudah_header and baris.startswith("ID:"):
+            # ambil blok yang sesuai, lalu tulis ID-nya
+            if i < len(blocks) and blocks[i]["idn"] is not None:
+                out.append("ID: " + blocks[i]["idn"])
+            else:
+                out.append(baris)
+            i += 1
+            continue
+        out.append(baris)
+
+    with open(path, "w", encoding="utf-8", newline="\n") as fh:
+        fh.write("\n".join(out))
 
 
 def load_english():
@@ -144,6 +237,25 @@ def jenis_file(nama):
     if nama == "FRONTEND.bin":
         return "ui"
     return "campur"
+
+
+def jenis_baris(block):
+    """
+    Klasifikasi satu BARIS: 'sistem' (pesan sistem/sasaran misi) atau 'ucap'.
+
+    jenis_file() hanya tahu nama file, padahal satu file misi memuat keduanya.
+    Diperiksa dari teks INGGRIS, karena terjemahan sudah terlanjur salah --
+    kalau diperiksa dari terjemahan, tidak ada lagi yang bisa dijadikan acuan.
+
+    Hanya file 'dialog' yang dipisah begini. Di file 'campur' (GENERAL.bin)
+    pola yang sama bisa berupa ucapan NPC, jadi di sana hasilnya selalu
+    'ucap' -- lebih baik tidak memeriksa daripada menuduh yang benar.
+    """
+    if jenis_file(block.get("name")) != "dialog":
+        return "ucap"
+    if PESAN_SISTEM.match((block.get("en") or "").strip()):
+        return "sistem"
+    return "ucap"
 
 
 def kata_minigame_salah(block):
@@ -452,8 +564,8 @@ def cmd_check(a):
         blocks = parse_blocks(path)
         name = os.path.basename(path)
         done = bad_tag = bad_ascii = empty = 0
-        soft = {"kamu_dialog": [], "kau_menu": [], "nonbaku": [], "panjang": [],
-                "eyd": [], "minigame": []}
+        soft = {"kamu_dialog": [], "kau_menu": [], "kau_sistem": [], "nonbaku": [],
+                "panjang": [], "eyd": [], "minigame": [], "ejaan": []}
         unknown = dup = shifted = 0
         seen = set()
         posisi = []
@@ -529,11 +641,25 @@ def cmd_check(a):
             #
             # Karena itu pemeriksaan hanya dilakukan pada file yang jenisnya
             # pasti. File campuran dilewati; lihat jenis_file().
+            #
+            # Satu celah lagi ditutup di sini: file dialog pun memuat pesan
+            # sistem, dan pesan sistem memakai 'kamu'. Tanpa jenis_baris(),
+            # 9 baris pesan sistem di 1_11XP.bin dilaporkan sebagai salah
+            # (padahal benar) dan 38 baris yang BENAR-BENAR salah di batch 6
+            # lolos tanpa peringatan. Lihat jenis_baris().
             jenis = jenis_file(b["name"])
-            if jenis == "dialog" and re.search(r"\bkamu\b", tr, re.I):
+            baris = jenis_baris(b)
+            if baris == "sistem":
+                if re.search(r"\bkau\b", tr, re.I):
+                    soft["kau_sistem"].append("%s #%d" % (b["name"], b["idx"]))
+            elif jenis == "dialog" and re.search(r"\bkamu\b", tr, re.I):
                 soft["kamu_dialog"].append("%s #%d" % (b["name"], b["idx"]))
             elif jenis == "ui" and re.search(r"\bkau\b", tr, re.I):
                 soft["kau_menu"].append("%s #%d" % (b["name"], b["idx"]))
+            for salah, benar in EJAAN_SALAH.items():
+                if re.search(r"\b" + salah + r"\b", tr, re.I):
+                    soft["ejaan"].append("%s #%d: %s -> %s"
+                                         % (b["name"], b["idx"], salah, benar))
             if en and len(tr) > len(en) * 1.6:
                 soft["panjang"].append("%s #%d (%d->%d)"
                                        % (b["name"], b["idx"], len(en), len(tr)))

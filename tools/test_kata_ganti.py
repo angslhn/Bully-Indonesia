@@ -6,12 +6,18 @@ Aturan lama berbasis NAMA FILE: "FRONTEND = menu (kamu), sisanya dialog (kau)".
 Itu menghasilkan 155 peringatan PALSU di batch 2 dan 3 (69 + 86) karena
 GENERAL.bin berisi CAMPURAN pesan sistem dan ucapan NPC.
 
-Uji ini mengunci dua hal sekaligus:
-  1. file campuran TIDAK diperiksa otomatis (tidak ada tuduhan palsu);
-  2. file yang jenisnya pasti MASIH diperiksa (deteksinya tidak dimatikan).
+Lalu ketahuan celah kedua saat audit batch 6: file misi (*_SUB.bin) juga
+berisi CAMPURAN. Pesan sistem di dalamnya ('You attacked Eunice.') memakai
+'kamu', bukan 'kau'. Aturan berbasis nama file melaporkan 9 baris yang BENAR
+sebagai salah, dan melewatkan 38 baris yang benar-benar salah.
 
-Poin 2 sama pentingnya dengan poin 1: mematikan pemeriksaan seluruhnya juga
-akan membuat uji ini lolos, padahal itu regresi yang berbeda.
+Uji ini mengunci tiga hal sekaligus:
+  1. file campuran TIDAK diperiksa otomatis (tidak ada tuduhan palsu);
+  2. file yang jenisnya pasti MASIH diperiksa (deteksinya tidak dimatikan);
+  3. pesan sistem dibedakan dari ucapan tokoh DI DALAM file yang sama.
+
+Poin 2 dan 3 sama pentingnya dengan poin 1: mematikan pemeriksaan seluruhnya
+juga akan membuat uji ini lolos, padahal itu regresi yang berbeda.
 """
 import os
 import shutil
@@ -95,6 +101,39 @@ harap = {"1_01.bin": "dialog", "1-02B_SUB.bin": "dialog",
 salah = [n for n, j in harap.items() if B.jenis_file(n) != j]
 hasil.append(("klasifikasi file", not salah,
               "benar semua" if not salah else "salah: " + ", ".join(salah)))
+
+# 6. PESAN SISTEM di file dialog: 'kau' HARUS ditandai.
+#    Kasus nyata batch 5/6: "You attacked Eunice." -> "Kau menyerang Eunice."
+#    Ini yang dulu lolos, karena jenis_file() cuma melihat nama file.
+p = tulis("sistem_kau.txt", [blok("1_02B.bin", 13, "Kau menyerang Eunice.")])
+rc, out = run(p)
+kena = ada_kategori(out, "kau_sistem")
+hasil.append(("sistem 'kau' ditandai", rc == 0 and kena,
+              "ditandai" if kena else "TIDAK ditandai"))
+
+# 7. pesan sistem yang sudah benar ('kamu') TIDAK boleh ditandai.
+#    Ini kasus nyata 1_11XP.bin #11 yang dulu dilaporkan sebagai kamu_dialog.
+p = tulis("sistem_kamu.txt",
+          [blok("1_11XP.bin", 11, "Kamu sudah mengenai orang itu.")])
+rc, out = run(p)
+kena = ada_kategori(out, "kamu_dialog") or ada_kategori(out, "kau_sistem")
+hasil.append(("sistem 'kamu' bebas", rc == 0 and not kena,
+              "tidak ditandai" if not kena else "SALAH ditandai"))
+
+# 8. ucapan tokoh di file yang SAMA tidak boleh ikut dianggap pesan sistem.
+#    Kalau pola terlalu longgar, seluruh pemeriksaan jadi mati.
+p = tulis("dialog_biasa.txt", [blok("1_S01.bin", 14, "Kamu cukup berguna, ya?")])
+rc, out = run(p)
+kena = ada_kategori(out, "kamu_dialog")
+hasil.append(("ucapan 'kamu' ditandai", rc == 0 and kena,
+              "ditandai" if kena else "TIDAK ditandai"))
+
+# 9. salah eja yang mirip kata baku: 'karnival' -> 'karnaval'.
+p = tulis("ejaan.txt", [blok("2_G2.bin", 34, "Karnival sudah tutup.")])
+rc, out = run(p)
+kena = ada_kategori(out, "ejaan")
+hasil.append(("ejaan 'karnival'", rc == 0 and kena,
+              "ditandai" if kena else "TIDAK ditandai"))
 
 print("%-22s %-8s %s" % ("KASUS", "LULUS", "KETERANGAN"))
 ok = True

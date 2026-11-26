@@ -10,7 +10,7 @@ EN: Nerd Respect +100
 ID: Respek Nerd +100
 >>> GENERAL.bin #1201 id=0x22133D02 max=53 tags=-
 EN: You are too far from Miss Abby.
-ID: Kamu terlalu jauh dari Miss Abby.
+ID: Kamu terlalu jauh dari Nona Abby.
 >>> GENERAL.bin #1202 id=0x2219D61C max=26 tags=-
 EN: Greaser Hideout
 ID: Markas Greaser
@@ -1309,7 +1309,7 @@ EN: Showdown at the Plant
 ID: Bentrok di Pabrik
 >>> GENERAL.bin #1634 id=0x37E52915 max=22 tags=-
 EN: Carnival Date
-ID: Kencan di Karnival
+ID: Kencan di Karnaval
 >>> GENERAL.bin #1635 id=0x37EACF0E max=15 tags=-
 EN: Help Gary
 ID: Bantu Gary
@@ -1393,7 +1393,7 @@ EN: Break those dishes for me and I'll make it worth your while.
 ID: Hancurkan antena itu untukku dan kau akan kuberi imbalan.
 >>> GENERAL.bin #1662 id=0x383BF29F max=149 tags=-
 EN: I suppose you're too busy trying to steal Mr. Galloway's alcohol to pay any attention?
-ID: Kuduga kau terlalu sibuk mencoba mencuri minuman Mr. Galloway sampai tidak memperhatikan?
+ID: Kuduga kau terlalu sibuk mencoba mencuri minuman Pak Galloway sampai tidak memperhatikan?
 >>> GENERAL.bin #1663 id=0x383C7934 max=41 tags=-
 EN: Do not go the wrong way!
 ID: Jangan lewat jalur yang salah!
@@ -1450,7 +1450,7 @@ EN: I need you to use that camera of yours to take pictures of those no good gra
 ID: Aku ingin kau memakai kameramu untuk memotret berandal graffiti tak berguna itu.
 >>> GENERAL.bin #1681 id=0x385EC6CF max=196 tags=-
 EN: Mr Hopkins I am of the opinion that some good works would do you a world of good.  Go see the punishment prefect.
-ID: Mr Hopkins, menurutku beberapa perbuatan baik akan sangat menolongmu.  Temui prefek hukuman.
+ID: Pak Hopkins, menurutku beberapa perbuatan baik akan sangat menolongmu.  Temui prefek hukuman.
 >>> GENERAL.bin #1682 id=0x385F49CF max=80 tags=-
 EN: You've been stealing bikes? What's next, cars?
 ID: Kau mencuri sepeda? Apa selanjutnya, mobil?
@@ -1486,7 +1486,7 @@ EN: Hey, I know a place you can stay.
 ID: Hei, aku tahu tempat kau bisa menginap.
 >>> GENERAL.bin #1693 id=0x3880CE4A max=78 tags=-
 EN: Mr. Watts tells me you're a complete failure.
-ID: Mr. Watts bilang kau gagal total.
+ID: Pak Watts bilang kau gagal total.
 >>> GENERAL.bin #1694 id=0x388113E8 max=99 tags=-
 EN: Hopkins eh?  I was hoping I wouldn't see you for a while.
 ID: Hopkins, ya?  Kuharap tidak melihatmu untuk sementara.
@@ -1525,7 +1525,7 @@ EN: Throwing eggs at cars.  Really Jimmy?  How juvenile.
 ID: Melempar telur ke mobil.  Sungguh, Jimmy?  Kekanak-kanakan.
 >>> GENERAL.bin #1706 id=0x38A251CB max=172 tags=-
 EN: Ms. Philips tells me you falling behind in photography class.  Do you have anything to say to that?
-ID: Ms. Philips bilang kau tertinggal di kelas fotografi.  Ada yang ingin kau katakan?
+ID: Nona Philips bilang kau tertinggal di kelas fotografi.  Ada yang ingin kau katakan?
 >>> GENERAL.bin #1707 id=0x38A2524D max=106 tags=-
 EN: My camera broke and I need some gritty pictures of the rides.
 ID: Kameraku rusak dan aku perlu foto bertekstur dari wahana-wahana itu.
@@ -1867,7 +1867,7 @@ EN: Use your digital camera to take color pictures.
 ID: Pakai kamera digitalmu untuk mengambil foto berwarna.
 >>> GENERAL.bin #1820 id=0x3C3B4947 max=95 tags=-
 EN: You will now earn double tickets at the carnival games.
-ID: Sekarang kamu akan mendapat tiket dua kali lipat di permainan karnival.
+ID: Sekarang kamu akan mendapat tiket dua kali lipat di permainan karnaval.
 >>> GENERAL.bin #1821 id=0x3C44C2B2 max=19 tags=-
 EN: PRESS START
 ID: TEKAN START
@@ -3052,7 +3052,7 @@ EN: Rocket Launcher
 ID: Peluncur Roket
 >>> GENERAL.bin #2215 id=0x4F361042 max=59 tags=-
 EN: Find the lost kid at the Carnival.
-ID: Cari anak hilang di Karnival.
+ID: Cari anak hilang di Karnaval.
 >>> GENERAL.bin #2216 id=0x4F3F5C64 max=15 tags=~t~
 EN: ~t~ Stuff
 ID: ~t~ Masukkan
@@ -3439,10 +3439,10 @@ EN: Prize Teddy Bear
 ID: Boneka Beruang Hadiah
 >>> GENERAL.bin #2344 id=0x53F3A9BE max=46 tags=-
 EN: Ms. Philips' Pearl Necklace
-ID: Kalung Mutiara Ms. Philips
+ID: Kalung Mutiara Nona Philips
 >>> GENERAL.bin #2345 id=0x53F3A9BF max=38 tags=-
 EN: Ms. Philips' Red Dress
-ID: Gaun Merah Ms. Philips
+ID: Gaun Merah Nona Philips
 >>> GENERAL.bin #2346 id=0x53F3A9C0 max=29 tags=-
 EN: Bottle of Perfume
 ID: Botol Parfum

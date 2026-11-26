@@ -103,7 +103,7 @@ EN: Vere is your kostume, you svine?!?
 ID: Mana kostummu, dasar babi?!?
 >>> GENERAL.bin #32 id=0x0030646D max=137 tags=-
 EN: Mr. Galloway seems to think you're hopeless in English.  I would tend to agree.
-ID: Mr. Galloway tampaknya menganggapmu tak ada harapan dalam Bahasa Inggris. Aku cenderung setuju.
+ID: Pak Galloway tampaknya menganggapmu tak ada harapan dalam Bahasa Inggris. Aku cenderung setuju.
 >>> GENERAL.bin #33 id=0x0030A464 max=71 tags=-
 EN: I'm sick of this place.  Let's break out.
 ID: Aku muak dengan tempat ini. Ayo kabur.
@@ -925,7 +925,7 @@ EN: Slowly rotate the left analog stick in the direction of the arrow to open th
 ID: Putar stik analog kiri perlahan ke arah panah untuk membuka loker.
 >>> GENERAL.bin #306 id=0x05631B13 max=43 tags=-
 EN: Get back to Mrs. Lisburn.
-ID: Kembali ke Mrs. Lisburn.
+ID: Kembali ke Nyonya Lisburn.
 >>> GENERAL.bin #307 id=0x0565C6EC max=8 tags=-
 EN: Casey
 ID: 
@@ -940,7 +940,7 @@ EN: Good Boy
 ID: Anak Baik
 >>> GENERAL.bin #311 id=0x05AB0DF4 max=66 tags=-
 EN: Take pictures of carnival attractions.
-ID: Ambil foto atraksi karnival.
+ID: Ambil foto atraksi karnaval.
 >>> GENERAL.bin #312 id=0x05B3B790 max=19 tags=-
 EN: Red Bandana
 ID: Bandana Merah
@@ -1012,7 +1012,7 @@ EN: Digital Camera unlocked
 ID: Kamera Digital terbuka
 >>> GENERAL.bin #335 id=0x067E874E max=40 tags=-
 EN: Carnival Bonus unlocked
-ID: Bonus Karnival terbuka
+ID: Bonus Karnaval terbuka
 >>> GENERAL.bin #336 id=0x068345E3 max=27 tags=-
 EN: Harassing Adults
 ID: Mengganggu Orang Dewasa
@@ -1366,7 +1366,7 @@ EN: I put a costume in your closet.  Put it on.
 ID: Aku menaruh kostum di lemarimu. Pakai.
 >>> GENERAL.bin #453 id=0x0B2C5CD5 max=128 tags=-
 EN: It seems you're not man enough to do well in Mr. Burton's wrestling class.
-ID: Sepertinya kau tidak cukup jantan untuk berhasil di kelas gulat Mr. Burton.
+ID: Sepertinya kau tidak cukup jantan untuk berhasil di kelas gulat Pak Burton.
 >>> GENERAL.bin #454 id=0x0B2CE36A max=179 tags=-
 EN: Honest labor doesn't agree with you, it seems.  Otherwise you wouldn't be such a failure in shop class.
 ID: Kerja jujur tampaknya tidak cocok untukmu. Kalau tidak, kau tak akan segagal itu di kelas pertukangan.
@@ -1750,7 +1750,7 @@ EN: Cheerleading Tryouts~n~ ~n~Beatrice, you didn't make it.~n~ ~n~Again.~n~ ~n~
 ID: Seleksi Pemandu Sorak~n~ ~n~Beatrice, kamu tidak lolos.~n~ ~n~Lagi.~n~ ~n~Dengan cinta - Mandy
 >>> GENERAL.bin #581 id=0x0F79FC72 max=206 tags=~n~ ~n~ ~n~ ~n~ ~n~
 EN: Problem Teachers?~n~ ~n~If you see any English teachers behaving inappropriately,~n~please see me.~n~ ~n~- Mr. Hattrick
-ID: Guru Bermasalah?~n~ ~n~Jika kamu melihat guru Bahasa Inggris berperilaku tidak pantas,~n~temui aku.~n~ ~n~- Mr. Hattrick
+ID: Guru Bermasalah?~n~ ~n~Jika kamu melihat guru Bahasa Inggris berperilaku tidak pantas,~n~temui aku.~n~ ~n~- Pak Hattrick
 >>> GENERAL.bin #582 id=0x0F79FC73 max=179 tags=~n~ ~n~ ~n~ ~n~ ~n~ ~n~ ~n~ ~n~
 EN: Lost Pet Rat~n~ ~n~His name's George.~n~Last seen near~n~the cafeteria.~n~ ~n~I miss him.~n~ ~n~- Bucky
 ID: Tikus Peliharaan Hilang~n~ ~n~Namanya George.~n~Terakhir terlihat dekat~n~kantin.~n~ ~n~Aku merindukannya.~n~ ~n~- Bucky
@@ -1774,7 +1774,7 @@ EN: Rubber Bands~n~ ~n~There are 75 rubber bands scattered throughout the world.
 ID: Karet Gelang~n~ ~n~Ada 75 karet gelang tersebar di seluruh dunia.~n~ ~n~Kumpulkan semua untuk hadiah spesial.
 >>> GENERAL.bin #589 id=0x0F79FC7A max=177 tags=~n~ ~n~ ~n~ ~n~ ~n~
 EN: Wet Proof Sheets~n~ ~n~Now available!~n~ ~n~Algernon and others who may need them,~n~see Miss Peabody.
-ID: Seprai Tahan Basah~n~ ~n~Kini tersedia!~n~ ~n~Algernon dan yang membutuhkan,~n~temui Miss Peabody.
+ID: Seprai Tahan Basah~n~ ~n~Kini tersedia!~n~ ~n~Algernon dan yang membutuhkan,~n~temui Nona Peabody.
 >>> GENERAL.bin #590 id=0x0F79FC7B max=151 tags=~n~ ~n~ ~n~ ~n~ ~n~ ~n~
 EN: Lost Letter~n~ ~n~I lost a letter from~n~my mummy. Please~n~return it.~n~ ~n~- Algernon
 ID: Surat Hilang~n~ ~n~Aku kehilangan surat dari~n~ibuku. Tolong~n~kembalikan.~n~ ~n~- Algernon
@@ -1792,13 +1792,13 @@ EN: Mascot Assaulted~n~ ~n~Beating up the~n~mascot is funny,~n~but not allowed.~
 ID: Maskot Diserang~n~ ~n~Memukuli maskot~n~itu lucu,~n~tapi dilarang.~n~ ~n~- Burton
 >>> GENERAL.bin #595 id=0x0F79FCF9 max=144 tags=~n~ ~n~ ~n~ ~n~ ~n~
 EN: Bad Math Grades?~n~ ~n~See me and we can~n~work something out.~n~ ~n~- Mr. Hattrick
-ID: Nilai Matematika Jelek?~n~ ~n~Temui aku dan kita bisa~n~mencari jalan keluar.~n~ ~n~- Mr. Hattrick
+ID: Nilai Matematika Jelek?~n~ ~n~Temui aku dan kita bisa~n~mencari jalan keluar.~n~ ~n~- Pak Hattrick
 >>> GENERAL.bin #596 id=0x0F79FCFA max=205 tags=~n~ ~n~ ~n~ ~n~ ~n~ ~n~
 EN: Football Team~n~ ~n~If you miss practice, don't bother showing~n~up again. Broken~n~bones is no excuse.~n~ ~n~- Burton
 ID: Tim Sepak Bola~n~ ~n~Kalau kamu bolos latihan, tak usah datang~n~lagi. Tulang~n~patah bukan alasan.~n~ ~n~- Burton
 >>> GENERAL.bin #597 id=0x0F79FCFB max=180 tags=~n~ ~n~ ~n~ ~n~
 EN: Lost Cat~n~ ~n~Black Cat, answers to name of "Malevich".~n~ ~n~Please return to Ms. Philips in Art Room.
-ID: Kucing Hilang~n~ ~n~Kucing hitam, bernama "Malevich".~n~ ~n~Kembalikan ke Ms. Philips di Ruang Seni.
+ID: Kucing Hilang~n~ ~n~Kucing hitam, bernama "Malevich".~n~ ~n~Kembalikan ke Nona Philips di Ruang Seni.
 >>> GENERAL.bin #598 id=0x0F79FCFC max=95 tags=~n~ ~n~ ~n~ ~n~
 EN: Sorry Russell~n~ ~n~Please don't hurt me.~n~ ~n~- Pedro
 ID: Maaf, Russell~n~ ~n~Tolong jangan sakiti aku.~n~ ~n~- Pedro
@@ -1933,7 +1933,7 @@ EN: Hey kid, wanna help me find my lost medication?  I'll pay.
 ID: Hei, nak, mau bantu aku mencari obatku yang hilang? Aku akan bayar.
 >>> GENERAL.bin #642 id=0x119B42FD max=165 tags=-
 EN: Fighting?  Again?  I suppose when you hang out with those carnival types that's not surprising.
-ID: Berkelahi? Lagi? Kalau kau bergaul dengan orang-orang karnival itu, tidak mengherankan.
+ID: Berkelahi? Lagi? Kalau kau bergaul dengan orang-orang karnaval itu, tidak mengherankan.
 >>> GENERAL.bin #643 id=0x119C51B1 max=120 tags=-
 EN: So nice of you to drop by my office on your way to prison, young man.
 ID: Baik sekali kau mampir ke kantorku dalam perjalanan ke penjara, anak muda.
@@ -2032,7 +2032,7 @@ EN: Keeping the nerds in line is perhaps acceptable, but you should not let your
 ID: Menertibkan para nerd mungkin boleh, tapi jangan sampai kau tertangkap.
 >>> GENERAL.bin #675 id=0x11E173F8 max=116 tags=-
 EN: Mr. Burton tells me that you've been doing abysmally in dodge ball.
-ID: Mr. Burton bilang kau sangat buruk dalam bola dodge.
+ID: Pak Burton bilang kau sangat buruk dalam bola dodge.
 >>> GENERAL.bin #676 id=0x11E1FB0F max=83 tags=-
 EN: Much like real life, the strongest will prevail.
 ID: Seperti kehidupan nyata, yang terkuat akan menang.
@@ -2146,10 +2146,10 @@ EN: I can't beat that jerk up.  Will you do it for me?  Please?
 ID: Aku tak bisa memukuli brengsek itu. Mau kau lakukan untukku? Kumohon?
 >>> GENERAL.bin #713 id=0x12481A45 max=130 tags=-
 EN: Carnival rides have always fascinated me you know.  Please take some pictur
-ID: Wahana karnival selalu memesona aku, tahu. Tolong ambil beberapa foto
+ID: Wahana karnaval selalu memesona aku, tahu. Tolong ambil beberapa foto
 >>> GENERAL.bin #714 id=0x12489DC7 max=118 tags=-
 EN: Figthing with the carnival workers?  Trying to get their jobs hmmmm?
-ID: Berkelahi dengan pekerja karnival? Mau merebut pekerjaan mereka, hmmm?
+ID: Berkelahi dengan pekerja karnaval? Mau merebut pekerjaan mereka, hmmm?
 >>> GENERAL.bin #715 id=0x1248DF46 max=31 tags=-
 EN: You are dismissed.
 ID: Kau boleh pergi.
@@ -2962,7 +2962,7 @@ EN: Clothing Article
 ID: Pakaian
 >>> GENERAL.bin #985 id=0x175C9FCC max=36 tags=-
 EN: Revenge on Mr. Burton
-ID: Balas Dendam pada Mr. Burton
+ID: Balas Dendam pada Pak Burton
 >>> GENERAL.bin #986 id=0x1762F552 max=52 tags=-
 EN: "Burning Schoolhouse" firework
 ID: "Sekolah Terbakar" kembang api
@@ -3226,7 +3226,7 @@ EN: A pass key to enter the Chem-Ex Silo.
 ID: Kunci masuk ke Silo Chem-Ex.
 >>> GENERAL.bin #1073 id=0x1BEDEBE6 max=102 tags=-
 EN: A ticket to gain entry to Billy Crane's Traveling Carnival.
-ID: Tiket masuk Karnival Keliling Billy Crane.
+ID: Tiket masuk Karnaval Keliling Billy Crane.
 >>> GENERAL.bin #1074 id=0x1BEDEBE8 max=43 tags=-
 EN: The daily Bullworth News.
 ID: Bullworth News harian.

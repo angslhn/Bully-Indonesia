@@ -1067,7 +1067,7 @@ EN: In the MAIN building.
 ID: Di gedung UTAMA.
 >>> 1-1-1_SUB.bin #17 id=0x1A9A08C2 max=62 tags=-
 EN: Don't keep Dr. Crabblesnitch waiting
-ID: Jangan biarkan Dr. Crabblesnitch menunggu
+ID: Jangan biarkan Dokter Crabblesnitch menunggu
 >>> 1-1-1_SUB.bin #18 id=0x1A9A08C3 max=40 tags=-
 EN: - he's a brilliant man.
 ID: - dia orang yang brilian.
@@ -1949,19 +1949,19 @@ EN:
 ID:   
 >>> 1_02B.bin #13 id=0x0A082621 max=34 tags=-
 EN: You attacked Eunice.
-ID: Kau menyerang Eunice.
+ID: Kamu menyerang Eunice.
 >>> 1_02B.bin #14 id=0x0A082622 max=36 tags=-
 EN: Gary was knocked out.
 ID: Gary pingsan.
 >>> 1_02B.bin #15 id=0x0A082623 max=36 tags=-
 EN: You attacked Russell.
-ID: Kau menyerang Russell.
+ID: Kamu menyerang Russell.
 >>> 1_02B.bin #16 id=0x0A082624 max=48 tags=-
 EN: You attacked Russell's goon.
-ID: Kau menyerang anak buah Russell.
+ID: Kamu menyerang anak buah Russell.
 >>> 1_02B.bin #17 id=0x0A082625 max=50 tags=-
 EN: You left the school hallways.
-ID: Kau meninggalkan koridor sekolah.
+ID: Kamu meninggalkan koridor sekolah.
 >>> 1_02B.bin #18 id=0x0B2CE1E3 max=93 tags=-
 EN: I hate that Constantinos guy even more than the nerds.
 ID: Aku lebih benci Constantinos itu daripada para nerd.
@@ -2218,7 +2218,7 @@ EN: Hey guys, let's teach this new kid a lesson.
 ID: Hei kawan, ayo kita beri pelajaran anak baru ini.
 >>> 1_03.bin #21 id=0x5DB41B2D max=48 tags=-
 EN: You've earned the Slingshot.
-ID: Kau mendapat Ketapel.
+ID: Kamu mendapat Ketapel.
 >>> 1_03.bin #22 id=0x6F2B5A5B max=53 tags=-
 EN: Please hurry, I'm hypoglycemic!
 ID: Cepatlah, aku hipoglikemia!
@@ -2750,7 +2750,7 @@ EN: I love beating you up Bucky.
 ID: Aku suka menghajarmu, Bucky.
 >>> 1_07.bin #13 id=0x1A162566 max=50 tags=-
 EN: You've earned the Skateboard.
-ID: Kau mendapat Papan Luncur.
+ID: Kamu mendapat Papan Luncur.
 >>> 1_07.bin #14 id=0x31931039 max=48 tags=-
 EN: Find Bucky and help him out.
 ID: Cari Bucky dan bantu dia.
@@ -2889,7 +2889,7 @@ EN: Here Beatrice.  Got your lab notes.
 ID: Ini Beatrice.  Catatan laboratoriummu sudah kuambil.
 >>> 1_08.bin #25 id=0x4733BB42 max=38 tags=-
 EN: You attacked Beatrice.
-ID: Kau menyerang Beatrice.
+ID: Kamu menyerang Beatrice.
 >>> 1_08.bin #26 id=0x6EC4321C max=144 tags=-
 EN: I'm not surprised.  You know, you should put a stink bomb in there.  It'd be funny.
 ID: Aku tak heran.  Kau tahu, sebaiknya kau taruh bom bau di sana.  Itu akan lucu.
@@ -2950,7 +2950,7 @@ EN: Earnest
 ID: Earnest
 >>> 1_09.bin #15 id=0x08E1A57C max=59 tags=-
 EN: You've earned the Super Slingshot.
-ID: Kau mendapat Ketapel Super.
+ID: Kamu mendapat Ketapel Super.
 >>> 1_09.bin #16 id=0x0B2C5DDD max=26 tags=-
 EN: Please stop it!
 ID: Kumohon hentikan!
@@ -3530,7 +3530,7 @@ EN: Wait for the alarm to stop.
 ID: Tunggu sampai alarm berhenti.
 >>> 1_11X2.bin #33 id=0x2E459121 max=62 tags=-
 EN: You've earned the Red Ninja Costume.
-ID: Kau mendapat Kostum Ninja Merah.
+ID: Kamu mendapat Kostum Ninja Merah.
 >>> 1_11X2.bin #34 id=0x35325A07 max=27 tags=-
 EN: Pick up the bag.
 ID: Ambil kantongnya.

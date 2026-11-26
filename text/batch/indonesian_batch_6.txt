@@ -7,3351 +7,3351 @@
 
 >>> 1_11XP.bin #0 id=0x00A160C8 max=76 tags=-
 EN: You ran out of stink bombs. Try again later.
-ID: 
+ID: Bom baumu habis. Coba lagi nanti.
 >>> 1_11XP.bin #1 id=0x01B1DBAF max=40 tags=-
 EN: Get more fire crackers.
-ID: 
+ID: Ambil petasan lagi.
 >>> 1_11XP.bin #2 id=0x0210756F max=48 tags=-
 EN: Return to Thad for a reward.
-ID: 
+ID: Kembali ke Thad untuk hadiah.
 >>> 1_11XP.bin #3 id=0x02C461C6 max=29 tags=~i~
 EN: Egg ~i~ students.
-ID: 
+ID: Lempar telur ke ~i~ murid.
 >>> 1_11XP.bin #4 id=0x043B942C max=52 tags=-
 EN: Student Powder Prank Complete.
-ID: 
+ID: Kejahilan Bubuk pada Murid Selesai.
 >>> 1_11XP.bin #5 id=0x04F8C564 max=43 tags=~i~
 EN: Fire cracker ~i~ student.
-ID: 
+ID: Petasan ~i~ murid.
 >>> 1_11XP.bin #6 id=0x082BA1C3 max=59 tags=~i~
 EN: Hit ~i~ students with stink bombs.
-ID: 
+ID: Lempar bom bau ke ~i~ murid.
 >>> 1_11XP.bin #7 id=0x0D852918 max=76 tags=-
 EN: You ran out of itch powder. Try again later.
-ID: 
+ID: Bubuk gatalmu habis. Coba lagi nanti.
 >>> 1_11XP.bin #8 id=0x0DD7A12A max=48 tags=-
 EN: Fire Cracker Prank Complete.
-ID: 
+ID: Kejahilan Petasan Selesai.
 >>> 1_11XP.bin #9 id=0x0EBE77EF max=26 tags=-
 EN: Egg 3 students.
-ID: 
+ID: Lempar telur ke 3 murid.
 >>> 1_11XP.bin #10 id=0x0ECBB06F max=52 tags=~i~
 EN: Trip ~i~ student with marbles.
-ID: 
+ID: Buat ~i~ murid tersandung kelereng.
 >>> 1_11XP.bin #11 id=0x17D0C4BD max=48 tags=-
 EN: You already hit that person.
-ID: 
+ID: Kamu sudah mengenai orang itu.
 >>> 1_11XP.bin #12 id=0x199A9C93 max=46 tags=~i~
 EN: Cause ~i~ students to itch.
-ID: 
+ID: Buat ~i~ murid gatal.
 >>> 1_11XP.bin #13 id=0x1A1E1F6A max=45 tags=~i~
 EN: Cause ~i~ student to itch.
-ID: 
+ID: Buat ~i~ murid gatal.
 >>> 1_11XP.bin #14 id=0x202A3254 max=24 tags=-
 EN: Get more eggs.
-ID: 
+ID: Ambil telur lagi.
 >>> 1_11XP.bin #15 id=0x22C46FE9 max=66 tags=-
 EN: Light Volcano 4000 near some students.
-ID: 
+ID: Nyalakan Volcano 4000 di dekat beberapa murid.
 >>> 1_11XP.bin #16 id=0x2336A991 max=45 tags=~i~
 EN: Fire cracker ~i~ students.
-ID: 
+ID: Petasan ~i~ murid.
 >>> 1_11XP.bin #17 id=0x24442C5D max=48 tags=-
 EN: Volcano 4000 Prank Complete.
-ID: 
+ID: Kejahilan Volcano 4000 Selesai.
 >>> 1_11XP.bin #18 id=0x27E9D2B0 max=48 tags=-
 EN: You already hit that person.
-ID: 
+ID: Kamu sudah mengenai orang itu.
 >>> 1_11XP.bin #19 id=0x28B69BD6 max=46 tags=~i~
 EN: Throw dead rat at ~i~ girl.
-ID: 
+ID: Lempar tikus mati ke ~i~ gadis.
 >>> 1_11XP.bin #20 id=0x293934D0 max=41 tags=-
 EN: Fire cracker 3 students.
-ID: 
+ID: Petasan 3 murid.
 >>> 1_11XP.bin #21 id=0x2DD28410 max=27 tags=-
 EN: Student Marbled.
-ID: 
+ID: Murid Kena Kelereng.
 >>> 1_11XP.bin #22 id=0x2E53C6FA max=55 tags=~i~
 EN: Hit ~i~ student with stink bomb.
-ID: 
+ID: Lempar bom bau ke ~i~ murid.
 >>> 1_11XP.bin #23 id=0x3187F5B1 max=59 tags=-
 EN: Donald: Joke firework are so cool.
-ID: 
+ID: Donald: Petasan lelucon itu keren.
 >>> 1_11XP.bin #24 id=0x322697A6 max=80 tags=-
 EN: You ran out of fire crackers. Try again later.
-ID: 
+ID: Petasanmu habis. Coba lagi nanti.
 >>> 1_11XP.bin #25 id=0x330C1FDB max=48 tags=-
 EN: Trip 1 student with marbles.
-ID: 
+ID: Buat 1 murid tersandung kelereng.
 >>> 1_11XP.bin #26 id=0x33305701 max=90 tags=-
 EN: The Volcano 4000 didn't get anyone, try again later.
-ID: 
+ID: Volcano 4000 tidak kena siapa pun, coba lagi nanti.
 >>> 1_11XP.bin #27 id=0x333F7A41 max=36 tags=-
 EN: Get more stink bombs.
-ID: 
+ID: Ambil bom bau lagi.
 >>> 1_11XP.bin #28 id=0x35FA7603 max=38 tags=-
 EN: Marble Prank Complete.
-ID: 
+ID: Kejahilan Kelereng Selesai.
 >>> 1_11XP.bin #29 id=0x38216250 max=53 tags=-
 EN: Girl Ratted Out Prank Complete.
-ID: 
+ID: Kejahilan Mengadukan Gadis Selesai.
 >>> 1_11XP.bin #30 id=0x3B01EBAC max=45 tags=-
 EN: You already hit that girl.
-ID: 
+ID: Kamu sudah mengenai gadis itu.
 >>> 1_11XP.bin #31 id=0x3B9FE5E1 max=36 tags=-
 EN: Students Stanked Out.
-ID: 
+ID: Murid Kena Bom Bau.
 >>> 1_11XP.bin #32 id=0x3E5E8ED6 max=43 tags=-
 EN: Cause 3 students to itch.
-ID: 
+ID: Buat 3 murid gatal.
 >>> 1_11XP.bin #33 id=0x3FA7B45A max=85 tags=-
 EN: You ran out of "Kick Me" signs.  Try again later.
-ID: 
+ID: Papan "Tendang Aku" habis.  Coba lagi nanti.
 >>> 1_11XP.bin #34 id=0x407953A0 max=57 tags=-
 EN: You have already hit that person.
-ID: 
+ID: Kamu sudah mengenai orang itu.
 >>> 1_11XP.bin #35 id=0x430ED273 max=64 tags=-
 EN: You ran out of Eggs. Try again later.
-ID: 
+ID: Telurmu habis. Coba lagi nanti.
 >>> 1_11XP.bin #36 id=0x44F16FF2 max=43 tags=-
 EN: Get another Volcano 4000.
-ID: 
+ID: Ambil Volcano 4000 lagi.
 >>> 1_11XP.bin #37 id=0x4883AE31 max=19 tags=-
 EN: Itched Out.
-ID: 
+ID: Kena Bubuk Gatal.
 >>> 1_11XP.bin #38 id=0x4A0DC1A4 max=45 tags=-
 EN: Pedro: Tee hee hee, prank.
-ID: 
+ID: Pedro: Hi hi hi, kejahilan.
 >>> 1_11XP.bin #39 id=0x4B597E6A max=53 tags=~i~
 EN: Trip ~i~ students with marbles.
-ID: 
+ID: Buat ~i~ murid tersandung kelereng.
 >>> 1_11XP.bin #40 id=0x4CF70B42 max=46 tags=-
 EN: Throw dead rats at 3 girls.
-ID: 
+ID: Lempar tikus mati ke 3 gadis.
 >>> 1_11XP.bin #41 id=0x4D806AB7 max=48 tags=~i~
 EN: Throw dead rat at ~i~ girls.
-ID: 
+ID: Lempar tikus mati ke ~i~ gadis.
 >>> 1_11XP.bin #42 id=0x4F4EF4C8 max=53 tags=-
 EN: You dropped the "Kick Me" sign.
-ID: 
+ID: Kamu menjatuhkan papan "Tendang Aku".
 >>> 1_11XP.bin #43 id=0x518DCEAD max=40 tags=-
 EN: Pedro: Funny stuff, no?
-ID: 
+ID: Pedro: Lucu, kan?
 >>> 1_11XP.bin #44 id=0x51E4BF7E max=43 tags=-
 EN: "Kick Me" Prank Complete.
-ID: 
+ID: Kejahilan "Tendang Aku" Selesai.
 >>> 1_11XP.bin #45 id=0x52943666 max=55 tags=-
 EN: Hit 3 students with stink bombs.
-ID: 
+ID: Lempar bom bau ke 3 murid.
 >>> 1_11XP.bin #46 id=0x541E2010 max=104 tags=-
 EN: Donald: Take one of these and create an explosive situation!
-ID: 
+ID: Donald: Ambil satu ini dan ciptakan situasi meledak!
 >>> 1_11XP.bin #47 id=0x5C59D96A max=46 tags=-
 EN: Get another 'kick me' sign.
-ID: 
+ID: Ambil papan 'Tendang Aku' lagi.
 >>> 1_11XP.bin #48 id=0x5F936DD7 max=41 tags=-
 EN: Justin: Egg, eggs, eggs!
-ID: 
+ID: Justin: Telur, telur, telur!
 >>> 1_11XP.bin #49 id=0x65818411 max=36 tags=-
 EN: Get more itch powder.
-ID: 
+ID: Ambil bubuk gatal lagi.
 >>> 1_11XP.bin #50 id=0x65FEAEF0 max=50 tags=-
 EN: You dropped the Volcano 4000.
-ID: 
+ID: Kamu menjatuhkan Volcano 4000.
 >>> 1_11XP.bin #51 id=0x6A7E0883 max=27 tags=~i~
 EN: Egg ~i~ student.
-ID: 
+ID: Lempar telur ke ~i~ murid.
 >>> 1_11XP.bin #52 id=0x6BAA027E max=73 tags=~n~ ~mission~
 EN: You've unlocked~n~~mission~ The Big Prank.
-ID: 
+ID: Kamu membuka~n~~mission~ Kejahilan Besar.
 >>> 1_11XP.bin #53 id=0x6CA3EC03 max=83 tags=-
 EN: Pedro: Stick this sign to the back of a Student.
-ID: 
+ID: Pedro: Tempel papan ini di punggung seorang murid.
 >>> 1_11XP.bin #54 id=0x6D251CBF max=40 tags=-
 EN: Student Fire Crackered.
-ID: 
+ID: Murid Dipetasan.
 >>> 1_11XP.bin #55 id=0x6D65595F max=43 tags=-
 EN: Eggciting Prank Complete.
-ID: 
+ID: Kejahilan Telur Selesai.
 >>> 1_11XP.bin #56 id=0x6E2EDC1A max=19 tags=-
 EN: Great work.
-ID: 
+ID: Kerja bagus.
 >>> 1_11XP.bin #57 id=0x72CC995C max=45 tags=-
 EN: Stink Bomb Prank Complete.
-ID: 
+ID: Kejahilan Bom Bau Selesai.
 >>> 1_11XP.bin #58 id=0x72D3FEF7 max=69 tags=-
 EN: You ran out of Marbles. Try again later.
-ID: 
+ID: Kelerengmu habis. Coba lagi nanti.
 >>> 1_11XP.bin #59 id=0x7AA63973 max=24 tags=-
 EN: Note attached.
-ID: 
+ID: Catatan terpasang.
 >>> 1_11XP.bin #60 id=0x7B8B87B8 max=29 tags=-
 EN: Get more marbles.
-ID: 
+ID: Ambil kelereng lagi.
 >>> 1_11XP.bin #61 id=0x7BEFB9CC max=57 tags=-
 EN: Slap student with "Kick Me" sign.
-ID: 
+ID: Tempel papan "Tendang Aku" ke murid.
 >>> 1_11XP.bin #62 id=0x7CD228C2 max=26 tags=~i~
 EN: Pranks: ~i~ / 5
-ID: 
+ID: Kejahilan: ~i~ / 5
 >>> 1_11XP.bin #63 id=0x7D1EDDDC max=24 tags=-
 EN: Get more ammo.
-ID: 
+ID: Ambil amunisi lagi.
 >>> 1_11XP.bin #64 id=0x7E0D578C max=24 tags=-
 EN: Student Egged.
-ID: 
+ID: Murid Dilempari Telur.
 >>> 1_11XP.bin #65 id=0x7EF8FBBD max=64 tags=-
 EN: Find some pranks to play on students.
-ID: 
+ID: Cari kejahilan untuk dimainkan pada murid.
 >>> 1_11XP.bin #66 id=0x7F14E64A max=48 tags=-
 EN: You already hit that person.
-ID: 
+ID: Kamu sudah mengenai orang itu.
 
 >>> 1_B.bin #0 id=0x00BA6478 max=13 tags=-
 EN: Russell!
-ID: 
+ID: Russell!
 >>> 1_B.bin #1 id=0x00BAEA04 max=43 tags=-
 EN: Rawr! NOW you gonna HURT!
-ID: 
+ID: Raar! SEKARANG kau bakal KESAKITAN!
 >>> 1_B.bin #2 id=0x00FF412A max=20 tags=-
 EN: Raaarraarrh!
-ID: 
+ID: Raarraarrh!
 >>> 1_B.bin #3 id=0x00FF82AC max=43 tags=-
 EN: I'm gonna tear you apart!
-ID: 
+ID: Aku akan mencabik-cabikmu!
 >>> 1_B.bin #4 id=0x12485C48 max=137 tags=-
 EN: That's it you little maggot.  Russell is going to smash you to itty bitty bits.
-ID: 
+ID: Sudah cukup, dasar belatung kecil.  Russell akan menghancurkanmu jadi remah-remah.
 >>> 1_B.bin #5 id=0x126B317D max=20 tags=-
 EN: You is dead!
-ID: 
+ID: Kau sudah mati!
 >>> 1_B.bin #6 id=0x2CAB8CEB max=12 tags=-
 EN: Russell
-ID: 
+ID: Russell
 >>> 1_B.bin #7 id=0x3791FEBB max=20 tags=-
 EN: I smash you.
-ID: 
+ID: Aku hancurkan kau.
 >>> 1_B.bin #8 id=0x6D08F518 max=36 tags=-
 EN: You were knocked out.
-ID: 
+ID: Kamu dibuat pingsan.
 >>> 1_B.bin #9 id=0x6F08CD4B max=31 tags=-
 EN: Gaarahahrahraharh!
-ID: 
+ID: Garahahrahraharh!
 >>> 1_B.bin #10 id=0x7FA07374 max=27 tags=-
 EN: Beat up Russell.
-ID: 
+ID: Hajar Russell.
 
 >>> 1_G1.bin #0 id=0x01FA755C max=36 tags=-
 EN: Check the staff room.
-ID: 
+ID: Periksa ruang guru.
 >>> 1_G1.bin #1 id=0x0B71A480 max=27 tags=~t~
 EN: ~t~ Enter School
-ID: 
+ID: ~t~ Masuk Sekolah
 >>> 1_G1.bin #2 id=0x12022BC6 max=69 tags=-
 EN: Yes I did, and I didn't read it... much.
-ID: 
+ID: Ya, dan aku tidak membacanya... banyak.
 >>> 1_G1.bin #3 id=0x12AF4495 max=10 tags=-
 EN: Hmm...
-ID: 
+ID: Hmm...
 >>> 1_G1.bin #4 id=0x2114C337 max=24 tags=~t~
 EN: ~t~ Read Diary
-ID: 
+ID: ~t~ Baca Buku Harian
 >>> 1_G1.bin #5 id=0x211A0785 max=615 tags=-
 EN: That new Jimmy boy is so bad. Bad teeth, bad hair, bad smell, bad attitude! And yet, there's something about him that is just so alluring. I told Bucky about how I felt and he didn't seem happy at all. That makes me a little sad because Bucky's been such a great friend, I'd hate to think that something or someone in his life is not treating him well...
-ID: 
+ID: Jimmy yang baru itu benar-benar buruk. Gigi buruk, rambut buruk, bau buruk, sikap buruk! Namun, ada sesuatu padanya yang sangat memikat. Aku bilang pada Bucky tentang perasaanku dan dia tampak tidak senang sama sekali. Itu membuatku sedikit sedih karena Bucky teman yang hebat, aku tak mau berpikir ada sesuatu atau seseorang dalam hidupnya yang tidak memperlakukannya dengan baik...
 >>> 1_G1.bin #6 id=0x211A0786 max=365 tags=-
 EN: Oh I knew it! I walked by him today, and he looked at me! He's such a free radical... How I'd love to pair his electrons! The whole thought of us making sweet organic chemistry just sends shivers down my spine!
-ID: 
+ID: Oh, aku tahu! Aku lewat di depannya hari ini, dan dia menatapku! Dia benar-benar radikal bebas... Betapa aku ingin memasangkan elektronnya! Membayangkan kami melakukan kimia organik yang manis saja sudah membuat punggungku merinding!
 >>> 1_G1.bin #7 id=0x279D1FEB max=22 tags=~t~
 EN: ~t~ Open Door
-ID: 
+ID: ~t~ Buka Pintu
 >>> 1_G1.bin #8 id=0x3434142A max=33 tags=-
 EN: Retrieve the diary.
-ID: 
+ID: Ambil buku harian itu.
 >>> 1_G1.bin #9 id=0x36A194EC max=22 tags=~t~
 EN: ~t~ Get Diary
-ID: 
+ID: ~t~ Ambil Buku Harian
 >>> 1_G1.bin #10 id=0x37D54D5C max=34 tags=-
 EN: Must have missed it.
-ID: 
+ID: Pasti kulewatkan.
 >>> 1_G1.bin #11 id=0x38A46C19 max=59 tags=-
 EN: That's ok Jimmy... you're my hero.
-ID: 
+ID: Tidak apa-apa, Jimmy... kau pahlawanku.
 >>> 1_G1.bin #12 id=0x43F8BC6C max=38 tags=-
 EN: You attacked Beatrice.
-ID: 
+ID: Kamu menyerang Beatrice.
 >>> 1_G1.bin #13 id=0x49157D66 max=81 tags=-
 EN: Lose the prefects before returning to Beatrice.
-ID: 
+ID: Tinggalkan para prefek sebelum kembali ke Beatrice.
 >>> 1_G1.bin #14 id=0x49C393F1 max=45 tags=-
 EN: Beatrice has been spotted.
-ID: 
+ID: Beatrice terlihat.
 >>> 1_G1.bin #15 id=0x4B0D588C max=62 tags=-
 EN: Check the lockers by the staff room.
-ID: 
+ID: Periksa loker di dekat ruang guru.
 >>> 1_G1.bin #16 id=0x4E0F5E61 max=24 tags=-
 EN: Kiss Beatrice.
-ID: 
+ID: Cium Beatrice.
 >>> 1_G1.bin #17 id=0x570F3082 max=26 tags=~t~
 EN: ~t~ Exit School
-ID: 
+ID: ~t~ Keluar Sekolah
 >>> 1_G1.bin #18 id=0x581B9D20 max=34 tags=-
 EN: Check the math room.
-ID: 
+ID: Periksa ruang matematika.
 >>> 1_G1.bin #19 id=0x68558C6E max=13 tags=~t~
 EN: ~t~ Exit
-ID: 
+ID: ~t~ Keluar
 >>> 1_G1.bin #20 id=0x6B2A4B5D max=71 tags=-
 EN: Enter the school through the rear window.
-ID: 
+ID: Masuk sekolah lewat jendela belakang.
 >>> 1_G1.bin #21 id=0x6B2A4B5E max=76 tags=-
 EN: Locked. Check the lockers by the staff room.
-ID: 
+ID: Terkunci. Periksa loker di dekat ruang guru.
 >>> 1_G1.bin #22 id=0x6B2A4B5F max=50 tags=-
 EN: Return the diary to Beatrice.
-ID: 
+ID: Kembalikan buku harian ke Beatrice.
 >>> 1_G1.bin #23 id=0x6B2A4B60 max=50 tags=-
 EN: Locked. Check the staff room.
-ID: 
+ID: Terkunci. Periksa ruang guru.
 >>> 1_G1.bin #24 id=0x6B2A4B61 max=34 tags=-
 EN: Check the math room.
-ID: 
+ID: Periksa ruang matematika.
 >>> 1_G1.bin #25 id=0x6EE6C33E max=102 tags=-
 EN: Did you like the part about you being like a Roman Emperor.
-ID: 
+ID: Kau suka bagian tentang dirimu seperti Kaisar Romawi?
 >>> 1_G1.bin #26 id=0x6F941C03 max=60 tags=-
 EN: Oh there you are... did you get it?
-ID: 
+ID: Oh, kau di sini... kau sudah mendapatkannya?
 
 >>> 1_S01.bin #0 id=0x000D8EB2 max=104 tags=-
 EN: Of course of course... and normally I would never interfere.
-ID: 
+ID: Tentu, tentu... dan biasanya aku tidak akan ikut campur.
 >>> 1_S01.bin #1 id=0x000F226F max=83 tags=-
 EN: You'll see, he won't get away with it this time.
-ID: 
+ID: Kau akan lihat, kali ini dia tidak akan lolos.
 >>> 1_S01.bin #2 id=0x000F6371 max=90 tags=-
 EN: Very good.  Best be off to class then... and thanks.
-ID: 
+ID: Bagus.  Sebaiknya kau ke kelas sekarang... dan terima kasih.
 >>> 1_S01.bin #3 id=0x0030E6EE max=83 tags=-
 EN: I hope you are wrong, for the sake of Bullworth.
-ID: 
+ID: Kuharap kau salah, demi Bullworth.
 >>> 1_S01.bin #4 id=0x0074BC96 max=45 tags=-
 EN: Hitting the sauce, are we?
-ID: 
+ID: Sedang mabuk, ya?
 >>> 1_S01.bin #5 id=0x0074FD19 max=74 tags=-
 EN: Here they are.  I think that's all of them.
-ID: 
+ID: Ini dia.  Kurasa itu semua.
 >>> 1_S01.bin #6 id=0x01208220 max=41 tags=-
 EN: I tell you he's a drunk.
-ID: 
+ID: Kubilang dia pemabuk.
 >>> 1_S01.bin #7 id=0x014248A8 max=38 tags=-
 EN: You!  With the bottle!
-ID: 
+ID: Kau!  Yang membawa botol!
 >>> 1_S01.bin #8 id=0x01424AB5 max=59 tags=-
 EN: But we must think of the children.
-ID: 
+ID: Tapi kita harus memikirkan anak-anak.
 >>> 1_S01.bin #9 id=0x119AFFEF max=97 tags=-
 EN: I don't like intruding in the private lives of my staff.
-ID: 
+ID: Aku tidak suka mencampuri kehidupan pribadi stafku.
 >>> 1_S01.bin #10 id=0x119B878F max=20 tags=-
 EN: What's what?
-ID: 
+ID: Apa maksudmu?
 >>> 1_S01.bin #11 id=0x119BCD21 max=116 tags=-
 EN: Galloway is clearly a bad influence... just look at this young man.
-ID: 
+ID: Galloway jelas pengaruh buruk... lihat saja pemuda ini.
 >>> 1_S01.bin #12 id=0x11BD9534 max=41 tags=-
 EN: Yes Miss, I try my best.
-ID: 
+ID: Ya, Nona, aku berusaha sebaik mungkin.
 >>> 1_S01.bin #13 id=0x11BE9E44 max=31 tags=-
 EN: Please, take this.
-ID: 
+ID: Silakan, ambil ini.
 >>> 1_S01.bin #14 id=0x11E023C8 max=55 tags=-
 EN: You are quite useful aren't you?
-ID: 
+ID: Kau cukup berguna, ya?
 >>> 1_S01.bin #15 id=0x11E0EC5D max=22 tags=-
 EN: Get that kid!
-ID: 
+ID: Tangkap anak itu!
 >>> 1_S01.bin #16 id=0x12023067 max=69 tags=-
 EN: Those bottles are around here somewhere.
-ID: 
+ID: Botol-botol itu ada di sekitar sini.
 >>> 1_S01.bin #17 id=0x1202B673 max=74 tags=-
 EN: I don't believe you're old enough for that.
-ID: 
+ID: Kurasa kau belum cukup umur untuk itu.
 >>> 1_S01.bin #18 id=0x12044725 max=81 tags=-
 EN: These are very serious allegations Mr. Hattrick
-ID: 
+ID: Ini tuduhan yang sangat serius, Pak Hattrick.
 >>> 1_S01.bin #19 id=0x12247A6D max=100 tags=-
 EN: You better not have led me on a wild goose chase Hattrick.
-ID: 
+ID: Sebaiknya kau tidak membawaku berputar-putar, Hattrick.
 >>> 1_S01.bin #20 id=0x12699C34 max=41 tags=-
 EN: That child had a bottle!
-ID: 
+ID: Anak itu membawa botol!
 >>> 1_S01.bin #21 id=0x126A67E3 max=140 tags=-
 EN: riverrun, past Eve and Adam's, from swerve of shore to bend of bay...uhm... yesh.
-ID: 
+ID: riverrun, lewat Eve dan Adam, dari tikungan pantai sampai lengkung teluk... uhm... yash.
 >>> 1_S01.bin #22 id=0x126AEAE2 max=85 tags=-
 EN: Underage drinking?  Oh you're in big trouble now.
-ID: 
+ID: Minum saat di bawah umur?  Oh, kau dalam masalah besar sekarang.
 >>> 1_S01.bin #23 id=0x128BE8CE max=38 tags=-
 EN: Hey, stop right there.
-ID: 
+ID: Hei, berhenti di situ.
 >>> 1_S01.bin #24 id=0x128BECE2 max=92 tags=-
 EN: Jimmy, you're the only one I can count on to do this.
-ID: 
+ID: Jimmy, hanya kau yang bisa kupercaya untuk melakukan ini.
 >>> 1_S01.bin #25 id=0x128CF806 max=113 tags=-
 EN: That is completely unacceptable... if what you're saying is true.
-ID: 
+ID: Itu sama sekali tidak bisa diterima... jika yang kau katakan benar.
 >>> 1_S01.bin #26 id=0x12AF8613 max=118 tags=-
 EN: Galloway's been recruiting students I see.  Well, we've got him now.
-ID: 
+ID: Rupanya Galloway merekrut murid.  Nah, sekarang dia kena.
 >>> 1_S01.bin #27 id=0x2F28FD08 max=43 tags=-
 EN: You've earned the Camera.
-ID: 
+ID: Kamu mendapat Kamera.
 >>> 1_S01.bin #28 id=0x3790AE0A max=46 tags=-
 EN: What have we here, Hopkins?
-ID: 
+ID: Apa yang kita punya di sini, Hopkins?
 >>> 1_S01.bin #29 id=0x37B2B814 max=73 tags=-
 EN: Just imagine!  Drinking in his class room.
-ID: 
+ID: Bayangkan saja!  Minum di ruang kelasnya.
 >>> 1_S01.bin #30 id=0x37B4084B max=57 tags=-
 EN: I don't smell anything.  Come on.
-ID: 
+ID: Aku tidak mencium apa pun.  Ayo.
 >>> 1_S01.bin #31 id=0x37D4C63D max=20 tags=-
 EN: What's that?
-ID: 
+ID: Apa itu?
 >>> 1_S01.bin #32 id=0x37D549C1 max=132 tags=-
 EN: ... maybe I should join the army... wouldn't be any worse than thish dump...
-ID: 
+ID: ... mungkin aku harus masuk tentara... tidak akan lebih buruk dari tempat kumuh inih...
 >>> 1_S01.bin #33 id=0x37D658FC max=48 tags=-
 EN: My patience is wearing thin.
-ID: 
+ID: Kesabaranku mulai habis.
 >>> 1_S01.bin #34 id=0x37D69C05 max=151 tags=-
 EN: ... you know where you can shtick it Hattrick? I'll tell you where you can shtick it...
-ID: 
+ID: ... kau tahu di mana kau bisa menjejalkannya, Hattrick? Aku akan bilang di mana kau bisa menjejalkannya...
 >>> 1_S01.bin #35 id=0x37F86283 max=48 tags=-
 EN: A drunk?  I'm not surprised.
-ID: 
+ID: Pemabuk?  Aku tidak kaget.
 >>> 1_S01.bin #36 id=0x37F8A50E max=22 tags=-
 EN: Thanks Jimmy.
-ID: 
+ID: Terima kasih, Jimmy.
 >>> 1_S01.bin #37 id=0x381A6EA0 max=116 tags=-
 EN: Moby you bastard! Where are you you big white tub of whale blubber?
-ID: 
+ID: Moby, keparat! Kau di mana, gumpalan lemak paus putih besar?
 >>> 1_S01.bin #38 id=0x385F8E5C max=126 tags=-
 EN: They are here somewhere.  He's thinks he's clever, but not clever enough.
-ID: 
+ID: Mereka ada di sekitar sini.  Dia pikir dia pintar, tapi tidak cukup pintar.
 >>> 1_S01.bin #39 id=0x388156E9 max=31 tags=-
 EN: You're welcome Ms.
-ID: 
+ID: Sama-sama, Nona.
 >>> 1_S01.bin #40 id=0x38A42A9E max=83 tags=-
 EN: I wish he would just quit drinking. I really do.
-ID: 
+ID: Kuharap dia berhenti minum. Sungguh.
 >>> 1_S01.bin #41 id=0x38A46B94 max=64 tags=-
 EN: We are getting nowhere, Mr. Hattrick.
-ID: 
+ID: Kita tidak ke mana-mana, Pak Hattrick.
 >>> 1_S01.bin #42 id=0x45E210DE max=57 tags=-
 EN: Find the bottle in the cafeteria.
-ID: 
+ID: Cari botol di kantin.
 >>> 1_S01.bin #43 id=0x45E210DF max=55 tags=-
 EN: Find the bottle in the bathroom.
-ID: 
+ID: Cari botol di kamar mandi.
 >>> 1_S01.bin #44 id=0x45E210E0 max=60 tags=-
 EN: Find the bottle in the trophy case.
-ID: 
+ID: Cari botol di lemari trofi.
 >>> 1_S01.bin #45 id=0x45E210E1 max=43 tags=-
 EN: You attacked Ms. Philips.
-ID: 
+ID: Kamu menyerang Nona Philips.
 >>> 1_S01.bin #46 id=0x45E210E2 max=31 tags=-
 EN: The school closed.
-ID: 
+ID: Sekolah ditutup.
 >>> 1_S01.bin #47 id=0x45E212EB max=53 tags=-
 EN: Find Galloway's hidden bottles.
-ID: 
+ID: Cari botol tersembunyi Galloway.
 >>> 1_S01.bin #48 id=0x45E21372 max=55 tags=-
 EN: Take the bottles to Ms. Philips.
-ID: 
+ID: Bawa botol-botol itu ke Nona Philips.
 >>> 1_S01.bin #49 id=0x6EA37527 max=60 tags=-
 EN: I got you, you alcoholic miscreant.
-ID: 
+ID: Kena kau, dasar pemabuk nakal.
 >>> 1_S01.bin #50 id=0x6F09D872 max=78 tags=-
 EN: Oooh... Dr. Crabblesnitch is gonna love this.
-ID: 
+ID: Oooh... Dokter Crabblesnitch pasti suka ini.
 >>> 1_S01.bin #51 id=0x6F2B5BE5 max=24 tags=-
 EN: Get over here!
-ID: 
+ID: Kemari!
 >>> 1_S01.bin #52 id=0x6F2CAC16 max=46 tags=-
 EN: What's that you have there?
-ID: 
+ID: Apa itu yang kau bawa?
 >>> 1_S01.bin #53 id=0x6F70391E max=90 tags=-
 EN: Our young friend here has been helping Mr. Galloway.
-ID: 
+ID: Teman muda kita ini membantu Pak Galloway.
 >>> 1_S01.bin #54 id=0x6F703BB0 max=57 tags=-
 EN: He's trying to hide the evidence!
-ID: 
+ID: Dia mencoba menyembunyikan bukti!
 >>> 1_S01.bin #55 id=0x6F707EBB max=86 tags=-
 EN: Probably not Ms.  This is the last one by the way.
-ID: 
+ID: Sepertinya tidak, Nona.  Ini yang terakhir, ngomong-ngomong.
 >>> 1_S01.bin #56 id=0x6F707F3B max=165 tags=-
 EN: ...brings us by a commodius vicus of recirculation back to Howth Castle and Environs... I think
-ID: 
+ID: ...membawa kita lewat commodius vicus dari resirkulasi kembali ke Howth Castle dan Environs... kurasa
 >>> 1_S01.bin #57 id=0x6F7102C0 max=45 tags=-
 EN: And WHY do you have booze?
-ID: 
+ID: Dan KENAPA kau punya minuman keras?
 >>> 1_S01.bin #58 id=0x6F9200A7 max=62 tags=-
 EN: I'm sure he's around here somewhere.
-ID: 
+ID: Aku yakin dia ada di sekitar sini.
 >>> 1_S01.bin #59 id=0x6F92863C max=57 tags=-
 EN: Alcohol!  Where did you get this?
-ID: 
+ID: Alkohol!  Dari mana kau dapat ini?
 >>> 1_S01.bin #60 id=0x6FB55B72 max=66 tags=-
 EN: Hmmmm... there's something fishy here.
-ID: 
+ID: Hmmmm... ada yang mencurigakan di sini.
 >>> 1_S01.bin #61 id=0x6FB62610 max=99 tags=-
 EN: I'd offer you a sip... but it's probably not a good idea.
-ID: 
+ID: Aku mau menawarkanmu seteguk... tapi sepertinya bukan ide bagus.
 >>> 1_S01.bin #62 id=0x6FB6670D max=137 tags=-
 EN: The best laid plans of mice and men gang aft awgly... eshpecially at Bullworth.
-ID: 
+ID: Rencana terbaik tikus dan manusia sering melenceng... khusushnya di Bullworth.
 
 >>> 2-01_SUB.bin #0 id=0x353A6603 max=8 tags=-
 EN: Nice!
-ID: 
+ID: Bagus!
 >>> 2-01_SUB.bin #1 id=0x353A6604 max=66 tags=-
 EN: Oh shut up, kid, it adds flavor to it.
-ID: 
+ID: Oh, diamlah, nak, itu menambah rasa.
 >>> 2-01_SUB.bin #2 id=0x353A6605 max=40 tags=-
 EN: You wanna give it a go?
-ID: 
+ID: Kau mau mencobanya?
 >>> 2-01_SUB.bin #3 id=0x353A6606 max=8 tags=-
 EN: Sure.
-ID: 
+ID: Tentu.
 >>> 2-01_SUB.bin #4 id=0x353A6607 max=48 tags=-
 EN: Try and get some bits in it.
-ID: 
+ID: Coba masukkan beberapa potong.
 >>> 2-01_SUB.bin #5 id=0x353A6608 max=50 tags=-
 EN: I've got performance anxiety.
-ID: 
+ID: Aku punya kecemasan tampil.
 >>> 2-01_SUB.bin #6 id=0x353A6609 max=59 tags=-
 EN: Get used to it, kid. You're a man.
-ID: 
+ID: Biasakan, nak. Kau sudah pria.
 >>> 2-01_SUB.bin #7 id=0x353A660A max=67 tags=-
 EN: It's all downhill from here, my friend.
-ID: 
+ID: Sejak sekarang semuanya menurun, kawanku.
 >>> 2-01_SUB.bin #8 id=0x353A660B max=43 tags=-
 EN: Anyway, what do you want?
-ID: 
+ID: Jadi, apa maumu?
 >>> 2-01_SUB.bin #9 id=0x353A6685 max=45 tags=-
 EN: Nothing. The head sent me.
-ID: 
+ID: Tidak ada. Kepala sekolah yang mengirimku.
 >>> 2-01_SUB.bin #10 id=0x353A6686 max=27 tags=-
 EN: He did? Oh yeah.
-ID: 
+ID: Benarkah? Oh ya.
 >>> 2-01_SUB.bin #11 id=0x353A6687 max=41 tags=-
 EN: I need you to go to town
-ID: 
+ID: Aku perlu kau pergi ke kota
 >>> 2-01_SUB.bin #12 id=0x353A6688 max=80 tags=-
 EN: and pick up some meat and other things for me.
-ID: 
+ID: dan ambilkan daging serta barang lain untukku.
 >>> 2-01_SUB.bin #13 id=0x353A6689 max=66 tags=-
 EN: Otherwise I'm gonna have to put one of
-ID: 
+ID: Kalau tidak, aku harus memasukkan salah satu
 >>> 2-01_SUB.bin #14 id=0x353A668A max=71 tags=-
 EN: Ms. Philips' cats in the casserole again.
-ID: 
+ID: kucing Nona Philips ke dalam kaserol lagi.
 >>> 2-01_SUB.bin #15 id=0x353A668B max=5 tags=-
 EN: OK.
-ID: 
+ID: Oke.
 >>> 2-01_SUB.bin #16 id=0x353A668C max=26 tags=-
 EN: Um, let me see.
-ID: 
+ID: Um, kulihat dulu.
 >>> 2-01_SUB.bin #17 id=0x353A668D max=64 tags=-
 EN: I need some meat from Yum Yum Market,
-ID: 
+ID: Aku butuh daging dari Yum Yum Market,
 >>> 2-01_SUB.bin #18 id=0x353A668E max=83 tags=-
 EN: oh, and a razor from the barber's for my 'stache
-ID: 
+ID: oh, dan pisau cukur dari tukang cukur untuk kumisku
 >>> 2-01_SUB.bin #19 id=0x353A6708 max=83 tags=-
 EN: and um, oh yeah, some new knickers from Worn In.
-ID: 
+ID: dan um, oh ya, celana dalam baru dari Worn In.
 >>> 2-01_SUB.bin #20 id=0x353A6709 max=59 tags=-
 EN: I've had these on since last term.
-ID: 
+ID: Ini sudah kupakai sejak semester lalu.
 >>> 2-01_SUB.bin #21 id=0x353A670A max=45 tags=-
 EN: Hurry up, go take my bike,
-ID: 
+ID: Cepat, ambil sepedaku,
 >>> 2-01_SUB.bin #22 id=0x353A670B max=92 tags=-
 EN: it's that fine machine out there by the school gates.
-ID: 
+ID: itu mesin bagus di luar dekat gerbang sekolah.
 >>> 2-01_SUB.bin #23 id=0x353A670C max=36 tags=-
 EN: Right... she's gross.
-ID: 
+ID: Baiklah... dia menjijikkan.
 
 >>> 2-02_SUB.bin #0 id=0x4E4BABA4 max=69 tags=-
 EN: Hey you, little thief, aah, my asthma...
-ID: 
+ID: Hei kau, pencuri kecil, aah, asmaku...
 >>> 2-02_SUB.bin #1 id=0x4E4BABA5 max=29 tags=-
 EN: Sir - are you OK?
-ID: 
+ID: Pak - kau tidak apa-apa?
 >>> 2-02_SUB.bin #2 id=0x4E4BABA6 max=57 tags=-
 EN: I just got robbed by a dorky kid,
-ID: 
+ID: Aku baru saja dirampok anak kuper,
 >>> 2-02_SUB.bin #3 id=0x4E4BABA7 max=59 tags=-
 EN: and I'm having an asthma attack...
-ID: 
+ID: dan aku sedang kena serangan asma...
 >>> 2-02_SUB.bin #4 id=0x4E4BABA8 max=36 tags=-
 EN: of course I'm not OK.
-ID: 
+ID: tentu saja aku tidak baik-baik saja.
 >>> 2-02_SUB.bin #5 id=0x4E4BABA9 max=66 tags=-
 EN: Hey, I'll tell you what, I'll give you
-ID: 
+ID: Hei, begini saja, aku akan memberimu
 >>> 2-02_SUB.bin #6 id=0x4E4BABAA max=45 tags=-
 EN: five bucks and some comics
-ID: 
+ID: lima dolar dan beberapa komik
 >>> 2-02_SUB.bin #7 id=0x4E4BABAB max=83 tags=-
 EN: if you help me get my stuff back from that punk.
-ID: 
+ID: kalau kau bantu aku mengambil barangku dari preman itu.
 >>> 2-02_SUB.bin #8 id=0x4E4BABAC max=31 tags=-
 EN: You've got a deal.
-ID: 
+ID: Setuju.
 
 >>> 2-03B_SUB.bin #0 id=0x15975883 max=38 tags=-
 EN: Got the eggs, Hopkins?
-ID: 
+ID: Sudah dapat telurnya, Hopkins?
 >>> 2-03B_SUB.bin #1 id=0x15975884 max=13 tags=-
 EN: You bet.
-ID: 
+ID: Tentu saja.
 >>> 2-03B_SUB.bin #2 id=0x15975885 max=34 tags=-
 EN: Then give 'em to me.
-ID: 
+ID: Kalau begitu berikan padaku.
 >>> 2-03B_SUB.bin #3 id=0x15975886 max=17 tags=-
 EN: Take them.
-ID: 
+ID: Ambil.
 >>> 2-03B_SUB.bin #4 id=0x15975887 max=59 tags=-
 EN: Smashing! Now, tell me Hopkins... 
-ID: 
+ID: Luar biasa! Sekarang, katakan padaku, Hopkins... 
 >>> 2-03B_SUB.bin #5 id=0x15975888 max=57 tags=-
 EN: is it true you said I was inbred?
-ID: 
+ID: benarkah kau bilang aku hasil perkawinan sedarah?
 >>> 2-03B_SUB.bin #6 id=0x15975889 max=5 tags=-
 EN: No.
-ID: 
+ID: Tidak.
 >>> 2-03B_SUB.bin #7 id=0x1597588A max=85 tags=-
 EN: Because first cousins is legal, my friend. Legal.
-ID: 
+ID: Sebab sepupu kandung itu legal, kawanku. Legal.
 >>> 2-03B_SUB.bin #8 id=0x1597588B max=15 tags=-
 EN: Yeah, OK.
-ID: 
+ID: Ya, oke.
 >>> 2-03B_SUB.bin #9 id=0x15975905 max=69 tags=-
 EN: Yeah, and just because my elder brother 
-ID: 
+ID: Ya, dan hanya karena kakak lelakiku 
 >>> 2-03B_SUB.bin #10 id=0x15975906 max=92 tags=-
 EN: doesn't have a chin and ended up in a lunatic asylum,
-ID: 
+ID: tidak punya dagu dan berakhir di rumah sakit jiwa,
 >>> 2-03B_SUB.bin #11 id=0x15975907 max=38 tags=-
 EN: doesn't mean anything.
-ID: 
+ID: bukan berarti apa-apa.
 >>> 2-03B_SUB.bin #12 id=0x15975908 max=76 tags=-
 EN: Whatever, Tad. Your family is your business.
-ID: 
+ID: Terserahlah, Tad. Keluargamu urusanmu.
 >>> 2-03B_SUB.bin #13 id=0x15975909 max=31 tags=-
 EN: Don't lie Jimmy - 
-ID: 
+ID: Jangan bohong, Jimmy - 
 >>> 2-03B_SUB.bin #14 id=0x1597590A max=71 tags=-
 EN: you said Tad was probably a hermaphrodite
-ID: 
+ID: kau bilang Tad mungkin hermaphrodit
 >>> 2-03B_SUB.bin #15 id=0x1597590B max=45 tags=-
 EN: with that much inbreeding.
-ID: 
+ID: karena begitu banyak perkawinan sedarah.
 >>> 2-03B_SUB.bin #16 id=0x1597590C max=29 tags=-
 EN: A hermaphro what?
-ID: 
+ID: Hermafro apa?
 >>> 2-03B_SUB.bin #17 id=0x1597590D max=26 tags=-
 EN: Don't act dumb.
-ID: 
+ID: Jangan pura-pura bodoh.
 >>> 2-03B_SUB.bin #18 id=0x1597590E max=73 tags=-
 EN: You said his mom was also legally his aunt
-ID: 
+ID: Kau bilang ibunya juga sah menjadi bibinya
 >>> 2-03B_SUB.bin #19 id=0x15975988 max=64 tags=-
 EN: and that he probably had webbed toes.
-ID: 
+ID: dan dia mungkin punya jari kaki berselaput.
 >>> 2-03B_SUB.bin #20 id=0x15975989 max=67 tags=-
 EN: I don't... well, just only on one foot.
-ID: 
+ID: Aku tidak... yah, hanya di satu kaki.
 >>> 2-03B_SUB.bin #21 id=0x1597598A max=71 tags=-
 EN: Tad - you're not going to take that kind 
-ID: 
+ID: Tad - kau tidak akan menerima perlakuan 
 >>> 2-03B_SUB.bin #22 id=0x1597598B max=60 tags=-
 EN: of crap from this scumbag, are you?
-ID: 
+ID: seperti itu dari brengsek ini, kan?
 >>> 2-03B_SUB.bin #23 id=0x1597598C max=50 tags=-
 EN: You've been rude about mummy.
-ID: 
+ID: Kau sudah kurang ajar soal ibuku.
 >>> 2-03B_SUB.bin #24 id=0x1597598D max=38 tags=-
 EN: Let's get this pauper.
-ID: 
+ID: Ayo habisi orang miskin ini.
 
 >>> 2-03_SUB.bin #0 id=0x675CF145 max=33 tags=-
 EN: Look - there he is!
-ID: 
+ID: Lihat - itu dia!
 >>> 2-03_SUB.bin #1 id=0x675CF146 max=71 tags=-
 EN: I was wondering if you'd show up Hopkins.
-ID: 
+ID: Aku sempat bertanya apakah kau akan muncul, Hopkins.
 >>> 2-03_SUB.bin #2 id=0x675CF147 max=66 tags=-
 EN: Nice Aquaberry sweater... tres chic...
-ID: 
+ID: Sweter Aquaberry yang bagus... tres chic...
 >>> 2-03_SUB.bin #3 id=0x675CF148 max=85 tags=-
 EN: wow... you look a bit like my gardener at home...
-ID: 
+ID: wow... kau agak mirip tukang kebunku di rumah...
 >>> 2-03_SUB.bin #4 id=0x675CF149 max=24 tags=-
 EN: Yeah, so what?
-ID: 
+ID: Ya, jadi kenapa?
 >>> 2-03_SUB.bin #5 id=0x675CF14A max=95 tags=-
 EN: Yes, well enough about gardeners, or any domestic help.
-ID: 
+ID: Ya, cukup soal tukang kebun, atau pembantu rumah.
 >>> 2-03_SUB.bin #6 id=0x675CF14B max=66 tags=-
 EN: Listen, me and the chaps were planning
-ID: 
+ID: Dengar, aku dan kawan-kawan merencanakan
 >>> 2-03_SUB.bin #7 id=0x675CF14C max=62 tags=-
 EN: a little revenge hit on old Hattrick
-ID: 
+ID: sedikit serangan balas dendam pada Hattrick tua
 >>> 2-03_SUB.bin #8 id=0x675CF14D max=95 tags=-
 EN: - we don't like what he did to that old soak Galloway -
-ID: 
+ID: - kami tidak suka perlakunya pada Galloway si pemabuk tua -
 >>> 2-03_SUB.bin #9 id=0x675CF1C7 max=88 tags=-
 EN: a chap can have a drink if he bloody hell wants to.
-ID: 
+ID: orang boleh minum kalau dia memang mau.
 >>> 2-03_SUB.bin #10 id=0x675CF1C8 max=8 tags=-
 EN: So...
-ID: 
+ID: Jadi...
 >>> 2-03_SUB.bin #11 id=0x675CF1C9 max=69 tags=-
 EN: So, my friend, are you, as they say, in?
-ID: 
+ID: Jadi, kawanku, apakah kau, seperti kata mereka, ikut?
 >>> 2-03_SUB.bin #12 id=0x675CF1CA max=38 tags=-
 EN: Sure. Are you English?
-ID: 
+ID: Tentu. Kau orang Inggris?
 >>> 2-03_SUB.bin #13 id=0x675CF1CB max=102 tags=-
 EN: Well, no. I just speak this way because I'm very insecure -
-ID: 
+ID: Yah, bukan. Aku bicara begini karena aku sangat tidak percaya diri -
 >>> 2-03_SUB.bin #14 id=0x675CF1CC max=64 tags=-
 EN: you see my father is a self-made man,
-ID: 
+ID: kau tahu ayahku orang yang membangun sendiri kekayaannya,
 >>> 2-03_SUB.bin #15 id=0x675CF1CD max=50 tags=-
 EN: so I pretend to be old money,
-ID: 
+ID: jadi aku berpura-pura dari keluarga lama kaya,
 >>> 2-03_SUB.bin #16 id=0x675CF1CE max=66 tags=-
 EN: but in fact, I'm really nouveau riche.
-ID: 
+ID: padahal sebenarnya aku orang kaya baru.
 >>> 2-03_SUB.bin #17 id=0x675CF1CF max=66 tags=-
 EN: But less about me, dear boy - listen -
-ID: 
+ID: Tapi cukup soal aku, anak baik - dengar -
 >>> 2-03_SUB.bin #18 id=0x675CF1D0 max=74 tags=-
 EN: we're going to egg that old codger's house.
-ID: 
+ID: kami akan melempar telur ke rumah orang tua itu.
 >>> 2-03_SUB.bin #19 id=0x675CF24A max=8 tags=-
 EN: Cool.
-ID: 
+ID: Keren.
 >>> 2-03_SUB.bin #20 id=0x675CF24B max=52 tags=-
 EN: Smashing! You go get some eggs
-ID: 
+ID: Luar biasa! Kau ambil telur
 >>> 2-03_SUB.bin #21 id=0x675CF24C max=74 tags=-
 EN: and meet me and the chaps back at my house.
-ID: 
+ID: dan temui aku dan kawan-kawan di rumahku.
 
 >>> 2-04_SUB.bin #0 id=0x006E36E6 max=50 tags=-
 EN: Hey Pete. Where is everybody?
-ID: 
+ID: Hei Pete. Semua orang ke mana?
 >>> 2-04_SUB.bin #1 id=0x006E36E7 max=34 tags=-
 EN: Oh, Jimmy. It's you.
-ID: 
+ID: Oh, Jimmy. Kau rupanya.
 >>> 2-04_SUB.bin #2 id=0x006E36E8 max=8 tags=-
 EN: Yeah.
-ID: 
+ID: Ya.
 >>> 2-04_SUB.bin #3 id=0x006E36E9 max=52 tags=-
 EN: I guess you want to kill Gary,
-ID: 
+ID: Kurasa kau ingin membunuh Gary,
 >>> 2-04_SUB.bin #4 id=0x006E36EA max=85 tags=-
 EN: now that he turned most of the school against you
-ID: 
+ID: karena dia sudah membalikkan sebagian besar sekolah melawanmu
 >>> 2-04_SUB.bin #5 id=0x006E36EB max=78 tags=-
 EN: and got those rich kids to throw eggs at you.
-ID: 
+ID: dan menyuruh anak-anak kaya itu melempar telur ke arahmu.
 >>> 2-04_SUB.bin #6 id=0x006E36EC max=60 tags=-
 EN: Gary'll get what's coming to him...
-ID: 
+ID: Gary akan mendapat balasannya...
 >>> 2-04_SUB.bin #7 id=0x006E36ED max=38 tags=-
 EN: what's wrong with you?
-ID: 
+ID: kau kenapa?
 >>> 2-04_SUB.bin #8 id=0x006E36EE max=13 tags=-
 EN: Nothing.
-ID: 
+ID: Tidak apa-apa.
 >>> 2-04_SUB.bin #9 id=0x006E3768 max=62 tags=-
 EN: Well, you're sitting around watching
-ID: 
+ID: Yah, kau duduk-duduk menonton
 >>> 2-04_SUB.bin #10 id=0x006E3769 max=46 tags=-
 EN: TV by yourself like a loser
-ID: 
+ID: TV sendirian seperti pecundang
 >>> 2-04_SUB.bin #11 id=0x006E376A max=74 tags=-
 EN: ... someone crap in your bed? What's wrong?
-ID: 
+ID: ... ada yang buang air di kasurmu? Kau kenapa?
 >>> 2-04_SUB.bin #12 id=0x006E376B max=62 tags=-
 EN: Well, for one moment, I had friends.
-ID: 
+ID: Yah, untuk sesaat, aku punya teman.
 >>> 2-04_SUB.bin #13 id=0x006E376C max=52 tags=-
 EN: Just one moment. You and Gary.
-ID: 
+ID: Hanya sesaat. Kau dan Gary.
 >>> 2-04_SUB.bin #14 id=0x006E376D max=80 tags=-
 EN: Yeah, Gary's a snake, and you're a psychopath,
-ID: 
+ID: Ya, Gary ular, dan kau psikopat,
 >>> 2-04_SUB.bin #15 id=0x006E376E max=20 tags=-
 EN: Aw, come on.
-ID: 
+ID: Ah, ayolah.
 >>> 2-04_SUB.bin #16 id=0x006E376F max=62 tags=-
 EN: and you both bullied me mercilessly,
-ID: 
+ID: dan kalian berdua menggangguku tanpa ampun,
 >>> 2-04_SUB.bin #17 id=0x006E3770 max=53 tags=-
 EN: but at least I wasn't left out.
-ID: 
+ID: tapi setidaknya aku tidak ditinggalkan.
 >>> 2-04_SUB.bin #18 id=0x006E3771 max=46 tags=-
 EN: Now, I'm back on my own and
-ID: 
+ID: Sekarang, aku sendiri lagi dan
 >>> 2-04_SUB.bin #19 id=0x006E37EB max=45 tags=-
 EN: I'm too cool to be a dork,
-ID: 
+ID: aku terlalu keren untuk jadi kuper,
 >>> 2-04_SUB.bin #20 id=0x006E37EC max=66 tags=-
 EN: and I'm too dorky to be anything else.
-ID: 
+ID: dan aku terlalu kuper untuk jadi apa pun.
 >>> 2-04_SUB.bin #21 id=0x006E37ED max=78 tags=-
 EN: You're not on your own... where is everybody?
-ID: 
+ID: Kau tidak sendiri... semua orang ke mana?
 >>> 2-04_SUB.bin #22 id=0x006E37EE max=67 tags=-
 EN: At the bike race in Old Bullworth Vale,
-ID: 
+ID: Di balapan sepeda di Old Bullworth Vale,
 >>> 2-04_SUB.bin #23 id=0x006E37EF max=48 tags=-
 EN: by Shiny Bikes at the beach.
-ID: 
+ID: dekat Shiny Bikes di pantai.
 >>> 2-04_SUB.bin #24 id=0x006E37F0 max=17 tags=-
 EN: Bike race?
-ID: 
+ID: Balapan sepeda?
 >>> 2-04_SUB.bin #25 id=0x006E37F1 max=57 tags=-
 EN: Why didn't you say so? Come on...
-ID: 
+ID: Kenapa tidak bilang? Ayo...
 
 >>> 2-05_SUB.bin #0 id=0x197F7C87 max=36 tags=-
 EN: I'm sorry! I'm sorry!
-ID: 
+ID: Maaf! Maaf!
 >>> 2-05_SUB.bin #1 id=0x197F7C88 max=60 tags=-
 EN: You think I'm dumb? Who's dumb now?
-ID: 
+ID: Kau pikir aku bodoh? Sekarang siapa yang bodoh?
 >>> 2-05_SUB.bin #2 id=0x197F7C89 max=52 tags=-
 EN: I'm dumb. I'm dumb. Real dumb.
-ID: 
+ID: Aku bodoh. Aku bodoh. Bodoh sekali.
 >>> 2-05_SUB.bin #3 id=0x197F7C8A max=74 tags=-
 EN: Hey, egg kid, egg kid, help me out, please!
-ID: 
+ID: Hei, anak telur, anak telur, tolong aku!
 >>> 2-05_SUB.bin #4 id=0x197F7C8B max=60 tags=-
 EN: Easy Russell, calm down, calm down.
-ID: 
+ID: Tenang Russell, tenang, tenang.
 >>> 2-05_SUB.bin #5 id=0x197F7C8C max=24 tags=-
 EN: Sit. Good boy.
-ID: 
+ID: Duduk. Anak baik.
 >>> 2-05_SUB.bin #6 id=0x197F7C8D max=36 tags=-
 EN: Thank you! Thank you!
-ID: 
+ID: Terima kasih! Terima kasih!
 >>> 2-05_SUB.bin #7 id=0x197F7C8E max=62 tags=-
 EN: Jeez, that dumb kid's really strong.
-ID: 
+ID: Astaga, anak bodoh itu benar-benar kuat.
 >>> 2-05_SUB.bin #8 id=0x197F7C8F max=8 tags=-
 EN: Dumb?
-ID: 
+ID: Bodoh?
 >>> 2-05_SUB.bin #9 id=0x197F7D09 max=40 tags=-
 EN: Hey...be good, be good.
-ID: 
+ID: Hei... jadi anak baik, jadi anak baik.
 >>> 2-05_SUB.bin #10 id=0x197F7D0A max=46 tags=-
 EN: Not you, Einstein. Not you!
-ID: 
+ID: Bukan kau, Einstein. Bukan kau!
 >>> 2-05_SUB.bin #11 id=0x197F7D0B max=88 tags=~n~
 EN: So, how did everything work out with ~n~those eggs?
-ID: 
+ID: Jadi, bagaimana hasilnya dengan~n~telur-telur itu?
 >>> 2-05_SUB.bin #12 id=0x197F7D0C max=38 tags=-
 EN: Not like I was hoping.
-ID: 
+ID: Tidak seperti harapanku.
 >>> 2-05_SUB.bin #13 id=0x197F7D0D max=43 tags=-
 EN: Never trust a rich kid...
-ID: 
+ID: Jangan percaya anak kaya...
 >>> 2-05_SUB.bin #14 id=0x197F7D0E max=67 tags=-
 EN: Too bad, too bad. Was it that jerk Tad?
-ID: 
+ID: Sayang sekali. Itu si brengsek Tad?
 >>> 2-05_SUB.bin #15 id=0x197F7D0F max=60 tags=-
 EN: You know his parents are at a party
-ID: 
+ID: Kau tahu orang tuanya sedang di pesta
 >>> 2-05_SUB.bin #16 id=0x197F7D10 max=50 tags=-
 EN: at my boss's house right now.
-ID: 
+ID: di rumah bosku sekarang.
 >>> 2-05_SUB.bin #17 id=0x197F7D11 max=52 tags=-
 EN: If you wanted a revenge thing,
-ID: 
+ID: Kalau kau mau balas dendam,
 >>> 2-05_SUB.bin #18 id=0x197F7D12 max=43 tags=-
 EN: now would be a good time.
-ID: 
+ID: sekarang waktu yang tepat.
 >>> 2-05_SUB.bin #19 id=0x197F7D8C max=66 tags=-
 EN: I guess I'll need some more eggs then.
-ID: 
+ID: Kalau begitu aku butuh telur lagi.
 >>> 2-05_SUB.bin #20 id=0x197F7D8D max=33 tags=-
 EN: Ah yes, you got it.
-ID: 
+ID: Ah ya, kau benar.
 >>> 2-05_SUB.bin #21 id=0x197F7D8E max=100 tags=-
 EN: Thanks... come on Russell, we've got a house call to make.
-ID: 
+ID: Terima kasih... ayo Russell, kita ada kunjungan rumah.
 
 >>> 2-06_SUB.bin #0 id=0x3290C228 max=31 tags=-
 EN: Hey Jimmy Hopkins!
-ID: 
+ID: Hei Jimmy Hopkins!
 >>> 2-06_SUB.bin #1 id=0x3290C229 max=24 tags=-
 EN: Do I know you?
-ID: 
+ID: Aku kenal kau?
 >>> 2-06_SUB.bin #2 id=0x3290C22A max=69 tags=-
 EN: No, I'm Pinky, but I know all about you!
-ID: 
+ID: Tidak, aku Pinky, tapi aku tahu semua tentangmu!
 >>> 2-06_SUB.bin #3 id=0x3290C22B max=52 tags=-
 EN: Everybody's talking about you.
-ID: 
+ID: Semua orang membicarakannya.
 >>> 2-06_SUB.bin #4 id=0x3290C22C max=55 tags=-
 EN: Everybody says that you're mean,
-ID: 
+ID: Semua bilang kau jahat,
 >>> 2-06_SUB.bin #5 id=0x3290C22D max=55 tags=-
 EN: and angry and you like fighting.
-ID: 
+ID: pemarah, dan suka berkelahi.
 >>> 2-06_SUB.bin #6 id=0x3290C22E max=40 tags=-
 EN: Gary said you're so mad
-ID: 
+ID: Gary bilang kau sangat marah
 >>> 2-06_SUB.bin #7 id=0x3290C22F max=57 tags=-
 EN: because you're sexually confused.
-ID: 
+ID: karena kau bingung soal seksual.
 >>> 2-06_SUB.bin #8 id=0x3290C230 max=62 tags=-
 EN: Yeah, well Gary talks a lot of crap.
-ID: 
+ID: Ya, Gary banyak omong kosong.
 >>> 2-06_SUB.bin #9 id=0x3290C2AA max=50 tags=-
 EN: Oh, I know, I don't like him.
-ID: 
+ID: Oh, aku tahu, aku tidak suka dia.
 >>> 2-06_SUB.bin #10 id=0x3290C2AB max=46 tags=-
 EN: He likes to torture people.
-ID: 
+ID: Dia suka menyiksa orang.
 >>> 2-06_SUB.bin #11 id=0x3290C2AC max=60 tags=-
 EN: So what? He's not gonna torture me.
-ID: 
+ID: Jadi? Dia tidak akan menyiksaku.
 >>> 2-06_SUB.bin #12 id=0x3290C2AD max=74 tags=-
 EN: Well I'm glad you're not sexually confused.
-ID: 
+ID: Yah aku senang kau tidak bingung soal seksual.
 >>> 2-06_SUB.bin #13 id=0x3290C2AE max=12 tags=-
 EN: Really?
-ID: 
+ID: Benarkah?
 >>> 2-06_SUB.bin #14 id=0x3290C2AF max=55 tags=-
 EN: Yeah. I like you, Jimmy Hopkins.
-ID: 
+ID: Ya. Aku suka kau, Jimmy Hopkins.
 >>> 2-06_SUB.bin #15 id=0x3290C2B0 max=13 tags=-
 EN: Oh yeah?
-ID: 
+ID: Oh ya?
 >>> 2-06_SUB.bin #16 id=0x3290C2B1 max=69 tags=-
 EN: But I need you to do something for me...
-ID: 
+ID: Tapi aku butuh kau melakukan sesuatu untukku...
 >>> 2-06_SUB.bin #17 id=0x3290C2B2 max=27 tags=-
 EN: What a surprise!
-ID: 
+ID: Kejutan sekali!
 >>> 2-06_SUB.bin #18 id=0x3290C2B3 max=95 tags=-
 EN: I'm last in line and this movie means everything to me.
-ID: 
+ID: Aku paling belakang dan film ini berarti segalanya bagiku.
 >>> 2-06_SUB.bin #19 id=0x3290C32D max=50 tags=-
 EN: I'm gonna get terrible seats.
-ID: 
+ID: Aku akan dapat kursi buruk.
 >>> 2-06_SUB.bin #20 id=0x3290C32E max=86 tags=-
 EN: Can you please get rid of all these people for me?
-ID: 
+ID: Bisa kau singkirkan semua orang ini untukku?
 >>> 2-06_SUB.bin #21 id=0x3290C32F max=22 tags=-
 EN: Please Jimmy?
-ID: 
+ID: Ayolah Jimmy?
 >>> 2-06_SUB.bin #22 id=0x3290C330 max=34 tags=-
 EN: What's in it for me?
-ID: 
+ID: Apa untungnya bagiku?
 >>> 2-06_SUB.bin #23 id=0x3290C331 max=26 tags=-
 EN: I'm a princess,
-ID: 
+ID: Aku seorang putri,
 >>> 2-06_SUB.bin #24 id=0x3290C332 max=66 tags=-
 EN: and I need people to do things for me!
-ID: 
+ID: dan aku butuh orang melakukan sesuatu untukku!
 >>> 2-06_SUB.bin #25 id=0x3290C333 max=20 tags=-
 EN: So hurry up!
-ID: 
+ID: Jadi cepatlah!
 >>> 2-06_SUB.bin #26 id=0x3290C334 max=46 tags=-
 EN: Because I want to be FIRST!
-ID: 
+ID: Karena aku ingin PALING DEPAN!
 >>> 2-06_SUB.bin #27 id=0x3290C335 max=27 tags=-
 EN: Oh man! Alright.
-ID: 
+ID: Astaga! Baiklah.
 
 >>> 2-07_SUB.bin #0 id=0x4BA207C9 max=46 tags=-
 EN: Yeah, you wanna get a C785.
-ID: 
+ID: Ya, kau mau C785.
 >>> 2-07_SUB.bin #1 id=0x4BA207CA max=97 tags=-
 EN: Then dismantle it and re-couple with a 767, in titanium.
-ID: 
+ID: Lalu bongkar dan pasang lagi dengan 767, dari titanium.
 >>> 2-07_SUB.bin #2 id=0x4BA207CB max=86 tags=-
 EN: Very expensive, but it will make your machine fly.
-ID: 
+ID: Sangat mahal, tapi mesinmu akan melesat.
 >>> 2-07_SUB.bin #3 id=0x4BA207CC max=41 tags=-
 EN: That's what the pros do.
-ID: 
+ID: Itu yang dilakukan para profesional.
 >>> 2-07_SUB.bin #4 id=0x4BA207CD max=55 tags=-
 EN: Really? I was gonna get the 976,
-ID: 
+ID: Benarkah? Aku mau ambil 976,
 >>> 2-07_SUB.bin #5 id=0x4BA207CE max=67 tags=-
 EN: because I thought it would make me look
-ID: 
+ID: karena kupikir itu akan membuatku tampak
 >>> 2-07_SUB.bin #6 id=0x4BA207CF max=55 tags=-
 EN: important amongst my peer group.
-ID: 
+ID: penting di antara teman sebayaku.
 >>> 2-07_SUB.bin #7 id=0x4BA207D0 max=48 tags=-
 EN: A 976? What are you? A girl?
-ID: 
+ID: 976? Kau ini apa? Cewek?
 >>> 2-07_SUB.bin #8 id=0x4BA207D1 max=62 tags=-
 EN: Oh! Here's the kid who won the race!
-ID: 
+ID: Oh! Ini dia anak yang menang balapan!
 >>> 2-07_SUB.bin #9 id=0x4BA2084B max=6 tags=-
 EN: Hey.
-ID: 
+ID: Hei.
 >>> 2-07_SUB.bin #10 id=0x4BA2084C max=52 tags=-
 EN: You came for your trophy, huh?
-ID: 
+ID: Kau datang untuk trofimu, ya?
 >>> 2-07_SUB.bin #11 id=0x4BA2084D max=6 tags=-
 EN: Yep.
-ID: 
+ID: Ya.
 >>> 2-07_SUB.bin #12 id=0x4BA2084E max=40 tags=-
 EN: Here she is. Beautiful.
-ID: 
+ID: Ini dia. Indah.
 >>> 2-07_SUB.bin #13 id=0x4BA2084F max=71 tags=-
 EN: Molded plastic, covered in aluminum wrap,
-ID: 
+ID: Plastik cetakan, dilapisi aluminium,
 >>> 2-07_SUB.bin #14 id=0x4BA20850 max=59 tags=-
 EN: with your name, misspelled, on it.
-ID: 
+ID: dengan namamu, salah eja, di situ.
 >>> 2-07_SUB.bin #15 id=0x4BA20851 max=17 tags=-
 EN: Excellent!
-ID: 
+ID: Luar biasa!
 >>> 2-07_SUB.bin #16 id=0x4BA20852 max=10 tags=-
 EN: Great!
-ID: 
+ID: Bagus!
 >>> 2-07_SUB.bin #17 id=0x4BA20853 max=62 tags=-
 EN: Look at this - a bunch of guys whose
-ID: 
+ID: Lihat ini - sekumpulan orang yang
 >>> 2-07_SUB.bin #18 id=0x4BA20854 max=71 tags=-
 EN: career aspirations are to work in stores.
-ID: 
+ID: cita-cita kariernya bekerja di toko.
 >>> 2-07_SUB.bin #19 id=0x4BA208CE max=53 tags=-
 EN: Fabulous! I love it when people
-ID: 
+ID: Menakjubkan! Aku suka saat orang
 >>> 2-07_SUB.bin #20 id=0x4BA208CF max=43 tags=-
 EN: know their place in life.
-ID: 
+ID: tahu tempatnya dalam hidup.
 >>> 2-07_SUB.bin #21 id=0x4BA208D0 max=69 tags=-
 EN: Well your place in life is in my toilet,
-ID: 
+ID: Yah tempatmu dalam hidup ada di toiletku,
 >>> 2-07_SUB.bin #22 id=0x4BA208D1 max=34 tags=-
 EN: you trust fund turd.
-ID: 
+ID: dasar tahi dana warisan.
 >>> 2-07_SUB.bin #23 id=0x4BA208D2 max=86 tags=-
 EN: Do you even have flushing toilets in your trailer?
-ID: 
+ID: Apa toiletmu di karavan bisa disiram?
 >>> 2-07_SUB.bin #24 id=0x4BA208D3 max=38 tags=-
 EN: I couldn't imagine it.
-ID: 
+ID: Aku tak bisa membayangkannya.
 >>> 2-07_SUB.bin #25 id=0x4BA208D4 max=80 tags=-
 EN: You guys are a bunch of scum bags, aren't you?
-ID: 
+ID: Kalian semua memang sekumpulan sampah, kan?
 >>> 2-07_SUB.bin #26 id=0x4BA208D5 max=53 tags=-
 EN: What you got?  Bring it. C'mon.
-ID: 
+ID: Kau punya apa? Bawa kemari. Ayo.
 >>> 2-07_SUB.bin #27 id=0x4BA208D6 max=59 tags=-
 EN: Nice trophy... here, let me see...
-ID: 
+ID: Trofi bagus... sini, kulihat dulu...
 >>> 2-07_SUB.bin #28 id=0x4BA208D7 max=40 tags=-
 EN: Hey! Give me that back!
-ID: 
+ID: Hei! Kembalikan itu!
 
 >>> 2-08_SUB.bin #0 id=0x64B34D6A max=10 tags=-
 EN: Hello?
-ID: 
+ID: Halo?
 >>> 2-08_SUB.bin #1 id=0x64B34D6B max=57 tags=-
 EN: You, boy, don't just stand there,
-ID: 
+ID: Kau, anak, jangan hanya berdiri di situ,
 >>> 2-08_SUB.bin #2 id=0x64B34D6C max=24 tags=-
 EN: come and help.
-ID: 
+ID: kemari dan bantu.
 >>> 2-08_SUB.bin #3 id=0x64B34D6D max=36 tags=-
 EN: What do you want Sir?
-ID: 
+ID: Ada apa, Pak?
 >>> 2-08_SUB.bin #4 id=0x64B34D6E max=41 tags=-
 EN: Why did you send for me?
-ID: 
+ID: Kenapa Pak memanggilku?
 >>> 2-08_SUB.bin #5 id=0x64B34D6F max=53 tags=-
 EN: I sent for you? Oh, yes, I did.
-ID: 
+ID: Aku memanggilmu? Oh, ya, benar.
 >>> 2-08_SUB.bin #6 id=0x64B34D70 max=41 tags=-
 EN: Look at that plant, boy.
-ID: 
+ID: Lihat tanaman itu, anak.
 >>> 2-08_SUB.bin #7 id=0x64B34D71 max=36 tags=-
 EN: Magnificent isn't it?
-ID: 
+ID: Menakjubkan, bukan?
 >>> 2-08_SUB.bin #8 id=0x64B34D72 max=46 tags=-
 EN: A Crapula Maxima Fortissima
-ID: 
+ID: Crapula Maxima Fortissima
 >>> 2-08_SUB.bin #9 id=0x64B34DEC max=62 tags=-
 EN: - a rare and precious Venus Flytrap.
-ID: 
+ID: - Venus Flytrap yang langka dan berharga.
 >>> 2-08_SUB.bin #10 id=0x64B34DED max=78 tags=-
 EN: Unfortunately, there is a boy at this school,
-ID: 
+ID: Sayangnya, ada seorang murid di sekolah ini,
 >>> 2-08_SUB.bin #11 id=0x64B34DEE max=53 tags=-
 EN: Derby Harrington, who was given
-ID: 
+ID: Derby Harrington, yang diberi
 >>> 2-08_SUB.bin #12 id=0x64B34DEF max=50 tags=-
 EN: such a plant from his father.
-ID: 
+ID: tanaman seperti itu oleh ayahnya.
 >>> 2-08_SUB.bin #13 id=0x64B34DF0 max=50 tags=-
 EN: His father is NOT a nice man.
-ID: 
+ID: Ayahnya BUKAN orang baik.
 >>> 2-08_SUB.bin #14 id=0x64B34DF1 max=41 tags=-
 EN: Derby is NOT a nice boy.
-ID: 
+ID: Derby BUKAN anak baik.
 >>> 2-08_SUB.bin #15 id=0x64B34DF2 max=81 tags=-
 EN: They keep that plant to belittle my collection.
-ID: 
+ID: Mereka memelihara tanaman itu untuk merendahkan koleksiku.
 >>> 2-08_SUB.bin #16 id=0x64B34DF3 max=62 tags=-
 EN: There are two sides to biology, boy.
-ID: 
+ID: Biologi punya dua sisi, anak.
 >>> 2-08_SUB.bin #17 id=0x64B34DF4 max=31 tags=-
 EN: Life... and death.
-ID: 
+ID: Hidup... dan mati.
 >>> 2-08_SUB.bin #18 id=0x64B34DF5 max=40 tags=-
 EN: Do I make myself clear?
-ID: 
+ID: Sudah jelas?
 >>> 2-08_SUB.bin #19 id=0x64B34E6F max=26 tags=-
 EN: Very clear Sir.
-ID: 
+ID: Sangat jelas, Pak.
 >>> 2-08_SUB.bin #20 id=0x64B34E70 max=64 tags=-
 EN: You want me to kill Derby Harrington.
-ID: 
+ID: Pak mau aku membunuh Derby Harrington.
 >>> 2-08_SUB.bin #21 id=0x64B34E71 max=53 tags=-
 EN: Yeah, I'll get right on that...
-ID: 
+ID: Ya, akan kukerjakan...
 >>> 2-08_SUB.bin #22 id=0x64B34E72 max=29 tags=-
 EN: Not the boy, boy!
-ID: 
+ID: Bukan anaknya, anak!
 >>> 2-08_SUB.bin #23 id=0x64B34E73 max=53 tags=-
 EN: The plant, boy! Kill the plant!
-ID: 
+ID: Tanamannya, anak! Bunuh tanamannya!
 >>> 2-08_SUB.bin #24 id=0x64B34E74 max=20 tags=-
 EN: Oh... right.
-ID: 
+ID: Oh... benar.
 
 >>> 2-09B_SUB.bin #0 id=0x0C9F20D5 max=27 tags=-
 EN: You and me, Bif.
-ID: 
+ID: Kau dan aku, Bif.
 >>> 2-09B_SUB.bin #1 id=0x0C9F20D6 max=29 tags=-
 EN: You and me, what?
-ID: 
+ID: Kau dan aku, apa?
 >>> 2-09B_SUB.bin #2 id=0x0C9F20D7 max=62 tags=-
 EN: You and me - the noble art of boxing
-ID: 
+ID: Kau dan aku - seni tinju yang mulia
 >>> 2-09B_SUB.bin #3 id=0x0C9F20D8 max=43 tags=-
 EN: - may the best man win...
-ID: 
+ID: - semoga yang terbaik menang...
 >>> 2-09B_SUB.bin #4 id=0x0C9F20D9 max=66 tags=-
 EN: and then you little trust fund fairies
-ID: 
+ID: dan kemudian kalian peri dana warisan
 >>> 2-09B_SUB.bin #5 id=0x0C9F20DA max=57 tags=-
 EN: will know what life is all about.
-ID: 
+ID: akan tahu apa arti hidup.
 >>> 2-09B_SUB.bin #6 id=0x0C9F20DB max=29 tags=-
 EN: Any time, pauper.
-ID: 
+ID: Kapan saja, orang miskin.
 >>> 2-09B_SUB.bin #7 id=0x0C9F20DC max=73 tags=-
 EN: Of course, the best man always wins... me.
-ID: 
+ID: Tentu, yang terbaik selalu menang... aku.
 >>> 2-09B_SUB.bin #8 id=0x0C9F20DD max=76 tags=-
 EN: Come on. Afterwards, you can clean my shoes.
-ID: 
+ID: Ayo. Nanti kau bisa membersihkan sepatuku.
 
 >>> 2-09_SUB.bin #0 id=0x7DC4930B max=41 tags=-
 EN: So how do I do it, Pete?
-ID: 
+ID: Jadi bagaimana caranya, Pete?
 >>> 2-09_SUB.bin #1 id=0x7DC4930C max=13 tags=-
 EN: Do what?
-ID: 
+ID: Melakukan apa?
 >>> 2-09_SUB.bin #2 id=0x7DC4930D max=64 tags=-
 EN: Beat those rich kids into submission?
-ID: 
+ID: Membuat anak-anak kaya itu takluk?
 >>> 2-09_SUB.bin #3 id=0x7DC4930E max=57 tags=-
 EN: Well, what have you tried so far?
-ID: 
+ID: Yah, apa yang sudah kau coba?
 >>> 2-09_SUB.bin #4 id=0x7DC4930F max=69 tags=-
 EN: Random violence, widespread destruction,
-ID: 
+ID: Kekerasan acak, kehancuran massal,
 >>> 2-09_SUB.bin #5 id=0x7DC49310 max=31 tags=-
 EN: gratuitous sadism.
-ID: 
+ID: sadisme tanpa alasan.
 >>> 2-09_SUB.bin #6 id=0x7DC49311 max=52 tags=-
 EN: No, no that's not gonna work -
-ID: 
+ID: Tidak, tidak, itu tidak akan berhasil -
 >>> 2-09_SUB.bin #7 id=0x7DC49312 max=69 tags=-
 EN: they get all that kind of stuff at home.
-ID: 
+ID: mereka dapat semua itu di rumah.
 >>> 2-09_SUB.bin #8 id=0x7DC49313 max=43 tags=-
 EN: No, what you gotta do is,
-ID: 
+ID: Tidak, yang harus kau lakukan adalah,
 >>> 2-09_SUB.bin #9 id=0x7DC4938D max=62 tags=-
 EN: you gotta beat one of them publicly.
-ID: 
+ID: kau harus kalahkan salah satu dari mereka di depan umum.
 >>> 2-09_SUB.bin #10 id=0x7DC4938E max=41 tags=-
 EN: You got to prove to them
-ID: 
+ID: Kau harus membuktikan pada mereka
 >>> 2-09_SUB.bin #11 id=0x7DC4938F max=62 tags=-
 EN: you're better than their best man...
-ID: 
+ID: kau lebih baik dari yang terbaik mereka...
 >>> 2-09_SUB.bin #12 id=0x7DC49390 max=64 tags=-
 EN: Why don't you box that dumb jerk Bif?
-ID: 
+ID: Kenapa kau tidak tinju Bif si bodoh itu?
 >>> 2-09_SUB.bin #13 id=0x7DC49391 max=55 tags=-
 EN: Not bad, Pete. Not bad at all...
-ID: 
+ID: Tidak buruk, Pete. Tidak buruk sama sekali...
 >>> 2-09_SUB.bin #14 id=0x7DC49392 max=40 tags=-
 EN: Alright, see ya around.
-ID: 
+ID: Baiklah, sampai jumpa.
 >>> 2-09_SUB.bin #15 id=0x7DC49393 max=48 tags=-
 EN: Wait, Jimmy, can I come too?
-ID: 
+ID: Tunggu, Jimmy, boleh aku ikut?
 >>> 2-09_SUB.bin #16 id=0x7DC49394 max=62 tags=-
 EN: You know what, don't worry about it.
-ID: 
+ID: Kau tahu, jangan khawatir soal itu.
 
 >>> 2-0_SUB.bin #0 id=0x1F9EF680 max=52 tags=-
 EN: Well Jimmy, word on the street
-ID: 
+ID: Yah Jimmy, kata orang di jalan
 >>> 2-0_SUB.bin #1 id=0x1F9EF681 max=59 tags=-
 EN: is you're something of a pugilist.
-ID: 
+ID: kau ini semacam petinju.
 >>> 2-0_SUB.bin #2 id=0x1F9EF682 max=69 tags=-
 EN: No Sir, I've never pugilized in my life.
-ID: 
+ID: Bukan, Pak, aku belum pernah bertinju seumur hidup.
 >>> 2-0_SUB.bin #3 id=0x1F9EF683 max=64 tags=-
 EN: Really... and that you've been saying
-ID: 
+ID: Benarkah... dan katanya kau mengatakan
 >>> 2-0_SUB.bin #4 id=0x1F9EF684 max=57 tags=-
 EN: some entertaining things about me
-ID: 
+ID: hal-hal lucu tentang aku
 >>> 2-0_SUB.bin #5 id=0x1F9EF685 max=45 tags=-
 EN: and some barnyard animals!
-ID: 
+ID: dan beberapa hewan ternak!
 >>> 2-0_SUB.bin #6 id=0x1F9EF686 max=38 tags=-
 EN: No, I never said that!
-ID: 
+ID: Tidak, aku tidak pernah bilang begitu!
 >>> 2-0_SUB.bin #7 id=0x1F9EF687 max=59 tags=-
 EN: Well, I listen to things, Hopkins.
-ID: 
+ID: Yah, aku mendengar banyak hal, Hopkins.
 >>> 2-0_SUB.bin #8 id=0x1F9EF688 max=59 tags=-
 EN: You try and stay out of trouble...
-ID: 
+ID: Cobalah jangan mencari masalah...
 >>> 2-0_SUB.bin #9 id=0x1F9EF702 max=73 tags=-
 EN: Now, go see the cook, down in the kitchen,
-ID: 
+ID: Sekarang, temui juru masak, di dapur bawah,
 >>> 2-0_SUB.bin #10 id=0x1F9EF703 max=73 tags=-
 EN: helping her might teach you some humility.
-ID: 
+ID: membantunya mungkin mengajarimu kerendahan hati.
 >>> 2-0_SUB.bin #11 id=0x1F9EF704 max=13 tags=-
 EN: OK, Sir.
-ID: 
+ID: Baik, Pak.
 >>> 2-0_SUB.bin #12 id=0x1F9EF705 max=92 tags=-
 EN: Hey, new kid... you're that guy that beat up Russell.
-ID: 
+ID: Hei, anak baru... kau yang mengalahkan Russell.
 >>> 2-0_SUB.bin #13 id=0x1F9EF706 max=38 tags=-
 EN: So.  What's it to you?
-ID: 
+ID: Jadi. Memangnya kenapa?
 >>> 2-0_SUB.bin #14 id=0x1F9EF707 max=50 tags=-
 EN: Hey, listen, we like to box -
-ID: 
+ID: Hei, dengar, kami suka tinju -
 >>> 2-0_SUB.bin #15 id=0x1F9EF708 max=48 tags=-
 EN: the noble art and all that -
-ID: 
+ID: seni yang mulia dan sebagainya -
 >>> 2-0_SUB.bin #16 id=0x1F9EF709 max=100 tags=-
 EN: why don't you come down by our gym in Old Bullworth Vale -
-ID: 
+ID: kenapa kau tidak datang ke gym kami di Old Bullworth Vale -
 >>> 2-0_SUB.bin #17 id=0x1F9EF70A max=52 tags=-
 EN: we should definitely hang out.
-ID: 
+ID: kita pasti harus nongkrong bersama.
 >>> 2-0_SUB.bin #18 id=0x1F9EF70B max=76 tags=-
 EN: Yeah - I've heard a lot of things about you.
-ID: 
+ID: Ya - aku sudah dengar banyak hal tentangmu.
 >>> 2-0_SUB.bin #19 id=0x1F9EF785 max=26 tags=-
 EN: Yeah, whatever.
-ID: 
+ID: Ya, terserahlah.
 >>> 2-0_SUB.bin #20 id=0x1F9EF786 max=12 tags=-
 EN: O... K.
-ID: 
+ID: O... K.
 
 >>> 2-BB_SUB.bin #0 id=0x44775EAA max=33 tags=-
 EN: Who's the boss now?
-ID: 
+ID: Sekarang siapa bosnya?
 >>> 2-BB_SUB.bin #1 id=0x44775EAB max=48 tags=-
 EN: I can't hear you, rich kids.
-ID: 
+ID: Aku tidak bisa dengar, anak-anak kaya.
 >>> 2-BB_SUB.bin #2 id=0x44775EAC max=74 tags=-
 EN: Who's the boss now, my WASPY little friend?
-ID: 
+ID: Sekarang siapa bosnya, teman kecil WASPY-ku?
 >>> 2-BB_SUB.bin #3 id=0x44775EAD max=34 tags=-
 EN: Answer the question!
-ID: 
+ID: Jawab pertanyaannya!
 >>> 2-BB_SUB.bin #4 id=0x44775EAE max=13 tags=-
 EN: You are.
-ID: 
+ID: Kau.
 >>> 2-BB_SUB.bin #5 id=0x44775EAF max=12 tags=-
 EN: Louder!
-ID: 
+ID: Lebih keras!
 >>> 2-BB_SUB.bin #6 id=0x44775EB0 max=13 tags=-
 EN: You are.
-ID: 
+ID: Kau.
 >>> 2-BB_SUB.bin #7 id=0x44775EB1 max=43 tags=-
 EN: Good... that's right, me.
-ID: 
+ID: Bagus... benar, aku.
 >>> 2-BB_SUB.bin #8 id=0x44775EB2 max=59 tags=-
 EN: Now you girls, learn to play nice.
-ID: 
+ID: Sekarang kalian para cewek, belajarlah bersikap manis.
 >>> 2-BB_SUB.bin #9 id=0x44775F2C max=26 tags=-
 EN: You understand?
-ID: 
+ID: Kau mengerti?
 
 >>> 2-B_SUB.bin #0 id=0x62D5DBD2 max=38 tags=-
 EN: Who's the baddest? Me!
-ID: 
+ID: Siapa yang paling jahat? Aku!
 >>> 2-B_SUB.bin #1 id=0x62D5DBD3 max=40 tags=-
 EN: Who's the toughest? Me!
-ID: 
+ID: Siapa yang paling tangguh? Aku!
 >>> 2-B_SUB.bin #2 id=0x62D5DBD4 max=31 tags=-
 EN: Who's the man? Me!
-ID: 
+ID: Siapa jantannya? Aku!
 >>> 2-B_SUB.bin #3 id=0x62D5DBD5 max=50 tags=-
 EN: Me, losers. Me! The champion!
-ID: 
+ID: Aku, para pecundang. Aku! Sang juara!
 >>> 2-B_SUB.bin #4 id=0x62D5DBD6 max=90 tags=-
 EN: Number One. I killed the best, I will beat the rest!
-ID: 
+ID: Nomor Satu. Aku mengalahkan yang terbaik, aku akan mengalahkan sisanya!
 >>> 2-B_SUB.bin #5 id=0x62D5DBD7 max=38 tags=-
 EN: What have we got here?
-ID: 
+ID: Apa yang kita punya di sini?
 >>> 2-B_SUB.bin #6 id=0x62D5DBD8 max=53 tags=-
 EN: That poor kid just beat up Bif.
-ID: 
+ID: Anak malang itu baru saja menghajar Bif.
 >>> 2-B_SUB.bin #7 id=0x62D5DBD9 max=38 tags=-
 EN: He's our new champion.
-ID: 
+ID: Dia juara baru kita.
 >>> 2-B_SUB.bin #8 id=0x62D5DBDA max=8 tags=-
 EN: What?
-ID: 
+ID: Apa?
 >>> 2-B_SUB.bin #9 id=0x62D5DC54 max=38 tags=-
 EN: He's the new champion.
-ID: 
+ID: Dia juara baru.
 >>> 2-B_SUB.bin #10 id=0x62D5DC55 max=50 tags=-
 EN: You disgust me. It takes more
-ID: 
+ID: Kau menjijikkan. Butuh lebih dari
 >>> 2-B_SUB.bin #11 id=0x62D5DC56 max=59 tags=-
 EN: than victory to become a champion.
-ID: 
+ID: kemenangan untuk jadi juara.
 >>> 2-B_SUB.bin #12 id=0x62D5DC57 max=55 tags=-
 EN: It takes breeding, and nepotism,
-ID: 
+ID: Butuh keturunan baik, dan nepotisme,
 >>> 2-B_SUB.bin #13 id=0x62D5DC58 max=59 tags=-
 EN: and snobbery. You filthy democrat.
-ID: 
+ID: dan kesombongan. Dasar demokrat kotor.
 >>> 2-B_SUB.bin #14 id=0x62D5DC59 max=83 tags=-
 EN: Gentlemen, are we going to let some gutter-snipe
-ID: 
+ID: Tuan-tuan, apakah kita akan membiarkan orang jalanan
 >>> 2-B_SUB.bin #15 id=0x62D5DC5A max=62 tags=-
 EN: come in and beat up our friend, Bif?
-ID: 
+ID: datang dan menghajar teman kita, Bif?
 >>> 2-B_SUB.bin #16 id=0x62D5DC5B max=5 tags=-
 EN: NO!
-ID: 
+ID: TIDAK!
 >>> 2-B_SUB.bin #17 id=0x62D5DC5C max=50 tags=-
 EN: Then what are we going to do?
-ID: 
+ID: Lalu apa yang akan kita lakukan?
 >>> 2-B_SUB.bin #18 id=0x62D5DC5D max=48 tags=-
 EN: Beat him back to the ghetto!
-ID: 
+ID: Hajar dia balik ke ghetto!
 >>> 2-B_SUB.bin #19 id=0x62D5DCD7 max=8 tags=-
 EN: Yeah!
-ID: 
+ID: Ya!
 
 >>> 2-G2_SUB.bin #0 id=0x56942B89 max=80 tags=-
 EN: So this is how you treat a girl? Well, not me!
-ID: 
+ID: Jadi begini caramu memperlakukan gadis? Yah, bukan aku!
 >>> 2-G2_SUB.bin #1 id=0x56942B8A max=46 tags=-
 EN: What are you talking about?
-ID: 
+ID: Apa maksudmu?
 >>> 2-G2_SUB.bin #2 id=0x56942B8B max=80 tags=-
 EN: We had a date, and you are three minutes late.
-ID: 
+ID: Kita ada kencan, dan kau terlambat tiga menit.
 >>> 2-G2_SUB.bin #3 id=0x56942B8C max=22 tags=-
 EN: No we didn't.
-ID: 
+ID: Tidak, tidak ada.
 >>> 2-G2_SUB.bin #4 id=0x56942B8D max=20 tags=-
 EN: Yes, we did.
-ID: 
+ID: Ya, ada.
 >>> 2-G2_SUB.bin #5 id=0x56942B8E max=52 tags=-
 EN: No, we really didn't, but look
-ID: 
+ID: Tidak, benar-benar tidak, tapi lihat
 >>> 2-G2_SUB.bin #6 id=0x56942B8F max=69 tags=-
 EN: I remembered how much you liked flowers.
-ID: 
+ID: aku ingat betapa kau suka bunga.
 >>> 2-G2_SUB.bin #7 id=0x56942B90 max=43 tags=-
 EN: Oh damn. That wasn't you.
-ID: 
+ID: Oh sial. Itu bukan kau.
 >>> 2-G2_SUB.bin #8 id=0x56942B91 max=55 tags=-
 EN: That was Derby. Well, he's late.
-ID: 
+ID: Itu Derby. Yah, dia terlambat.
 >>> 2-G2_SUB.bin #9 id=0x56942C0B max=66 tags=-
 EN: I cannot believe he's done this to me.
-ID: 
+ID: Aku tak percaya dia melakukan ini padaku.
 >>> 2-G2_SUB.bin #10 id=0x56942C0C max=57 tags=-
 EN: Oh, and those are so beautiful...
-ID: 
+ID: Oh, dan bunga itu indah sekali...
 >>> 2-G2_SUB.bin #11 id=0x56942C0D max=83 tags=-
 EN: Three minutes. What does he think I am? A tramp?
-ID: 
+ID: Tiga menit. Dia pikir aku ini apa? Perempuan murahan?
 >>> 2-G2_SUB.bin #12 id=0x56942C0E max=64 tags=-
 EN: I hope something important happened -
-ID: 
+ID: Kuharap ada hal penting yang terjadi -
 >>> 2-G2_SUB.bin #13 id=0x56942C0F max=93 tags=-
 EN: like he's dead... because otherwise there's no excuse.
-ID: 
+ID: seperti dia mati... karena kalau tidak, tidak ada alasan.
 >>> 2-G2_SUB.bin #14 id=0x56942C10 max=64 tags=-
 EN: Did you say you're waiting for Derby?
-ID: 
+ID: Kau bilang kau menunggu Derby?
 >>> 2-G2_SUB.bin #15 id=0x56942C11 max=83 tags=-
 EN: Yes. I don't really like him, but he's my cousin
-ID: 
+ID: Ya. Aku tidak terlalu suka dia, tapi dia sepupuku
 >>> 2-G2_SUB.bin #16 id=0x56942C12 max=67 tags=-
 EN: and our family wants us to get married,
-ID: 
+ID: dan keluarga kami ingin kami menikah,
 >>> 2-G2_SUB.bin #17 id=0x56942C13 max=53 tags=-
 EN: you know keep up the tradition.
-ID: 
+ID: kau tahu, menjaga tradisi.
 >>> 2-G2_SUB.bin #18 id=0x56942C14 max=43 tags=-
 EN: Wait - marry your cousin?
-ID: 
+ID: Tunggu - menikah dengan sepupumu?
 >>> 2-G2_SUB.bin #19 id=0x56942C8E max=67 tags=-
 EN: You know, it used be brother and sister
-ID: 
+ID: Kau tahu, dulu itu kakak dan adik
 >>> 2-G2_SUB.bin #20 id=0x56942C8F max=45 tags=-
 EN: until it was made illegal.
-ID: 
+ID: sampai dijadikan ilegal.
 >>> 2-G2_SUB.bin #21 id=0x56942C90 max=41 tags=-
 EN: My aunt has four thumbs.
-ID: 
+ID: Bibiku punya empat jempol.
 >>> 2-G2_SUB.bin #22 id=0x56942C91 max=15 tags=-
 EN: Really...
-ID: 
+ID: Benarkah...
 >>> 2-G2_SUB.bin #23 id=0x56942C92 max=62 tags=-
 EN: Yeah well, I'm not marrying him now.
-ID: 
+ID: Ya, tapi aku tidak akan menikahinya sekarang.
 >>> 2-G2_SUB.bin #24 id=0x56942C93 max=33 tags=-
 EN: He's humiliated me.
-ID: 
+ID: Dia mempermalukanku.
 >>> 2-G2_SUB.bin #25 id=0x56942C94 max=73 tags=-
 EN: So uh... what do you say you and I go out,
-ID: 
+ID: Jadi uh... bagaimana kalau kau dan aku kencan,
 >>> 2-G2_SUB.bin #26 id=0x56942C95 max=59 tags=-
 EN: and leave Derby to another cousin?
-ID: 
+ID: dan biarkan Derby untuk sepupu lain?
 >>> 2-G2_SUB.bin #27 id=0x56942C96 max=95 tags=-
 EN: Great! You know, I'll meet you at the Carnival tonight.
-ID: 
+ID: Bagus! Kau tahu, aku akan menemuimu di Karnaval nanti malam.
 >>> 2-G2_SUB.bin #28 id=0x56942C97 max=67 tags=-
 EN: Jimmy, I'm really starting to like you.
-ID: 
+ID: Jimmy, aku benar-benar mulai menyukaimu.
 
 >>> 2-S02_SUB.bin #0 id=0x180F9065 max=22 tags=-
 EN: Aaah Hopkins.
-ID: 
+ID: Aaah Hopkins.
 >>> 2-S02_SUB.bin #1 id=0x180F9066 max=50 tags=-
 EN: Fare thee well, young squire?
-ID: 
+ID: Apa kabar, pemuda?
 >>> 2-S02_SUB.bin #2 id=0x180F9067 max=6 tags=-
 EN: Huh?
-ID: 
+ID: Hah?
 >>> 2-S02_SUB.bin #3 id=0x180F9068 max=40 tags=-
 EN: How are you, young man?
-ID: 
+ID: Bagaimana kabarmu, anak muda?
 >>> 2-S02_SUB.bin #4 id=0x180F9069 max=46 tags=-
 EN: Can I offer you a highball?
-ID: 
+ID: Boleh kutawarkan minuman keras?
 >>> 2-S02_SUB.bin #5 id=0x180F906A max=19 tags=-
 EN: Yeah, sure.
-ID: 
+ID: Ya, tentu.
 >>> 2-S02_SUB.bin #6 id=0x180F906B max=66 tags=-
 EN: Actually, maybe you're a little young.
-ID: 
+ID: Sebenarnya, mungkin kau masih terlalu muda.
 >>> 2-S02_SUB.bin #7 id=0x180F906C max=60 tags=-
 EN: Better keep this out of harm's way.
-ID: 
+ID: Sebaiknya kujauhkan ini dari bahaya.
 >>> 2-S02_SUB.bin #8 id=0x180F906D max=52 tags=-
 EN: Are you gonna be alright, Sir?
-ID: 
+ID: Kau akan baik-baik saja, Pak?
 >>> 2-S02_SUB.bin #9 id=0x180F90E7 max=55 tags=-
 EN: It's that pompous ass, Hattrick.
-ID: 
+ID: Itu si sombong Hattrick.
 >>> 2-S02_SUB.bin #10 id=0x180F90E8 max=81 tags=-
 EN: He's bad-mouthing me all around the staff room.
-ID: 
+ID: Dia menjelek-jelekkanku di seluruh ruang guru.
 >>> 2-S02_SUB.bin #11 id=0x180F90E9 max=6 tags=-
 EN: Why?
-ID: 
+ID: Kenapa?
 >>> 2-S02_SUB.bin #12 id=0x180F90EA max=48 tags=-
 EN: He keeps calling me a drunk,
-ID: 
+ID: Dia terus menyebutku pemabuk,
 >>> 2-S02_SUB.bin #13 id=0x180F90EB max=50 tags=-
 EN: says that I am irresponsible,
-ID: 
+ID: bilang aku tidak bertanggung jawab,
 >>> 2-S02_SUB.bin #14 id=0x180F90EC max=48 tags=-
 EN: he's trying to get me fired.
-ID: 
+ID: dia berusaha membuatku dipecat.
 >>> 2-S02_SUB.bin #15 id=0x180F90ED max=74 tags=-
 EN: He's trying to turn Ms. Philips against me.
-ID: 
+ID: Dia berusaha membalikkan Nona Philips melawanku.
 >>> 2-S02_SUB.bin #16 id=0x180F90EE max=73 tags=-
 EN: Well Sir, when people say bad things about
-ID: 
+ID: Yah Pak, saat orang bicara buruk tentang
 >>> 2-S02_SUB.bin #17 id=0x180F90EF max=66 tags=-
 EN: what I do, I like to prove them wrong.
-ID: 
+ID: apa yang kulakukan, aku suka membuktikan mereka salah.
 >>> 2-S02_SUB.bin #18 id=0x180F90F0 max=20 tags=-
 EN: Really? How?
-ID: 
+ID: Benarkah? Bagaimana?
 >>> 2-S02_SUB.bin #19 id=0x180F916A max=64 tags=-
 EN: By showing a nobler side of yourself?
-ID: 
+ID: Dengan menunjukkan sisi dirimu yang lebih mulia?
 >>> 2-S02_SUB.bin #20 id=0x180F916B max=27 tags=-
 EN: Rising above it?
-ID: 
+ID: Mengabaikannya saja?
 >>> 2-S02_SUB.bin #21 id=0x180F916C max=27 tags=-
 EN: No, not exactly.
-ID: 
+ID: Tidak, tidak juga.
 >>> 2-S02_SUB.bin #22 id=0x180F916D max=85 tags=-
 EN: I like to show that they massively underestimated
-ID: 
+ID: Aku suka menunjukkan bahwa mereka sangat meremehkan
 >>> 2-S02_SUB.bin #23 id=0x180F916E max=64 tags=-
 EN: the force that they were dealing with
-ID: 
+ID: kekuatan yang mereka hadapi
 >>> 2-S02_SUB.bin #24 id=0x180F916F max=93 tags=-
 EN: and then really give them something to complain about.
-ID: 
+ID: lalu benar-benar memberi mereka alasan untuk mengeluh.
 >>> 2-S02_SUB.bin #25 id=0x180F9170 max=74 tags=-
 EN: Aaah, the treacherous Machiavel. I love it!
-ID: 
+ID: Aaah, Machiavel yang licik. Aku suka!
 >>> 2-S02_SUB.bin #26 id=0x180F9171 max=24 tags=-
 EN: Good.  Me too.
-ID: 
+ID: Bagus.  Aku juga.
 
 >>> 2-S04_SUB.bin #0 id=0x4A321BA7 max=41 tags=-
 EN: Bunch of thieving jerks!
-ID: 
+ID: Sekumpulan pencuri brengsek!
 >>> 2-S04_SUB.bin #1 id=0x4A321BA8 max=31 tags=-
 EN: What's up, Melvin?
-ID: 
+ID: Ada apa, Melvin?
 >>> 2-S04_SUB.bin #2 id=0x4A321BA9 max=26 tags=-
 EN: Ahh, greetings.
-ID: 
+ID: Ahh, salam.
 >>> 2-S04_SUB.bin #3 id=0x4A321BAA max=48 tags=-
 EN: Jimmy! Listen, some ruffians
-ID: 
+ID: Jimmy! Dengar, beberapa preman
 >>> 2-S04_SUB.bin #4 id=0x4A321BAB max=55 tags=-
 EN: took it upon themselves to steal
-ID: 
+ID: tega mencuri
 >>> 2-S04_SUB.bin #5 id=0x4A321BAC max=69 tags=-
 EN: my Grottos and Gremlins character sheets
-ID: 
+ID: lembar karakter Grottos and Gremlins-ku
 >>> 2-S04_SUB.bin #6 id=0x4A321BAD max=38 tags=-
 EN: and won't return them.
-ID: 
+ID: dan tidak mau mengembalikannya.
 >>> 2-S04_SUB.bin #7 id=0x4A321BAE max=38 tags=-
 EN: We're playing tonight.
-ID: 
+ID: Kami main nanti malam.
 >>> 2-S04_SUB.bin #8 id=0x4A321BAF max=57 tags=-
 EN: The whole situation is untenable.
-ID: 
+ID: Seluruh situasi ini tidak bisa ditoleransi.
 >>> 2-S04_SUB.bin #9 id=0x4A321C29 max=67 tags=-
 EN: Grottos and Gremlins? Boy, you are sad.
-ID: 
+ID: Grottos and Gremlins? Kau ini menyedihkan.
 >>> 2-S04_SUB.bin #10 id=0x4A321C2A max=34 tags=-
 EN: Sad? I'm distraught.
-ID: 
+ID: Menyedihkan? Aku putus asa.
 >>> 2-S04_SUB.bin #11 id=0x4A321C2B max=90 tags=-
 EN: Role-playing is the high point of human achievement.
-ID: 
+ID: Bermain peran adalah puncak pencapaian manusia.
 >>> 2-S04_SUB.bin #12 id=0x4A321C2C max=67 tags=-
 EN: In fact, upon reflection, I am prepared
-ID: 
+ID: Bahkan, setelah kupikirkan, aku siap
 >>> 2-S04_SUB.bin #13 id=0x4A321C2D max=74 tags=-
 EN: to offer a bag of groats to the fair knight
-ID: 
+ID: menawarkan sekantong uang receh pada ksatria adil
 >>> 2-S04_SUB.bin #14 id=0x4A321C2E max=74 tags=-
 EN: whomsoever recovers these precious screeds.
-ID: 
+ID: siapa pun yang mengembalikan tulisan berharga ini.
 >>> 2-S04_SUB.bin #15 id=0x4A321C2F max=41 tags=-
 EN: Do you accept the quest?
-ID: 
+ID: Kau menerima tugas ini?
 >>> 2-S04_SUB.bin #16 id=0x4A321C30 max=15 tags=-
 EN: How much?
-ID: 
+ID: Berapa?
 >>> 2-S04_SUB.bin #17 id=0x4A321C31 max=22 tags=-
 EN: Ten groats...
-ID: 
+ID: Sepuluh receh...
 >>> 2-S04_SUB.bin #18 id=0x4A321C32 max=8 tags=-
 EN: What?
-ID: 
+ID: Apa?
 >>> 2-S04_SUB.bin #19 id=0x4A321CAC max=33 tags=-
 EN: I mean ten bucks...
-ID: 
+ID: Maksudku sepuluh dolar...
 >>> 2-S04_SUB.bin #20 id=0x4A321CAD max=20 tags=-
 EN: Wait here...
-ID: 
+ID: Tunggu di sini...
 >>> 2-S04_SUB.bin #21 id=0x4A321CAE max=71 tags=-
 EN: And you can have your pick of my wenches!
-ID: 
+ID: Dan kau boleh pilih salah satu pelayanku!
 >>> 2-S04_SUB.bin #22 id=0x4A321CAF max=10 tags=-
 EN: Great.
-ID: 
+ID: Bagus.
 
 >>> 2-S05B_SUB.bin #0 id=0x7C82AA0C max=46 tags=-
 EN: Hey Edna, I got your stuff!
-ID: 
+ID: Hei Edna, barangmu sudah kubawa!
 >>> 2-S05B_SUB.bin #1 id=0x7C82AA0D max=71 tags=-
 EN: Hey, Edna, you old bat, I got your stuff.
-ID: 
+ID: Hei, Edna, kau kelelawar tua, barangmu sudah kubawa.
 >>> 2-S05B_SUB.bin #2 id=0x7C82AA0E max=24 tags=-
 EN: How do I look?
-ID: 
+ID: Bagaimana penampilanku?
 >>> 2-S05B_SUB.bin #3 id=0x7C82AA0F max=97 tags=-
 EN: Fantastic. If I was 50 years older, I'd date you myself.
-ID: 
+ID: Menakjubkan. Kalau aku 50 tahun lebih tua, aku akan mengajakmu kencan.
 >>> 2-S05B_SUB.bin #4 id=0x7C82AA10 max=62 tags=-
 EN: Ah, thanks kid. Where's the perfume?
-ID: 
+ID: Ah, terima kasih, nak. Parfumnya mana?
 >>> 2-S05B_SUB.bin #5 id=0x7C82AA11 max=19 tags=-
 EN: Right here.
-ID: 
+ID: Di sini.
 >>> 2-S05B_SUB.bin #6 id=0x7C82AA12 max=38 tags=-
 EN: Thanks. I needed that.
-ID: 
+ID: Terima kasih. Aku butuh itu.
 >>> 2-S05B_SUB.bin #7 id=0x7C82AA13 max=53 tags=-
 EN: I get so nervous before a date.
-ID: 
+ID: Aku sangat gugup sebelum kencan.
 >>> 2-S05B_SUB.bin #8 id=0x7C82AA14 max=46 tags=-
 EN: Yeah, well, good luck Edna.
-ID: 
+ID: Ya, yah, semoga berhasil, Edna.
 >>> 2-S05B_SUB.bin #9 id=0x7C82AA8E max=78 tags=-
 EN: Hey kid, wait... I need you to do me a favor.
-ID: 
+ID: Hei nak, tunggu... aku butuh kau melakukan sesuatu untukku.
 >>> 2-S05B_SUB.bin #10 id=0x7C82AA8F max=20 tags=-
 EN: Another one?
-ID: 
+ID: Lagi?
 >>> 2-S05B_SUB.bin #11 id=0x7C82AA90 max=8 tags=-
 EN: Yeah.
-ID: 
+ID: Ya.
 >>> 2-S05B_SUB.bin #12 id=0x7C82AA91 max=34 tags=-
 EN: What's in it for me?
-ID: 
+ID: Apa untungnya bagiku?
 >>> 2-S05B_SUB.bin #13 id=0x7C82AA92 max=45 tags=-
 EN: I won't spit in your food.
-ID: 
+ID: Aku tidak akan meludahi makananmu.
 >>> 2-S05B_SUB.bin #14 id=0x7C82AA93 max=78 tags=-
 EN: Will you spit in Mr. Hattrick's if I say yes?
-ID: 
+ID: Kau akan meludahi makanan Pak Hattrick kalau aku bilang ya?
 >>> 2-S05B_SUB.bin #15 id=0x7C82AA94 max=73 tags=-
 EN: Hah, for you kid, I'll do worse than spit.
-ID: 
+ID: Hah, untukmu nak, aku akan lakukan lebih buruk dari meludah.
 >>> 2-S05B_SUB.bin #16 id=0x7C82AA95 max=40 tags=-
 EN: OK... What do you want?
-ID: 
+ID: Oke... Kau mau apa?
 >>> 2-S05B_SUB.bin #17 id=0x7C82AA96 max=76 tags=-
 EN: I wanna go on a nice... date with Dr. Watts.
-ID: 
+ID: Aku mau kencan... yang menyenangkan dengan Dokter Watts.
 >>> 2-S05B_SUB.bin #18 id=0x7C82AA97 max=36 tags=-
 EN: So go then. Have fun.
-ID: 
+ID: Ya, pergilah. Bersenang-senanglah.
 >>> 2-S05B_SUB.bin #19 id=0x7C82AB11 max=74 tags=-
 EN: Yeah, well you know what you kids are like.
-ID: 
+ID: Ya, kau tahu seperti apa anak-anak kalian.
 >>> 2-S05B_SUB.bin #20 id=0x7C82AB12 max=69 tags=-
 EN: You see a beautiful couple out on a date
-ID: 
+ID: Kalian melihat pasangan cantik sedang kencan
 >>> 2-S05B_SUB.bin #21 id=0x7C82AB13 max=74 tags=-
 EN: and you're bound to do anything to ruin it.
-ID: 
+ID: dan kalian pasti melakukan apa saja untuk merusaknya.
 >>> 2-S05B_SUB.bin #22 id=0x7C82AB14 max=27 tags=-
 EN: You got a point.
-ID: 
+ID: Kau ada benarnya.
 >>> 2-S05B_SUB.bin #23 id=0x7C82AB15 max=20 tags=-
 EN: So listen...
-ID: 
+ID: Jadi dengar...
 >>> 2-S05B_SUB.bin #24 id=0x7C82AB16 max=52 tags=-
 EN: I need you to watch out for me
-ID: 
+ID: Aku butuh kau menjagaku
 >>> 2-S05B_SUB.bin #25 id=0x7C82AB17 max=62 tags=-
 EN: and keep those disgusting kids away.
-ID: 
+ID: dan menjauhkan anak-anak menjijikkan itu.
 
 >>> 2-S05C_SUB.bin #0 id=0x1593EFAD max=53 tags=-
 EN: Oh no - the visions are back...
-ID: 
+ID: Oh tidak - halusinasinya kembali...
 >>> 2-S05C_SUB.bin #1 id=0x1593EFAE max=41 tags=-
 EN: get back - foul fiend...
-ID: 
+ID: minggir - setan busuk...
 >>> 2-S05C_SUB.bin #2 id=0x1593EFAF max=45 tags=-
 EN: Uhhh... come on gorgeous -
-ID: 
+ID: Uhhh... ayolah, cantik -
 >>> 2-S05C_SUB.bin #3 id=0x1593EFB0 max=99 tags=-
 EN: it's about time I show you what I know about chemistry...
-ID: 
+ID: sudah waktunya kutunjukkan apa yang kutahu tentang kimia...
 >>> 2-S05C_SUB.bin #4 id=0x1593EFB1 max=36 tags=-
 EN: and a little biology!
-ID: 
+ID: dan sedikit biologi!
 
 >>> 2-S05_SUB.bin #0 id=0x63436148 max=46 tags=-
 EN: Oh, hey kid, how do I look?
-ID: 
+ID: Oh, hei nak, bagaimana penampilanku?
 >>> 2-S05_SUB.bin #1 id=0x63436149 max=60 tags=-
 EN: Errr, great... who's the lucky guy?
-ID: 
+ID: Err, hebat... siapa pria yang beruntung?
 >>> 2-S05_SUB.bin #2 id=0x6343614A max=17 tags=-
 EN: Dr. Watts.
-ID: 
+ID: Dokter Watts.
 >>> 2-S05_SUB.bin #3 id=0x6343614B max=38 tags=-
 EN: The chemistry teacher?
-ID: 
+ID: Guru kimia?
 >>> 2-S05_SUB.bin #4 id=0x6343614C max=81 tags=-
 EN: Uh huh. I don't know what it is about that guy,
-ID: 
+ID: Uh huh. Aku tak tahu apa yang istimewa dari pria itu,
 >>> 2-S05_SUB.bin #5 id=0x6343614D max=76 tags=-
 EN: but every time I get a look at his bald head
-ID: 
+ID: tapi setiap kali kulihat kepalanya yang botak
 >>> 2-S05_SUB.bin #6 id=0x6343614E max=64 tags=-
 EN: and manic eyes I go all gooey inside.
-ID: 
+ID: dan matanya yang gila, hatiku meleleh.
 >>> 2-S05_SUB.bin #7 id=0x6343614F max=64 tags=-
 EN: OK that's enough information, thanks.
-ID: 
+ID: Oke cukup informasinya, terima kasih.
 >>> 2-S05_SUB.bin #8 id=0x63436150 max=57 tags=-
 EN: Yeah... it's true, love is blind.
-ID: 
+ID: Ya... benar, cinta itu buta.
 >>> 2-S05_SUB.bin #9 id=0x634361CA max=26 tags=-
 EN: I sure hope so.
-ID: 
+ID: Kuharap begitu.
 >>> 2-S05_SUB.bin #10 id=0x634361CB max=64 tags=-
 EN: Hey kid, I need you to do me a favor.
-ID: 
+ID: Hei nak, aku butuh kau melakukan sesuatu untukku.
 >>> 2-S05_SUB.bin #11 id=0x634361CC max=59 tags=-
 EN: Dr. Watts doesn't actually realize
-ID: 
+ID: Dokter Watts sebenarnya belum sadar
 >>> 2-S05_SUB.bin #12 id=0x634361CD max=53 tags=-
 EN: that we're going on a date yet,
-ID: 
+ID: kalau kami akan kencan,
 >>> 2-S05_SUB.bin #13 id=0x634361CE max=62 tags=-
 EN: but we are, and I need to get ready.
-ID: 
+ID: tapi kami akan, dan aku perlu bersiap.
 >>> 2-S05_SUB.bin #14 id=0x634361CF max=67 tags=-
 EN: So, can you get me Ms. Philips' perfume
-ID: 
+ID: Jadi, bisa kau ambilkan parfum Nona Philips
 >>> 2-S05_SUB.bin #15 id=0x634361D0 max=88 tags=-
 EN: from the staff room? You know where that is, right?
-ID: 
+ID: dari ruang guru? Kau tahu tempatnya, kan?
 >>> 2-S05_SUB.bin #16 id=0x634361D1 max=60 tags=-
 EN: Oh, and I almost forgot, some candy
-ID: 
+ID: Oh, dan hampir lupa, beberapa permen
 >>> 2-S05_SUB.bin #17 id=0x634361D2 max=36 tags=-
 EN: and some sedatives...
-ID: 
+ID: dan obat penenang...
 >>> 2-S05_SUB.bin #18 id=0x634361D3 max=64 tags=-
 EN: and for the sedatives, don't buy 'em.
-ID: 
+ID: dan untuk obat penenangnya, jangan beli.
 >>> 2-S05_SUB.bin #19 id=0x6343624D max=53 tags=-
 EN: Just look for 'em in the trash!
-ID: 
+ID: Cari saja di tempat sampah!
 >>> 2-S05_SUB.bin #20 id=0x6343624E max=31 tags=-
 EN: OK. I can do that.
-ID: 
+ID: Oke. Bisa kukerjakan.
 >>> 2-S05_SUB.bin #21 id=0x6343624F max=38 tags=-
 EN: Good. Ahhhh, gorgeous!
-ID: 
+ID: Bagus. Ahhhh, menakjubkan!
 
 >>> 2-S06_SUB.bin #0 id=0x7C54A6E9 max=22 tags=-
 EN: Evening, Sir!
-ID: 
+ID: Malam, Pak!
 >>> 2-S06_SUB.bin #1 id=0x7C54A6EA max=71 tags=-
 EN: You, boy, what do you think you're doing?
-ID: 
+ID: Kau, anak, kau pikir sedang apa?
 >>> 2-S06_SUB.bin #2 id=0x7C54A6EB max=41 tags=-
 EN: Nothing. What about you?
-ID: 
+ID: Tidak apa-apa. Kau sendiri bagaimana?
 >>> 2-S06_SUB.bin #3 id=0x7C54A6EC max=53 tags=-
 EN: Well, err, I umm... ahh... umm,
-ID: 
+ID: Yah, err, aku umm... ahh... umm,
 >>> 2-S06_SUB.bin #4 id=0x7C54A6ED max=50 tags=-
 EN: I'm looking for naughty boys,
-ID: 
+ID: aku mencari anak-anak nakal,
 >>> 2-S06_SUB.bin #5 id=0x7C54A6EE max=60 tags=-
 EN: I mean I'm looking for naughty boys
-ID: 
+ID: maksudku aku mencari anak-anak nakal
 >>> 2-S06_SUB.bin #6 id=0x7C54A6EF max=46 tags=-
 EN: in the wrong parts of town.
-ID: 
+ID: di bagian kota yang salah.
 >>> 2-S06_SUB.bin #7 id=0x7C54A6F0 max=83 tags=-
 EN: What I mean Hopkins, is that I am glad to report
-ID: 
+ID: Maksudku Hopkins, aku senang melaporkan
 >>> 2-S06_SUB.bin #8 id=0x7C54A6F1 max=52 tags=-
 EN: that in that disgusting store,
-ID: 
+ID: bahwa di toko menjijikkan itu,
 >>> 2-S06_SUB.bin #9 id=0x7C54A76B max=69 tags=-
 EN: I did not find one naughty boy. Not one!
-ID: 
+ID: aku tidak menemukan satu pun anak nakal. Tidak satu pun!
 >>> 2-S06_SUB.bin #10 id=0x7C54A76C max=74 tags=-
 EN: Well that's good Sir 'cause filth like that
-ID: 
+ID: Yah itu bagus, Pak, karena hal kotor seperti itu
 >>> 2-S06_SUB.bin #11 id=0x7C54A76D max=59 tags=-
 EN: can really rot a young man's mind.
-ID: 
+ID: benar-benar bisa merusak pikiran anak muda.
 >>> 2-S06_SUB.bin #12 id=0x7C54A76E max=71 tags=-
 EN: Exactly, that's why I got this research -
-ID: 
+ID: Tepat sekali, itu sebabnya aku membawa riset ini -
 >>> 2-S06_SUB.bin #13 id=0x7C54A76F max=41 tags=-
 EN: to check on the dangers!
-ID: 
+ID: untuk memeriksa bahayanya!
 >>> 2-S06_SUB.bin #14 id=0x7C54A770 max=99 tags=-
 EN: It's good to see a teacher so dedicated to his work, Sir.
-ID: 
+ID: Senang melihat guru yang begitu berdedikasi pada pekerjaannya, Pak.
 >>> 2-S06_SUB.bin #15 id=0x7C54A771 max=20 tags=-
 EN: Thank you...
-ID: 
+ID: Terima kasih...
 >>> 2-S06_SUB.bin #16 id=0x7C54A772 max=19 tags=-
 EN: No problem.
-ID: 
+ID: Tidak masalah.
 >>> 2-S06_SUB.bin #17 id=0x7C54A773 max=45 tags=-
 EN: but I'll tell ya, Hopkins,
-ID: 
+ID: tapi kubilang ya, Hopkins,
 >>> 2-S06_SUB.bin #18 id=0x7C54A774 max=66 tags=-
 EN: I'm quite worn-out with all this work.
-ID: 
+ID: aku cukup lelah dengan semua pekerjaan ini.
 >>> 2-S06_SUB.bin #19 id=0x7C54A7EE max=69 tags=-
 EN: I don't suppose you could do me a favor?
-ID: 
+ID: Kau tidak keberatan membantuku, kan?
 >>> 2-S06_SUB.bin #20 id=0x7C54A7EF max=8 tags=-
 EN: What?
-ID: 
+ID: Apa?
 >>> 2-S06_SUB.bin #21 id=0x7C54A7F0 max=52 tags=-
 EN: Well, ahh how do I put this...
-ID: 
+ID: Yah, ahh bagaimana kukatakan ini...
 >>> 2-S06_SUB.bin #22 id=0x7C54A7F1 max=66 tags=-
 EN: I'm in charge of the laundry this week
-ID: 
+ID: Minggu ini aku yang mengurus cucian
 >>> 2-S06_SUB.bin #23 id=0x7C54A7F2 max=73 tags=-
 EN: but I got so carried away with my research
-ID: 
+ID: tapi aku terlalu terbawa risetku
 >>> 2-S06_SUB.bin #24 id=0x7C54A7F3 max=85 tags=-
 EN: that I forgot to collect it all at the same time.
-ID: 
+ID: sampai lupa mengumpulkannya sekaligus.
 >>> 2-S06_SUB.bin #25 id=0x7C54A7F4 max=74 tags=-
 EN: It would be embarrassing to ask for it now.
-ID: 
+ID: Akan memalukan kalau memintanya sekarang.
 >>> 2-S06_SUB.bin #26 id=0x7C54A7F5 max=40 tags=-
 EN: Maybe you could help...
-ID: 
+ID: Mungkin kau bisa bantu...
 >>> 2-S06_SUB.bin #27 id=0x7C54A7F6 max=53 tags=-
 EN: but you'll have to be discreet.
-ID: 
+ID: tapi kau harus berhati-hati.
 >>> 2-S06_SUB.bin #28 id=0x7C54A7F7 max=62 tags=-
 EN: Discretion is my middle name, Sir...
-ID: 
+ID: Kehati-hatian adalah nama tengahku, Pak...
 >>> 2-S06_SUB.bin #29 id=0x7C54A871 max=80 tags=-
 EN: Great, so go and collect all the dirty laundry
-ID: 
+ID: Bagus, jadi ambil semua cucian kotor
 >>> 2-S06_SUB.bin #30 id=0x7C54A872 max=45 tags=-
 EN: from the, uh, girls' dorm.
-ID: 
+ID: dari, uh, asrama putri.
 >>> 2-S06_SUB.bin #31 id=0x7C54A873 max=8 tags=-
 EN: OK...
-ID: 
+ID: Oke...
 >>> 2-S06_SUB.bin #32 id=0x7C54A874 max=81 tags=-
 EN: And if you get caught, I know nothing about it.
-ID: 
+ID: Dan kalau kau tertangkap, aku tidak tahu apa-apa.
 >>> 2-S06_SUB.bin #33 id=0x7C54A875 max=43 tags=-
 EN: I won't say anything Sir.
-ID: 
+ID: Aku tidak akan bilang apa-apa, Pak.
 >>> 2-S06_SUB.bin #34 id=0x7C54A876 max=81 tags=-
 EN: In fact I'll make it clear that I never saw you
-ID: 
+ID: Bahkan aku akan menegaskan bahwa aku tidak pernah melihatmu
 >>> 2-S06_SUB.bin #35 id=0x7C54A877 max=48 tags=-
 EN: coming out of an adult store
-ID: 
+ID: keluar dari toko dewasa
 >>> 2-S06_SUB.bin #36 id=0x7C54A878 max=48 tags=-
 EN: clutching illicit magazines.
-ID: 
+ID: sambil memegang majalah terlarang.
 >>> 2-S06_SUB.bin #37 id=0x7C54A879 max=45 tags=-
 EN: Good boy. Now, hurry up...
-ID: 
+ID: Anak baik. Sekarang, cepatlah...
 >>> 2-S06_SUB.bin #38 id=0x7C54A87A max=88 tags=-
 EN: and bring them to me by the school gates. But shhh!
-ID: 
+ID: dan bawa semuanya ke dekat gerbang sekolah. Tapi ssst!
 
 >>> 2_01.bin #0 id=0x0053BB9B max=88 tags=-
 EN: Ah yes, the discount meat.  It expires at midnight.
-ID: 
+ID: Ah ya, daging diskon.  Kedaluwarsa tengah malam.
 >>> 2_01.bin #1 id=0x00B8CDA6 max=113 tags=-
 EN: You ain't getting no treats until you get me my things.  Now git!
-ID: 
+ID: Kau tidak akan dapat camilan sampai kau bawa barangku.  Sekarang pergi!
 >>> 2_01.bin #2 id=0x01431348 max=114 tags=-
 EN: What?  You don't have my things yet you lazy boy.  Get on with it.
-ID: 
+ID: Apa?  Kau belum bawa barangku, dasar anak malas.  Cepat kerjakan.
 >>> 2_01.bin #3 id=0x0218165D max=67 tags=-
 EN: Pick up Edna's items in Bullworth Town.
-ID: 
+ID: Ambil barang-barang Edna di Bullworth Town.
 >>> 2_01.bin #4 id=0x07E3516C max=48 tags=-
 EN: Take the bus back to school.
-ID: 
+ID: Naik bus kembali ke sekolah.
 >>> 2_01.bin #5 id=0x0E8FFE61 max=29 tags=-
 EN: You got the meat.
-ID: 
+ID: Kamu dapat dagingnya.
 >>> 2_01.bin #6 id=0x2F365124 max=34 tags=-
 EN: You ran out of time.
-ID: 
+ID: Waktumu habis.
 >>> 2_01.bin #7 id=0x37B44E69 max=133 tags=-
 EN: Stop foolin' around kid.  Go!  And don't come back until you have everything.
-ID: 
+ID: Berhenti bermain-main, nak.  Pergi!  Dan jangan kembali sebelum semua ada.
 >>> 2_01.bin #8 id=0x37F68D41 max=52 tags=-
 EN: Ah! There you are. About time.
-ID: 
+ID: Ah! Kau di sini. Akhirnya.
 >>> 2_01.bin #9 id=0x37F8E78E max=67 tags=-
 EN: I'm here to pick up some meat for Edna.
-ID: 
+ID: Aku ke sini untuk mengambil daging untuk Edna.
 >>> 2_01.bin #10 id=0x38A255DC max=69 tags=-
 EN: Of course.  You could do with a haircut.
-ID: 
+ID: Tentu.  Kau perlu potong rambut.
 >>> 2_01.bin #11 id=0x3C9FC218 max=27 tags=-
 EN: Get Edna's bike.
-ID: 
+ID: Ambil sepeda Edna.
 >>> 2_01.bin #12 id=0x469093A5 max=38 tags=-
 EN: Pick up the last item.
-ID: 
+ID: Ambil barang terakhir.
 >>> 2_01.bin #13 id=0x4AF10E70 max=31 tags=-
 EN: You got the razor.
-ID: 
+ID: Kamu dapat pisau cukurnya.
 >>> 2_01.bin #14 id=0x5625A2F0 max=31 tags=-
 EN: You attacked Edna.
-ID: 
+ID: Kamu menyerang Edna.
 >>> 2_01.bin #15 id=0x56E9586E max=15 tags=~i~ ~i~
 EN: ~i~ / ~i~
 ID: 
 >>> 2_01.bin #16 id=0x660A3C93 max=52 tags=-
 EN: Return to Edna with the items.
-ID: 
+ID: Kembali ke Edna dengan barang-barangnya.
 >>> 2_01.bin #17 id=0x6EC4F928 max=137 tags=-
 EN: Uhm... you'd better use that meat soon.  The clerk said it expires at midnight.
-ID: 
+ID: Uhm... sebaiknya kau segera pakai daging itu.  Kata petugasnya kedaluwarsa tengah malam.
 >>> 2_01.bin #18 id=0x6EC648D4 max=130 tags=-
 EN: Nonsense.  There are no fussy eaters at Bullworth.  It'll last for a month.
-ID: 
+ID: Omong kosong.  Tidak ada yang pilih-pilih makanan di Bullworth.  Tahan sebulan.
 >>> 2_01.bin #19 id=0x6EE8D9FE max=33 tags=-
 EN: Come back any time.
-ID: 
+ID: Kembalilah kapan saja.
 >>> 2_01.bin #20 id=0x723682DF max=27 tags=-
 EN: Get Edna's bike.
-ID: 
+ID: Ambil sepeda Edna.
 >>> 2_01.bin #21 id=0x723682E0 max=67 tags=-
 EN: Get Edna's meat from the grocery store.
-ID: 
+ID: Ambil daging Edna dari toko kelontong.
 >>> 2_01.bin #22 id=0x723682E1 max=57 tags=-
 EN: Get Edna's razor from the barber.
-ID: 
+ID: Ambil pisau cukur Edna dari tukang cukur.
 >>> 2_01.bin #23 id=0x723682E2 max=76 tags=-
 EN: Get Edna's knickers from the clothing store.
-ID: 
+ID: Ambil celana dalam Edna dari toko pakaian.
 >>> 2_01.bin #24 id=0x723682E3 max=43 tags=-
 EN: Return the items to Edna.
-ID: 
+ID: Kembalikan barang-barang ke Edna.
 >>> 2_01.bin #25 id=0x73D61C7C max=48 tags=-
 EN: Pick up the remaining items.
-ID: 
+ID: Ambil barang yang tersisa.
 >>> 2_01.bin #26 id=0x7DE05ACA max=36 tags=-
 EN: You got the knickers.
-ID: 
+ID: Kamu dapat celana dalamnya.
 
 >>> 2_02.bin #0 id=0x00312D88 max=182 tags=-
 EN: I can't believe I was robbed by a ... dork!  And I'm a Dork... But I'm a Grown Dork! Breathe... Slowly...
-ID: 
+ID: Aku tak percaya dirampok oleh... kuper!  Dan aku ini Kuper... Tapi Kuper Dewasa! Tarik napas... Pelan-pelan...
 >>> 2_02.bin #1 id=0x0052B188 max=83 tags=-
 EN: Hurry up! I need my comics back from that thief!
-ID: 
+ID: Cepat! Aku butuh komikku kembali dari pencuri itu!
 >>> 2_02.bin #2 id=0x00768E45 max=38 tags=-
 EN: You ain't catching me!
-ID: 
+ID: Kau tidak akan menangkapku!
 >>> 2_02.bin #3 id=0x00DD3591 max=38 tags=-
 EN: You'll never catch me!
-ID: 
+ID: Kau tidak akan pernah menangkapku!
 >>> 2_02.bin #4 id=0x00FEFD21 max=41 tags=-
 EN: Move it! Coming through!
-ID: 
+ID: Minggir! Lewat!
 >>> 2_02.bin #5 id=0x00FF8335 max=80 tags=-
 EN: This kid is trying to steal the comics!  Help!
-ID: 
+ID: Anak ini mencoba mencuri komiknya!  Tolong!
 >>> 2_02.bin #6 id=0x0B2D2673 max=151 tags=-
 EN: Those comics are total collector items!  There are only 3 with the blue cover misprint!
-ID: 
+ID: Komik itu barang koleksi total!  Hanya ada 3 dengan salah cetak sampul biru!
 >>> 2_02.bin #7 id=0x119C52B4 max=90 tags=-
 EN: What are you waiting for? Don't you want the comics?
-ID: 
+ID: Kau tunggu apa? Kau tidak mau komiknya?
 >>> 2_02.bin #8 id=0x1204469F max=26 tags=-
 EN: Leave me alone!
-ID: 
+ID: Jangan ganggu aku!
 >>> 2_02.bin #9 id=0x1225017F max=52 tags=-
 EN: Heh, alright. Kids these days.
-ID: 
+ID: Heh, baiklah. Anak zaman sekarang.
 >>> 2_02.bin #10 id=0x126A6656 max=17 tags=-
 EN: Watch out!
-ID: 
+ID: Awas!
 >>> 2_02.bin #11 id=0x14841EDA max=10 tags=-
 EN: Klepto
-ID: 
+ID: Klepto
 >>> 2_02.bin #12 id=0x33336A6A max=76 tags=~L1~ ~n~ ~n~ ~R1~
 EN: ~L1~ - Punch left.~n~ ~n~~R1~ - Punch right.
-ID: 
+ID: ~L1~ - Pukul kiri.~n~ ~n~~R1~ - Pukul kanan.
 >>> 2_02.bin #13 id=0x3498AC53 max=93 tags=-
 EN: Catch the thief before he makes it back to the school.
-ID: 
+ID: Tangkap pencuri itu sebelum dia kembali ke sekolah.
 >>> 2_02.bin #14 id=0x3498AC55 max=26 tags=-
 EN: Grab the comic.
-ID: 
+ID: Ambil komiknya.
 >>> 2_02.bin #15 id=0x3498AC56 max=29 tags=-
 EN: Return the comic.
-ID: 
+ID: Kembalikan komiknya.
 >>> 2_02.bin #16 id=0x37F8A483 max=109 tags=-
 EN: Hey... I'm not giving you anything until you get my stuff back.
-ID: 
+ID: Hei... aku tidak akan memberimu apa pun sampai kau ambil barangku.
 >>> 2_02.bin #17 id=0x383D84D5 max=36 tags=-
 EN: Hey!  Check this out!
-ID: 
+ID: Hei!  Lihat ini!
 >>> 2_02.bin #18 id=0x44C609F6 max=40 tags=-
 EN: The klepto is escaping.
-ID: 
+ID: Si klepto kabur.
 >>> 2_02.bin #19 id=0x698FA192 max=33 tags=-
 EN: The klepto escaped.
-ID: 
+ID: Si klepto lolos.
 >>> 2_02.bin #20 id=0x698FA193 max=60 tags=-
 EN: You attacked the comic store owner.
-ID: 
+ID: Kamu menyerang pemilik toko komik.
 >>> 2_02.bin #21 id=0x6EA2AC95 max=22 tags=-
 EN: Outta my way!
-ID: 
+ID: Minggir!
 >>> 2_02.bin #22 id=0x6F2B5ADD max=27 tags=-
 EN: Get lost retard!
-ID: 
+ID: Pergi sana, bodoh!
 >>> 2_02.bin #23 id=0x6F4DA7FB max=90 tags=-
 EN: I don't really read comics.  Just give me the money.
-ID: 
+ID: Aku tidak begitu suka baca komik.  Beri aku uangnya saja.
 >>> 2_02.bin #24 id=0x6F718957 max=31 tags=-
 EN: Eat flaming death!
-ID: 
+ID: Makan kematian yang menyala!
 >>> 2_02.bin #25 id=0x6F71CE67 max=83 tags=-
 EN: I'll take this! damn! you read some nerdy stuff.
-ID: 
+ID: Ini kuambil! sial! kau baca hal-hal kuper.
 >>> 2_02.bin #26 id=0x76FB67CD max=1 tags=-
 EN:  
 ID: 
 
 >>> 2_03.bin #0 id=0x000FA90A max=50 tags=-
 EN: I'm too fast for you Hopkins.
-ID: 
+ID: Aku terlalu cepat untukmu, Hopkins.
 >>> 2_03.bin #1 id=0x002FDBC9 max=168 tags=-
 EN: You'll have to get a better shirt though - go to Aquaberries. We do have some standards you know.
-ID: 
+ID: Tapi kau harus ganti kemeja dulu - pergi ke Aquaberries. Kami punya standar, tahu.
 >>> 2_03.bin #2 id=0x0074FC8F max=40 tags=-
 EN: Get outta here Hopkins!
-ID: 
+ID: Keluar dari sini, Hopkins!
 >>> 2_03.bin #3 id=0x0098DB5C max=57 tags=-
 EN: You'll need to get your own eggs.
-ID: 
+ID: Kau harus cari telur sendiri.
 >>> 2_03.bin #4 id=0x01439645 max=31 tags=-
 EN: Nice try slowpoke.
-ID: 
+ID: Usaha bagus, si lambat.
 >>> 2_03.bin #5 id=0x01F9514A max=34 tags=-
 EN: Tad was knocked out.
-ID: 
+ID: Tad pingsan.
 >>> 2_03.bin #6 id=0x0B2CE477 max=20 tags=-
 EN: There he is!
-ID: 
+ID: Itu dia!
 >>> 2_03.bin #7 id=0x119BC910 max=71 tags=-
 EN: He got out, get on the bikes and get him.
-ID: 
+ID: Dia kabur, naik sepeda dan kejar dia.
 >>> 2_03.bin #8 id=0x11E0A8D8 max=17 tags=-
 EN: After him!
-ID: 
+ID: Kejar dia!
 >>> 2_03.bin #9 id=0x1202705D max=46 tags=-
 EN: You'll never belong, Jimmy.
-ID: 
+ID: Kau tidak akan pernah diterima, Jimmy.
 >>> 2_03.bin #10 id=0x126AAB6C max=52 tags=-
 EN: You thought we liked you? Hah.
-ID: 
+ID: Kau pikir kami menyukaimu? Hah.
 >>> 2_03.bin #11 id=0x128C70EB max=59 tags=-
 EN: Watchit!  He's trying to get away.
-ID: 
+ID: Awas!  Dia mencoba kabur.
 >>> 2_03.bin #12 id=0x2353BAE3 max=55 tags=-
 EN: Eggs are available in your room.
-ID: 
+ID: Telur tersedia di kamarmu.
 >>> 2_03.bin #13 id=0x3790AF0F max=64 tags=-
 EN: Don't you wish you had the key Jimmy?
-ID: 
+ID: Kau tidak ingin punya kuncinya, Jimmy?
 >>> 2_03.bin #14 id=0x37B2330E max=97 tags=-
 EN: Oh dear Hopkins.  Seems you don't have a key to get out.
-ID: 
+ID: Oh Hopkins sayang.  Rupanya kau tidak punya kunci untuk keluar.
 >>> 2_03.bin #15 id=0x37B33E2F max=38 tags=-
 EN: You're a joke Hopkins.
-ID: 
+ID: Kau lelucon, Hopkins.
 >>> 2_03.bin #16 id=0x37B3C543 max=40 tags=-
 EN: You're a fraud Hopkins.
-ID: 
+ID: Kau penipu, Hopkins.
 >>> 2_03.bin #17 id=0x37B4074A max=60 tags=-
 EN: I bet you'd like a the key Hopkins.
-ID: 
+ID: Kau pasti ingin kuncinya, Hopkins.
 >>> 2_03.bin #18 id=0x37D44135 max=46 tags=-
 EN: I have a key and you don't.
-ID: 
+ID: Aku punya kunci dan kau tidak.
 >>> 2_03.bin #19 id=0x37F8A615 max=81 tags=-
 EN: Oh, it was this key you didn't want me to have?
-ID: 
+ID: Oh, kunci inikah yang kau tidak mau kumiliki?
 >>> 2_03.bin #20 id=0x3819A0EB max=60 tags=-
 EN: You're just not good enough, Jimmy.
-ID: 
+ID: Kau memang tidak cukup baik, Jimmy.
 >>> 2_03.bin #21 id=0x383D80B6 max=52 tags=-
 EN: Can't you afford our own eggs?
-ID: 
+ID: Kau tidak sanggup beli telur sendiri?
 >>> 2_03.bin #22 id=0x3880CE4B max=83 tags=-
 EN: The yolk's on you Hopkins... haha... haha... ha.
-ID: 
+ID: Telurnya kena kau, Hopkins... haha... haha... ha.
 >>> 2_03.bin #23 id=0x3F382767 max=50 tags=-
 EN: Find a way out of Tad's yard.
-ID: 
+ID: Cari jalan keluar dari halaman Tad.
 >>> 2_03.bin #24 id=0x3F38276A max=38 tags=-
 EN: Retrieve the gate key.
-ID: 
+ID: Ambil kunci gerbang.
 >>> 2_03.bin #25 id=0x59BC28F1 max=64 tags=-
 EN: Buy some eggs to take to Tad's house.
-ID: 
+ID: Beli telur untuk dibawa ke rumah Tad.
 >>> 2_03.bin #26 id=0x59BC28F2 max=52 tags=-
 EN: Take your eggs to Tad's house.
-ID: 
+ID: Bawa telurmu ke rumah Tad.
 >>> 2_03.bin #27 id=0x59D0B4E6 max=27 tags=-
 EN: Prep Respect -25
-ID: 
+ID: Respek Preppy -25
 >>> 2_03.bin #28 id=0x6B54F5F2 max=15 tags=-
 EN: Get away.
-ID: 
+ID: Pergi sana.
 >>> 2_03.bin #29 id=0x6EA3319E max=13 tags=-
 EN: See ya'!
-ID: 
+ID: Sampai jumpa!
 >>> 2_03.bin #30 id=0x6F4F81D6 max=182 tags=-
 EN: Hello... you know, you should try the new Aquaberry vest. Very popular with the better class of students.
-ID: 
+ID: Halo... kau tahu, kau harus coba rompi Aquaberry yang baru. Sangat populer di kalangan murid kelas atas.
 >>> 2_03.bin #31 id=0x6F6FB728 max=46 tags=-
 EN: You won't catch me Hopkins.
-ID: 
+ID: Kau tidak akan menangkapku, Hopkins.
 >>> 2_03.bin #32 id=0x6F92CB51 max=20 tags=-
 EN: Inbred am I?
-ID: 
+ID: Jadi aku kawin sedarah?
 >>> 2_03.bin #33 id=0x6F9393E2 max=52 tags=-
 EN: Hahaha!  It's mine now sucker!
-ID: 
+ID: Hahaha!  Sekarang milikku, bodoh!
 >>> 2_03.bin #34 id=0x6FB4924F max=13 tags=-
 EN: Get him!
-ID: 
+ID: Tangkap dia!
 >>> 2_03.bin #35 id=0x727B0EBB max=38 tags=-
 EN: Get out of Tad's yard.
-ID: 
+ID: Keluar dari halaman Tad.
 >>> 2_03.bin #36 id=0x727B0F3F max=66 tags=-
 EN: You can buy eggs at the general store.
-ID: 
+ID: Kamu bisa beli telur di toko umum.
 >>> 2_03.bin #37 id=0x727B0F41 max=17 tags=~t~
 EN: ~t~ Unlock
-ID: 
+ID: ~t~ Buka Kunci
 >>> 2_03.bin #38 id=0x727B0F42 max=36 tags=-
 EN: Get a carton of eggs.
-ID: 
+ID: Ambil satu karton telur.
 
 >>> 2_04.bin #0 id=0x009683A4 max=34 tags=-
 EN: Jimmy go get a bike.
-ID: 
+ID: Jimmy, ambil sepeda dulu.
 >>> 2_04.bin #1 id=0x0241D7A5 max=19 tags=-
 EN: Get a bike.
-ID: 
+ID: Ambil sepeda.
 >>> 2_04.bin #2 id=0x0241D7A6 max=69 tags=-
 EN: Ride to the beach in Old Bullworth Vale.
-ID: 
+ID: Bersepeda ke pantai di Old Bullworth Vale.
 >>> 2_04.bin #3 id=0x0241D7A7 max=22 tags=-
 EN: Win the race.
-ID: 
+ID: Menangkan balapan.
 >>> 2_04.bin #4 id=0x076538A7 max=59 tags=-
 EN: You attacked the bike store owner.
-ID: 
+ID: Kamu menyerang pemilik toko sepeda.
 >>> 2_04.bin #5 id=0x0B2C9E57 max=24 tags=-
 EN: Still no bike?
-ID: 
+ID: Masih belum ada sepeda?
 >>> 2_04.bin #6 id=0x119C0C13 max=60 tags=-
 EN: All right... just don't get killed.
-ID: 
+ID: Baiklah... asal jangan sampai mati.
 >>> 2_04.bin #7 id=0x12475021 max=86 tags=-
 EN: Come by and see me anytime. I'll have your trophy.
-ID: 
+ID: Mampirlah kapan saja. Trofimu akan kusimpan.
 >>> 2_04.bin #8 id=0x128CF4F0 max=48 tags=-
 EN: What are you doing here kid?
-ID: 
+ID: Kau sedang apa di sini, nak?
 >>> 2_04.bin #9 id=0x143A6524 max=149 tags=-
 EN: Bikes can be purchased at bike stores.  For bike store locations, check the world map.
-ID: 
+ID: Sepeda bisa dibeli di toko sepeda.  Untuk lokasinya, periksa peta dunia.
 >>> 2_04.bin #10 id=0x1AB97AEE max=34 tags=-
 EN: Bike Races unlocked.
-ID: 
+ID: Balapan Sepeda terbuka.
 >>> 2_04.bin #11 id=0x1EC79234 max=59 tags=-
 EN: You can restart back at the beach.
-ID: 
+ID: Kamu bisa mulai ulang di pantai.
 >>> 2_04.bin #12 id=0x20660C92 max=8 tags=-
 EN: Peter
-ID: 
+ID: Peter
 >>> 2_04.bin #13 id=0x2A2FF652 max=33 tags=-
 EN: You attacked Petey.
-ID: 
+ID: Kamu menyerang Petey.
 >>> 2_04.bin #14 id=0x2DA75649 max=29 tags=-
 EN: Preppy Respect -5
-ID: 
+ID: Respek Preppy -5
 >>> 2_04.bin #15 id=0x37F6CF49 max=34 tags=-
 EN: Good job. Sweet win.
-ID: 
+ID: Kerja bagus. Kemenangan manis.
 >>> 2_04.bin #16 id=0x383D3DB1 max=31 tags=-
 EN: He's here to race!
-ID: 
+ID: Dia ke sini untuk balapan!
 >>> 2_04.bin #17 id=0x3918CEE5 max=41 tags=-
 EN: You attacked the racers.
-ID: 
+ID: Kamu menyerang para pembalap.
 >>> 2_04.bin #18 id=0x6E81AD22 max=64 tags=-
 EN: Bring your bike, I'll meet you there!
-ID: 
+ID: Bawa sepedamu, aku temui di sana!
 >>> 2_04.bin #19 id=0x6EC4B6A5 max=31 tags=-
 EN: Where's your bike?
-ID: 
+ID: Sepedamu mana?
 >>> 2_04.bin #20 id=0x6EC4FA32 max=99 tags=-
 EN: My name's Tobias.  I run Shiny Bikes just across the way.
-ID: 
+ID: Namaku Tobias.  Aku yang mengelola Shiny Bikes di seberang.
 >>> 2_04.bin #21 id=0x6EE8DB01 max=31 tags=-
 EN: Go Jimmy go go GO!
-ID: 
+ID: Ayo Jimmy ayo ayo AYO!
 >>> 2_04.bin #22 id=0x6F2C6A9F max=31 tags=-
 EN: 3... 2... 1... Go!
-ID: 
+ID: 3... 2... 1... Mulai!
 >>> 2_04.bin #23 id=0x6FB6ABA6 max=34 tags=-
 EN: Hopkins for the WIN!
-ID: 
+ID: Hopkins MENANG!
 
 >>> 2_05.bin #0 id=0x000D499F max=41 tags=-
 EN: Eggs.  I have more eggs.
-ID: 
+ID: Telur.  Aku punya telur lagi.
 >>> 2_05.bin #1 id=0x000E154D max=41 tags=-
 EN: I don't care!  FIND him!
-ID: 
+ID: Aku tidak peduli!  TEMUKAN dia!
 >>> 2_05.bin #2 id=0x0030646A max=33 tags=-
 EN: Who threw that egg?
-ID: 
+ID: Siapa yang melempar telur itu?
 >>> 2_05.bin #3 id=0x0030A4E8 max=20 tags=-
 EN: Here you go.
-ID: 
+ID: Ini dia.
 >>> 2_05.bin #4 id=0x0052F40A max=55 tags=-
 EN: You know... I brought some eggs.
-ID: 
+ID: Kau tahu... aku bawa beberapa telur.
 >>> 2_05.bin #5 id=0x009706A4 max=33 tags=-
 EN: We'll find you yet.
-ID: 
+ID: Kami akan menemukanmu.
 >>> 2_05.bin #6 id=0x0098575B max=59 tags=-
 EN: "You'll get yours, you just wait."
-ID: 
+ID: "Kau akan kena, tunggu saja."
 >>> 2_05.bin #7 id=0x00989AE0 max=52 tags=-
 EN: "Yeah whatever, I'll get you."
-ID: 
+ID: "Ya terserahlah, akan kuhajar kau."
 >>> 2_05.bin #8 id=0x00BA1E5F max=17 tags=-
 EN: I see him!
-ID: 
+ID: Aku melihatnya!
 >>> 2_05.bin #9 id=0x00DB1EDA max=41 tags=-
 EN: We're going to find you!
-ID: 
+ID: Kami akan menemukanmu!
 >>> 2_05.bin #10 id=0x00FE3487 max=67 tags=-
 EN: You're not going to get away with this.
-ID: 
+ID: Kau tidak akan lolos dari ini.
 >>> 2_05.bin #11 id=0x01208328 max=57 tags=-
 EN: He must be around here somewhere.
-ID: 
+ID: Dia pasti ada di sekitar sini.
 >>> 2_05.bin #12 id=0x01424BB4 max=41 tags=-
 EN: I know you're out there!
-ID: 
+ID: Aku tahu kau di luar sana!
 >>> 2_05.bin #13 id=0x119C10AF max=26 tags=-
 EN: Thanks Russell.
-ID: 
+ID: Terima kasih, Russell.
 >>> 2_05.bin #14 id=0x11BE5A36 max=41 tags=-
 EN: Where is that dirty sod?
-ID: 
+ID: Di mana si brengsek itu?
 >>> 2_05.bin #15 id=0x11E0A8D7 max=27 tags=-
 EN: I got some more.
-ID: 
+ID: Aku dapat lagi.
 >>> 2_05.bin #16 id=0x120339FF max=38 tags=-
 EN: I saved these for you.
-ID: 
+ID: Ini kusimpan untukmu.
 >>> 2_05.bin #17 id=0x1246C785 max=57 tags=-
 EN: I bet he's around here somewhere.
-ID: 
+ID: Kuyakin dia ada di sekitar sini.
 >>> 2_05.bin #18 id=0x128C6EDB max=109 tags=-
 EN: That's it, he hit the Kostabi.  Everyone, get that damn vandal!
-ID: 
+ID: Itu dia, dia kena Kostabi.  Semua, tangkap vandal terkutuk itu!
 >>> 2_05.bin #19 id=0x128CF77E max=46 tags=-
 EN: Throwing eggs is NOT funny!
-ID: 
+ID: Melempar telur itu TIDAK lucu!
 >>> 2_05.bin #20 id=0x12AD6D50 max=29 tags=-
 EN: Good man Russell.
-ID: 
+ID: Bagus, Russell.
 >>> 2_05.bin #21 id=0x12CFBDFC max=62 tags=-
 EN: I knew this key would come in handy.
-ID: 
+ID: Kutahu kunci ini akan berguna.
 >>> 2_05.bin #22 id=0x3790F422 max=17 tags=-
 EN: Over here!
-ID: 
+ID: Di sini!
 >>> 2_05.bin #23 id=0x3791BAB0 max=59 tags=-
 EN: I know he's around here somewhere.
-ID: 
+ID: Aku tahu dia ada di sekitar sini.
 >>> 2_05.bin #24 id=0x37D548BE max=66 tags=-
 EN: Oh no! Mother's favorite Mapplethorpe!
-ID: 
+ID: Oh tidak! Mapplethorpe kesayangan Ibu!
 >>> 2_05.bin #25 id=0x37F8E588 max=29 tags=-
 EN: Someone FIND him!
-ID: 
+ID: Seseorang TEMUKAN dia!
 >>> 2_05.bin #26 id=0x38191C60 max=22 tags=-
 EN: It's Hopkins!
-ID: 
+ID: Itu Hopkins!
 >>> 2_05.bin #27 id=0x38191CDF max=26 tags=-
 EN: Eggs.  For you.
-ID: 
+ID: Telur.  Untukmu.
 >>> 2_05.bin #28 id=0x385F4BDD max=71 tags=-
 EN: Oh yuck. It's... it's all over the couch.
-ID: 
+ID: Oh jijik. Ini... ini semua di sofa.
 >>> 2_05.bin #29 id=0x388155EA max=34 tags=-
 EN: Your time will come.
-ID: 
+ID: Waktumu akan tiba.
 >>> 2_05.bin #30 id=0x4B3F7EF5 max=31 tags=-
 EN: Preppy Respect -10
-ID: 
+ID: Respek Preppy -10
 >>> 2_05.bin #31 id=0x6E816A16 max=76 tags=-
 EN: I know you're here Hopkins and I'll get you!
-ID: 
+ID: Aku tahu kau di sini, Hopkins, dan akan kuhajar kau!
 >>> 2_05.bin #32 id=0x6EE67C1E max=57 tags=-
 EN: Dear God, it's all over the wall!
-ID: 
+ID: Ya Tuhan, ini semua di dinding!
 >>> 2_05.bin #33 id=0x6F2B5DF1 max=66 tags=-
 EN: Come out come out where ever your are!
-ID: 
+ID: Keluar, keluar, di mana pun kau!
 >>> 2_05.bin #34 id=0x6F2D72A3 max=38 tags=-
 EN: Hey guys, I found him!
-ID: 
+ID: Hei teman-teman, aku menemukannya!
 >>> 2_05.bin #35 id=0x6F71CC5B max=57 tags=-
 EN: You!  Get out there and find him!
-ID: 
+ID: Kau!  Keluar sana dan cari dia!
 >>> 2_05.bin #36 id=0x6F92002B max=62 tags=-
 EN: Go out there and FIND the miscreant!
-ID: 
+ID: Keluar sana dan TEMUKAN si biang onar!
 >>> 2_05.bin #37 id=0x70C4D160 max=36 tags=-
 EN: You attacked Russell.
-ID: 
+ID: Kamu menyerang Russell.
 >>> 2_05.bin #38 id=0x70C4D161 max=41 tags=-
 EN: Russell was knocked out.
-ID: 
+ID: Russell pingsan.
 >>> 2_05.bin #39 id=0x72BFA96F max=34 tags=-
 EN: You ran out of eggs.
-ID: 
+ID: Telurmu habis.
 >>> 2_05.bin #40 id=0x72BFA976 max=67 tags=-
 EN: Throw an egg through every open window.
-ID: 
+ID: Lempar telur lewat setiap jendela yang terbuka.
 >>> 2_05.bin #41 id=0x72BFAA7C max=31 tags=-
 EN: Go to Tad's house.
-ID: 
+ID: Pergi ke rumah Tad.
 >>> 2_05.bin #42 id=0x72BFABFC max=13 tags=~t~
 EN: ~t~ Open
-ID: 
+ID: ~t~ Buka
 >>> 2_05.bin #43 id=0x72BFAC02 max=38 tags=-
 EN: Get out of Tad's yard.
-ID: 
+ID: Keluar dari halaman Tad.
 >>> 2_05.bin #44 id=0x72BFAC80 max=40 tags=-
 EN: Get back to Tad's yard.
-ID: 
+ID: Kembali ke halaman Tad.
 >>> 2_05.bin #45 id=0x72BFAC81 max=64 tags=-
 EN: You wandered too far from Tad's yard.
-ID: 
+ID: Kamu terlalu jauh dari halaman Tad.
 >>> 2_05.bin #46 id=0x72BFAC82 max=12 tags=-
 EN: Russell
-ID: 
+ID: Russell
 >>> 2_05.bin #47 id=0x72BFAC83 max=60 tags=-
 EN: Get more eggs from Russell's stash.
-ID: 
+ID: Ambil telur lagi dari simpanan Russell.
 
 >>> 2_06.bin #0 id=0x00312A7A max=151 tags=-
 EN: Where'd she go?  Awh sheesh... she probably won't even give me the pearl necklace back.
-ID: 
+ID: Dia ke mana?  Aduh... dia mungkin tidak akan mengembalikan kalung mutiaraku.
 >>> 2_06.bin #1 id=0x00979049 max=74 tags=-
 EN: You're pretty high maintenance, aren't you?
-ID: 
+ID: Kau ini sangat menuntut, ya?
 >>> 2_06.bin #2 id=0x00B8D1BF max=59 tags=-
 EN: You are very impatient aren't you?
-ID: 
+ID: Kau sangat tidak sabar, ya?
 >>> 2_06.bin #3 id=0x00DBE66A max=116 tags=-
 EN: That's great Jimmy.  If only you'd been born into my social circle.
-ID: 
+ID: Bagus, Jimmy.  Andai saja kau lahir di lingkaran sosialku.
 >>> 2_06.bin #4 id=0x00DBE873 max=90 tags=-
 EN: Baby, hold our spot.  I'll dispatch this dilettante.
-ID: 
+ID: Sayang, jaga tempat kita.  Aku akan bereskan si sok seni ini.
 >>> 2_06.bin #5 id=0x00DD340F max=48 tags=-
 EN: You're a little spoiled huh?
-ID: 
+ID: Kau agak manja, ya?
 >>> 2_06.bin #6 id=0x01428AA6 max=73 tags=-
 EN: Good riddance to you and your cheap shoes.
-ID: 
+ID: Selamat tinggal kau dan sepatu murahanmu.
 >>> 2_06.bin #7 id=0x01428DBC max=50 tags=-
 EN: Ah... love isn't easy, is it?
-ID: 
+ID: Ah... cinta itu tidak mudah, kan?
 >>> 2_06.bin #8 id=0x01439AE7 max=86 tags=-
 EN: I don't see why something like this should happen.
-ID: 
+ID: Aku tak mengerti kenapa hal seperti ini harus terjadi.
 >>> 2_06.bin #9 id=0x036B9C81 max=53 tags=-
 EN: Lead Eunice to a secluded spot.
-ID: 
+ID: Bawa Eunice ke tempat tersembunyi.
 >>> 2_06.bin #10 id=0x09CB444B max=43 tags=-
 EN: Approach Trent and Kirby.
-ID: 
+ID: Dekati Trent dan Kirby.
 >>> 2_06.bin #11 id=0x11BF24D9 max=85 tags=-
 EN: I thought you were going to fix everything Jimmy.
-ID: 
+ID: Kupikir kau akan membereskan semuanya, Jimmy.
 >>> 2_06.bin #12 id=0x12247B70 max=107 tags=-
 EN: Oh really?  Well... you know, nice girls like nice flowers....
-ID: 
+ID: Oh benarkah?  Yah... kau tahu, gadis baik suka bunga yang indah....
 >>> 2_06.bin #13 id=0x1225C999 max=179 tags=-
 EN: The show's about to start, but come see me some time... we can work through these class issues we have.
-ID: 
+ID: Pertunjukannya hampir mulai, tapi temui aku kapan saja... kita bisa bereskan masalah kelas kita ini.
 >>> 2_06.bin #14 id=0x12474D16 max=66 tags=-
 EN: Yeah that's right Chad, see you later.
-ID: 
+ID: Ya benar, Chad, sampai nanti.
 >>> 2_06.bin #15 id=0x12AE37F1 max=166 tags=-
 EN: Hey, I was wondering if there was any way I could convince you to give up your spot in the line.
-ID: 
+ID: Hei, aku ingin tahu apa ada cara agar kau mau menyerahkan antreanmu.
 >>> 2_06.bin #16 id=0x12AE7C02 max=149 tags=-
 EN: ... anyway, here's some money.  It's the least I could do... and it's daddy's anyways.
-ID: 
+ID: ... jadi, ini sedikit uang.  Itu yang paling bisa kulakukan... dan ini pun punya ayah.
 >>> 2_06.bin #17 id=0x1B8E08A5 max=60 tags=-
 EN: Steal Gord's bike to lure him away.
-ID: 
+ID: Curi sepeda Gord untuk memancingnya pergi.
 >>> 2_06.bin #18 id=0x3005B337 max=52 tags=-
 EN: Give the chocolates to Eunice.
-ID: 
+ID: Beri cokelat itu pada Eunice.
 >>> 2_06.bin #19 id=0x30507DED max=38 tags=-
 EN: Return to the theater.
-ID: 
+ID: Kembali ke teater.
 >>> 2_06.bin #20 id=0x30AF1DF0 max=46 tags=-
 EN: Get Eunice some chocolates.
-ID: 
+ID: Ambil cokelat untuk Eunice.
 >>> 2_06.bin #21 id=0x313DAD4E max=20 tags=-
 EN: Kiss Eunice.
-ID: 
+ID: Cium Eunice.
 >>> 2_06.bin #22 id=0x37B341C0 max=34 tags=-
 EN: This makes me happy.
-ID: 
+ID: Ini membuatku senang.
 >>> 2_06.bin #23 id=0x37D5CECF max=38 tags=-
 EN: Oh good, almost there.
-ID: 
+ID: Oh bagus, hampir sampai.
 >>> 2_06.bin #24 id=0x37F68ECB max=62 tags=-
 EN: Well, I do have a few uses you know.
-ID: 
+ID: Yah, aku memang punya beberapa kegunaan, tahu.
 >>> 2_06.bin #25 id=0x383C7829 max=33 tags=-
 EN: It's just not fair!
-ID: 
+ID: Ini benar-benar tidak adil!
 >>> 2_06.bin #26 id=0x3AC60745 max=90 tags=-
 EN: Clear the line for Pinky without using any violence.
-ID: 
+ID: Bersihkan antrean untuk Pinky tanpa kekerasan.
 >>> 2_06.bin #27 id=0x446A4B62 max=33 tags=-
 EN: You attacked Pinky.
-ID: 
+ID: Kamu menyerang Pinky.
 >>> 2_06.bin #28 id=0x4C634905 max=26 tags=-
 EN: Talk to Eunice.
-ID: 
+ID: Bicara dengan Eunice.
 >>> 2_06.bin #29 id=0x5170DA37 max=36 tags=-
 EN: You were too violent.
-ID: 
+ID: Kamu terlalu kasar.
 >>> 2_06.bin #30 id=0x52D45782 max=74 tags=-
 EN: Eunice returned to the theater. Go get her.
-ID: 
+ID: Eunice kembali ke teater. Jemput dia.
 >>> 2_06.bin #31 id=0x5AA18566 max=64 tags=-
 EN: You are not supposed to use violence.
-ID: 
+ID: Kamu tidak boleh memakai kekerasan.
 >>> 2_06.bin #32 id=0x6450C496 max=26 tags=-
 EN: Prep Respect -5
-ID: 
+ID: Respek Preppy -5
 >>> 2_06.bin #33 id=0x68F9F7CA max=90 tags=~n~
 EN: You have gone far enough.~n~Get back to the theater.
-ID: 
+ID: Kamu sudah terlalu jauh.~n~Kembali ke teater.
 >>> 2_06.bin #34 id=0x6E812580 max=100 tags=-
 EN: Oh I'll work through your class issues all right, sweetie.
-ID: 
+ID: Oh, akan kuselesaikan masalah kelasmu, sayang.
 >>> 2_06.bin #35 id=0x6EC4B624 max=144 tags=-
 EN: ... but... but... women love me!  Ah well... might as well go home and read a book.
-ID: 
+ID: ... tapi... tapi... wanita menyukaiku!  Ah sudahlah... lebih baik pulang dan baca buku.
 >>> 2_06.bin #36 id=0x6F08CE53 max=36 tags=-
 EN: Oh I just can't wait.
-ID: 
+ID: Oh, aku tidak sabar.
 >>> 2_06.bin #37 id=0x6F0A5BF3 max=50 tags=-
 EN: Haha!  Poor people are funny.
-ID: 
+ID: Haha!  Orang miskin itu lucu.
 >>> 2_06.bin #38 id=0x6F4DEB86 max=120 tags=-
 EN: I'm still not the first in the line up and that makes me very... sad.
-ID: 
+ID: Aku masih belum jadi yang pertama di antrean dan itu membuatku sangat... sedih.
 >>> 2_06.bin #39 id=0x6F6FB59C max=74 tags=-
 EN: Jimmy I don't want to waaaaaait any longer.
-ID: 
+ID: Jimmy, aku tidak mau menungguuuu lagi.
 >>> 2_06.bin #40 id=0x6FB59E76 max=139 tags=-
 EN: That's it, you maggot!  I'm going to teach you not to disrespect your superiors.
-ID: 
+ID: Sudah cukup, dasar belatung!  Aku akan mengajarimu untuk tidak kurang ajar pada atasanmu.
 >>> 2_06.bin #41 id=0x7932520E max=29 tags=-
 EN: Go talk to Pinky.
-ID: 
+ID: Bicara dengan Pinky.
 
 >>> 2_07.bin #0 id=0x002F9842 max=36 tags=-
 EN: Just give up Hopkins.
-ID: 
+ID: Menyerahlah, Hopkins.
 >>> 2_07.bin #1 id=0x002F9ACE max=71 tags=-
 EN: That's right Jimmy!  Wash up!  You stink!
-ID: 
+ID: Benar Jimmy!  Cuci dirimu!  Kau bau!
 >>> 2_07.bin #2 id=0x003061E1 max=36 tags=-
 EN: Get out of the water.
-ID: 
+ID: Keluar dari air.
 >>> 2_07.bin #3 id=0x0031B291 max=38 tags=-
 EN: Take care of him boys.
-ID: 
+ID: Bereskan dia, anak-anak.
 >>> 2_07.bin #4 id=0x005227E2 max=17 tags=-
 EN: Over here!
-ID: 
+ID: Di sini!
 >>> 2_07.bin #5 id=0x0074370B max=41 tags=-
 EN: Look behind you Hopkins.
-ID: 
+ID: Lihat ke belakangmu, Hopkins.
 >>> 2_07.bin #6 id=0x0076904C max=92 tags=-
 EN: I'll make you pay for this for the rest of your life.
-ID: 
+ID: Akan kubuat kau membayar ini seumur hidupmu.
 >>> 2_07.bin #7 id=0x0096C7B3 max=118 tags=-
 EN: You better stop acting all tough Hopkins or I'll make you regret it.
-ID: 
+ID: Sebaiknya kau berhenti bersikap tangguh, Hopkins, atau kubuat kau menyesal.
 >>> 2_07.bin #8 id=0x00DCAE80 max=90 tags=-
 EN: Hey Jimmy, you want some help handling those losers?
-ID: 
+ID: Hei Jimmy, kau mau bantuan menangani para pecundang itu?
 >>> 2_07.bin #9 id=0x00EABB0F max=34 tags=-
 EN: Bike Races unlocked.
-ID: 
+ID: Balapan Sepeda terbuka.
 >>> 2_07.bin #10 id=0x00FE7896 max=69 tags=-
 EN: Hey!  Can I have a little help out here?
-ID: 
+ID: Hei!  Bisa sedikit bantu aku di sini?
 >>> 2_07.bin #11 id=0x011FB6FD max=116 tags=-
 EN: I bet you this stupid victory makes you feel real good, doesn't it?
-ID: 
+ID: Kujamin, kemenangan bodoh ini membuatmu merasa hebat, kan?
 >>> 2_07.bin #12 id=0x119C0E22 max=36 tags=-
 EN: Hahaha!  You're slow.
-ID: 
+ID: Hahaha!  Kau lambat.
 >>> 2_07.bin #13 id=0x11E0654A max=36 tags=-
 EN: Give me a hand chaps!
-ID: 
+ID: Bantu aku, kawan-kawan!
 >>> 2_07.bin #14 id=0x11E1B370 max=88 tags=-
 EN: You think you'll get away from us like that, Jimmy?
-ID: 
+ID: Kau pikir bisa lolos dari kami begitu, Jimmy?
 >>> 2_07.bin #15 id=0x11E1B700 max=69 tags=-
 EN: I'm not kidding, give me back my trophy.
-ID: 
+ID: Aku tidak main-main, kembalikan trofiku.
 >>> 2_07.bin #16 id=0x1226933A max=71 tags=-
 EN: Going for a swim Jimmy?  In your clothes?
-ID: 
+ID: Mau berenang, Jimmy?  Pakai pakaianmu?
 >>> 2_07.bin #17 id=0x1246C993 max=80 tags=-
 EN: More afraid of us than the water, huh Hopkins?
-ID: 
+ID: Lebih takut pada kami daripada air, ya Hopkins?
 >>> 2_07.bin #18 id=0x1248E2DE max=34 tags=-
 EN: Get back here Jimmy.
-ID: 
+ID: Kembali ke sini, Jimmy.
 >>> 2_07.bin #19 id=0x126A21C7 max=67 tags=-
 EN: Do you KNOW what's in that water Jimmy?
-ID: 
+ID: Kau TAHU apa yang ada di air itu, Jimmy?
 >>> 2_07.bin #20 id=0x12AE37F2 max=34 tags=-
 EN: Fellows!  Over here!
-ID: 
+ID: Kawan-kawan!  Di sini!
 >>> 2_07.bin #21 id=0x12AEBF89 max=57 tags=-
 EN: What do you think that noise was?
-ID: 
+ID: Menurutmu suara itu apa?
 >>> 2_07.bin #22 id=0x12AEFEFE max=80 tags=-
 EN: Hey Jimmy, get back here and fight like a man.
-ID: 
+ID: Hei Jimmy, kembali ke sini dan bertarung seperti pria.
 >>> 2_07.bin #23 id=0x1DDFC983 max=53 tags=-
 EN: Get your trophy back from Gord.
-ID: 
+ID: Ambil kembali trofimu dari Gord.
 >>> 2_07.bin #24 id=0x1DDFC984 max=36 tags=-
 EN: Get your trophy back.
-ID: 
+ID: Ambil kembali trofimu.
 >>> 2_07.bin #25 id=0x292B3A72 max=27 tags=-
 EN: Prep Respect -10
-ID: 
+ID: Respek Preppy -10
 >>> 2_07.bin #26 id=0x2C14574D max=53 tags=-
 EN: Gord got away with your trophy.
-ID: 
+ID: Gord kabur membawa trofimu.
 >>> 2_07.bin #27 id=0x37F8E795 max=62 tags=-
 EN: Oh well...  I guess I must beat you.
-ID: 
+ID: Yah...  kurasa aku harus mengalahkanmu.
 >>> 2_07.bin #28 id=0x37F8E899 max=55 tags=-
 EN: Where do you think you're going?
-ID: 
+ID: Kau mau ke mana?
 >>> 2_07.bin #29 id=0x385F48CB max=126 tags=-
 EN: "Now that my friends have softened you up, time for me to finish the job"
-ID: 
+ID: "Sekarang setelah teman-temanku melemahkanmu, saatnya aku menyelesaikannya"
 >>> 2_07.bin #30 id=0x4989ACE1 max=50 tags=-
 EN: Pick up the trophy from Gord.
-ID: 
+ID: Ambil trofi dari Gord.
 >>> 2_07.bin #31 id=0x6E7FD9ED max=55 tags=-
 EN: We got these guys, you go ahead.
-ID: 
+ID: Kami tangani mereka, kau lanjut saja.
 >>> 2_07.bin #32 id=0x6EA3752A max=41 tags=-
 EN: You'll be sorry Hopkins.
-ID: 
+ID: Kau akan menyesal, Hopkins.
 >>> 2_07.bin #33 id=0x6EE704C5 max=33 tags=-
 EN: Hahahaha...  trash.
-ID: 
+ID: Hahahaha...  sampah.
 >>> 2_07.bin #34 id=0x6EE8DB8D max=67 tags=-
 EN: You're not going to catch me like that!
-ID: 
+ID: Kau tidak akan menangkapku begitu saja!
 >>> 2_07.bin #35 id=0x6F2CED97 max=22 tags=-
 EN: This is mine.
-ID: 
+ID: Ini milikku.
 
 >>> 2_08.bin #0 id=0x000E9A54 max=20 tags=-
 EN: Run him off!
-ID: 
+ID: Usir dia!
 >>> 2_08.bin #1 id=0x00526F85 max=55 tags=-
 EN: Hey, what are you doing in here?
-ID: 
+ID: Hei, kau sedang apa di sini?
 >>> 2_08.bin #2 id=0x00BAA5F5 max=41 tags=-
 EN: You're not welcome here!
-ID: 
+ID: Kau tidak diterima di sini!
 >>> 2_08.bin #3 id=0x00DCF083 max=45 tags=-
 EN: You've got a lot of nerve.
-ID: 
+ID: Kau punya nyali besar.
 >>> 2_08.bin #4 id=0x00FE33FF max=17 tags=-
 EN: Sure Thing
-ID: 
+ID: Tentu
 >>> 2_08.bin #5 id=0x01E5FE2D max=48 tags=-
 EN: Put on an aquaberry sweater.
-ID: 
+ID: Pakai sweter Aquaberry.
 >>> 2_08.bin #6 id=0x0B2DA9F9 max=85 tags=-
 EN: Gentleman, we need to rid ourselves of this scum.
-ID: 
+ID: Tuan-tuan, kita harus menyingkirkan sampah ini.
 >>> 2_08.bin #7 id=0x0F274939 max=48 tags=-
 EN: Get out of Harrington House.
-ID: 
+ID: Keluar dari Harrington House.
 >>> 2_08.bin #8 id=0x0FDB30EB max=48 tags=-
 EN: Defend yourself against Bif.
-ID: 
+ID: Bela dirimu dari Bif.
 >>> 2_08.bin #9 id=0x12037D00 max=59 tags=-
 EN: You're not rich enough to be here!
-ID: 
+ID: Kau tidak cukup kaya untuk ada di sini!
 >>> 2_08.bin #10 id=0x1204461C max=38 tags=-
 EN: You don't belong here.
-ID: 
+ID: Kau tidak pantas di sini.
 >>> 2_08.bin #11 id=0x12260DAA max=53 tags=-
 EN: Enough, let's get him out. Now!
-ID: 
+ID: Cukup, ayo keluarkan dia. Sekarang!
 >>> 2_08.bin #12 id=0x126A675E max=78 tags=-
 EN: Go back to that smelly Hobo you like so much.
-ID: 
+ID: Kembalilah ke Gelandangan bau yang kau suka itu.
 >>> 2_08.bin #13 id=0x12AF428E max=24 tags=-
 EN: Drive him out!
-ID: 
+ID: Usir dia keluar!
 >>> 2_08.bin #14 id=0x12AF87A3 max=59 tags=-
 EN: Hopkins?  What are you doing here?
-ID: 
+ID: Hopkins?  Kau sedang apa di sini?
 >>> 2_08.bin #15 id=0x28E159C0 max=45 tags=-
 EN: Retrieve the entrance key.
-ID: 
+ID: Ambil kunci pintu masuk.
 >>> 2_08.bin #16 id=0x2C66CD21 max=48 tags=-
 EN: Disguise yourself as a prep.
-ID: 
+ID: Menyamar sebagai preppy.
 >>> 2_08.bin #17 id=0x353B6E04 max=31 tags=-
 EN: Destroy the plant.
-ID: 
+ID: Hancurkan tanamannya.
 >>> 2_08.bin #18 id=0x3791BC3E max=19 tags=-
 EN: Hey, Buddy.
-ID: 
+ID: Hei, Kawan.
 >>> 2_08.bin #19 id=0x3791FCB7 max=26 tags=-
 EN: Who let you in?
-ID: 
+ID: Siapa yang membiarkanmu masuk?
 >>> 2_08.bin #20 id=0x37D481B0 max=73 tags=-
 EN: Well if it isn't the number one contender.
-ID: 
+ID: Wah, rupanya si penantang nomor satu.
 >>> 2_08.bin #21 id=0x3819E579 max=36 tags=-
 EN: Don't let him escape!
-ID: 
+ID: Jangan biarkan dia kabur!
 >>> 2_08.bin #22 id=0x381AF11D max=41 tags=-
 EN: Who let Hopkins in here?
-ID: 
+ID: Siapa yang membiarkan Hopkins masuk?
 >>> 2_08.bin #23 id=0x381AF1A4 max=69 tags=-
 EN: It's that miscreant Hopkins, take cover.
-ID: 
+ID: Itu si biang onar Hopkins, cari tempat berlindung.
 >>> 2_08.bin #24 id=0x383BAE8F max=57 tags=-
 EN: I'll try not to hurt you too bad.
-ID: 
+ID: Aku akan berusaha tidak melukaimu terlalu parah.
 >>> 2_08.bin #25 id=0x383CBA30 max=50 tags=-
 EN: Who on earth let you in here?
-ID: 
+ID: Siapa yang membiarkanmu masuk ke sini?
 >>> 2_08.bin #26 id=0x388198F1 max=93 tags=-
 EN: You've gone far, but will go no further Jimmy Hopkins!
-ID: 
+ID: Kau sudah jauh, tapi tidak akan lebih jauh lagi, Jimmy Hopkins!
 >>> 2_08.bin #27 id=0x3B00FB36 max=88 tags=-
 EN: Get a haircut from the salon in Old Bullworth Vale.
-ID: 
+ID: Potong rambut di salon di Old Bullworth Vale.
 >>> 2_08.bin #28 id=0x4F78D07A max=85 tags=-
 EN: Remove any hats before going to Harrington House.
-ID: 
+ID: Lepas topi sebelum ke Harrington House.
 >>> 2_08.bin #29 id=0x565C474C max=74 tags=-
 EN: Enter Harrington House disguised as a prep.
-ID: 
+ID: Masuk Harrington House menyamar sebagai preppy.
 >>> 2_08.bin #30 id=0x6414B5CC max=20 tags=-
 EN: Talk to Bif.
-ID: 
+ID: Bicara dengan Bif.
 >>> 2_08.bin #31 id=0x6F09535F max=118 tags=-
 EN: You killed the plant!  Derby's gonna kill you.  He killed the plant!
-ID: 
+ID: Kau membunuh tanamannya!  Derby akan membunuhmu.  Dia membunuh tanamannya!
 >>> 2_08.bin #32 id=0x6F4EF82B max=45 tags=-
 EN: Famous last words Hopkins.
-ID: 
+ID: Kata-kata terakhir, Hopkins.
 >>> 2_08.bin #33 id=0x6FB450D3 max=60 tags=-
 EN: I thought I smelled something poor.
-ID: 
+ID: Kurasa aku mencium bau orang miskin.
 >>> 2_08.bin #34 id=0x6FB59CF3 max=85 tags=-
 EN: This is a private affair.  You don't belong here.
-ID: 
+ID: Ini urusan pribadi.  Kau tidak pantas di sini.
 >>> 2_08.bin #35 id=0x6FB6AD29 max=34 tags=-
 EN: That's preposterous.
-ID: 
+ID: Itu tidak masuk akal.
 >>> 2_08.bin #36 id=0x741BA625 max=24 tags=-
 EN: Crapula Maxima
-ID: 
+ID: Crapula Maxima
 >>> 2_08.bin #37 id=0x7A161414 max=62 tags=-
 EN: Use the poison to destroy the plant.
-ID: 
+ID: Gunakan racun untuk menghancurkan tanamannya.
 >>> 2_08.bin #38 id=0x7F04F69E max=64 tags=-
 EN: Find the prized plant and destroy it.
-ID: 
+ID: Temukan tanaman berharga itu dan hancurkan.
 
 >>> 2_09.bin #0 id=0x63952838 max=38 tags=-
 EN: Go to the boxing club.
-ID: 
+ID: Pergi ke klub tinju.
 >>> 2_09.bin #1 id=0x7348DFDA max=17 tags=-
 EN: Bif Taylor
-ID: 
+ID: Bif Taylor
 >>> 2_09.bin #2 id=0x755394DA max=31 tags=-
 EN: Defeat Bif Taylor.
-ID: 
+ID: Kalahkan Bif Taylor.
 
 >>> 2_B.bin #0 id=0x000E55C0 max=83 tags=-
 EN: Seems like you're confusing tactics with hiding.
-ID: 
+ID: Rupanya kau mencampur taktik dengan bersembunyi.
 >>> 2_B.bin #1 id=0x00B998CE max=74 tags=-
 EN: Here's some more tactics for you, poor boy.
-ID: 
+ID: Ini taktik lagi untukmu, anak miskin.
 >>> 2_B.bin #2 id=0x00DC2C01 max=90 tags=-
 EN: Watch out Hopkins, I'm coming to teach you a lesson.
-ID: 
+ID: Awas Hopkins, aku datang untuk mengajarimu pelajaran.
 >>> 2_B.bin #3 id=0x00DD361B max=100 tags=-
 EN: Blocking the door.  Not bad for an illbred moron like you.
-ID: 
+ID: Menghalangi pintu.  Tidak buruk untuk orang bodoh tak berdarah baik sepertimu.
 >>> 2_B.bin #4 id=0x01208432 max=73 tags=-
 EN: That's right boys, teach him some manners.
-ID: 
+ID: Benar, anak-anak, ajari dia sopan santun.
 >>> 2_B.bin #5 id=0x01446379 max=13 tags=-
 EN: My turn.
-ID: 
+ID: Giliranku.
 >>> 2_B.bin #6 id=0x0B2E308F max=50 tags=-
 EN: Get that buffoon out of here.
-ID: 
+ID: Keluarkan si badut itu dari sini.
 >>> 2_B.bin #7 id=0x2C5E6015 max=8 tags=-
 EN: DERBY
-ID: 
+ID: DERBY
 >>> 2_B.bin #8 id=0x2C5E6016 max=22 tags=-
 EN: Defeat Derby.
-ID: 
+ID: Kalahkan Derby.
 >>> 2_B.bin #9 id=0x3790AE09 max=139 tags=-
 EN: Well...  I suppose I'll just have to give you a thrashing the old fashioned way.
-ID: 
+ID: Yah...  kurasa aku harus menghajarmu dengan cara lama.
 >>> 2_B.bin #10 id=0x37F7996D max=83 tags=-
 EN: You pathetic wretch, hiding behind your friends.
-ID: 
+ID: Dasar makhluk menyedihkan, bersembunyi di belakang temanmu.
 >>> 2_B.bin #11 id=0x381AF4B0 max=45 tags=-
 EN: I have had enough of this.
-ID: 
+ID: Aku sudah muak dengan ini.
 >>> 2_B.bin #12 id=0x383B6871 max=71 tags=-
 EN: You guys soften him up, I'll get a drink.
-ID: 
+ID: Kalian lemahkan dia, aku ambil minum dulu.
 >>> 2_B.bin #13 id=0x385D7593 max=38 tags=-
 EN: They just keep coming.
-ID: 
+ID: Mereka terus datang.
 >>> 2_B.bin #14 id=0x385F09D3 max=59 tags=-
 EN: Hold on Jimmy-boy.  You stay here.
-ID: 
+ID: Tunggu, Jimmy.  Kau tetap di sini.
 >>> 2_B.bin #15 id=0x610509B7 max=22 tags=~t~
 EN: ~t~ Lower Bar
-ID: 
+ID: ~t~ Turunkan Palang
 >>> 2_B.bin #16 id=0x6E801E00 max=48 tags=-
 EN: Give me a hand in here boys!
-ID: 
+ID: Bantu aku di sini, anak-anak!
 >>> 2_B.bin #17 id=0x6EE7CEDE max=99 tags=-
 EN: I'm leveraging the assets I have and you don't.  Friends.
-ID: 
+ID: Aku memanfaatkan aset yang kumiliki dan kau tidak.  Teman.
 >>> 2_B.bin #18 id=0x6EE8DB8C max=33 tags=-
 EN: Just shut up Derby.
-ID: 
+ID: Sudah, diamlah, Derby.
 >>> 2_B.bin #19 id=0x6F93D6F2 max=111 tags=-
 EN: It's called tactics dear boy, something you might grasp one day.
-ID: 
+ID: Namanya taktik, anak baik, sesuatu yang mungkin kau pahami suatu hari.
 >>> 2_B.bin #20 id=0x6FB62718 max=78 tags=-
 EN: Do try not to get any blood on the furniture.
-ID: 
+ID: Cobalah jangan sampai ada darah di perabotan.
 
 >>> 2_G2.bin #0 id=0x000D4D38 max=52 tags=-
 EN: Thanks for a great date Jimmy.
-ID: 
+ID: Terima kasih untuk kencan yang hebat, Jimmy.
 >>> 2_G2.bin #1 id=0x000D903A max=90 tags=-
 EN: Obviously she's afraid of real men like us.  Hahaha.
-ID: 
+ID: Jelas dia takut pada pria sejati seperti kami.  Hahaha.
 >>> 2_G2.bin #2 id=0x00764AB9 max=102 tags=-
 EN: Where are you going Jimmy?  You never got me my teddy bear.
-ID: 
+ID: Kau mau ke mana, Jimmy?  Kau belum memberiku boneka beruangku.
 >>> 2_G2.bin #3 id=0x009899E0 max=13 tags=-
 EN: Come on!
-ID: 
+ID: Ayo!
 >>> 2_G2.bin #4 id=0x00B9DC55 max=64 tags=-
 EN: What's she doing with that puny dork.
-ID: 
+ID: Dia sedang apa dengan kuper lemah itu.
 >>> 2_G2.bin #5 id=0x00DBE667 max=52 tags=-
 EN: Let's go pick up the bear now!
-ID: 
+ID: Ayo ambil bonekanya sekarang!
 >>> 2_G2.bin #6 id=0x00FF8435 max=34 tags=-
 EN: Check out the chump.
-ID: 
+ID: Lihat si bodoh itu.
 >>> 2_G2.bin #7 id=0x01428AAA max=116 tags=-
 EN: Hah... look... it's Jimmy Jenkins... Hopkins whatever his name is..
-ID: 
+ID: Hah... lihat... itu Jimmy Jenkins... Hopkins apa pun namanya..
 >>> 2_G2.bin #8 id=0x0B2C17C5 max=106 tags=-
 EN: This was so exciting, I love when the carnival comes to town.
-ID: 
+ID: Ini sangat seru, aku suka saat karnaval datang ke kota.
 >>> 2_G2.bin #9 id=0x11BF23CD max=60 tags=-
 EN: You're quite a piece of work Pinky.
-ID: 
+ID: Kau memang luar biasa, Pinky.
 >>> 2_G2.bin #10 id=0x12026ED6 max=137 tags=-
 EN: Oh no... daddy won't let me work.  I'm to marry someone of my own social class.
-ID: 
+ID: Oh tidak... ayah tidak akan membiarkanku bekerja.  Aku harus menikah dengan orang sekelas sosial denganku.
 >>> 2_G2.bin #11 id=0x12695823 max=26 tags=-
 EN: Hey no problem.
-ID: 
+ID: Hei, tidak masalah.
 >>> 2_G2.bin #12 id=0x12AD7160 max=135 tags=-
 EN: You people... you're just so... so... real.  Poverty is very romantic I think.
-ID: 
+ID: Kalian... kalian ini begitu... begitu... nyata.  Kemiskinan itu sangat romantis, kurasa.
 >>> 2_G2.bin #13 id=0x12AE7C7D max=121 tags=-
 EN: Hey Jimmy.  Glad to see you're on time, unlike some of my other dates.
-ID: 
+ID: Hei Jimmy.  Senang kau tepat waktu, tidak seperti kencan-kencanku yang lain.
 >>> 2_G2.bin #14 id=0x12CFBD73 max=40 tags=-
 EN: You need prize tickets.
-ID: 
+ID: Kamu butuh tiket hadiah.
 >>> 2_G2.bin #15 id=0x28D1ED43 max=97 tags=-
 EN: Meet up with Pinky at Billy Crane's Travelling Carnival.
-ID: 
+ID: Temui Pinky di Karnaval Keliling Billy Crane.
 >>> 2_G2.bin #16 id=0x28D1ED44 max=73 tags=-
 EN: Win tickets by playing the carnival games.
-ID: 
+ID: Menangkan tiket dengan memainkan permainan karnaval.
 >>> 2_G2.bin #17 id=0x28D1ED45 max=62 tags=-
 EN: Purchase a bear from the prize tent.
-ID: 
+ID: Beli boneka beruang di tenda hadiah.
 >>> 2_G2.bin #18 id=0x28D1ED46 max=40 tags=-
 EN: Give the bear to Pinky.
-ID: 
+ID: Beri boneka itu pada Pinky.
 >>> 2_G2.bin #19 id=0x311FA8CA max=1 tags=-
 EN:  
 ID: 
 >>> 2_G2.bin #20 id=0x37F7DAEA max=67 tags=-
 EN: You're leaving?  Fine.  So am I.  Jerk.
-ID: 
+ID: Kau pergi?  Baiklah.  Aku juga.  Brengsek.
 >>> 2_G2.bin #21 id=0x381B3634 max=20 tags=-
 EN: Hey wait up!
-ID: 
+ID: Hei, tunggu!
 >>> 2_G2.bin #22 id=0x381B37BC max=48 tags=-
 EN: Thanks Jimmy.  It's so cute.
-ID: 
+ID: Terima kasih, Jimmy.  Lucu sekali.
 >>> 2_G2.bin #23 id=0x383CFAA5 max=13 tags=-
 EN: Oh cool!
-ID: 
+ID: Oh keren!
 >>> 2_G2.bin #24 id=0x383CFB2A max=45 tags=-
 EN: Where is that crazy chick?
-ID: 
+ID: Di mana cewek gila itu?
 >>> 2_G2.bin #25 id=0x383D4041 max=38 tags=-
 EN: How much for the bear?
-ID: 
+ID: Berapa harga bonekanya?
 >>> 2_G2.bin #26 id=0x394A1623 max=34 tags=-
 EN: Pinky now likes you.
-ID: 
+ID: Pinky sekarang menyukaimu.
 >>> 2_G2.bin #27 id=0x69E42AFF max=38 tags=-
 EN: You need some flowers.
-ID: 
+ID: Kamu butuh bunga.
 >>> 2_G2.bin #28 id=0x6CED80A8 max=95 tags=-
 EN: Win prize tickets by playing the games in the carnival.
-ID: 
+ID: Menangkan tiket hadiah dengan memainkan permainan di karnaval.
 >>> 2_G2.bin #29 id=0x6E81F024 max=33 tags=-
 EN: See ya' later wimp.
-ID: 
+ID: Sampai nanti, cengeng.
 >>> 2_G2.bin #30 id=0x6EC43093 max=149 tags=-
 EN: You know... I've always been strangely attracted to the socially disadvantaged, Jimmy.
-ID: 
+ID: Kau tahu... aku selalu anehnya tertarik pada orang yang kurang beruntung secara sosial, Jimmy.
 >>> 2_G2.bin #31 id=0x6F0B281B max=83 tags=-
 EN: What are we waiting for, let's go have some fun.
-ID: 
+ID: Kita tunggu apa, ayo bersenang-senang.
 >>> 2_G2.bin #32 id=0x6F6FB51C max=146 tags=-
 EN: You'll win me a teddy bear won't you Jimmy?  I'm easily swayed by presents you know.
-ID: 
+ID: Kau akan menangkan boneka beruang untukku, kan Jimmy?  Aku mudah dibujuk hadiah, tahu.
 >>> 2_G2.bin #33 id=0x71D82177 max=33 tags=-
 EN: Pinky was attacked.
-ID: 
+ID: Pinky diserang.
 >>> 2_G2.bin #34 id=0x71D82178 max=41 tags=-
 EN: The carnival has closed.
-ID: 
+ID: Karnaval sudah tutup.
 >>> 2_G2.bin #35 id=0x71D82179 max=60 tags=-
 EN: Pinky got bored of waiting for you.
-ID: 
+ID: Pinky bosan menunggumu.
 >>> 2_G2.bin #36 id=0x71D8217A max=62 tags=-
 EN: You abandoned Pinky at the carnival.
-ID: 
+ID: Kamu meninggalkan Pinky di karnaval.
 >>> 2_G2.bin #37 id=0x71D8217B max=38 tags=-
 EN: Pinky was knocked out.
-ID: 
+ID: Pinky pingsan.
 >>> 2_G2.bin #38 id=0x79CC9819 max=132 tags=~genstore~
 EN: You can buy flowers at the market. Look for the ~genstore~ on the world map.
-ID: 
+ID: Kamu bisa beli bunga di pasar. Cari ~genstore~ di peta dunia.
 
 >>> 2_R03.bin #0 id=0x000DD243 max=60 tags=-
 EN: There'll be a bike there... use it.
-ID: 
+ID: Akan ada sepeda di sana... pakai itu.
 >>> 2_R03.bin #1 id=0x119BCD24 max=29 tags=-
 EN: Sounds all right.
-ID: 
+ID: Kedengarannya oke.
 >>> 2_R03.bin #2 id=0x2B226FC9 max=52 tags=-
 EN: You've earned 3 new customers.
-ID: 
+ID: Kamu mendapat 3 pelanggan baru.
 >>> 2_R03.bin #3 id=0x2B226FCA max=52 tags=-
 EN: You've earned 4 new customers.
-ID: 
+ID: Kamu mendapat 4 pelanggan baru.
 >>> 2_R03.bin #4 id=0x2B226FCB max=52 tags=-
 EN: You've earned 5 new customers.
-ID: 
+ID: Kamu mendapat 5 pelanggan baru.
 >>> 2_R03.bin #5 id=0x381AB0A6 max=102 tags=-
 EN: OK, get the papers and deliver them all, but don't be late.
-ID: 
+ID: Oke, ambil korannya dan antar semua, tapi jangan terlambat.
 >>> 2_R03.bin #6 id=0x38808DD6 max=99 tags=-
 EN: Hey kid, d'you want to earn some money delivering papers?
-ID: 
+ID: Hei nak, kau mau cari uang dengan mengantar koran?
 >>> 2_R03.bin #7 id=0x406E290A max=111 tags=~L1~ ~R1~
 EN: Hold ~L1~ to lock onto a mailbox. Press ~R1~ to throw the paper.
-ID: 
+ID: Tahan ~L1~ untuk mengunci kotak surat. Tekan ~R1~ untuk melempar koran.
 >>> 2_R03.bin #8 id=0x406E290B max=73 tags=~L2~ ~R2~
 EN: Equip newspapers by pressing ~L2~ or ~R2~.
-ID: 
+ID: Pakai koran dengan menekan ~L2~ atau ~R2~.
 >>> 2_R03.bin #9 id=0x420820AD max=43 tags=-
 EN: Get on the delivery bike.
-ID: 
+ID: Naik sepeda antar.
 >>> 2_R03.bin #10 id=0x420820B0 max=76 tags=-
 EN: Deliver the newspapers before time runs out.
-ID: 
+ID: Antar koran sebelum waktu habis.
 >>> 2_R03.bin #11 id=0x569E9FFE max=26 tags=-
 EN: Abandoned bike.
-ID: 
+ID: Sepeda ditinggalkan.
 >>> 2_R03.bin #12 id=0x569E9FFF max=48 tags=-
 EN: Not enough papers delivered.
-ID: 
+ID: Koran yang diantar kurang.
 >>> 2_R03.bin #13 id=0x569EA000 max=31 tags=-
 EN: Ran out of papers.
-ID: 
+ID: Koran habis.
 >>> 2_R03.bin #14 id=0x569EA001 max=27 tags=-
 EN: Ran out of time.
-ID: 
+ID: Waktu habis.
 >>> 2_R03.bin #15 id=0x569EA002 max=36 tags=-
 EN: Papers not collected.
-ID: 
+ID: Koran tidak diambil.
 >>> 2_R03.bin #16 id=0x58D7C0AA max=59 tags=~i~
 EN: Get back on the delivery bike: ~i~
-ID: 
+ID: Naik lagi sepeda antar: ~i~
 >>> 2_R03.bin #17 id=0x661B3899 max=73 tags=-
 EN: Collect the papers at the top of the hill.
-ID: 
+ID: Ambil koran di puncak bukit.
 >>> 2_R03.bin #18 id=0x661B389A max=62 tags=~i~
 EN: Deliver newspapers to ~i~ mailboxes.
-ID: 
+ID: Antar koran ke ~i~ kotak surat.
 >>> 2_R03.bin #19 id=0x661B389B max=78 tags=~i~
 EN: Deliver newspapers to at least ~i~ mailboxes.
-ID: 
+ID: Antar koran ke setidaknya ~i~ kotak surat.
 >>> 2_R03.bin #20 id=0x661B389C max=36 tags=-
 EN: Need more newspapers.
-ID: 
+ID: Butuh lebih banyak koran.
 
 >>> 2_R11.bin #0 id=0x0075C4A2 max=20 tags=-
 EN: I chose you.
-ID: 
+ID: Aku memilihmu.
 >>> 2_R11.bin #1 id=0x00968007 max=31 tags=-
 EN: This could be fun.
-ID: 
+ID: Ini bisa seru.
 >>> 2_R11.bin #2 id=0x119CD9C7 max=40 tags=-
 EN: All right.  You and me.
-ID: 
+ID: Baiklah.  Kau dan aku.
 >>> 2_R11.bin #3 id=0x128B23CD max=29 tags=-
 EN: I'd be delighted.
-ID: 
+ID: Aku akan senang.
 >>> 2_R11.bin #4 id=0x379176A1 max=20 tags=-
 EN: Let's fight.
-ID: 
+ID: Ayo bertarung.
 >>> 2_R11.bin #5 id=0x37B23203 max=52 tags=-
 EN: I'm going to kill you Hopkins.
-ID: 
+ID: Aku akan membunuhmu, Hopkins.
 >>> 2_R11.bin #6 id=0x3819E703 max=45 tags=-
 EN: You can't take me Hopkins.
-ID: 
+ID: Kau tidak bisa mengalahkanku, Hopkins.
 >>> 2_R11.bin #7 id=0x6EA22471 max=29 tags=-
 EN: Sure thing Jimmy.
-ID: 
+ID: Tentu, Jimmy.
 >>> 2_R11.bin #8 id=0x6F0A19F0 max=62 tags=-
 EN: A few rounds in good fun... why not.
-ID: 
+ID: Beberapa ronde untuk bersenang-senang... kenapa tidak.
 >>> 2_R11.bin #9 id=0x6F721274 max=34 tags=-
 EN: Yeah... let's do it!
-ID: 
+ID: Ya... ayo lakukan!
 >>> 2_R11.bin #10 id=0x6F934F58 max=57 tags=-
 EN: All right, but I won't hold back.
-ID: 
+ID: Baiklah, tapi aku tidak akan menahan diri.
 
 >>> 2_R11_CHAD.bin #0 id=0x0D77A903 max=10 tags=-
 EN: Justin
-ID: 
+ID: Justin
 >>> 2_R11_CHAD.bin #1 id=0x395047A1 max=10 tags=-
 EN: Parker
-ID: 
+ID: Parker
 >>> 2_R11_CHAD.bin #2 id=0x6CDB5460 max=6 tags=-
 EN: Chad
-ID: 
+ID: Chad
 >>> 2_R11_CHAD.bin #3 id=0x789DEBB9 max=8 tags=-
 EN: Bryce
-ID: 
+ID: Bryce
 
 >>> 2_S02.bin #0 id=0x00526E7B max=76 tags=-
 EN: Why am I paying taxes for buffoons like you?
-ID: 
+ID: Kenapa aku bayar pajak untuk badut sepertimu?
 >>> 2_S02.bin #1 id=0x0054402B max=88 tags=-
 EN: You better hope I don't catch you, whoever you are.
-ID: 
+ID: Sebaiknya kau berharap aku tidak menangkapmu, siapa pun kau.
 >>> 2_S02.bin #2 id=0x00974CBC max=123 tags=-
 EN: You little punks, I'm going to call the cops on you... whoever you are.
-ID: 
+ID: Dasar anak nakal, aku akan memanggil polisi... siapa pun kau.
 >>> 2_S02.bin #3 id=0x00989C69 max=88 tags=-
 EN: What on God's green earth is going on out there!?!?
-ID: 
+ID: Apa yang terjadi di luar sana demi Tuhan!?!?
 >>> 2_S02.bin #4 id=0x00BA1E60 max=90 tags=-
 EN: Oh it's you Hopkins.  I'll have you ruined for this.
-ID: 
+ID: Oh itu kau, Hopkins.  Akan kuhancurkan kau karena ini.
 >>> 2_S02.bin #5 id=0x00DB5FD6 max=95 tags=-
 EN: They're in my yard, destroying everything.  Catch them.
-ID: 
+ID: Mereka ada di halamanku, menghancurkan segalanya.  Tangkap mereka.
 >>> 2_S02.bin #6 id=0x00FE7810 max=33 tags=-
 EN: This is an outrage!
-ID: 
+ID: Ini keterlaluan!
 >>> 2_S02.bin #7 id=0x0B2C9FE7 max=48 tags=-
 EN: Are you stooges incompetent?
-ID: 
+ID: Kalian ini tidak kompeten?
 >>> 2_S02.bin #8 id=0x11BF22CE max=59 tags=-
 EN: You!  What is the meaning of this?
-ID: 
+ID: Kau!  Apa arti semua ini?
 >>> 2_S02.bin #9 id=0x11E0AB62 max=64 tags=-
 EN: Hurry up and catch the little beggar.
-ID: 
+ID: Cepat tangkap pengemis kecil itu.
 >>> 2_S02.bin #10 id=0x330F8156 max=55 tags=-
 EN: You were caught by Mr. Hattrick.
-ID: 
+ID: Kamu tertangkap Pak Hattrick.
 >>> 2_S02.bin #11 id=0x330F8157 max=55 tags=-
 EN: Don't attack Mr. Hattrick's car.
-ID: 
+ID: Jangan serang mobil Pak Hattrick.
 >>> 2_S02.bin #12 id=0x330F8158 max=48 tags=-
 EN: You lost Mr. Hattrick's car.
-ID: 
+ID: Kamu kehilangan mobil Pak Hattrick.
 >>> 2_S02.bin #13 id=0x330F8159 max=57 tags=-
 EN: You left Mr. Hattrick's property.
-ID: 
+ID: Kamu meninggalkan properti Pak Hattrick.
 >>> 2_S02.bin #14 id=0x37B2792B max=57 tags=-
 EN: Someone is going to pay for this!
-ID: 
+ID: Seseorang akan membayar untuk ini!
 >>> 2_S02.bin #15 id=0x37B3C64C max=62 tags=-
 EN: I have done nothing to deserve this!
-ID: 
+ID: Aku tidak melakukan apa pun yang pantas mendapat ini!
 >>> 2_S02.bin #16 id=0x3D6A1F8D max=114 tags=-
 EN: Objects such as potted plants and windows count towards vandalism.
-ID: 
+ID: Objek seperti pot tanaman dan jendela dihitung sebagai vandalisme.
 >>> 2_S02.bin #17 id=0x3D6A1F8E max=64 tags=-
 EN: Get back in there and finish the job.
-ID: 
+ID: Kembali ke sana dan selesaikan pekerjaannya.
 >>> 2_S02.bin #18 id=0x3D6A1F90 max=26 tags=-
 EN: Destructo-meter
-ID: 
+ID: Meteran Perusak
 >>> 2_S02.bin #19 id=0x4A79E260 max=60 tags=~n~
 EN: Travel to the school~n~parking lot.
-ID: 
+ID: Pergi ke parkiran~n~sekolah.
 >>> 2_S02.bin #20 id=0x4A79E261 max=66 tags=-
 EN: Follow Mr. Hattrick's car to his home.
-ID: 
+ID: Ikuti mobil Pak Hattrick ke rumahnya.
 >>> 2_S02.bin #21 id=0x4A79E262 max=95 tags=-
 EN: Destroy as much as you can around Mr. Hattrick's house.
-ID: 
+ID: Hancurkan sebanyak mungkin di sekitar rumah Pak Hattrick.
 >>> 2_S02.bin #22 id=0x4A79E263 max=53 tags=-
 EN: Get out of Mr. Hattrick's yard.
-ID: 
+ID: Keluar dari halaman Pak Hattrick.
 >>> 2_S02.bin #23 id=0x4A79E264 max=57 tags=-
 EN: Get onto Mr. Hattrick's property.
-ID: 
+ID: Masuk ke properti Pak Hattrick.
 >>> 2_S02.bin #24 id=0x6F09D9F2 max=53 tags=-
 EN: Why haven't you caught him yet?
-ID: 
+ID: Kenapa kau belum menangkapnya?
 >>> 2_S02.bin #25 id=0x6F0AA314 max=62 tags=-
 EN: You!  What are you doing in my yard?
-ID: 
+ID: Kau!  Kau sedang apa di halamanku?
 
 >>> 2_S04.bin #0 id=0x000F1FE8 max=81 tags=-
 EN: You!  Ugly kid!  You're in serious trouble now!
-ID: 
+ID: Kau!  Anak jelek!  Kau dalam masalah besar sekarang!
 >>> 2_S04.bin #1 id=0x0052F307 max=126 tags=-
 EN: And this would be... Heffe the Insiduous, mage of the dark star.  Sheesh.
-ID: 
+ID: Dan ini... Heffe si Berbahaya, penyihir bintang gelap.  Astaga.
 >>> 2_S04.bin #2 id=0x00968215 max=31 tags=-
 EN: Dude, you're slow.
-ID: 
+ID: Kawan, kau lambat.
 >>> 2_S04.bin #3 id=0x00981452 max=80 tags=-
 EN: Have a nice trip, see you next fall!  Ahahaha!
-ID: 
+ID: Semoga perjalananmu menyenangkan, sampai jumpa saat kau jatuh!  Ahahaha!
 >>> 2_S04.bin #4 id=0x0098995C max=78 tags=-
 EN: OK, you win. I give up. Let's get outta here.
-ID: 
+ID: Oke, kau menang. Aku menyerah. Ayo pergi dari sini.
 >>> 2_S04.bin #5 id=0x00989C6C max=80 tags=-
 EN: Delia the Dark Elf?  Not sure it was worth it.
-ID: 
+ID: Delia si Peri Gelap?  Tidak yakin ini sepadan.
 >>> 2_S04.bin #6 id=0x00BA5FDA max=86 tags=-
 EN: Oh look it's Melkor the Brute, corruptor of women.
-ID: 
+ID: Oh lihat, itu Melkor si Bruto, perusak wanita.
 >>> 2_S04.bin #7 id=0x00BAE5EA max=55 tags=-
 EN: Because it's incredibly amusing.
-ID: 
+ID: Karena itu sangat lucu.
 >>> 2_S04.bin #8 id=0x00BB2B01 max=99 tags=-
 EN: You have earned it... and don't forget about the wenches.
-ID: 
+ID: Kau sudah mendapatkannya... dan jangan lupa soal pelayannya.
 >>> 2_S04.bin #9 id=0x00DB62E9 max=86 tags=-
 EN: This is just what I was looking for.  Thanks boys.
-ID: 
+ID: Ini yang kucari.  Terima kasih, anak-anak.
 >>> 2_S04.bin #10 id=0x00DC27EA max=50 tags=-
 EN: Come on, please give it back.
-ID: 
+ID: Ayolah, kembalikan.
 >>> 2_S04.bin #11 id=0x00FE760B max=55 tags=-
 EN: Oh no... I can't stand violence.
-ID: 
+ID: Oh tidak... aku tidak tahan kekerasan.
 >>> 2_S04.bin #12 id=0x00FEB910 max=52 tags=-
 EN: Why do you have to be so mean?
-ID: 
+ID: Kenapa kau harus begitu jahat?
 >>> 2_S04.bin #13 id=0x00FEFB98 max=62 tags=-
 EN: That's some funny stuff right there.
-ID: 
+ID: Itu hal yang lucu.
 >>> 2_S04.bin #14 id=0x00FEFDA0 max=41 tags=-
 EN: Damn... you got up fast.
-ID: 
+ID: Sial... kau cepat bangkit.
 >>> 2_S04.bin #15 id=0x00FFC432 max=66 tags=-
 EN: Hey!  What's with the unfair fighting?
-ID: 
+ID: Hei!  Kenapa bertarung tidak adil?
 >>> 2_S04.bin #16 id=0x0120C635 max=80 tags=-
 EN: This is the funnest piece of paper I ever had.
-ID: 
+ID: Ini kertas paling seru yang pernah kumiliki.
 >>> 2_S04.bin #17 id=0x012149B5 max=52 tags=-
 EN: You really do care, don't you?
-ID: 
+ID: Kau benar-benar peduli, ya?
 >>> 2_S04.bin #18 id=0x0142CDB2 max=57 tags=-
 EN: Come on at least TRY to catch me.
-ID: 
+ID: Ayolah, setidaknya COBA tangkap aku.
 >>> 2_S04.bin #19 id=0x01435753 max=52 tags=-
 EN: Just give me the money Melvin.
-ID: 
+ID: Beri aku uangnya saja, Melvin.
 >>> 2_S04.bin #20 id=0x01441EE6 max=29 tags=-
 EN: ... or else what?
-ID: 
+ID: ... atau apa?
 >>> 2_S04.bin #21 id=0x106E0387 max=64 tags=-
 EN: Retrieve Gwythien "The Elf Princess".
-ID: 
+ID: Ambil Gwythien "Sang Putri Peri".
 >>> 2_S04.bin #22 id=0x106E0388 max=62 tags=-
 EN: Retrieve Kedayth "The Light Bearer".
-ID: 
+ID: Ambil Kedayth "Sang Pembawa Cahaya".
 >>> 2_S04.bin #23 id=0x106E0389 max=67 tags=-
 EN: Retrieve Jeroba "Watcher of the Earth".
-ID: 
+ID: Ambil Jeroba "Pengawas Bumi".
 >>> 2_S04.bin #24 id=0x106E038A max=66 tags=-
 EN: Retrieve Eowoama "Goddess of Rebirth".
-ID: 
+ID: Ambil Eowoama "Dewi Kelahiran Kembali".
 >>> 2_S04.bin #25 id=0x106E038B max=48 tags=-
 EN: Retrieve Qiath "The Enigma".
-ID: 
+ID: Ambil Qiath "Sang Misteri".
 >>> 2_S04.bin #26 id=0x119B8607 max=46 tags=-
 EN: Help!  We're being bullied.
-ID: 
+ID: Tolong!  Kami sedang dirundung.
 >>> 2_S04.bin #27 id=0x11BF23D1 max=71 tags=-
 EN: You can't catch me from over there, NERD!
-ID: 
+ID: Kau tidak bisa menangkapku dari sana, NERD!
 >>> 2_S04.bin #28 id=0x11BF65D5 max=53 tags=-
 EN: Why don't you just take it huh?
-ID: 
+ID: Kenapa kau tidak ambil saja, hah?
 >>> 2_S04.bin #29 id=0x1202F8FE max=140 tags=-
 EN: That's what you get for messing with the wrong people... and don't you forget it.
-ID: 
+ID: Itu yang kau dapat karena mengganggu orang yang salah... dan jangan lupakan itu.
 >>> 2_S04.bin #30 id=0x12247AEC max=43 tags=-
 EN: Get that ogre!  Slay him.
-ID: 
+ID: Tangkap raksasa itu!  Bunuh dia.
 >>> 2_S04.bin #31 id=0x1246CA98 max=38 tags=-
 EN: That's just... stupid!
-ID: 
+ID: Itu... bodoh!
 >>> 2_S04.bin #32 id=0x12470EA8 max=55 tags=-
 EN: You run like my crippled granma.
-ID: 
+ID: Kau lari seperti nenekku yang lumpuh.
 >>> 2_S04.bin #33 id=0x126B2F77 max=92 tags=-
 EN: What?  You forgot your plus-speedy-boots or whatever?
-ID: 
+ID: Apa?  Kau lupa sepatu super cepatmu atau apa?
 >>> 2_S04.bin #34 id=0x128C2E64 max=62 tags=-
 EN: It wasn't me... and... I'm not ugly!
-ID: 
+ID: Bukan aku... dan... aku tidak jelek!
 >>> 2_S04.bin #35 id=0x128C7062 max=29 tags=-
 EN: Almost caught me.
-ID: 
+ID: Hampir tertangkap.
 >>> 2_S04.bin #36 id=0x12ADB1DC max=33 tags=-
 EN: Too slow, you lose.
-ID: 
+ID: Terlalu lambat, kau kalah.
 >>> 2_S04.bin #37 id=0x12AE7D87 max=71 tags=-
 EN: I'll aid you in your battle against evil!
-ID: 
+ID: Aku akan membantumu dalam pertempuran melawan kejahatan!
 >>> 2_S04.bin #38 id=0x12AF0398 max=88 tags=-
 EN: Betrayed!  Vanquished!  Defeated!  Thou art Brutus!
-ID: 
+ID: Dikhianati!  Ditaklukkan!  Dihancurkan!  Kau Brutus!
 >>> 2_S04.bin #39 id=0x12AFC89B max=29 tags=-
 EN: Oh... come onnnn!
-ID: 
+ID: Oh... ayolaaah!
 >>> 2_S04.bin #40 id=0x12CFBA61 max=29 tags=-
 EN: Haha!  Walk much?
-ID: 
+ID: Haha!  Suka jalan kaki?
 >>> 2_S04.bin #41 id=0x21DB016C max=40 tags=-
 EN: Melvin was knocked out.
-ID: 
+ID: Melvin pingsan.
 >>> 2_S04.bin #42 id=0x3790F323 max=17 tags=-
 EN: Stop that!
-ID: 
+ID: Hentikan itu!
 >>> 2_S04.bin #43 id=0x379178AA max=139 tags=-
 EN: You recovered my precious documents.  Thank you sir, you are a noble man indeed.
-ID: 
+ID: Kau mengembalikan dokumen berhargaku.  Terima kasih, Tuan, kau benar-benar orang mulia.
 >>> 2_S04.bin #44 id=0x37B2351D max=13 tags=-
 EN: See ya'!
-ID: 
+ID: Sampai jumpa!
 >>> 2_S04.bin #45 id=0x37B44B55 max=38 tags=-
 EN: Maybe, but I go first!
-ID: 
+ID: Mungkin, tapi aku duluan!
 >>> 2_S04.bin #46 id=0x37B44C5D max=27 tags=-
 EN: That's cheating.
-ID: 
+ID: Itu curang.
 >>> 2_S04.bin #47 id=0x37B44D5D max=22 tags=-
 EN: Who did that?
-ID: 
+ID: Siapa pelakunya?
 >>> 2_S04.bin #48 id=0x3819A47B max=121 tags=-
 EN: All right, I'll give it to you if you beat my friend in a little game.
-ID: 
+ID: Baiklah, akan kuberikan padamu kalau kau kalahkan temanku dalam permainan kecil.
 >>> 2_S04.bin #49 id=0x383B6B06 max=50 tags=-
 EN: How do you like them marbles?
-ID: 
+ID: Suka kelereng itu?
 >>> 2_S04.bin #50 id=0x38821BF5 max=59 tags=-
 EN: Thanks Melvin, but I think I will.
-ID: 
+ID: Terima kasih Melvin, tapi kurasa akan kulakukan.
 >>> 2_S04.bin #51 id=0x38A2104A max=38 tags=-
 EN: See you later, sucker.
-ID: 
+ID: Sampai nanti, bodoh.
 >>> 2_S04.bin #52 id=0x684BCE57 max=55 tags=-
 EN: Got "Gwythien The Elf Princess".
-ID: 
+ID: Mendapat "Gwythien Sang Putri Peri".
 >>> 2_S04.bin #53 id=0x684BCEDA max=53 tags=-
 EN: Got "Kedayth The Light Bearer".
-ID: 
+ID: Mendapat "Kedayth Sang Pembawa Cahaya".
 >>> 2_S04.bin #54 id=0x684BCF5D max=59 tags=-
 EN: Got "Jeroba Watcher of the Earth".
-ID: 
+ID: Mendapat "Jeroba Pengawas Bumi".
 >>> 2_S04.bin #55 id=0x684BCFE0 max=57 tags=-
 EN: Got "Eowoama Goddess of Rebirth".
-ID: 
+ID: Mendapat "Eowoama Dewi Kelahiran Kembali".
 >>> 2_S04.bin #56 id=0x684BD063 max=40 tags=-
 EN: Got "Qiath The Engima".
-ID: 
+ID: Mendapat "Qiath Sang Misteri".
 >>> 2_S04.bin #57 id=0x69EC34F7 max=67 tags=-
 EN: Recover Melvin's lost Character Sheets.
-ID: 
+ID: Ambil Lembar Karakter Melvin yang hilang.
 >>> 2_S04.bin #58 id=0x69EC34F8 max=48 tags=-
 EN: Return the sheets to Melvin.
-ID: 
+ID: Kembalikan lembar itu ke Melvin.
 >>> 2_S04.bin #59 id=0x6E81260C max=76 tags=-
 EN: Some hero you are.  Come on, I'm right here.
-ID: 
+ID: Pahlawan macam apa kau.  Ayo, aku di sini.
 >>> 2_S04.bin #60 id=0x6E816BA0 max=99 tags=-
 EN: All right, you've got something of Melvin's.  Give it up.
-ID: 
+ID: Baiklah, kau punya barang Melvin.  Serahkan.
 >>> 2_S04.bin #61 id=0x6EA1E3F7 max=59 tags=-
 EN: I'm done running.  Now I beat you.
-ID: 
+ID: Aku selesai berlari.  Sekarang aku kalahkan kau.
 >>> 2_S04.bin #62 id=0x6EA2AB91 max=36 tags=-
 EN: Please help us Jimmy!
-ID: 
+ID: Tolong kami, Jimmy!
 >>> 2_S04.bin #63 id=0x6EA2AC14 max=76 tags=-
 EN: You won't miss this.  You can always reroll.
-ID: 
+ID: Kau tidak akan melewatkan ini.  Kau selalu bisa mengundi ulang.
 >>> 2_S04.bin #64 id=0x6EC53C31 max=17 tags=-
 EN: What game?
-ID: 
+ID: Permainan apa?
 >>> 2_S04.bin #65 id=0x6F0992D6 max=41 tags=-
 EN: Eat marbles, nerd-lover!
-ID: 
+ID: Makan kelereng, pencinta kuper!
 >>> 2_S04.bin #66 id=0x6F4DED13 max=66 tags=-
 EN: There's no such thing as magic, dweeb.
-ID: 
+ID: Sihir itu tidak ada, bodoh.
 >>> 2_S04.bin #67 id=0x6F4E2F93 max=48 tags=-
 EN: Here, I brought you a drink!
-ID: 
+ID: Ini, kubawakan minuman untukmu!
 >>> 2_S04.bin #68 id=0x6F6FF697 max=73 tags=-
 EN: I didn't know you played nerd-games Jimmy.
-ID: 
+ID: Aku tidak tahu kau main permainan kuper, Jimmy.
 >>> 2_S04.bin #69 id=0x6F92CA4A max=233 tags=-
 EN: He kicks you in the nuts. Then you kick him in the nuts, until one of you gives up. If you win, you get the sheet. If not, we keep it.
-ID: 
+ID: Dia menendang selangkanganmu. Lalu kau tendang selangkangannya, sampai salah satu menyerah. Kalau kau menang, kau dapat lembarnya. Kalau tidak, kami simpan.
 

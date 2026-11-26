@@ -275,7 +275,7 @@ ID: Permainan Arcade
 
 >>> FRONTEND.bin #67 id=0x09B3CBB2 max=13 tags=-
 EN: Carnival
-ID: Karnival
+ID: Karnaval
 
 >>> FRONTEND.bin #68 id=0x0A887D30 max=6 tags=-
 EN: None
@@ -787,15 +787,15 @@ ID: Garasi Sepeda Digunakan
 
 >>> FRONTEND.bin #195 id=0x262A9C25 max=34 tags=-
 EN: Carnival Races Raced
-ID: Balapan Karnival Diikuti
+ID: Balapan Karnaval Diikuti
 
 >>> FRONTEND.bin #196 id=0x262A9C26 max=31 tags=-
 EN: Carnival Races Won
-ID: Balapan Karnival Dimenangkan
+ID: Balapan Karnaval Dimenangkan
 
 >>> FRONTEND.bin #197 id=0x262A9C27 max=33 tags=-
 EN: Carnival Races Lost
-ID: Balapan Karnival Dikalahkan
+ID: Balapan Karnaval Dikalahkan
 
 >>> FRONTEND.bin #198 id=0x262A9CA1 max=31 tags=-
 EN: Street Races Raced
@@ -2623,7 +2623,7 @@ ID: Kamera digital
 
 >>> FRONTEND.bin #654 id=0x6DA4CD98 max=48 tags=-
 EN: Bonus carnival prize tickets
-ID: Tiket hadiah karnival bonus
+ID: Tiket hadiah karnaval bonus
 
 >>> FRONTEND.bin #655 id=0x6E2E1500 max=38 tags=~n~
 EN: Hand Brake /~n~Reverse

@@ -39,7 +39,7 @@ text/batch/indonesian_batch_2.txt   1200 baris   GENERAL #0-1199      [selesai]
 text/batch/indonesian_batch_3.txt   1200 baris   GENERAL #1200-2399   [selesai]
 text/batch/indonesian_batch_4.txt    933 baris   GENERAL #2400-3332   [selesai]
 text/batch/indonesian_batch_5.txt   1192 baris   dialog Bab 1         [selesai]
-text/batch/indonesian_batch_6.txt   1103 baris   sisa Bab 1 + Bab 2
+text/batch/indonesian_batch_6.txt   1103 baris   sisa Bab 1 + Bab 2   [selesai]
 text/batch/indonesian_batch_7.txt   1184 baris   sisa Bab 2 + Bab 3
 text/batch/indonesian_batch_8.txt   1170 baris   sisa Bab 3 + Bab 4
 text/batch/indonesian_batch_9.txt   1142 baris   sisa Bab 5-6 + pelajaran kelas
@@ -127,6 +127,11 @@ bukan bahasa chat, bukan bahasa sekolah.
 **Dilarang:** `nggak` `gak` `gimana` `udah` `aja` `dong` `banget` `gue` `lu`
 `elo` `kalo` `gitu` `bikin` `sampe` `emang` `deh` `nih` `sih` `Anda`.
 
+**Ejaan ikuti KBBI.** Salah eja yang bentuknya mirip kata baku paling sulit
+terlihat, jadi periksa kalau ragu. Contoh nyata: `karnival` salah, yang baku
+`karnaval` — kesalahan ini terbawa dari batch 1 sampai batch 6 (21 baris)
+sebelum ketahuan. `batch.py check` punya kategori `ejaan` untuk menangkapnya.
+
 ### 3.3 Kata ganti — aturan mutlak
 
 | Jenis teks | Pakai | Contoh |
@@ -145,14 +150,31 @@ sekaligus dalam satu file:
 #1362  Kau bajingan!           <- teriakan NPC, pakai 'kau'
 ```
 
+File misi (`*_SUB.bin`, batch 5–8) juga begitu:
+
+```
+1_11XP #11  Kamu sudah mengenai orang itu.   <- pesan sistem, pakai 'kamu'
+1_S01  #14  Kau cukup berguna, ya?           <- ucapan tokoh, pakai 'kau'
+```
+
 Keduanya benar. Karena itu putuskan **per baris**, dari `EN:`-nya: apakah itu
 ucapan orang (→ `kau`) atau informasi untuk pemain (→ `kamu`).
 
-`FRONTEND.bin` seluruhnya menu → `kamu`. Batch 5–9 seluruhnya dialog → `kau`.
+`FRONTEND.bin` seluruhnya menu → `kamu`.
+
+**Pesan sistem dikenali dari pola `EN:`-nya**, bukan dari isi terjemahan.
+`batch.py check` menandai baris berjenis `sistem` yang masih memakai `kau`
+sebagai peringatan `kau_sistem`. Pola yang dikenali (lihat `PESAN_SISTEM`):
+`You attacked …`, `You got the …`, `You've earned …`, `You were caught …`,
+`You lost …`, `You left …`, `You ran out of …`, `You wandered …`,
+`You were knocked out`, `You already hit …`, `You dropped …`,
+`You've unlocked …`, `You were too violent`, `You can buy …`, `You need …`,
+dan sejenisnya.
 
 Alat **tidak** memeriksa kata ganti di file campuran, karena tidak ada
 petunjuk mekanis yang bisa memisahkannya dengan andal. Di file yang jenisnya
-pasti (menu murni / dialog murni) pemeriksaan tetap jalan.
+pasti (menu murni / dialog murni) pemeriksaan tetap jalan, dan pesan sistem di
+dalam file dialog ikut diperiksa lewat pola di atas.
 
 ### 3.4 Konsistensi
 
@@ -165,14 +187,34 @@ di batch lain yang kamu kerjakan nanti.
 Banyak baris di game ini **duplikat persis**. Terjemahkan semuanya dengan
 hasil yang **sama**.
 
-### 3.5 Jangan terjemahkan nama diri
+### 3.5 Nama diri, gelar, dan nama tempat
 
-Nama orang (`Jimmy`, `Gary`, `Pete`, `Russell`, `Johnny`, `Lola`, `Mandy`,
-`Edna`, `Algie`, `Gord`, `Earnest`, `Bucky`, `Tad`, `Derby`, ...), nama
-keluarga (`Hopkins`, `Hattrick`, `Philips`, `Galloway`, ...), gelar (`Mr`,
-`Mrs`, `Miss`, `Dr`), nama tempat (`Bullworth`, `Bullworth Academy`,
-`Old Bullworth Vale`, `New Coventry`, `Carnival`, `Observatory`, ...), dan
-judul game (`Bully`).
+**Jangan terjemahkan:** nama orang (`Jimmy`, `Gary`, `Pete`, `Russell`,
+`Johnny`, `Lola`, `Mandy`, `Edna`, `Algie`, `Gord`, `Earnest`, `Bucky`, `Tad`,
+`Derby`, ...), nama keluarga (`Hopkins`, `Hattrick`, `Philips`, `Galloway`,
+`Danvers`, `Watts`, ...), dan judul game (`Bully`).
+
+**Terjemahkan gelar:**
+
+| Inggris | Indonesia |
+|---|---|
+| `Mr.` / `Mr` | `Pak` |
+| `Mrs.` / `Mrs` | `Nyonya` |
+| `Ms.` / `Miss` | `Nona` |
+| `Dr.` / `Dr` | `Dokter` |
+
+Contoh: `Mr. Galloway` → `Pak Galloway`, `Miss Abby` → `Nona Abby`,
+`Dr. Watts` → `Dokter Watts`.
+
+**Pengecualian:** baris yang hanya berisi **nama pembicara** (EN-nya persis
+`Miss Danvers` atau `Mrs.Lisburn`) adalah label di subtitle, bukan kalimat.
+Biarkan apa adanya — sama seperti aturan nama pembicara di §3.7.
+
+**Nama tempat:** bagian nama khas tetap, bagian kata umum diterjemahkan.
+`Bullworth`, `Old Bullworth Vale`, `New Coventry` tetap; `Bullworth Academy`
+→ `Akademi Bullworth`; `Carnival` → `Karnaval`; `Funhouse` → `Rumah Hiburan`;
+`Observatory` → `Observatorium`; `Junkyard` → `Tempat Rongsokan`;
+`Chem Plant` → `Pabrik Kimia`. Daftar lengkap: `TRANSLATE.md` §2.4.
 
 ### 3.5a Jangan terjemahkan KATA MINIGAME
 

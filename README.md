@@ -231,6 +231,7 @@ test_check.py    uji regresi batch.py check (struktur, tag, EYD)
 test_case.py     uji regresi batch.py case (aman menulis ke file)
 test_minigame.py uji regresi deteksi kata minigame yang diterjemahkan
 test_kata_ganti.py uji regresi aturan kau/kamu per jenis teks
+test_tulis_batch.py uji regresi penulisan ulang batch (pembuka & tata letak utuh)
 test_sinkron.py  uji regresi inject menolak work/ tak sinkron dengan ISO
 selftest.py      uji 7 tahap di salinan ISO
 text/english.txt        bahan fase 1 (teks Inggris asli, ber-penanda)
@@ -274,7 +275,7 @@ backup/          ISO asli + file teks asli (jangan dihapus)
 - [x] Deteksi kata minigame yang diterjemahkan (`CLASSENGLISH.bin`)
        + `tools/test_minigame.py` (3/3 lolos)
 - [x] Aturan kata ganti berbasis jenis teks, bukan nama file
-       + `tools/test_kata_ganti.py` (5/5 lolos)
+       + `tools/test_kata_ganti.py` (9/9 lolos, termasuk pesan sistem)
 - [x] `inject` menolak `work/` yang tidak sinkron dengan ISO
        + `tools/test_sinkron.py` (3/3 lolos)
 - [x] Catatan kegagalan & pencegahan: [`NOTE.md`](NOTE.md)
@@ -297,6 +298,26 @@ backup/          ISO asli + file teks asli (jangan dihapus)
 - [x] **Bug alat diperbaiki:** `label_pendek()` menghitung token `:` sebagai
        kata, sehingga label judul 4 kata dianggap 5 kata dan `case` salah
        mengecilkan kata depan. Uji regresi `test_case.py` bertambah 2 kasus.
-- [ ] Terjemahan fase 1: batch 6–10 (5.703 baris sisa)
+- [x] **Batch 6 (sisa Bab 1 + dialog Bab 2, 1.103 baris) diterjemah & masuk
+       ISO** — 1.100 terisi (99,7%), 3 kosong. 41 file, register `kau` 248 /
+       `kamu` 9 / `aku` 185. Diverifikasi langsung dari ISO: 1.100/1.100 cocok,
+       batch 1–5 tetap utuh (total 6.141/6.141).
+- [x] **Celah kata ganti ditutup:** file misi memuat pesan sistem **dan**
+       dialog, jadi aturan berbasis nama file tidak cukup. `jenis_baris()`
+       mengenali pesan sistem dari pola `EN:` dan `check` melaporkan
+       `kau_sistem`. 38 baris diperbaiki (9 di batch 5, 29 di batch 6);
+       uji regresi `test_kata_ganti.py` bertambah 4 kasus (9/9).
+- [x] **Ejaan baku:** `karnival` → `karnaval` (KBBI) di 21 baris lintas batch.
+       `check` sekarang punya kategori `ejaan` untuk salah eja yang mirip kata
+       baku.
+- [x] **Gelar diterjemahkan** (`Mr.`→`Pak`, `Mrs.`→`Nyonya`, `Miss`/`Ms.`→
+       `Nona`, `Dr.`→`Dokter`) di 28 baris; label nama pembicara tetap.
+       `TRANSLATE.md` §2.4 dan `RULES.md` §3.5 diperbarui.
+- [x] **Bug penulis batch diperbaiki:** `tulis_blocks()` kini hanya mengganti
+       isi baris `ID:` dan mempertahankan pembuka, header, `EN:`, serta tata
+       letak asli. Dulu pembuka bisa hilang (deteksi entri hilang mati) dan
+       baris kosong pemisah ditambahkan ke semua batch (diff membengkak).
+       Uji regresi `tools/test_tulis_batch.py` (8/8 lolos).
+- [ ] Terjemahan fase 1: batch 7–10 (4.494 baris sisa)
 - [ ] Terjemahan fase 2: 27 baris (`text/scripts_english.txt`)
 - [ ] Uji main di PCSX2 (belum pernah sama sekali)

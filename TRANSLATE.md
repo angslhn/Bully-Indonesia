@@ -127,23 +127,57 @@ istilah, ubah **semua** kemunculannya.
 `inject` juga otomatis menyalin terjemahan ke baris duplikat yang masih
 kosong, tapi tetap periksa hasilnya.
 
-### 2.4 Nama diri dan nama khas — JANGAN diterjemahkan
+### 2.4 Nama diri, gelar, dan nama tempat
 
-**Nama orang:** `Jimmy`, `Gary`, `Pete`/`Petey`, `Russell`, `Johnny`, `Lola`,
-`Mandy`, `Edna`, `Algie`, `Gord`, `Earnest`, `Bucky`, `Tad`, `Derby`, `Bif`,
-`Chad`, `Bryce`, `Justin`, `Norton`, `Hal`, `Zoe`, `Beatrice`, `Christy`,
-`Pinky`, `Angie`, `Kirby`, `Trent`, `Damon`, `Lefty`, `Vance`, `Lucky`,
-`Ricky`, `Peanut`, `Omar`, `Melvin`, `Thad`, `Wade`, `Cornelius`, `Davis`,
-`Constantinos`, `Parker`, `Bo`, `Jerry`, `Leon`, `Juri`, `Duncan`, `Gurney`.
+**Nama orang — JANGAN diterjemahkan:** `Jimmy`, `Gary`, `Pete`/`Petey`,
+`Russell`, `Johnny`, `Lola`, `Mandy`, `Edna`, `Algie`, `Gord`, `Earnest`,
+`Bucky`, `Tad`, `Derby`, `Bif`, `Chad`, `Bryce`, `Justin`, `Norton`, `Hal`,
+`Zoe`, `Beatrice`, `Christy`, `Pinky`, `Angie`, `Kirby`, `Trent`, `Damon`,
+`Lefty`, `Vance`, `Lucky`, `Ricky`, `Peanut`, `Omar`, `Melvin`, `Thad`,
+`Wade`, `Cornelius`, `Davis`, `Constantinos`, `Parker`, `Bo`, `Jerry`, `Leon`,
+`Juri`, `Duncan`, `Gurney`.
 
-**Nama keluarga & gelar:** `Hopkins`, `Hattrick`, `Philips`, `Galloway`,
-`Burton`, `Crabbitt`, `Wiggins`, `Danvers`, `Watts`, `Miss`, `Mr`, `Mrs`, `Dr`.
+**Nama keluarga — JANGAN diterjemahkan:** `Hopkins`, `Hattrick`, `Philips`,
+`Galloway`, `Burton`, `Crabbitt`, `Wiggins`, `Danvers`, `Watts`.
 
-**Nama tempat:** `Bullworth`, `Bullworth Academy`, `Old Bullworth Vale`,
-`New Coventry`, `Blue Skies`, `Happy Volts`, `Chez Louis`, `Carnival`,
-`Funhouse`, `Observatory`, `Junkyard`, `Chem Plant`.
+**Gelar — DITERJEMAHKAN** (keputusan pengguna: "terjemahkan semua"):
 
-**Judul game:** `Bully`.
+| Inggris | Indonesia |
+|---|---|
+| `Mr.` / `Mr` | `Pak` |
+| `Mrs.` / `Mrs` | `Nyonya` |
+| `Ms.` / `Miss` | `Nona` |
+| `Dr.` / `Dr` | `Dokter` |
+
+Contoh: `Mr. Galloway` → `Pak Galloway`, `Miss Abby` → `Nona Abby`,
+`Dr. Watts` → `Dokter Watts`, `Mrs. Lisburn` → `Nyonya Lisburn`.
+
+**Pengecualian:** baris yang **hanya berisi nama pembicara** (EN-nya persis
+`Miss Danvers`, `Mrs.Lisburn`) adalah label nama di subtitle, bukan kalimat.
+Baris itu dibiarkan apa adanya, sama seperti aturan nama pembicara di
+`RULES.md` §3.7.
+
+**Nama tempat:** bagian yang berupa nama khas tetap, bagian yang berupa kata
+umum diterjemahkan.
+
+| Inggris | Indonesia | Status |
+|---|---|---|
+| `Bullworth` | `Bullworth` | tetap |
+| `Bullworth Academy` | `Akademi Bullworth` | dipakai |
+| `Old Bullworth Vale`, `New Coventry` | tetap | dipakai |
+| `Carnival` | `Karnaval` | dipakai |
+| `Funhouse` | `Rumah Hiburan` | dipakai |
+| `Observatory` | `Observatorium` | dipakai |
+| `Junkyard` | `Tempat Rongsokan` | dipakai |
+| `Chem Plant` | `Pabrik Kimia` | dipakai |
+| `Billy Crane's Travelling Carnival` | `Karnaval Keliling Billy Crane` | dipakai |
+| `Blue Skies`, `Happy Volts`, `Chez Louis` | tetap | belum muncul di batch 1–6 |
+
+Kalau nanti muncul nama tempat baru yang bentuknya "kata umum + nama khas",
+terjemahkan bagian kata umumnya dan pertahankan nama khasnya. Kalau ragu,
+biarkan utuh.
+
+**Judul game:** `Bully` — tetap.
 
 Nama diri tetap memakai huruf kapital awal seperti aslinya.
 

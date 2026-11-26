@@ -862,7 +862,7 @@ EN: Escort Complete
 ID: Pengantaran Selesai
 >>> GENERAL.bin #2685 id=0x647D89F8 max=144 tags=-
 EN: The carnival closes at 1am. Make sure that you finish your date with Pinky by then.
-ID: Karnival tutup pukul 1 pagi. Pastikan kamu selesai berkencan dengan Pinky sebelum itu.
+ID: Karnaval tutup pukul 1 pagi. Pastikan kamu selesai berkencan dengan Pinky sebelum itu.
 >>> GENERAL.bin #2686 id=0x647F4233 max=81 tags=-
 EN: You ran out of Water Balloons. Try again later.
 ID: Balon airmu habis. Coba lagi nanti.
@@ -1129,7 +1129,7 @@ EN: ~o~ CLOSE
 ID: ~o~ TUTUP
 >>> GENERAL.bin #2774 id=0x68402952 max=43 tags=-
 EN: Here's to you Ms. Philips
-ID: Ini untukmu Ms. Philips
+ID: Ini untukmu Nona Philips
 >>> GENERAL.bin #2775 id=0x6845CABC max=22 tags=~t~ ~a~
 EN: ~t~ Start ~a~
 ID: ~t~ Mulai ~a~
@@ -1162,7 +1162,7 @@ EN: Pedro: That was cool man!
 ID: Pedro: Itu keren, kawan!
 >>> GENERAL.bin #2785 id=0x68F14C13 max=59 tags=-
 EN: Escort Miss Abby to the tenements.
-ID: Antar Miss Abby ke rumah susun.
+ID: Antar Nona Abby ke rumah susun.
 >>> GENERAL.bin #2786 id=0x68F28E1C max=8 tags=-
 EN: Gnome
 ID: Kurcaci
@@ -1549,7 +1549,7 @@ EN: You shouldn't fight with Harrington's friends Jimmy.  Any one of them may be
 ID: Kau seharusnya tidak berkelahi dengan teman Harrington, Jimmy.  Salah satu dari mereka bisa jadi bosmu suatu hari.
 >>> GENERAL.bin #2914 id=0x6EC57DB6 max=128 tags=-
 EN: Mr. Burton tells me you haven't been applying yourself in wrestling class.
-ID: Mr. Burton bilang kau tidak bersungguh-sungguh di kelas gulat.
+ID: Pak Burton bilang kau tidak bersungguh-sungguh di kelas gulat.
 >>> GENERAL.bin #2915 id=0x6EC607DF max=85 tags=-
 EN: Thank you Hopkins, you're a credit to the school.
 ID: Terima kasih, Hopkins, kau membanggakan sekolah.
@@ -1771,7 +1771,7 @@ EN: Goodbye Hopkins.
 ID: Selamat jalan, Hopkins.
 >>> GENERAL.bin #2988 id=0x6F6FF69C max=86 tags=-
 EN: Having trouble concentrating in Ms. Philips class?
-ID: Kesulitan berkonsentrasi di kelas Ms. Philips?
+ID: Kesulitan berkonsentrasi di kelas Nona Philips?
 >>> GENERAL.bin #2989 id=0x6F6FF79C max=123 tags=-
 EN: You've been assaulting students... in the washrooms!  That's just sick.
 ID: Kau menyerang murid... di toilet!  Itu menjijikkan.
@@ -1840,7 +1840,7 @@ EN: What exactly have you been doing in Chemistry class?  Certainly not learning
 ID: Apa sebenarnya yang kau lakukan di kelas kimia?  Jelas bukan belajar, melihat hasilnya.
 >>> GENERAL.bin #3011 id=0x6F945F93 max=93 tags=-
 EN: Seems like even Ms. Philips can't see any good in you.
-ID: Sepertinya bahkan Ms. Philips tak melihat kebaikan apa pun darimu.
+ID: Sepertinya bahkan Nona Philips tak melihat kebaikan apa pun darimu.
 >>> GENERAL.bin #3012 id=0x6FAF5D06 max=22 tags=-
 EN: The Tenements
 ID: Rumah Susun
@@ -2260,7 +2260,7 @@ EN: Return to the Jock.
 ID: Kembali ke Jock.
 >>> GENERAL.bin #3151 id=0x77B9F9E5 max=53 tags=-
 EN: Escort Mrs. Lisburn to the park
-ID: Antar Mrs. Lisburn ke taman
+ID: Antar Nyonya Lisburn ke taman
 >>> GENERAL.bin #3152 id=0x77EC8A83 max=57 tags=-
 EN: You have unlocked the pirate hat.
 ID: Kamu membuka topi bajak laut.
@@ -2704,7 +2704,7 @@ EN: Rat Killer complete.
 ID: Pembunuh Tikus selesai.
 >>> GENERAL.bin #3299 id=0x7EB1F36B max=33 tags=-
 EN: Miss Abby escorted.
-ID: Miss Abby diantar.
+ID: Nona Abby diantar.
 >>> GENERAL.bin #3300 id=0x7ECE07B9 max=24 tags=-
 EN: Bandana - Blue
 ID: Bandana - Biru

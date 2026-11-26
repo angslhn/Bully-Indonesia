@@ -24,6 +24,9 @@ tiga lapis.
 | 2 | 4 baris mengandung `®`, 2 baris kehilangan `~nbsp~` | karakter tidak tampil / tata letak rusak | `batch.py check` |
 | 3 | `work/AMERICAN.IMG` sudah tercemar terjemahan lama | inject memakai acuan yang salah | `inject` melaporkan 460, bukan 684 |
 | 4 | `label_pendek()` menghitung token `:` sebagai kata | label judul 4 kata dianggap 5 kata, lalu `case` "memperbaiki" kata depan yang sudah benar (`Musim Panas Tanpa Akhir : ~a~` → `Tanpa` dikecilkan) | `case` melaporkan 1 baris padahal teksnya sudah benar |
+| 5 | Pemeriksaan kata ganti hanya memakai **nama file**, padahal file misi (`*_SUB.bin`) memuat pesan sistem **dan** dialog | 9 baris benar dilaporkan salah, **38 baris salah lolos** (`Kau menyerang Eunice.` seharusnya `Kamu menyerang Eunice.`) | audit batch 6, `kau_sistem` 0 |
+| 6 | Skrip sekali pakai menulis ulang batch hanya dari daftar blok, membuang baris komentar pembuka | deteksi entri HILANG kehilangan acuan; percobaan perbaikan berikutnya menghapus **entri pertama** batch | `test_check` gagal pada kasus "entri hilang" |
+| 7 | Penulis batch menambahkan baris kosong pemisah ke semua batch, padahal tata letaknya tidak seragam | diff batch 2–5 membengkak 3.600 baris padahal hanya 48 ID berubah | `git diff --numstat` |
 
 Yang paling berbahaya adalah **#1**, karena `batch.py check` versi lama
 **meloloskannya**. Semua tag benar, semua ASCII benar — yang salah hanya
@@ -173,7 +176,7 @@ supaya satu adegan/misi tidak terbelah ke dua penerjemah berbeda.
 | 3 | 1.200 | `GENERAL.bin` #1200–2399 | lanjutan: misi, lokasi, peringatan | ✅ selesai |
 | 4 | 933 | `GENERAL.bin` #2400–3332 | lanjutan: pakaian, harga, sisa GENERAL | ✅ selesai |
 | 5 | 1.192 | 38 file `1_*` dan `1-*_SUB` | **dialog Bab 1** | ✅ selesai |
-| 6 | 1.103 | 41 file `1_*`, `2_*`, `2-*_SUB` | sisa Bab 1 + **dialog Bab 2** | ⬜ belum |
+| 6 | 1.103 | 41 file `1_*`, `2_*`, `2-*_SUB` | sisa Bab 1 + **dialog Bab 2** | ✅ selesai |
 | 7 | 1.184 | 44 file `2_*`, `3_*`, `4-*_SUB` | sisa Bab 2 + **dialog Bab 3** | ⬜ belum |
 | 8 | 1.170 | 41 file `4_*`, `5_*`, `5-*_SUB` | sisa Bab 3 + **dialog Bab 4** | ⬜ belum |
 | 9 | 1.142 | 32 file `5_*`, `6_*`, `CLASS*`, `CHAPT*` | sisa Bab 5–6 + **pelajaran kelas** | ⬜ belum |
@@ -205,6 +208,19 @@ R09. File `*_SUB.bin` adalah subtitle, `*_R*.bin` biasanya dialog jalanan/acak.
 
 Register di sini **`kau`**, bukan `kamu` (lihat `TRANSLATE.md` §2.2). Nada harus
 mengikuti aslinya — banyak yang kasar, dan itu memang disengaja.
+
+**Pesan sistem tetap `kamu`.** Satu file misi memuat dua register sekaligus:
+
+```
+1_11XP.bin #11  Kamu sudah mengenai orang itu.   <- sasaran misi, 'kamu'
+1_S01.bin  #14  Kau cukup berguna, ya?           <- ucapan tokoh, 'kau'
+```
+
+File `1_11XP.bin` isinya **seluruhnya pesan sistem** (prank mission), jadi
+semua barisnya `kamu`. `batch.py check` sekarang mengenali ini dari pola `EN:`
+(`You attacked …`, `You got the …`, `You ran out of …`, dan seterusnya) dan
+melaporkan `kau_sistem`. Sebelum celah ini ditutup, audit batch 6 melaporkan
+9 peringatan palsu sekaligus melewatkan 38 baris yang benar-benar salah.
 
 **Batch 9 — jebakan `CLASSENGLISH.bin`.** Berisi 369 entri, dan **344 di
 antaranya adalah kata bahasa Inggris untuk minigame menyusun kata**:
@@ -371,9 +387,32 @@ diuji di `tools/test_sinkron.py` (3/3).
 Untuk kata ganti, keputusannya bukan "matikan pemeriksaan" tapi **periksa
 hanya yang pasti**: file menu murni (`FRONTEND`) dan dialog murni (`*_SUB`,
 berawalan angka) tetap diperiksa; file campuran dilewati. Diuji dua arah di
-`tools/test_kata_ganti.py` (5/5) — termasuk memastikan pemeriksaan di file
+`tools/test_kata_ganti.py` — termasuk memastikan pemeriksaan di file
 yang pasti **masih** menangkap pelanggaran, supaya "perbaikan" tidak berubah
 jadi mematikan fungsi.
+
+Celah kedua muncul saat audit batch 6: file misi juga **campuran**. Pesan
+sistem di dalamnya (`You attacked Eunice.`) memakai `kamu`, sedangkan ucapan
+tokoh memakai `kau`. Karena nama file tidak bisa memisahkan keduanya,
+`jenis_baris()` mengenali pesan sistem dari pola `EN:` dan `check` melaporkan
+`kau_sistem`. Uji bertambah jadi 9 kasus (9/9).
+
+### 7c. Penulisan batch yang aman
+
+Semua alat yang mengubah batch **wajib** memakai `batch.tulis_blocks()`. Fungsi
+itu hanya mengganti isi baris `ID:` dan menuliskan sisa berkas apa adanya.
+Dua kerusakan nyata yang pernah terjadi karena penulis sendiri:
+
+1. **Pembuka terbuang.** Skrip sekali pakai menulis ulang batch hanya dari
+   daftar blok. Baris komentar `; indonesian_batch_6 - 1103 baris - ...`
+   hilang, sehingga `check` kehilangan acuan jumlah baris dan deteksi entri
+   HILANG mati. Percobaan pemulihan berikutnya malah menghapus entri pertama.
+2. **Tata letak diseragamkan.** Penulis lama menambahkan baris kosong pemisah
+   ke semua batch, padahal batch 1 & 6 memakai pemisah sedangkan batch 2–5
+   tidak. Diff membengkak 3.600 baris padahal hanya 48 ID yang berubah.
+
+Keduanya dikunci di `tools/test_tulis_batch.py` (8/8): tulis ulang tanpa
+perubahan harus menghasilkan byte yang **identik**.
 
 ---
 
