@@ -32,6 +32,7 @@ tiga lapis.
 | 10 | `check` hanya memeriksa struktur, tag, dan ejaan — **bukan makna** | 8 baris batch 8 lolos `check` padahal salah arti atau kaku (`Oh yeah they do` → `Oh tidak`, `fearless leader` → `pemimpin tak takut`, `Dah` nonbaku) | audit manual batch 8 |
 | 11 | `kata_minigame_salah()` menandai **semua** entri satu kata di file `CLASS*` | `CLASSART.bin #25 Reversal → Serangan Balik` dilaporkan sebagai minigame rusak, padahal itu label kemampuan yang **harus** diterjemahkan; 10 label `CLASSART` lain ikut terbengkalai | audit batch 9; `test_minigame` kasus 4 |
 | 12 | `PESAN_SISTEM` belum mengenal pesan status misi bentuk pendek (`You have been expelled.`, `You've left …`, `You are falling behind.`, `You tagged …`, `You beat/didn't beat …score`, `Your Score`) | 6 baris batch 9 yang sudah memakai `kamu` dilaporkan `kamu_dialog`, dan 1 baris (`You've left the school grounds.`) masih `kau` tapi lolos | audit batch 9; `test_kata_ganti` kasus 15–16 |
+| 13 | Verifikasi ISO membandingkan teks batch **mentah**, padahal batch menyimpan newline sebagai `\n` dan `inject` membalikkannya lewat `unesc()` | 70 baris `CREDITS` dilaporkan `beda` padahal isinya sama; terlihat seperti kegagalan inject padahal salah alat ukur | audit batch 10 |
 
 Yang paling berbahaya adalah **#1**, karena `batch.py check` versi lama
 **meloloskannya**. Semua tag benar, semua ASCII benar — yang salah hanya
@@ -326,6 +327,37 @@ kalimat**:
 
 Sisa batch 10 adalah minigame (`DODGEBALLGAME`, `GOKART`, `MGDARTS`,
 `WRESTLING1`, `LAWNMOWING`) — berisi aturan main dan pesan singkat.
+
+**Hasil batch 10.** 21 file, 998 baris, **384 terisi (38,5%)**, 614 kosong:
+573 baris `CREDITS` (nama orang, angka, nama perusahaan), 21 nama pemain
+dodgeball, 11 string uji `TESTMISSIONLOG` (debug, tidak tampil di game), dan 9
+placeholder/tag saja. Register `kau` 62 / `kamu` 18 / `aku` 19, tanpa
+`saya`/`anda`. Diverifikasi langsung dari ISO: 9.656/9.656 cocok.
+
+`CREDITS.bin` naik dari 22 ke 31 blok saat `inject`; bloknya diambil dari file
+lain dan totalnya tetap 1.377. Kapasitas IMG masih lapang: terpakai 490.656
+byte (17,4%), sisa 2.329.440 byte.
+
+**Jebakan verifikasi: escape `\n`.** File batch menyimpan newline asli sebagai
+`\n` dan backslash sebagai `\\`; `inject` membalikkannya lewat `unesc()`.
+Kalau ISO dibandingkan dengan teks batch **mentah**, 70 baris kredit terlihat
+"beda" padahal benar. Verifikasi independen wajib memakai
+`bully_text.unesc()`. Lihat tabel #13.
+
+Audit batch 10 menemukan **26 koreksi** yang tidak bisa ditangkap `check`:
+salah makna dan tata bahasa (`Tetap di sisimu lapangan` tidak gramatikal,
+`Jangan kau kuasai bola sendiri`, `Ronde Final` → `Ronde Terakhir`,
+`batang ke isi meteran`, `sok suci` untuk `smug`, `tidak punya kemampuannya`
+untuk `got what it takes`), istilah gulat (`Charge` → `Bertenaga`, bukan
+`Berdaya`; `Pull Up` → `Tarik Berdiri`), glosarium (`terkapar` → `pingsan`),
+register pesan sistem (`Kau naik…` → `Kamu sudah maju…`, `Kau Lulus Kelas Ini`
+→ `Kamu Lulus Kelas Ini`), dan satu jabatan kredit yang kehilangan kata
+(`Motion Capture Performed by` → `Motion Capture Dilakukan oleh`).
+
+Istilah yang **sudah konsisten** dengan batch 1–9 dan sengaja tidak diubah:
+`unlocked` → `terbuka` (93 baris), `You Win/Lose` → `Kamu Menang/Kalah`,
+`Graffiti` tetap `Graffiti`, `Uh huh` tetap `Uh huh`, `None` → `Tidak Ada`,
+`Bola Dodge`.
 
 ---
 

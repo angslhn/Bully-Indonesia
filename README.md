@@ -372,6 +372,20 @@ backup/          ISO asli + file teks asli (jangan dihapus)
        (`peeling kimia` → `kupasan kimia`, `reset` → `setel ulang`, `orang
        kedua` → `wakil`), kapital `Balai Kota`, dan 12 baris kosong yang
        ternyata dialog/label (termasuk `6-0_SUB #0`).
-- [ ] Terjemahan fase 1: batch 10 (998 baris sisa)
+- [x] **Batch 10 (kredit + minigame, 998 baris) diterjemah & masuk ISO** —
+       384 terisi (38,5%), 614 kosong: 573 nama/angka/nama perusahaan di
+       `CREDITS.bin`, 21 nama pemain dodgeball, 11 string uji
+       `TESTMISSIONLOG`, dan 9 placeholder/tag. 21 file, register `kau` 62 /
+       `kamu` 18 / `aku` 19, tanpa `saya`/`anda`. Diverifikasi langsung dari
+       ISO: 384/384 cocok, batch 1–9 tetap utuh (total **9.656/9.656**).
+- [x] **26 koreksi audit batch 10** yang tidak bisa ditangkap `check`: tata
+       bahasa (`Tetap di sisimu lapangan`, `Jangan kau kuasai bola`), istilah
+       gulat (`Charge` → `Bertenaga`, `Pull Up` → `Tarik Berdiri`), glosarium
+       (`terkapar` → `pingsan`), register pesan sistem (`Kau naik…` → `Kamu
+       sudah maju…`, `Kau Lulus Kelas Ini` → `Kamu Lulus Kelas Ini`), dan
+       jabatan kredit yang kehilangan kata (`Motion Capture Performed by`).
+- [x] **Verifikasi ISO kini menangani escape:** batch menyimpan newline
+       sebagai `\n`, `inject` membalikkannya lewat `unesc()`. Tanpa itu 70
+       baris `CREDITS` terlihat "beda" padahal sama (NOTE.md #13).
 - [ ] Terjemahan fase 2: 27 baris (`text/scripts_english.txt`)
 - [ ] Uji main di PCSX2 (belum pernah sama sekali)

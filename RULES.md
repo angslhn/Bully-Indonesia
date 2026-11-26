@@ -43,7 +43,7 @@ text/batch/indonesian_batch_6.txt   1103 baris   sisa Bab 1 + Bab 2   [selesai]
 text/batch/indonesian_batch_7.txt   1184 baris   sisa Bab 2 + Bab 3   [selesai]
 text/batch/indonesian_batch_8.txt   1170 baris   sisa Bab 3 + Bab 4   [selesai]
 text/batch/indonesian_batch_9.txt   1142 baris   sisa Bab 5-6 + pelajaran kelas  [selesai]
-text/batch/indonesian_batch_10.txt   998 baris  kredit + minigame
+text/batch/indonesian_batch_10.txt   998 baris  kredit + minigame     [selesai]
 ```
 
 **Kerjakan SATU file per sesi.** Jangan buka 10 file sekaligus — hasilnya

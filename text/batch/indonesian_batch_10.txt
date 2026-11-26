@@ -19,25 +19,25 @@ EN: Justin
 ID: 
 >>> DODGEBALLGAME.bin #4 id=0x0C39FD57 max=45 tags=-
 EN: Accuracy Upgrade unlocked.
-ID: 
+ID: Peningkatan Akurasi terbuka.
 >>> DODGEBALLGAME.bin #5 id=0x0D7A2806 max=76 tags=-
 EN: You are now more accurate with your weapons.
-ID: 
+ID: Kini kau lebih akurat dengan senjatamu.
 >>> DODGEBALLGAME.bin #6 id=0x0D7A2807 max=76 tags=-
 EN: You are now more accurate with your weapons.
-ID: 
+ID: Kini kau lebih akurat dengan senjatamu.
 >>> DODGEBALLGAME.bin #7 id=0x0D7A2808 max=76 tags=-
 EN: You are now more accurate with your weapons.
-ID: 
+ID: Kini kau lebih akurat dengan senjatamu.
 >>> DODGEBALLGAME.bin #8 id=0x0DF63139 max=12 tags=-
 EN: Round 1
-ID: 
+ID: Ronde 1
 >>> DODGEBALLGAME.bin #9 id=0x0DF6313A max=12 tags=-
 EN: Round 2
-ID: 
+ID: Ronde 2
 >>> DODGEBALLGAME.bin #10 id=0x0DF6313B max=19 tags=-
 EN: Final Round
-ID: 
+ID: Ronde Terakhir
 >>> DODGEBALLGAME.bin #11 id=0x0E7D3448 max=10 tags=-
 EN: Norton
 ID: 
@@ -46,127 +46,127 @@ EN: Hal
 ID: 
 >>> DODGEBALLGAME.bin #13 id=0x0FAC7F6C max=20 tags=-
 EN: Score: 0 - 0
-ID: 
+ID: Skor: 0 - 0
 >>> DODGEBALLGAME.bin #14 id=0x0FAC7F6D max=20 tags=-
 EN: Score: 0 - 1
-ID: 
+ID: Skor: 0 - 1
 >>> DODGEBALLGAME.bin #15 id=0x0FAC7FEF max=20 tags=-
 EN: Score: 1 - 0
-ID: 
+ID: Skor: 1 - 0
 >>> DODGEBALLGAME.bin #16 id=0x0FAC7FF0 max=20 tags=-
 EN: Score: 1 - 1
-ID: 
+ID: Skor: 1 - 1
 >>> DODGEBALLGAME.bin #17 id=0x11596684 max=10 tags=-
 EN: Parker
 ID: 
 >>> DODGEBALLGAME.bin #18 id=0x16C83B18 max=15 tags=~t~
 EN: ~t~  Back
-ID: 
+ID: ~t~  Kembali
 >>> DODGEBALLGAME.bin #19 id=0x17B3B856 max=3 tags=-
 EN: Bo
 ID: 
 >>> DODGEBALLGAME.bin #20 id=0x17DFE9C7 max=15 tags=~o~
 EN: ~o~  Jump
-ID: 
+ID: ~o~  Lompat
 >>> DODGEBALLGAME.bin #21 id=0x1883258F max=6 tags=-
 EN: Gord
 ID: 
 >>> DODGEBALLGAME.bin #22 id=0x18A881CA max=15 tags=~s~
 EN: ~s~  Pass
-ID: 
+ID: ~s~  Oper
 >>> DODGEBALLGAME.bin #23 id=0x1936F54B max=73 tags=-
 EN: Defeat your opponents by hitting them with
-ID: 
+ID: Kalahkan lawan dengan melempar
 >>> DODGEBALLGAME.bin #24 id=0x1936F54C max=69 tags=-
 EN: the ball. Dodge or catch enemy throws to
-ID: 
+ID: bola ke arah mereka. Hindari atau tangkap
 >>> DODGEBALLGAME.bin #25 id=0x1936F54D max=71 tags=-
 EN: gain possession. Use teamwork and execute
-ID: 
+ID: lemparan musuh untuk menguasai bola. Gunakan
 >>> DODGEBALLGAME.bin #26 id=0x1936F54E max=71 tags=-
 EN: combination moves to gain the upper hand.
-ID: 
+ID: kerja sama dan gerakan kombinasi untuk unggul.
 >>> DODGEBALLGAME.bin #27 id=0x1936F54F max=17 tags=-
 EN: Good Luck!
-ID: 
+ID: Semoga berhasil!
 >>> DODGEBALLGAME.bin #28 id=0x1C9EAA6A max=13 tags=-
 EN: You lose
-ID: 
+ID: Kamu kalah
 >>> DODGEBALLGAME.bin #29 id=0x1EE2D891 max=126 tags=-
 EN: OK you feckless maggots.  We're playing dodgeball.  Here's how it's done.
-ID: 
+ID: Oke, dasar belatung tak berguna.  Kita main Bola Dodge.  Begini caranya.
 >>> DODGEBALLGAME.bin #30 id=0x1EE2D892 max=125 tags=~x~
 EN: Keep throwing the ball at the other team (~x~) until you knock them out.
-ID: 
+ID: Terus lempar bola ke tim lawan (~x~) sampai mereka tumbang.
 >>> DODGEBALLGAME.bin #31 id=0x1EE2D893 max=154 tags=-
 EN: The less fruity of you can combine this with running and jumping to get stronger throws. 
-ID: 
+ID: Yang tidak terlalu cengeng bisa menggabungkannya dengan berlari dan melompat untuk lemparan lebih kuat. 
 >>> DODGEBALLGAME.bin #32 id=0x1EE2D894 max=161 tags=~n~
 EN: Stay on your side of the court.  Try and dodge the ball! ~n~ It's called dodgeball, you twit.
-ID: 
+ID: Tetap di sisi lapanganmu.  Coba hindari bolanya! ~n~ Namanya juga Bola Dodge, bodoh.
 >>> DODGEBALLGAME.bin #33 id=0x1EE2D895 max=147 tags=~x~
 EN: If you've got even a little skill, you can catch the ball when it comes to you (~x~).
-ID: 
+ID: Kalau kau punya sedikit saja kemampuan, kau bisa menangkap bola saat datang padamu (~x~).
 >>> DODGEBALLGAME.bin #34 id=0x1EE2D896 max=139 tags=-
 EN: When you're knocked out, go to the other side of the court and assist your team.
-ID: 
+ID: Saat kau tumbang, pergi ke sisi lain lapangan dan bantu timmu.
 >>> DODGEBALLGAME.bin #35 id=0x1EE2D897 max=133 tags=~o~
 EN: Don't hog the ball, especially if you suck.  Pass it (~o~) to your teammates.
-ID: 
+ID: Jangan kuasai bola sendiri, apalagi kalau kau payah.  Oper (~o~) ke rekan setimmu.
 >>> DODGEBALLGAME.bin #36 id=0x1EE2D898 max=53 tags=-
 EN: Now, play ball!  And no crying!
-ID: 
+ID: Sekarang, main!  Dan jangan menangis!
 >>> DODGEBALLGAME.bin #37 id=0x1EE2D899 max=50 tags=-
 EN: Time to play some dodge ball.
-ID: 
+ID: Waktunya main Bola Dodge.
 >>> DODGEBALLGAME.bin #38 id=0x1EE2D913 max=71 tags=-
 EN: Hopkins, you're with the other weaklings.
-ID: 
+ID: Hopkins, kau masuk bersama para lemah lainnya.
 >>> DODGEBALLGAME.bin #39 id=0x1EE2D914 max=50 tags=-
 EN: Try not to cry when you lose.
-ID: 
+ID: Coba jangan menangis saat kalah.
 >>> DODGEBALLGAME.bin #40 id=0x1EE2D915 max=71 tags=-
 EN: It's you against those lazy greaser bums.
-ID: 
+ID: Kau melawan para Greaser pemalas itu.
 >>> DODGEBALLGAME.bin #41 id=0x1EE2D916 max=57 tags=-
 EN: It's too bad you both can't lose.
-ID: 
+ID: Sayang kalian berdua tak bisa sama-sama kalah.
 >>> DODGEBALLGAME.bin #42 id=0x1EE2D917 max=78 tags=-
 EN: Alright, so you've played those other losers.
-ID: 
+ID: Baiklah, jadi kau sudah melawan para pecundang lainnya.
 >>> DODGEBALLGAME.bin #43 id=0x1EE2D918 max=76 tags=-
 EN: Now you'll have to face some real sportsmen.
-ID: 
+ID: Sekarang kau harus menghadapi atlet sungguhan.
 >>> DODGEBALLGAME.bin #44 id=0x1EE2D919 max=59 tags=-
 EN: We'll see how good you really are.
-ID: 
+ID: Kita lihat seberapa hebat dirimu sebenarnya.
 >>> DODGEBALLGAME.bin #45 id=0x1EE2D91A max=73 tags=-
 EN: These guys are pretty nasty so be careful.
-ID: 
+ID: Mereka cukup jahat, jadi hati-hati.
 >>> DODGEBALLGAME.bin #46 id=0x1EE2D91B max=93 tags=-
 EN: I can't believe it! You've beaten all the other teams.
-ID: 
+ID: Aku tak percaya! Kau mengalahkan semua tim lain.
 >>> DODGEBALLGAME.bin #47 id=0x1EE2D91C max=76 tags=-
 EN: There's no more matches right now, get lost!
-ID: 
+ID: Tidak ada pertandingan lagi sekarang, pergi sana!
 >>> DODGEBALLGAME.bin #48 id=0x20992D83 max=8 tags=-
 EN: Jerry
 ID: 
 >>> DODGEBALLGAME.bin #49 id=0x28C94B99 max=27 tags=-
 EN: Offense Controls
-ID: 
+ID: Kontrol Menyerang
 >>> DODGEBALLGAME.bin #50 id=0x2A0BD40F max=1 tags=-
 EN:  
 ID: 
 >>> DODGEBALLGAME.bin #51 id=0x3A086362 max=17 tags=~x~
 EN: ~x~  Catch
-ID: 
+ID: ~x~  Tangkap
 >>> DODGEBALLGAME.bin #52 id=0x42AC2710 max=12 tags=-
 EN: You win
-ID: 
+ID: Kamu Menang
 >>> DODGEBALLGAME.bin #53 id=0x4D7229A6 max=17 tags=~o~
 EN: ~o~  Dodge
-ID: 
+ID: ~o~  Hindar
 >>> DODGEBALLGAME.bin #54 id=0x5391FBB7 max=6 tags=-
 EN: Leon
 ID: 
@@ -178,7 +178,7 @@ EN: Gurney
 ID: 
 >>> DODGEBALLGAME.bin #57 id=0x56E0C40B max=13 tags=-
 EN: You Won!
-ID: 
+ID: Kamu Menang!
 >>> DODGEBALLGAME.bin #58 id=0x5FA42653 max=6 tags=-
 EN: Juri
 ID: 
@@ -190,22 +190,22 @@ EN: Duncan
 ID: 
 >>> DODGEBALLGAME.bin #61 id=0x64FBC9EF max=15 tags=~L2~
 EN: ~L2~ Help
-ID: 
+ID: ~L2~ Bantuan
 >>> DODGEBALLGAME.bin #62 id=0x65611E21 max=17 tags=~x~
 EN: ~x~  Throw
-ID: 
+ID: ~x~  Lempar
 >>> DODGEBALLGAME.bin #63 id=0x6583F033 max=38 tags=-
 EN: Dodgeball Instructions
-ID: 
+ID: Petunjuk Bola Dodge
 >>> DODGEBALLGAME.bin #64 id=0x69984DD3 max=27 tags=-
 EN: Defense Controls
-ID: 
+ID: Kontrol Bertahan
 >>> DODGEBALLGAME.bin #65 id=0x6B4858F5 max=19 tags=~s~
 EN: ~s~  Switch
-ID: 
+ID: ~s~  Ganti
 >>> DODGEBALLGAME.bin #66 id=0x6EE6FBD3 max=114 tags=-
 EN: If you hold on to the ball for too long, there will be a face-off.
-ID: 
+ID: Kalau kau memegang bola terlalu lama, akan ada adu bola.
 >>> DODGEBALLGAME.bin #67 id=0x729A2A5E max=8 tags=-
 EN: Bucky
 ID: 
@@ -214,7 +214,7 @@ EN: Tad
 ID: 
 >>> DODGEBALLGAME.bin #69 id=0x738AFECC max=15 tags=-
 EN: You Lost!
-ID: 
+ID: Kamu Kalah!
 >>> DODGEBALLGAME.bin #70 id=0x7980A13B max=6 tags=-
 EN: Thad
 ID: 
@@ -224,584 +224,584 @@ ID:
 
 >>> E.bin #0 id=0x000E9D64 max=64 tags=-
 EN: Later Jimmy.  Don't miss me too much.
-ID: 
+ID: Sampai nanti, Jimmy.  Jangan terlalu merindukanku.
 >>> E.bin #1 id=0x00306260 max=69 tags=-
 EN: Did you ruin your life on purpose Jimmy?
-ID: 
+ID: Kau sengaja merusak hidupmu, Jimmy?
 >>> E.bin #2 id=0x0030E979 max=40 tags=-
 EN: I know just what to do.
-ID: 
+ID: Aku tahu harus berbuat apa.
 >>> E.bin #3 id=0x00537998 max=55 tags=-
 EN: Did you see that?  What a moron.
-ID: 
+ID: Kau lihat itu?  Bodoh sekali.
 >>> E.bin #4 id=0x00544336 max=109 tags=-
 EN: You'll have better life if you learn to shut your stupid mouth.
-ID: 
+ID: Hidupmu akan lebih baik kalau kau belajar menutup mulut bodohmu.
 >>> E.bin #5 id=0x00768E49 max=57 tags=-
 EN: Hehehe, did you hear about Jimmy?
-ID: 
+ID: Hehehe, kau dengar soal Jimmy?
 >>> E.bin #6 id=0x0097D2CF max=46 tags=-
 EN: He's barely human you know.
-ID: 
+ID: Dia hampir bukan manusia, tahu.
 >>> E.bin #7 id=0x00981245 max=88 tags=-
 EN: You're ugly and stupid.  How do you deal with that?
-ID: 
+ID: Kau jelek dan bodoh.  Bagaimana kau menghadapinya?
 >>> E.bin #8 id=0x0142D03F max=156 tags=-
 EN: Well I don't know exactly what Jimmy was doing with those animals but... hehe... you know.
-ID: 
+ID: Yah, aku tidak tahu persis apa yang Jimmy lakukan dengan hewan-hewan itu, tapi... hehe... kau tahu maksudku.
 >>> E.bin #9 id=0x01446273 max=26 tags=-
 EN: I have an idea.
-ID: 
+ID: Aku punya ide.
 >>> E.bin #10 id=0x0B2C1B57 max=81 tags=-
 EN: "I agree completely with you, Jimmy's a moron."
-ID: 
+ID: "Aku setuju sepenuhnya, Jimmy itu bodoh."
 >>> E.bin #11 id=0x0B2CE3EF max=97 tags=-
 EN: Yeah, I'm not convinced by Jimmy's tough guy act either.
-ID: 
+ID: Ya, aku juga tidak yakin dengan gaya sok jago Jimmy.
 >>> E.bin #12 id=0x119D1BCF max=109 tags=-
 EN: No wonder you mom sent you away.  She probably can't stand you.
-ID: 
+ID: Pantas ibumu mengirimmu pergi.  Dia mungkin tidak tahan padamu.
 >>> E.bin #13 id=0x11BE1A3C max=29 tags=-
 EN: Haha look at him.
-ID: 
+ID: Haha, lihat dia.
 >>> E.bin #14 id=0x11BEDFC0 max=40 tags=-
 EN: People are such morons!
-ID: 
+ID: Orang-orang memang bodoh!
 >>> E.bin #15 id=0x12040315 max=12 tags=-
 EN: By-bye.
-ID: 
+ID: Dadah.
 >>> E.bin #16 id=0x12489F4F max=81 tags=-
 EN: Jimmy's been saying the worst things about you.
-ID: 
+ID: Jimmy mengatakan hal-hal terburuk tentangmu.
 >>> E.bin #17 id=0x1268D4A7 max=59 tags=-
 EN: You know what Jimmy's really like.
-ID: 
+ID: Kau tahu bagaimana Jimmy sebenarnya.
 >>> E.bin #18 id=0x126A23D6 max=22 tags=-
 EN: What a loser.
-ID: 
+ID: Dasar pecundang.
 >>> E.bin #19 id=0x128D38FC max=57 tags=-
 EN: Say hi to your boyfriend from me.
-ID: 
+ID: Salam untuk pacarmu dariku.
 >>> E.bin #20 id=0x378FE885 max=45 tags=-
 EN: You're such a moron Jimmy.
-ID: 
+ID: Kau bodoh sekali, Jimmy.
 >>> E.bin #21 id=0x37B2BBB0 max=118 tags=-
 EN: Now you know why everyone's always laughing at you behind your back.
-ID: 
+ID: Sekarang kau tahu kenapa semua orang selalu menertawakanmu di belakang.
 >>> E.bin #22 id=0x37F68ED1 max=76 tags=-
 EN: Jimmy.  You suck.  That's all there's to it.
-ID: 
+ID: Jimmy.  Kau payah.  Itu saja.
 >>> E.bin #23 id=0x381A26F9 max=95 tags=-
 EN: That's probably the most pathetic thing I've ever seen.
-ID: 
+ID: Itu mungkin hal paling menyedihkan yang pernah kulihat.
 >>> E.bin #24 id=0x38811366 max=107 tags=-
 EN: "You know, Jimmy's really 'confused' if you know what I mean?"
-ID: 
+ID: "Kau tahu, Jimmy itu benar-benar 'bingung' kalau kau paham maksudku?"
 >>> E.bin #25 id=0x38A295D6 max=43 tags=-
 EN: You should be embarassed.
-ID: 
+ID: Kau seharusnya malu.
 >>> E.bin #26 id=0x38A3A50A max=231 tags=-
 EN: While you were messing up your life at Bullworth your mom's off with her new husband... happy without you.  How's that make you feel?
-ID: 
+ID: Sementara kau mengacaukan hidupmu di Bullworth, ibumu pergi dengan suami barunya... bahagia tanpamu.  Bagaimana perasaanmu?
 >>> E.bin #27 id=0x38A46DA0 max=26 tags=-
 EN: Hehehe.  Do it.
-ID: 
+ID: Hehehe.  Lakukan.
 >>> E.bin #28 id=0x6E80E693 max=43 tags=-
 EN: What are you waiting for?
-ID: 
+ID: Apa yang kau tunggu?
 >>> E.bin #29 id=0x6E816C21 max=33 tags=-
 EN: You're so pathetic.
-ID: 
+ID: Kau menyedihkan sekali.
 >>> E.bin #30 id=0x6EA1E0ED max=50 tags=-
 EN: God the kids here are idiots.
-ID: 
+ID: Ya Tuhan, anak-anak di sini idiot.
 >>> E.bin #31 id=0x6EA3BAC6 max=100 tags=-
 EN: I'm sorry Jimmy, but you're not allowed in the staff room.
-ID: 
+ID: Maaf, Jimmy, tapi kau tidak boleh masuk ruang staf.
 >>> E.bin #32 id=0x6EA3FABD max=46 tags=-
 EN: "Come on, don't be a wimp."
-ID: 
+ID: "Ayolah, jangan jadi pengecut."
 >>> E.bin #33 id=0x6EA43E47 max=29 tags=-
 EN: Just do it Jimmy.
-ID: 
+ID: Lakukan saja, Jimmy.
 >>> E.bin #34 id=0x6EC53F40 max=118 tags=-
 EN: Could you be any more of an idiot than you already are?  I doubt it.
-ID: 
+ID: Bisakah kau jadi lebih idiot daripada sekarang?  Kurasa tidak.
 >>> E.bin #35 id=0x6EC64858 max=55 tags=-
 EN: "It's obvious, you're an idiot."
-ID: 
+ID: "Sudah jelas, kau idiot."
 >>> E.bin #36 id=0x6EE811EF max=73 tags=-
 EN: "Oooh, I just had another brilliant idea."
-ID: 
+ID: "Oooh, aku baru punya ide brilian lagi."
 >>> E.bin #37 id=0x6F090D42 max=41 tags=-
 EN: Will you get on with it?
-ID: 
+ID: Cepat lakukan, bisa?
 >>> E.bin #38 id=0x6F2C6990 max=78 tags=-
 EN: "Oh there he is, pretend nothing's going on."
-ID: 
+ID: "Oh, itu dia. Pura-pura tidak terjadi apa-apa."
 >>> E.bin #39 id=0x6F4F3D45 max=24 tags=-
 EN: I have a plan.
-ID: 
+ID: Aku punya rencana.
 >>> E.bin #40 id=0x6F718955 max=67 tags=-
 EN: Did you hear what Jimmy said about you?
-ID: 
+ID: Kau dengar apa yang Jimmy katakan tentangmu?
 >>> E.bin #41 id=0x6F93D562 max=107 tags=-
 EN: You know what Jimmy's problem is?  His momma doesn't love him.
-ID: 
+ID: Kau tahu masalah Jimmy?  Ibunya tidak mencintainya.
 >>> E.bin #42 id=0x6FB5A18D max=67 tags=-
 EN: What's that cologne?  Essence of Idiot?
-ID: 
+ID: Parfum apa itu?  Esensi Idiot?
 
 >>> GOKART.bin #0 id=0x0C84553C max=31 tags=~a~
 EN: Your Time was: ~a~
-ID: 
+ID: Waktumu: ~a~
 >>> GOKART.bin #1 id=0x2136821F max=10 tags=-
 EN: 7 Laps
-ID: 
+ID: 7 Putaran
 >>> GOKART.bin #2 id=0x33E5BA3D max=19 tags=-
 EN: Time Trial 
-ID: 
+ID: Uji Waktu 
 >>> GOKART.bin #3 id=0x52913C15 max=48 tags=-
 EN: Up for some Go Kart Racing? 
-ID: 
+ID: Mau balapan Go Kart? 
 >>> GOKART.bin #4 id=0x52913C16 max=41 tags=-
 EN: What do you want to do? 
-ID: 
+ID: Mau melakukan apa? 
 >>> GOKART.bin #5 id=0x52913C17 max=13 tags=-
 EN: Have Fun
-ID: 
+ID: Bersenang-senang
 >>> GOKART.bin #6 id=0x52913C18 max=15 tags=-
 EN: Good Luck
-ID: 
+ID: Semoga Berhasil
 >>> GOKART.bin #7 id=0x52913C19 max=59 tags=-
 EN: How many laps do you want to try? 
-ID: 
+ID: Mau coba berapa putaran? 
 >>> GOKART.bin #8 id=0x52913C1A max=31 tags=-
 EN: See you later, kid
-ID: 
+ID: Sampai jumpa, nak
 >>> GOKART.bin #9 id=0x5AFFA8DB max=10 tags=-
 EN: 3 Laps
-ID: 
+ID: 3 Putaran
 >>> GOKART.bin #10 id=0x61D0BF63 max=55 tags=~a~
 EN: Your Previous Best Time was: ~a~
-ID: 
+ID: Waktu Terbaikmu Sebelumnya: ~a~
 >>> GOKART.bin #11 id=0x6AC8287D max=22 tags=-
 EN: New Best Time
-ID: 
+ID: Waktu Terbaik Baru
 >>> GOKART.bin #12 id=0x7E1B157D max=12 tags=-
 EN: 5 Laps 
-ID: 
+ID: 5 Putaran 
 
 >>> GOKARTRACES.bin #0 id=0x0C84553C max=31 tags=~a~
 EN: Your Time was: ~a~
-ID: 
+ID: Waktumu: ~a~
 >>> GOKARTRACES.bin #1 id=0x2136821F max=10 tags=-
 EN: 7 Laps
-ID: 
+ID: 7 Putaran
 >>> GOKARTRACES.bin #2 id=0x33E5BA3D max=19 tags=-
 EN: Time Trial 
-ID: 
+ID: Uji Waktu 
 >>> GOKARTRACES.bin #3 id=0x43452C62 max=80 tags=~x~ ~n~ ~s~ ~n~ ~r2~
 EN: ~x~ Accelerate~n~~s~ Reverse~n~~r2~ Hand Brake
-ID: 
+ID: ~x~ Gas~n~~s~ Mundur~n~~r2~ Rem Tangan
 >>> GOKARTRACES.bin #4 id=0x52913C15 max=48 tags=-
 EN: Up for some Go Kart Racing? 
-ID: 
+ID: Mau balapan Go Kart? 
 >>> GOKARTRACES.bin #5 id=0x52913C16 max=41 tags=-
 EN: What do you want to do? 
-ID: 
+ID: Mau melakukan apa? 
 >>> GOKARTRACES.bin #6 id=0x52913C17 max=13 tags=-
 EN: Have Fun
-ID: 
+ID: Bersenang-senang
 >>> GOKARTRACES.bin #7 id=0x52913C18 max=15 tags=-
 EN: Good Luck
-ID: 
+ID: Semoga Berhasil
 >>> GOKARTRACES.bin #8 id=0x52913C19 max=59 tags=-
 EN: How many laps do you want to try? 
-ID: 
+ID: Mau coba berapa putaran? 
 >>> GOKARTRACES.bin #9 id=0x52913C1A max=31 tags=-
 EN: See you later, kid
-ID: 
+ID: Sampai jumpa, nak
 >>> GOKARTRACES.bin #10 id=0x5AFFA8DB max=10 tags=-
 EN: 3 Laps
-ID: 
+ID: 3 Putaran
 >>> GOKARTRACES.bin #11 id=0x61D0BF63 max=55 tags=~a~
 EN: Your Previous Best Time was: ~a~
-ID: 
+ID: Waktu Terbaikmu Sebelumnya: ~a~
 >>> GOKARTRACES.bin #12 id=0x6AC8287D max=22 tags=-
 EN: New Best Time
-ID: 
+ID: Waktu Terbaik Baru
 >>> GOKARTRACES.bin #13 id=0x7E1B157D max=12 tags=-
 EN: 5 Laps 
-ID: 
+ID: 5 Putaran 
 
 >>> GOKART_SR1.bin #0 id=0x0D801B98 max=48 tags=-
 EN: Hey, it's the chump again...
-ID: 
+ID: Hei, si pecundang itu lagi...
 >>> GOKART_SR1.bin #1 id=0x0D801B99 max=102 tags=-
 EN: I bet you can't make it to City Hall under my record time. 
-ID: 
+ID: Kubet kau tak bisa sampai ke Balai Kota lebih cepat dari rekor waktuku. 
 >>> GOKART_SR1.bin #2 id=0x0D801B9A max=109 tags=-
 EN: No sweat. You drive like my grandpa anyway- see you down there.
-ID: 
+ID: Gampang. Lagipula kau menyetir seperti kakekku - sampai jumpa di sana.
 >>> GOKART_SR1.bin #3 id=0x68588422 max=57 tags=-
 EN: Hey, I hear you're quite a racer.
-ID: 
+ID: Hei, kudengar kau pembalap yang hebat.
 >>> GOKART_SR1.bin #4 id=0x68588423 max=41 tags=-
 EN: What's it to you, loser?
-ID: 
+ID: Memangnya kenapa bagimu, pecundang?
 >>> GOKART_SR1.bin #5 id=0x68588424 max=90 tags=-
 EN: Watch it, tough guy. We've got a challenge for you. 
-ID: 
+ID: Hati-hati, jagoan. Kami punya tantangan untukmu. 
 >>> GOKART_SR1.bin #6 id=0x68588425 max=88 tags=-
 EN: We've stolen some karts...we like to race at night.
-ID: 
+ID: Kami mencuri beberapa kart... kami suka balapan malam hari.
 >>> GOKART_SR1.bin #7 id=0x68588426 max=86 tags=-
 EN: Me and my friends will be waiting for you, chump. 
-ID: 
+ID: Aku dan teman-temanku akan menunggumu, pecundang. 
 
 >>> GOKART_SR2.bin #0 id=0x0D805EA1 max=43 tags=-
 EN: What are you staring at? 
-ID: 
+ID: Apa yang kau lihat? 
 >>> GOKART_SR2.bin #1 id=0x0D805EA2 max=81 tags=-
 EN: You, slowpoke. Have a racing challenge for me? 
-ID: 
+ID: Kau, si lambat. Ada tantangan balapan untukku? 
 >>> GOKART_SR2.bin #2 id=0x0D805EA3 max=121 tags=-
 EN: Very funny. Yeah- the one's pretty technical. Think you can handle it?
-ID: 
+ID: Lucu sekali. Ya - yang ini cukup teknis. Kau pikir bisa mengatasinya?
 >>> GOKART_SR2.bin #3 id=0x0D805EA4 max=88 tags=-
 EN: Uh huh. Better stand back or you'll be run over... 
-ID: 
+ID: Uh huh. Minggir saja kalau tidak mau terlindas... 
 
 >>> GOKART_SR3.bin #0 id=0x0D80A1AA max=41 tags=-
 EN: Racing time school boy. 
-ID: 
+ID: Waktunya balapan, anak sekolah. 
 >>> GOKART_SR3.bin #1 id=0x0D80A1AB max=118 tags=-
 EN: This course will break you. I don't think you've got what it takes. 
-ID: 
+ID: Sirkuit ini akan menghancurkanmu. Kurasa kau tidak akan sanggup. 
 >>> GOKART_SR3.bin #2 id=0x0D80A1AC max=60 tags=-
 EN: Not another comedian...Bring it on!
-ID: 
+ID: Bukan pelawak lain... Ayo, lawan aku!
 
 >>> GRAFFITICLEANUP.bin #0 id=0x1B9BD37F max=78 tags=-
 EN: "Dude: Why are you cleaning our tag jerkoff!"
-ID: 
+ID: "Bung: Kenapa kau membersihkan tanda kami, bajingan!"
 >>> GRAFFITICLEANUP.bin #1 id=0x231BBF23 max=19 tags=-
 EN: Tag Cleaned
-ID: 
+ID: Tanda Dibersihkan
 >>> GRAFFITICLEANUP.bin #2 id=0x27D14644 max=59 tags=~t~
 EN: Walk up to a tag and press ~t~ ...
-ID: 
+ID: Dekati tanda dan tekan ~t~ ...
 >>> GRAFFITICLEANUP.bin #3 id=0x27D14645 max=104 tags=-
 EN: Then rotate the Left Stick clockwise until the tag is clean.
-ID: 
+ID: Lalu putar stik analog kiri searah jarum jam sampai tandanya bersih.
 >>> GRAFFITICLEANUP.bin #4 id=0x27D14646 max=73 tags=-
 EN: Clean all the tags before your time is up.
-ID: 
+ID: Bersihkan semua tanda sebelum waktumu habis.
 >>> GRAFFITICLEANUP.bin #5 id=0x4228C43F max=34 tags=~n~ ~i~ ~i~
 EN: Cleaned:~n~~i~ / ~i~
-ID: 
+ID: Dibersihkan:~n~~i~ / ~i~
 >>> GRAFFITICLEANUP.bin #6 id=0x439D3E42 max=60 tags=-
 EN: Seth: Well James, screwed up again!
-ID: 
+ID: Seth: Nah, James, mengacau lagi!
 >>> GRAFFITICLEANUP.bin #7 id=0x439D3E43 max=113 tags=-
 EN: Seth: Looks like local miscreants have messed up the School Wall.
-ID: 
+ID: Seth: Sepertinya para berandal setempat mengotori Dinding Sekolah.
 >>> GRAFFITICLEANUP.bin #8 id=0x439D3E44 max=109 tags=-
 EN: Seth: You need to clean the Graffiti up and be prompt about it.
-ID: 
+ID: Seth: Kau harus membersihkan Graffiti itu dan cepatlah.
 >>> GRAFFITICLEANUP.bin #9 id=0x439D3E45 max=99 tags=-
 EN: Seth: Seems the Business District needs some cleaning up.
-ID: 
+ID: Seth: Sepertinya Distrik Bisnis perlu dibersihkan.
 >>> GRAFFITICLEANUP.bin #10 id=0x439D3E46 max=128 tags=-
 EN: Seth: The Poor District is no better off, there is tons of Graffiti about.
-ID: 
+ID: Seth: Distrik Miskin tidak lebih baik, banyak sekali Graffiti di sana.
 >>> GRAFFITICLEANUP.bin #11 id=0x4B7A2E25 max=64 tags=-
 EN: Clean all the tags on School grounds.
-ID: 
+ID: Bersihkan semua tanda di area sekolah.
 >>> GRAFFITICLEANUP.bin #12 id=0x4B7A2E26 max=36 tags=-
 EN: Clean 7 tags Downtown
-ID: 
+ID: Bersihkan 7 tanda di Pusat Kota
 >>> GRAFFITICLEANUP.bin #13 id=0x4B7A2E27 max=52 tags=-
 EN: Clean 10 tags in the Poor Area
-ID: 
+ID: Bersihkan 10 tanda di Area Miskin
 >>> GRAFFITICLEANUP.bin #14 id=0x5086E675 max=53 tags=-
 EN: Leaving Graffiti Cleaning area 
-ID: 
+ID: Meninggalkan area Pembersihan Graffiti 
 >>> GRAFFITICLEANUP.bin #15 id=0x5086E676 max=31 tags=~i~ ~a~
 EN: Clean ~i~ tags ~a~
-ID: 
+ID: Bersihkan ~i~ tanda ~a~
 >>> GRAFFITICLEANUP.bin #16 id=0x66F11219 max=62 tags=-
 EN: You failed to clean the tags in time
-ID: 
+ID: Kamu gagal membersihkan tanda tepat waktu
 >>> GRAFFITICLEANUP.bin #17 id=0x68481F4C max=43 tags=-
 EN: You cleaned all the tags!
-ID: 
+ID: Kamu sudah membersihkan semua tanda!
 >>> GRAFFITICLEANUP.bin #18 id=0x688F5653 max=85 tags=-
 EN: Seth: "Here's your brush.  Get to work you peon."
-ID: 
+ID: Seth: "Ini kuasmu.  Mulai bekerja, dasar pesuruh."
 >>> GRAFFITICLEANUP.bin #19 id=0x688F5654 max=100 tags=-
 EN: "You'll be up against the wall when the revolution comes."
-ID: 
+ID: "Kau akan dihadapkan ke dinding saat revolusi datang."
 >>> GRAFFITICLEANUP.bin #20 id=0x68B1A3EE max=93 tags=-
 EN: Seth: "You better run along and make yourself useful."
-ID: 
+ID: Seth: "Sebaiknya kau pergi dan buat dirimu berguna."
 >>> GRAFFITICLEANUP.bin #21 id=0x68B1A3EF max=69 tags=-
 EN: "You mean unlike you, you pompous jerk?"
-ID: 
+ID: "Maksudmu, tidak sepertimu, dasar brengsek sombong?"
 >>> GRAFFITICLEANUP.bin #22 id=0x68D3F189 max=59 tags=-
 EN: Seth: "Time to clean up the city."
-ID: 
+ID: Seth: "Waktunya membersihkan kota."
 >>> GRAFFITICLEANUP.bin #23 id=0x68D3F18A max=88 tags=-
 EN: "I'd like to clean up your face, you smug bastard."
-ID: 
+ID: "Aku ingin membersihkan wajahmu, dasar brengsek sombong."
 
 >>> LAWNMOWING.bin #0 id=0x1916164E max=10 tags=-
 EN: Failed
-ID: 
+ID: Gagal
 >>> LAWNMOWING.bin #1 id=0x277B06DC max=22 tags=-
 EN: Job Complete.
-ID: 
+ID: Pekerjaan Selesai.
 >>> LAWNMOWING.bin #2 id=0x277B06DF max=48 tags=-
 EN: Damage another and you fail.
-ID: 
+ID: Rusakkan yang lain dan kau gagal.
 >>> LAWNMOWING.bin #3 id=0x277B06E0 max=31 tags=-
 EN: Only mow the lawn.
-ID: 
+ID: Potong rumputnya saja.
 >>> LAWNMOWING.bin #4 id=0x277B06E1 max=107 tags=-
 EN: Job Complete.  Cut 100% of the grass for an additional reward.
-ID: 
+ID: Pekerjaan Selesai.  Potong 100% rumput untuk hadiah tambahan.
 >>> LAWNMOWING.bin #5 id=0x277B06E3 max=45 tags=~i~
 EN: Get back on the mower: ~i~
-ID: 
+ID: Naik lagi ke mesin potong: ~i~
 >>> LAWNMOWING.bin #6 id=0x277B075F max=64 tags=-
 EN: Last warning. Don't destroy property.
-ID: 
+ID: Peringatan terakhir. Jangan merusak properti.
 >>> LAWNMOWING.bin #7 id=0x277B0760 max=17 tags=-
 EN: Vandalism.
-ID: 
+ID: Vandalisme.
 >>> LAWNMOWING.bin #8 id=0x277B0761 max=41 tags=-
 EN: You abandoned your task.
-ID: 
+ID: Kamu meninggalkan tugasmu.
 >>> LAWNMOWING.bin #9 id=0x277B0762 max=43 tags=-
 EN: You attacked the prefect.
-ID: 
+ID: Kamu menyerang prefek.
 >>> LAWNMOWING.bin #10 id=0x277B0763 max=27 tags=-
 EN: You were busted.
-ID: 
+ID: Kamu tertangkap.
 >>> LAWNMOWING.bin #11 id=0x277B0764 max=34 tags=-
 EN: You ran out of time.
-ID: 
+ID: Waktumu habis.
 >>> LAWNMOWING.bin #12 id=0x277B0765 max=46 tags=-
 EN: You attacked your employer.
-ID: 
+ID: Kamu menyerang majikanmu.
 >>> LAWNMOWING.bin #13 id=0x277B173D max=33 tags=-
 EN: Punishment cleared.
-ID: 
+ID: Hukuman selesai.
 >>> LAWNMOWING.bin #14 id=0x33FCAA2B max=83 tags=~i~
 EN: Cut ~i~% of the grass before the timer runs out.
-ID: 
+ID: Potong ~i~% rumput sebelum waktu habis.
 >>> LAWNMOWING.bin #15 id=0x4AF7B518 max=55 tags=-
 EN: You've earned the Prison Outfit.
-ID: 
+ID: Kamu mendapat Pakaian Penjara.
 
 >>> MGBASEBALLTOSS.bin #0 id=0x12554529 max=95 tags=~special1~ ~n~ ~n~ ~n~ ~x~ ~n~ ~t~
 EN: Hit 3 ~special1~ to win.~n~ ~n~ ~n~~x~ Start~n~~t~ Exit
-ID: 
+ID: Pukul 3 ~special1~ untuk menang.~n~ ~n~ ~n~~x~ Mulai~n~~t~ Keluar
 >>> MGBASEBALLTOSS.bin #1 id=0x2D4D4010 max=5 tags=~i~
 EN: ~i~
 ID: 
 >>> MGBASEBALLTOSS.bin #2 id=0x2D4D4011 max=20 tags=-
 EN: Extra ticket
-ID: 
+ID: Tiket ekstra
 >>> MGBASEBALLTOSS.bin #3 id=0x41A67FC5 max=92 tags=~B~ ~lstick~ ~rstick~ ~R1~
 EN: ~B~~lstick~ or ~rstick~ - Aim       ~R1~ - Throw ball
-ID: 
+ID: ~B~~lstick~ atau ~rstick~ - Bidik       ~R1~ - Lempar bola
 
 >>> MGCARNISTRIKER.bin #0 id=0x02DF609A max=109 tags=~n~ ~n~ ~x~ ~n~ ~t~
 EN: Swing the mallet as hard as you can.~n~ ~n~~x~ Start~n~~t~ Exit
-ID: 
+ID: Ayunkan palu sekuat tenaga.~n~ ~n~~x~ Mulai~n~~t~ Keluar
 >>> MGCARNISTRIKER.bin #1 id=0x0AB49564 max=5 tags=~x~
 EN: ~x~
 ID: 
 
 >>> MGDARTS.bin #0 id=0x00E90149 max=8 tags=-
 EN: Games
-ID: 
+ID: Permainan
 >>> MGDARTS.bin #1 id=0x1037371F max=27 tags=~n~ ~i~ ~i~
 EN: Dart~n~~i~ / ~i~
-ID: 
+ID: Panah~n~~i~ / ~i~
 >>> MGDARTS.bin #2 id=0x36EB26E1 max=6 tags=~i~
 EN: -~i~
 ID: 
 >>> MGDARTS.bin #3 id=0x4DDCE821 max=15 tags=~x~
 EN: ~x~ Start
-ID: 
+ID: ~x~ Mulai
 >>> MGDARTS.bin #4 id=0x4DDCE822 max=53 tags=~n~ ~x~
 EN: Move dart to aim~n~~x~ to throw
-ID: 
+ID: Gerakkan panah untuk membidik~n~~x~ untuk melempar
 >>> MGDARTS.bin #5 id=0x4DDCE823 max=113 tags=-
 EN: Substract your points to the total until you reach a perfect zero
-ID: 
+ID: Kurangi poinmu dari total sampai tepat nol
 >>> MGDARTS.bin #6 id=0x4DDCE824 max=74 tags=~x~ ~n~ ~t~
 EN: ~x~ to keep playing~n~~t~ to leave the game
-ID: 
+ID: ~x~ untuk terus bermain~n~~t~ untuk keluar dari permainan
 >>> MGDARTS.bin #7 id=0x4DDCE825 max=48 tags=-
 EN: Sorry, better luck next time
-ID: 
+ID: Maaf, semoga beruntung lain kali
 >>> MGDARTS.bin #8 id=0x4DDCE826 max=40 tags=~i~ ~n~ ~i~
 EN: Score: ~i~~n~Darts: ~i~
-ID: 
+ID: Skor: ~i~~n~Panah: ~i~
 >>> MGDARTS.bin #9 id=0x4DDCE827 max=19 tags=~i~
 EN: Points: ~i~
-ID: 
+ID: Poin: ~i~
 >>> MGDARTS.bin #10 id=0x4DDCE828 max=17 tags=~i~
 EN: Darts: ~i~
-ID: 
+ID: Panah: ~i~
 >>> MGDARTS.bin #11 id=0x4DDCE829 max=66 tags=~i~
 EN: Excellent Job. Now try with ~i~ darts.
-ID: 
+ID: Kerja bagus. Sekarang coba dengan ~i~ panah.
 >>> MGDARTS.bin #12 id=0x4DDCE8A3 max=22 tags=-
 EN: Excellent Job
-ID: 
+ID: Kerja Bagus
 >>> MGDARTS.bin #13 id=0x4DDCE8A4 max=13 tags=-
 EN: Time Out
-ID: 
+ID: Waktu Habis
 >>> MGDARTS.bin #14 id=0x53D2B4F6 max=8 tags=-
 EN: Score
-ID: 
+ID: Skor
 
 >>> MGDUNKTANK.bin #0 id=0x0F4FAB17 max=92 tags=~B~ ~lstick~ ~rstick~ ~R1~
 EN: ~B~~lstick~ or ~rstick~ - Aim       ~R1~ - Throw ball
-ID: 
+ID: ~B~~lstick~ atau ~rstick~ - Bidik       ~R1~ - Lempar bola
 >>> MGDUNKTANK.bin #1 id=0x4477D06B max=88 tags=~n~ ~n~ ~x~ ~n~ ~t~
 EN: Hit the Bullseye to win.~n~ ~n~~x~ Start~n~~t~ Exit
-ID: 
+ID: Kena tepat sasaran untuk menang.~n~ ~n~~x~ Mulai~n~~t~ Keluar
 >>> MGDUNKTANK.bin #2 id=0x5068AAA2 max=69 tags=~n~ ~x~
 EN: Dunk Tank~n~Press ~x~ to start the throw
-ID: 
+ID: Tangki Celup~n~Tekan ~x~ untuk mulai melempar
 >>> MGDUNKTANK.bin #3 id=0x5068AAA3 max=113 tags=~n~ ~x~
 EN: Dunk Tank~n~As the meter fills press ~x~ again to get more power.
-ID: 
+ID: Tangki Celup~n~Saat meteran terisi, tekan ~x~ lagi untuk menambah tenaga.
 >>> MGDUNKTANK.bin #4 id=0x5068AAA4 max=116 tags=~n~ ~x~
 EN: Dunk Tank~n~When meter reaches yellow bar press ~x~ again to throw.
-ID: 
+ID: Tangki Celup~n~Saat meteran mencapai batang kuning, tekan ~x~ lagi untuk melempar.
 >>> MGDUNKTANK.bin #5 id=0x5068AAA5 max=135 tags=-
 EN: The closer the bar to matching the fill level, the better your chances to hit.
-ID: 
+ID: Semakin dekat batang penanda dengan isi meteran, semakin besar peluangmu mengenai sasaran.
 >>> MGDUNKTANK.bin #6 id=0x5068AAA6 max=83 tags=-
 EN: Carnie: Hey boy, have you tried throwing a ball?
-ID: 
+ID: Juru Karnaval: Hei, nak, sudah coba melempar bola?
 >>> MGDUNKTANK.bin #7 id=0x5068AAA7 max=62 tags=-
 EN: Carnie: I bet you do it like a girl!
-ID: 
+ID: Juru Karnaval: Pasti kau melempar seperti cewek!
 >>> MGDUNKTANK.bin #8 id=0x5068AAA8 max=76 tags=-
 EN: Player: Oh yeah? I hope you enjoy your bath!
-ID: 
+ID: Pemain: Oh ya? Semoga kau menikmati mandinya!
 >>> MGDUNKTANK.bin #9 id=0x5068AAA9 max=85 tags=~o~ ~x~
 EN: Press ~o~ for instructions, ~x~ to start the game
-ID: 
+ID: Tekan ~o~ untuk petunjuk, ~x~ untuk mulai bermain
 >>> MGDUNKTANK.bin #10 id=0x5068AAAA max=52 tags=-
 EN: Carnie: Come on Kid! Bring IT!
-ID: 
+ID: Juru Karnaval: Ayolah, Nak! Tunjukkan!
 >>> MGDUNKTANK.bin #11 id=0x5068AB24 max=48 tags=-
 EN: Carnie: You make me laugh...
-ID: 
+ID: Juru Karnaval: Kau membuatku tertawa...
 >>> MGDUNKTANK.bin #12 id=0x5068AB25 max=88 tags=-
 EN: Carnie: Ooo, look at the big boy... I am so scared.
-ID: 
+ID: Juru Karnaval: Ooo, lihat si jagoan... aku sangat takut.
 >>> MGDUNKTANK.bin #13 id=0x5068AB26 max=53 tags=-
 EN: Carnie: Bah, I'm getting bored.
-ID: 
+ID: Juru Karnaval: Bah, aku mulai bosan.
 >>> MGDUNKTANK.bin #14 id=0x5068AB27 max=33 tags=-
 EN: Carnie: Whaaaaaa!!!
-ID: 
+ID: Juru Karnaval: Whaaaaaa!!!
 >>> MGDUNKTANK.bin #15 id=0x5068AB28 max=57 tags=-
 EN: Carnie: Bah! Take your ticket... 
-ID: 
+ID: Juru Karnaval: Bah! Ambil tiketmu... 
 >>> MGDUNKTANK.bin #16 id=0x5068AB29 max=57 tags=-
 EN: Carnie: Haahahaha, see? You suck!
-ID: 
+ID: Juru Karnaval: Haahahaha, lihat? Kau payah!
 >>> MGDUNKTANK.bin #17 id=0x5068AB2A max=102 tags=-
 EN: Jimmy: How does it feel to finally take a well needed bath?
-ID: 
+ID: Jimmy: Bagaimana rasanya akhirnya mandi yang memang kau butuhkan?
 >>> MGDUNKTANK.bin #18 id=0x5068AB2B max=74 tags=-
 EN: Carnie: Whoooo boy, you throw like a sissy.
-ID: 
+ID: Juru Karnaval: Whoooo, kau melempar seperti banci.
 >>> MGDUNKTANK.bin #19 id=0x5068AB2C max=109 tags=-
 EN: Carnie: That just does it, Everyone come see this pathetic kid.
-ID: 
+ID: Juru Karnaval: Sudah cukup, semua lihat anak menyedihkan ini.
 >>> MGDUNKTANK.bin #20 id=0x5068AB2D max=73 tags=-
 EN: Carnie: Close is not good enough ya know ?
-ID: 
+ID: Juru Karnaval: Hampir kena tidak cukup, tahu?
 >>> MGDUNKTANK.bin #21 id=0x5068ABA7 max=111 tags=-
 EN: Carnie: You should just quit and stop making a fool of yourself.
-ID: 
+ID: Juru Karnaval: Sebaiknya kau berhenti dan jangan terus mempermalukan diri.
 >>> MGDUNKTANK.bin #22 id=0x5068ABAA max=133 tags=~x~ ~n~ ~n~
 EN: ~x~ throw ball~n~ ~n~Try to hit as near the center of the target as possible.
-ID: 
+ID: ~x~ lempar bola~n~ ~n~Coba kena sedekat mungkin ke tengah sasaran.
 
 >>> MGHACKY.bin #0 id=0x56819F70 max=34 tags=~x~ ~n~ ~t~
 EN: ~x~ Start~n~~t~ Exit
-ID: 
+ID: ~x~ Mulai~n~~t~ Keluar
 >>> MGHACKY.bin #1 id=0x56819F71 max=193 tags=-
 EN: Move the left analog stick or the right analog stick in the direction of the arrow to keep the ball in the air.
-ID: 
+ID: Gerakkan stik analog kiri atau kanan ke arah panah agar bola tetap di udara.
 >>> MGHACKY.bin #2 id=0x56819F72 max=93 tags=-
 EN: The closer it is, the better your performance will be.
-ID: 
+ID: Semakin dekat, semakin baik hasilmu.
 >>> MGHACKY.bin #3 id=0x56819F78 max=15 tags=-
 EN: Get Ready
-ID: 
+ID: Bersiap
 >>> MGHACKY.bin #4 id=0x56819F79 max=8 tags=-
 EN: Begin
-ID: 
+ID: Mulai
 >>> MGHACKY.bin #5 id=0x56819FF3 max=12 tags=-
 EN: Bet:~$~
-ID: 
+ID: Taruhan:~$~
 >>> MGHACKY.bin #6 id=0x56819FF4 max=107 tags=~dup~ ~n~ ~ddown~ ~n~ ~x~ ~n~ ~t~
 EN: ~dup~ Increase Bet~n~~ddown~ Decrease Bet~n~~x~Start~n~~t~Exit
-ID: 
+ID: ~dup~ Tambah Taruhan~n~~ddown~ Kurangi Taruhan~n~~x~Mulai~n~~t~Keluar
 
 >>> MGSHOOTINGGALLERY.bin #0 id=0x09D80ACB max=6 tags=~i~
 EN: +~i~
 ID: 
 >>> MGSHOOTINGGALLERY.bin #1 id=0x0C770987 max=83 tags=~B~ ~lstick~ ~rstick~ ~R1~
 EN: ~B~~lstick~ or ~rstick~ - Aim       ~R1~ - Shoot
-ID: 
+ID: ~B~~lstick~ atau ~rstick~ - Bidik       ~R1~ - Tembak
 >>> MGSHOOTINGGALLERY.bin #2 id=0x2C50244B max=175 tags=~n~ ~n~ ~special3~ ~special1~ ~n~ ~n~ ~n~ ~n~ ~n~ ~special2~ ~n~ ~n~ ~n~ ~x~ ~n~ ~t~
 EN: Shoot:~n~ ~n~~special3~   ~special1~~n~ ~n~ ~n~Avoid:~n~ ~n~~special2~~n~ ~n~ ~n~~x~ Start~n~~t~ Exit
-ID: 
+ID: Tembak:~n~ ~n~~special3~   ~special1~~n~ ~n~ ~n~Hindari:~n~ ~n~~special2~~n~ ~n~ ~n~~x~ Mulai~n~~t~ Keluar
 >>> MGSHOOTINGGALLERY.bin #3 id=0x55F8698A max=34 tags=-
 EN: Your final score is:
-ID: 
+ID: Skor akhirmu:
 >>> MGSHOOTINGGALLERY.bin #4 id=0x55F8698D max=88 tags=-
 EN: Do you think I'm a charity case? No dough no throw!
-ID: 
+ID: Kau pikir aku ini lembaga amal? Tidak ada uang, tidak ada lemparan!
 >>> MGSHOOTINGGALLERY.bin #5 id=0x55F8698E max=113 tags=-
 EN: Now get the 'ell outta my face. Let the paying customers come in.
-ID: 
+ID: Sekarang minggir dari hadapanku. Biarkan pelanggan yang bayar masuk.
 >>> MGSHOOTINGGALLERY.bin #6 id=0x55F86A0B max=17 tags=~i~
 EN: Score: ~i~
-ID: 
+ID: Skor: ~i~
 >>> MGSHOOTINGGALLERY.bin #7 id=0x55F86A0C max=17 tags=-
 EN: Damsel -10
-ID: 
+ID: Wanita -10
 >>> MGSHOOTINGGALLERY.bin #8 id=0x55F86A0D max=137 tags=~x~ ~n~ ~n~ ~n~ ~n~
 EN: ~x~ shoot~n~ ~n~Shoot targets for points.~n~ ~n~Lose points for hitting damsels
-ID: 
+ID: ~x~ tembak~n~ ~n~Tembak sasaran untuk poin.~n~ ~n~Poin berkurang jika mengenai wanita
 >>> MGSHOOTINGGALLERY.bin #9 id=0x55F86A0E max=31 tags=~i~
 EN: Your score was ~i~
-ID: 
+ID: Skormu ~i~
 >>> MGSHOOTINGGALLERY.bin #10 id=0x55F86A0F max=46 tags=-
 EN: Carnie: Here's your ticket.
-ID: 
+ID: Juru Karnaval: Ini tiketmu.
 >>> MGSHOOTINGGALLERY.bin #11 id=0x55F86A10 max=45 tags=~i~
 EN: Here are your ~i~ tickets.
-ID: 
+ID: Ini ~i~ tiketmu.
 >>> MGSHOOTINGGALLERY.bin #12 id=0x55F86A13 max=27 tags=~i~
 EN: Final Score: ~i~
-ID: 
+ID: Skor Akhir: ~i~
 >>> MGSHOOTINGGALLERY.bin #13 id=0x61AAB177 max=6 tags=~i~
 EN: -~i~
 ID: 
@@ -811,96 +811,96 @@ ID:
 
 >>> MGSOCPEN.bin #0 id=0x1C1DA491 max=36 tags=~n~
 EN: Place your bet:~n~~$~
-ID: 
+ID: Pasang taruhanmu:~n~~$~
 >>> MGSOCPEN.bin #1 id=0x2DE47BF5 max=6 tags=~i~
 EN: +~i~
 ID: 
 >>> MGSOCPEN.bin #2 id=0x5201E5BF max=17 tags=~i~
 EN: Balls: ~i~
-ID: 
+ID: Bola: ~i~
 >>> MGSOCPEN.bin #3 id=0x572D22F5 max=74 tags=~o~ ~x~
 EN: Press ~o~ for instructions, ~x~ to continue
-ID: 
+ID: Tekan ~o~ untuk petunjuk, ~x~ untuk lanjut
 >>> MGSOCPEN.bin #4 id=0x572D22F6 max=50 tags=-
 EN: Let's see your soccer skills.
-ID: 
+ID: Kita lihat kemampuan sepak bolamu.
 >>> MGSOCPEN.bin #5 id=0x572D22F7 max=86 tags=-
 EN: Power up your kick, aim your shot and let 'er rip.
-ID: 
+ID: Isi tenaga tendanganmu, bidik sasaran, lalu lepaskan.
 >>> MGSOCPEN.bin #6 id=0x572D22F8 max=137 tags=-
 EN: Hit all 6 red squares before you run out of balls to advance to the next stage.
-ID: 
+ID: Kena keenam kotak merah sebelum bola habis untuk lanjut ke tahap berikutnya.
 >>> MGSOCPEN.bin #7 id=0x572D2E37 max=13 tags=-
 EN: You Lose
-ID: 
+ID: Kamu Kalah
 >>> MGSOCPEN.bin #8 id=0x572D36EA max=59 tags=-
 EN: You've advanced to the next level.
-ID: 
+ID: Kamu sudah maju ke tingkat berikutnya.
 >>> MGSOCPEN.bin #9 id=0x572D36EB max=12 tags=-
 EN: You Win
-ID: 
+ID: Kamu Menang
 >>> MGSOCPEN.bin #10 id=0x60E9F7F8 max=20 tags=-
 EN: Constantinos
 ID: 
 >>> MGSOCPEN.bin #11 id=0x632F2491 max=107 tags=~dup~ ~n~ ~ddown~ ~n~ ~x~ ~n~ ~t~
 EN: ~dup~ Increase Bet~n~~ddown~ Decrease Bet~n~~x~Start~n~~t~Exit
-ID: 
+ID: ~dup~ Tambah Taruhan~n~~ddown~ Kurangi Taruhan~n~~x~Mulai~n~~t~Keluar
 >>> MGSOCPEN.bin #12 id=0x63971362 max=13 tags=~t~
 EN: ~t~ Exit
-ID: 
+ID: ~t~ Keluar
 >>> MGSOCPEN.bin #13 id=0x641DB092 max=99 tags=-
 EN: Try to hit the kid with the ball until he is knocked out.
-ID: 
+ID: Coba kena anak itu dengan bola sampai dia pingsan.
 >>> MGSOCPEN.bin #14 id=0x6460F462 max=50 tags=~x~
 EN: Hold and release ~x~ to kick.
-ID: 
+ID: Tahan lalu lepas ~x~ untuk menendang.
 >>> MGSOCPEN.bin #15 id=0x6595B3ED max=24 tags=~i~ ~z~
 EN: Time:  ~i~:~z~
-ID: 
+ID: Waktu:  ~i~:~z~
 >>> MGSOCPEN.bin #16 id=0x7C6AB768 max=27 tags=~i~
 EN: Total Score: ~i~
-ID: 
+ID: Skor Total: ~i~
 
 >>> NT_DARES.bin #0 id=0x6E0465E1 max=92 tags=~left~ ~right~ ~x~
 EN: Press ~left~ or ~right~ to scroll, press ~x~ to start
-ID: 
+ID: Tekan ~left~ atau ~right~ untuk menggulir, tekan ~x~ untuk mulai
 
 >>> P_SNOW.bin #0 id=0x0A64A258 max=36 tags=-
 EN: You damaged the cars.
-ID: 
+ID: Kamu merusak mobil-mobil itu.
 >>> P_SNOW.bin #1 id=0x0ACB8687 max=10 tags=-
 EN: Failed
-ID: 
+ID: Gagal
 >>> P_SNOW.bin #2 id=0x0C2293BA max=31 tags=-
 EN: Punishment served.
-ID: 
+ID: Hukuman sudah dijalani.
 >>> P_SNOW.bin #3 id=0x52DC2693 max=69 tags=-
 EN: Damage the cars again and you will fail.
-ID: 
+ID: Rusak mobil lagi dan kamu akan gagal.
 >>> P_SNOW.bin #4 id=0x52DC31D0 max=15 tags=-
 EN: Vandalism
-ID: 
+ID: Vandalisme
 >>> P_SNOW.bin #5 id=0x52DC31D1 max=41 tags=-
 EN: You abandoned your task.
-ID: 
+ID: Kamu meninggalkan tugasmu.
 >>> P_SNOW.bin #6 id=0x52DC31D2 max=43 tags=-
 EN: You attacked the prefect.
-ID: 
+ID: Kamu menyerang prefek.
 >>> P_SNOW.bin #7 id=0x52DC31D3 max=27 tags=-
 EN: You were busted.
-ID: 
+ID: Kamu tertangkap.
 >>> P_SNOW.bin #8 id=0x52DC31D4 max=34 tags=-
 EN: You ran out of time.
-ID: 
+ID: Waktumu habis.
 >>> P_SNOW.bin #9 id=0x52DC36EE max=53 tags=-
 EN: Your detention has been served.
-ID: 
+ID: Hukumanmu sudah dijalani.
 >>> P_SNOW.bin #10 id=0x53601862 max=5 tags=~i~
 EN: ~i~
 ID: 
 >>> P_SNOW.bin #11 id=0x55B1D3A1 max=86 tags=-
 EN: Clear all piles of snow before the timer runs out.
-ID: 
+ID: Bersihkan semua tumpukan salju sebelum waktu habis.
 
 >>> TESTMISSIONLOG.bin #0 id=0x1960E708 max=3 tags=-
 EN: P1
@@ -938,157 +938,157 @@ ID:
 
 >>> WRESTLING1.bin #0 id=0x007475F8 max=34 tags=-
 EN: Not too bad Hopkins.
-ID: 
+ID: Tidak buruk, Hopkins.
 >>> WRESTLING1.bin #1 id=0x00DCAE7C max=86 tags=-
 EN: This is going to separate the boys from the girls.
-ID: 
+ID: Ini akan memisahkan yang tangguh dari yang cengeng.
 >>> WRESTLING1.bin #2 id=0x0143DB5A max=170 tags=-
 EN: Good morning ladies... today's a test.  Show me what you got.  Luis, you and Hopkins are up first.
-ID: 
+ID: Selamat pagi, para nona... hari ini ujian.  Tunjukkan kemampuanmu.  Luis, kau dan Hopkins mulai dulu.
 >>> WRESTLING1.bin #3 id=0x043081B1 max=27 tags=-
 EN: Directional Toss
-ID: 
+ID: Lemparan Terarah
 >>> WRESTLING1.bin #4 id=0x043081B2 max=13 tags=-
 EN: Headbutt
-ID: 
+ID: Sundulan
 >>> WRESTLING1.bin #5 id=0x043081B4 max=31 tags=-
 EN: 3 Hit Charge Combo
-ID: 
+ID: Kombinasi 3 Pukulan Bertenaga
 >>> WRESTLING1.bin #6 id=0x043081B5 max=19 tags=-
 EN: Double Knee
-ID: 
+ID: Lutut Ganda
 >>> WRESTLING1.bin #7 id=0x043081B6 max=13 tags=-
 EN: Takedown
-ID: 
+ID: Jatuhan
 >>> WRESTLING1.bin #8 id=0x043081B7 max=27 tags=-
 EN: Running Takedown
-ID: 
+ID: Jatuhan Lari
 >>> WRESTLING1.bin #9 id=0x043081B8 max=13 tags=-
 EN: Dismount
-ID: 
+ID: Turun
 >>> WRESTLING1.bin #10 id=0x043081B9 max=12 tags=-
 EN: Pull Up
-ID: 
+ID: Tarik Berdiri
 >>> WRESTLING1.bin #11 id=0x04308233 max=15 tags=-
 EN: Knee Drop
-ID: 
+ID: Hentakan Lutut
 >>> WRESTLING1.bin #12 id=0x04308234 max=19 tags=-
 EN: 3 Hit Combo
-ID: 
+ID: Kombinasi 3 Pukulan
 >>> WRESTLING1.bin #13 id=0x119B006F max=78 tags=-
 EN: Maybe you're not completely useless, Hopkins.
-ID: 
+ID: Mungkin kau tidak sepenuhnya tak berguna, Hopkins.
 >>> WRESTLING1.bin #14 id=0x119B880D max=104 tags=-
 EN: All right, wimps.  It's time for some wrestling instruction.
-ID: 
+ID: Baiklah, para pengecut.  Waktunya pelajaran gulat.
 >>> WRESTLING1.bin #15 id=0x11BFAA65 max=123 tags=-
 EN: Wipe that grin off your face Hopkins.  You're not as good as you think.
-ID: 
+ID: Hapus senyum itu dari wajahmu, Hopkins.  Kau tidak sehebat yang kau kira.
 >>> WRESTLING1.bin #16 id=0x12044491 max=60 tags=-
 EN: Come on boys, show me what you got.
-ID: 
+ID: Ayolah, anak-anak, tunjukkan kemampuanmu.
 >>> WRESTLING1.bin #17 id=0x12479126 max=113 tags=-
 EN: This will require physical contact between you and your opponent.
-ID: 
+ID: Ini akan memerlukan kontak fisik antara kau dan lawanmu.
 >>> WRESTLING1.bin #18 id=0x128BA6CB max=64 tags=-
 EN: OK boys, no messing around this time.
-ID: 
+ID: Oke, anak-anak, jangan main-main kali ini.
 >>> WRESTLING1.bin #19 id=0x12AF4620 max=109 tags=-
 EN: Good to see you back ladies... today we're in for a real treat.
-ID: 
+ID: Senang kau kembali, para nona... hari ini ada suguhan istimewa.
 >>> WRESTLING1.bin #20 id=0x37B1F398 max=73 tags=-
 EN: All right boys, I want you to concentrate.
-ID: 
+ID: Baiklah, anak-anak, aku ingin kalian berkonsentrasi.
 >>> WRESTLING1.bin #21 id=0x37D58FE1 max=88 tags=-
 EN: Hehehe... I've got some real fun for today's class.
-ID: 
+ID: Hehehe... ada sesuatu yang menyenangkan untuk kelas hari ini.
 >>> WRESTLING1.bin #22 id=0x37F757EC max=66 tags=-
 EN: All right... let's try something else.
-ID: 
+ID: Baiklah... mari coba hal lain.
 >>> WRESTLING1.bin #23 id=0x37F8A717 max=144 tags=-
 EN: Hopkins... I was wrong about you.  Maybe you are really a... really strong... girl.
-ID: 
+ID: Hopkins... aku salah menilaimu.  Mungkin kau benar-benar... gadis yang... kuat.
 >>> WRESTLING1.bin #24 id=0x38808C4E max=45 tags=-
 EN: Don't any of you enjoy it.
-ID: 
+ID: Jangan sampai ada yang menikmatinya.
 >>> WRESTLING1.bin #25 id=0x38A35E69 max=69 tags=-
 EN: All right boys, I want to see you sweat.
-ID: 
+ID: Baiklah, anak-anak, aku ingin melihat kalian berkeringat.
 >>> WRESTLING1.bin #26 id=0x3D121D90 max=76 tags=~n~ ~n~ ~t~
 EN: ~n~Directional Toss~n~Grapple - ~t~ unlocked
-ID: 
+ID: ~n~Lemparan Terarah~n~Cengkeram - ~t~ terbuka
 >>> WRESTLING1.bin #27 id=0x3D121D91 max=53 tags=~n~ ~s~
 EN: ~n~Headbutt - Hold ~s~ unlocked
-ID: 
+ID: ~n~Sundulan - Tahan ~s~ terbuka
 >>> WRESTLING1.bin #28 id=0x3D121D93 max=86 tags=~n~ ~n~ ~s~ ~s~ ~s~
 EN: ~n~3 Hit Charge Combo~n~~s~,~s~, Hold ~s~ unlocked
-ID: 
+ID: ~n~Kombinasi 3 Pukulan Bertenaga~n~~s~,~s~, Tahan ~s~ terbuka
 >>> WRESTLING1.bin #29 id=0x3D121D94 max=57 tags=~n~ ~n~ ~x~ ~x~
 EN: ~n~Double Knee~n~~x~,~x~ unlocked
-ID: 
+ID: ~n~Lutut Ganda~n~~x~,~x~ terbuka
 >>> WRESTLING1.bin #30 id=0x3D121D95 max=52 tags=~n~ ~t~ ~o~
 EN: ~n~Takedown - ~t~,~o~ unlocked
-ID: 
+ID: ~n~Jatuhan - ~t~,~o~ terbuka
 >>> WRESTLING1.bin #31 id=0x3D121D96 max=67 tags=~n~ ~n~ ~L1~ ~t~
 EN: ~n~Running Takedown~n~~L1~,~t~ unlocked
-ID: 
+ID: ~n~Jatuhan Lari~n~~L1~,~t~ terbuka
 >>> WRESTLING1.bin #32 id=0x3D121E12 max=64 tags=~n~ ~n~ ~o~
 EN: ~n~Knee Drop~n~Takedown, ~o~ unlocked
-ID: 
+ID: ~n~Hentakan Lutut~n~Jatuhan, ~o~ terbuka
 >>> WRESTLING1.bin #33 id=0x3D121E13 max=81 tags=~n~ ~n~ ~s~ ~s~ ~s~
 EN: ~n~3 Hit Combo~n~Takedown, ~s~,~s~,~s~ unlocked
-ID: 
+ID: ~n~Kombinasi 3 Pukulan~n~Jatuhan, ~s~,~s~,~s~ terbuka
 >>> WRESTLING1.bin #34 id=0x3D121E14 max=67 tags=~n~ ~n~ ~L1~ ~t~
 EN: ~n~Running Takedown~n~~L1~,~t~ unlocked
-ID: 
+ID: ~n~Jatuhan Lari~n~~L1~,~t~ terbuka
 >>> WRESTLING1.bin #35 id=0x3D121E15 max=6 tags=-
 EN: None
-ID: 
+ID: Tidak Ada
 >>> WRESTLING1.bin #36 id=0x668A51BE max=111 tags=-
 EN: Match the button that displays on screen to reverse the grapple.
-ID: 
+ID: Cocokkan tombol yang muncul di layar untuk membalik cengkeraman.
 >>> WRESTLING1.bin #37 id=0x668A52C5 max=69 tags=-
 EN: Defeat Fatty using your wrestling moves.
-ID: 
+ID: Kalahkan Fatty dengan gerakan gulatmu.
 >>> WRESTLING1.bin #38 id=0x668A52C6 max=78 tags=-
 EN: Reverse three grapples to continue the class.
-ID: 
+ID: Balik tiga cengkeraman untuk melanjutkan kelas.
 >>> WRESTLING1.bin #39 id=0x668A52C7 max=100 tags=-
 EN: Use all the skills you've learned to defeat your opponent.
-ID: 
+ID: Gunakan semua jurus yang kau pelajari untuk mengalahkan lawanmu.
 >>> WRESTLING1.bin #40 id=0x668A52C8 max=55 tags=-
 EN: Lets see if you can defeat Luis.
-ID: 
+ID: Kita lihat apakah kau bisa mengalahkan Luis.
 >>> WRESTLING1.bin #41 id=0x668A52C9 max=86 tags=-
 EN: Get back on the mat or you will forefit the match.
-ID: 
+ID: Kembali ke matras atau kau akan dianggap kalah.
 >>> WRESTLING1.bin #42 id=0x668A52CA max=36 tags=-
 EN: You Passed This Class
-ID: 
+ID: Kamu Lulus Kelas Ini
 >>> WRESTLING1.bin #43 id=0x668A5344 max=74 tags=-
 EN: Follow the instructions to learn new moves.
-ID: 
+ID: Ikuti petunjuk untuk mempelajari jurus baru.
 >>> WRESTLING1.bin #44 id=0x668A5345 max=26 tags=-
 EN: Stay on the mat
-ID: 
+ID: Tetap di matras
 >>> WRESTLING1.bin #45 id=0x6C116910 max=12 tags=-
 EN: Grapple
-ID: 
+ID: Cengkeram
 >>> WRESTLING1.bin #46 id=0x6EC53DBA max=95 tags=-
 EN: Don't be so damn smug, Hopkins.  I'll get you down yet.
-ID: 
+ID: Jangan sombong, Hopkins.  Suatu saat kau akan kujatuhkan.
 >>> WRESTLING1.bin #47 id=0x6F0AA103 max=208 tags=-
 EN: All right, Hopkins, you're quite the wrestler.  I want to focus on the beginners but you can come back anytime you want.
-ID: 
+ID: Baiklah, Hopkins, kau pegulat yang hebat.  Aku mau fokus pada pemula, tapi kau boleh kembali kapan saja.
 >>> WRESTLING1.bin #48 id=0x6F2B1A6A max=74 tags=-
 EN: I've been looking forward to this all week.
-ID: 
+ID: Aku sudah menantikan ini sepanjang minggu.
 >>> WRESTLING1.bin #49 id=0x6F7187CD max=186 tags=-
 EN: Good morning ladies.  Today we'll be doing submissions.  Hopkins!   Drop the nailpolish and get on the mat.
-ID: 
+ID: Selamat pagi, para nona.  Hari ini kita latihan kuncian.  Hopkins!   Lepas cat kukunya dan naik ke matras.
 >>> WRESTLING1.bin #50 id=0x6FB6240B max=85 tags=-
 EN: Boys... I want you to give everything you've got.
-ID: 
+ID: Anak-anak... aku ingin kalian keluarkan semua kemampuanmu.
 
 >>> CREDITS.bin #0 id=0x006BA0FD max=24 tags=-
 EN: Shae Archibald
@@ -1236,31 +1236,31 @@ EN: ROCKSTAR VANCOUVER\n
 ID: 
 >>> CREDITS.bin #48 id=0x14273FDD max=19 tags=-
 EN: Production\n
-ID: 
+ID: Produksi\n
 >>> CREDITS.bin #49 id=0x14273FDE max=24 tags=-
 EN: Art Direction\n
-ID: 
+ID: Arahan Seni\n
 >>> CREDITS.bin #50 id=0x14273FDF max=29 tags=-
 EN: Design Direction\n
-ID: 
+ID: Arahan Desain\n
 >>> CREDITS.bin #51 id=0x14273FE0 max=34 tags=-
 EN: Technical Direction\n
-ID: 
+ID: Arahan Teknis\n
 >>> CREDITS.bin #52 id=0x14273FE1 max=19 tags=-
 EN: Written By\n
-ID: 
+ID: Ditulis oleh\n
 >>> CREDITS.bin #53 id=0x14273FE2 max=33 tags=-
 EN: Assistant Producer\n
-ID: 
+ID: Asisten Produser\n
 >>> CREDITS.bin #54 id=0x14273FE3 max=12 tags=-
 EN: Design\n
-ID: 
+ID: Desain\n
 >>> CREDITS.bin #55 id=0x14273FE4 max=5 tags=-
 EN: AI\n
 ID: 
 >>> CREDITS.bin #56 id=0x14273FE5 max=22 tags=-
 EN: AI Scripting\n
-ID: 
+ID: Skrip AI\n
 >>> CREDITS.bin #57 id=0x14523E01 max=1 tags=-
 EN: 1
 ID: 
@@ -1647,172 +1647,172 @@ EN: Ivan Pavlovich and Andi Hanley\n
 ID: 
 >>> CREDITS.bin #185 id=0x5015AE47 max=36 tags=-
 EN: Gameplay Programming\n
-ID: 
+ID: Pemrograman Permainan\n
 >>> CREDITS.bin #186 id=0x5015AE48 max=26 tags=-
 EN: Animation Code\n
-ID: 
+ID: Kode Animasi\n
 >>> CREDITS.bin #187 id=0x5015AE49 max=33 tags=-
 EN: Gameplay Scripting\n
-ID: 
+ID: Skrip Permainan\n
 >>> CREDITS.bin #188 id=0x5015AE4A max=29 tags=-
 EN: Technical Artist\n
-ID: 
+ID: Artis Teknis\n
 >>> CREDITS.bin #189 id=0x5015AE4B max=27 tags=-
 EN: Environment Art\n
-ID: 
+ID: Seni Lingkungan\n
 >>> CREDITS.bin #190 id=0x5015AE4C max=24 tags=-
 EN: Character Art\n
-ID: 
+ID: Seni Karakter\n
 >>> CREDITS.bin #191 id=0x5015AE4D max=29 tags=-
 EN: Animation Design\n
-ID: 
+ID: Desain Animasi\n
 >>> CREDITS.bin #192 id=0x5015AE4E max=17 tags=-
 EN: Animation\n
-ID: 
+ID: Animasi\n
 >>> CREDITS.bin #193 id=0x5015AE4F max=33 tags=-
 EN: Cutscene Animation\n
-ID: 
+ID: Animasi Adegan\n
 >>> CREDITS.bin #194 id=0x5015AE50 max=20 tags=-
 EN: Graphic Art\n
-ID: 
+ID: Seni Grafis\n
 >>> CREDITS.bin #195 id=0x5015AECA max=20 tags=-
 EN: Concept Art\n
-ID: 
+ID: Seni Konsep\n
 >>> CREDITS.bin #196 id=0x5015AECB max=19 tags=-
 EN: Audio Code\n
-ID: 
+ID: Kode Audio\n
 >>> CREDITS.bin #197 id=0x5015AECC max=22 tags=-
 EN: Sound Design\n
-ID: 
+ID: Desain Suara\n
 >>> CREDITS.bin #198 id=0x5015AECD max=19 tags=-
 EN: QA Manager\n
-ID: 
+ID: Manajer QA\n
 >>> CREDITS.bin #199 id=0x5015AECE max=5 tags=-
 EN: QA\n
 ID: 
 >>> CREDITS.bin #200 id=0x5015AECF max=13 tags=-
 EN: Support\n
-ID: 
+ID: Dukungan\n
 >>> CREDITS.bin #201 id=0x5015AED0 max=33 tags=-
 EN: ROCKSTAR GAMES NYC\n
 ID: 
 >>> CREDITS.bin #202 id=0x5015AED1 max=33 tags=-
 EN: Executive Producer\n
-ID: 
+ID: Produser Eksekutif\n
 >>> CREDITS.bin #203 id=0x5015AED2 max=26 tags=-
 EN: VP of Creative\n
-ID: 
+ID: VP Kreatif\n
 >>> CREDITS.bin #204 id=0x5015AED3 max=22 tags=-
 EN: Art Director\n
-ID: 
+ID: Direktur Seni\n
 >>> CREDITS.bin #205 id=0x5015AF4D max=40 tags=-
 EN: Visualization Director\n
-ID: 
+ID: Direktur Visualisasi\n
 >>> CREDITS.bin #206 id=0x5015AF4E max=52 tags=-
 EN: Director of Quality Assurance\n
-ID: 
+ID: Direktur Jaminan Mutu\n
 >>> CREDITS.bin #207 id=0x5015AF4F max=33 tags=-
 EN: Associate Producer\n
-ID: 
+ID: Produser Madya\n
 >>> CREDITS.bin #208 id=0x5015AF50 max=34 tags=-
 EN: Senior Lead Analyst\n
-ID: 
+ID: Analis Utama Senior\n
 >>> CREDITS.bin #209 id=0x5015AF51 max=22 tags=-
 EN: Lead Analyst\n
-ID: 
+ID: Analis Utama\n
 >>> CREDITS.bin #210 id=0x5015AF52 max=33 tags=-
 EN: Rockstar Test Team\n
-ID: 
+ID: Tim Uji Rockstar\n
 >>> CREDITS.bin #211 id=0x5015AF53 max=52 tags=-
 EN: Business Development Director\n
-ID: 
+ID: Direktur Pengembangan Usaha\n
 >>> CREDITS.bin #212 id=0x5015AF54 max=43 tags=-
 EN: Rockstar Production Team\n
-ID: 
+ID: Tim Produksi Rockstar\n
 >>> CREDITS.bin #213 id=0x5015AF55 max=27 tags=-
 EN: Motion Graphics\n
-ID: 
+ID: Grafik Gerak\n
 >>> CREDITS.bin #214 id=0x5015AF56 max=43 tags=-
 EN: Supervising Sound Editor\n
-ID: 
+ID: Editor Suara Supervisor\n
 >>> CREDITS.bin #215 id=0x5015AFD0 max=33 tags=-
 EN: Voiceover Director\n
-ID: 
+ID: Direktur Pengisi Suara\n
 >>> CREDITS.bin #216 id=0x5015AFD1 max=12 tags=-
 EN: Voices\n
-ID: 
+ID: Pengisi Suara\n
 >>> CREDITS.bin #217 id=0x5015AFD2 max=40 tags=-
 EN: Additional Dialogue by\n
-ID: 
+ID: Dialog Tambahan oleh\n
 >>> CREDITS.bin #218 id=0x5015AFD3 max=48 tags=-
 EN: Motion Capture Performed by\n
-ID: 
+ID: Motion Capture Dilakukan oleh\n
 >>> CREDITS.bin #219 id=0x5015AFD4 max=48 tags=-
 EN: Motion Capture Recording at\n
-ID: 
+ID: Perekaman Motion Capture di\n
 >>> CREDITS.bin #220 id=0x5015AFD5 max=19 tags=-
 EN: Casting by\n
-ID: 
+ID: Casting oleh\n
 >>> CREDITS.bin #221 id=0x5015AFD6 max=10 tags=-
 EN: MUSIC\n
-ID: 
+ID: MUSIK\n
 >>> CREDITS.bin #222 id=0x5015AFD7 max=41 tags=-
 EN: Original musical score \n
-ID: 
+ID: Skor musik orisinal \n
 >>> CREDITS.bin #223 id=0x5015AFD8 max=43 tags=-
 EN: written and performed by\n
-ID: 
+ID: ditulis dan dibawakan oleh\n
 >>> CREDITS.bin #224 id=0x5015AFD9 max=24 tags=-
 EN: Engineered by\n
-ID: 
+ID: Direkayasa oleh\n
 >>> CREDITS.bin #225 id=0x5015B053 max=29 tags=-
 EN: Flute and Sax by\n
-ID: 
+ID: Seruling dan Saksofon oleh\n
 >>> CREDITS.bin #226 id=0x5015B054 max=19 tags=-
 EN: Trumpet by\n
-ID: 
+ID: Terompet oleh\n
 >>> CREDITS.bin #227 id=0x5015B055 max=20 tags=-
 EN: Trombone by\n
-ID: 
+ID: Trombon oleh\n
 >>> CREDITS.bin #228 id=0x5015B056 max=31 tags=-
 EN: Music Supervisors\n
-ID: 
+ID: Supervisor Musik\n
 >>> CREDITS.bin #229 id=0x5015B057 max=41 tags=-
 EN: ROCKSTAR LONDON PRODUCT\n
 ID: 
 >>> CREDITS.bin #230 id=0x5015B058 max=46 tags=-
 EN: DEVELOPMENT AND PUBLISHING\n
-ID: 
+ID: PENGEMBANGAN DAN PENERBITAN\n
 >>> CREDITS.bin #231 id=0x5015B059 max=34 tags=-
 EN: ROCKSTAR LINCOLN QA\n
 ID: 
 >>> CREDITS.bin #232 id=0x5015B05A max=19 tags=-
 EN: QA Manager\n
-ID: 
+ID: Manajer QA\n
 >>> CREDITS.bin #233 id=0x5015B05B max=31 tags=-
 EN: Deputy QA Manager\n
-ID: 
+ID: Wakil Manajer QA\n
 >>> CREDITS.bin #234 id=0x5015B05C max=24 tags=-
 EN: QA Supervisor\n
-ID: 
+ID: Supervisor QA\n
 >>> CREDITS.bin #235 id=0x5015B0D6 max=20 tags=-
 EN: Lead Tester\n
-ID: 
+ID: Penguji Utama\n
 >>> CREDITS.bin #236 id=0x5015B0D7 max=38 tags=-
 EN: Secondary Lead Tester\n
-ID: 
+ID: Penguji Utama Kedua\n
 >>> CREDITS.bin #237 id=0x5015B0D8 max=13 tags=-
 EN: Testers\n
-ID: 
+ID: Penguji\n
 >>> CREDITS.bin #238 id=0x5015B0D9 max=41 tags=-
 EN: Localisation Supervisor\n
-ID: 
+ID: Supervisor Lokalisasi\n
 >>> CREDITS.bin #239 id=0x5015B0DA max=31 tags=-
 EN: Localisation Team\n
-ID: 
+ID: Tim Lokalisasi\n
 >>> CREDITS.bin #240 id=0x5015B0DB max=19 tags=-
 EN: IT Support\n
-ID: 
+ID: Dukungan TI\n
 >>> CREDITS.bin #241 id=0x50AECF47 max=1 tags=-
 EN: 3
 ID: 
@@ -2127,13 +2127,13 @@ EN: Paul Diomede\n
 ID: 
 >>> CREDITS.bin #345 id=0x56988311 max=8 tags=-
 EN: Mom:\n
-ID: 
+ID: Ibu:\n
 >>> CREDITS.bin #346 id=0x56988312 max=20 tags=-
 EN: Geneva Carr\n
 ID: 
 >>> CREDITS.bin #347 id=0x56988313 max=20 tags=-
 EN: Stepfather:\n
-ID: 
+ID: Ayah Tiri:\n
 >>> CREDITS.bin #348 id=0x56988314 max=26 tags=-
 EN: Michael Cullen\n
 ID: 
@@ -2379,37 +2379,37 @@ EN: Rob Karol\n
 ID: 
 >>> CREDITS.bin #429 id=0x5698C518 max=34 tags=-
 EN: Asylum PA & Inmate:\n
-ID: 
+ID: Staf & Pasien RSJ:\n
 >>> CREDITS.bin #430 id=0x5698C519 max=19 tags=-
 EN: Kerry Shaw\n
 ID: 
 >>> CREDITS.bin #431 id=0x5698C51A max=26 tags=-
 EN: Asylum Inmate:\n
-ID: 
+ID: Pasien RSJ:\n
 >>> CREDITS.bin #432 id=0x5698C51B max=26 tags=-
 EN: Anthony Litton\n
 ID: 
 >>> CREDITS.bin #433 id=0x5698C595 max=26 tags=-
 EN: Asylum Inmate:\n
-ID: 
+ID: Pasien RSJ:\n
 >>> CREDITS.bin #434 id=0x5698C596 max=31 tags=-
 EN: Franceska Clemens\n
 ID: 
 >>> CREDITS.bin #435 id=0x5698C597 max=26 tags=-
 EN: Asylum Inmate:\n
-ID: 
+ID: Pasien RSJ:\n
 >>> CREDITS.bin #436 id=0x5698C598 max=19 tags=-
 EN: Ian Stynes\n
 ID: 
 >>> CREDITS.bin #437 id=0x5698C599 max=26 tags=-
 EN: Asylum Inmate:\n
-ID: 
+ID: Pasien RSJ:\n
 >>> CREDITS.bin #438 id=0x5698C59A max=26 tags=-
 EN: Jaesun Celebre\n
 ID: 
 >>> CREDITS.bin #439 id=0x5698C59B max=26 tags=-
 EN: Asylum Inmate:\n
-ID: 
+ID: Pasien RSJ:\n
 >>> CREDITS.bin #440 id=0x5698C59C max=27 tags=-
 EN: William DeVizia\n
 ID: 
@@ -2757,7 +2757,7 @@ EN: Kathy Rossetter\n
 ID: 
 >>> CREDITS.bin #555 id=0x6935EEFD max=10 tags=-
 EN: Hobo:\n
-ID: 
+ID: Gelandangan:\n
 >>> CREDITS.bin #556 id=0x6935EEFE max=24 tags=-
 EN: Angus Hepburn\n
 ID: 
@@ -2859,7 +2859,7 @@ EN: Lloyd Floyd\n
 ID: 
 >>> CREDITS.bin #589 id=0x6935F103 max=40 tags=-
 EN: Constantinos & Mascot:\n
-ID: 
+ID: Constantinos & Maskot:\n
 >>> CREDITS.bin #590 id=0x6935F104 max=29 tags=-
 EN: Mathew Stadelman\n
 ID: 

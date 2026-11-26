@@ -4,7 +4,7 @@ Jawaban singkat: **dua sumber teks, dua tool, dua fase. Total 10.874 baris.**
 
 | Fase | Sumber | Baris | Tool | Status |
 |---|---|---|---|---|
-| 1 | `CONFIG/TEXT/AMERICAN.IMG` (bank teks) | **10.847** | `tools/bully_text.py` | siap, belum diterjemah |
+| 1 | `CONFIG/TEXT/AMERICAN.IMG` (bank teks) | **10.847** | `tools/bully_text.py` | 9.656 terisi (89,0%); sisanya nama/minigame yang sengaja Inggris |
 | 2 | `SCRIPTS/SCRIPTS.IMG` (teks di bytecode Lua) | **27** | `tools/scripts_text.py` | siap, belum diterjemah |
 
 Fase 1 adalah tempat mayoritas teks game: menu, dialog, subtitle, item, misi,
