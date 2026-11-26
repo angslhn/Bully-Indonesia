@@ -1903,7 +1903,7 @@ EN: We don't have a bar in the dorm, just a soda machine.
 ID: Kami tak punya bar di asrama, cuma mesin minuman.
 >>> 1_02A.bin #7 id=0x455CD916 max=31 tags=-
 EN: You harassed Gary.
-ID: Kau mengganggu Gary.
+ID: Kamu mengganggu Gary.
 >>> 1_02A.bin #8 id=0x4BC42283 max=36 tags=-
 EN: Gary was knocked out.
 ID: Gary pingsan.
@@ -2018,7 +2018,7 @@ EN: Gary
 ID: Gary
 >>> 1_02B.bin #36 id=0x2B68A630 max=113 tags=-
 EN: You can fill up your balloons with water at any fountain or sink.
-ID: Kau bisa mengisi balon airmu di air mancur atau wastafel mana pun.
+ID: Kamu bisa mengisi balon airmu di air mancur atau wastafel mana pun.
 >>> 1_02B.bin #37 id=0x2D09DDEC max=76 tags=-
 EN: Stay inside and explore the school hallways.
 ID: Tetap di dalam dan jelajahi koridor sekolah.
@@ -2148,7 +2148,7 @@ ID: Bayar Russell.
 
 >>> 1_02C.bin #0 id=0x23196BC2 max=41 tags=-
 EN: You were late for class.
-ID: Kau terlambat masuk kelas.
+ID: Kamu terlambat masuk kelas.
 >>> 1_02C.bin #1 id=0x64F0A134 max=73 tags=-
 EN: Don't be late. Get to class before 9:30am.
 ID: Jangan terlambat. Masuk kelas sebelum jam 9:30.
@@ -2312,7 +2312,7 @@ EN: You do have some talent.
 ID: Kau memang punya bakat.
 >>> 1_04.bin #25 id=0x1820431A max=46 tags=-
 EN: You knocked out Mr. Burton.
-ID: Kau membuat Pak Burton pingsan.
+ID: Kamu membuat Pak Burton pingsan.
 >>> 1_04.bin #26 id=0x1ECBE51F max=69 tags=-
 EN: Shoot out the windows of the bus, Jimmy.
 ID: Tembak kaca jendela bus itu, Jimmy.
@@ -2336,7 +2336,7 @@ EN: Get back to shooting windows.
 ID: Kembali menembak kaca.
 >>> 1_04.bin #33 id=0x32FB51F9 max=85 tags=-
 EN: You used the wrong weapon to destroy the windows.
-ID: Kau memakai senjata yang salah untuk menghancurkan kaca.
+ID: Kamu memakai senjata yang salah untuk menghancurkan kaca.
 >>> 1_04.bin #34 id=0x37B1F214 max=78 tags=-
 EN: What are you doing you lazy guts?  Get going!
 ID: Kau sedang apa, dasar pemalas?  Ayo bergerak!
@@ -2375,13 +2375,13 @@ EN: Go to the football field.
 ID: Pergi ke lapangan sepak bola.
 >>> 1_04.bin #46 id=0x43A91008 max=60 tags=-
 EN: You pissed off Gary. He is leaving.
-ID: Kau membuat Gary marah. Dia pergi.
+ID: Kamu membuat Gary marah. Dia pergi.
 >>> 1_04.bin #47 id=0x471D204F max=36 tags=-
 EN: Gary was knocked out.
 ID: Gary pingsan.
 >>> 1_04.bin #48 id=0x511DC948 max=29 tags=-
 EN: You were spotted.
-ID: Kau terlihat.
+ID: Kamu terlihat.
 >>> 1_04.bin #49 id=0x55D34675 max=6 tags=-
 EN: Gary
 ID: Gary
@@ -2599,7 +2599,7 @@ EN: I suppose you want to train again.
 ID: Kurasa kau mau berlatih lagi.
 >>> 1_06_01.bin #4 id=0x03721F4B max=55 tags=-
 EN: You shouldn't hit Gary or Petey.
-ID: Kau tak seharusnya memukul Gary atau Petey.
+ID: Kamu tak seharusnya memukul Gary atau Petey.
 >>> 1_06_01.bin #5 id=0x04C9BFDA max=52 tags=-
 EN: Learn new moves from the hobo.
 ID: Pelajari jurus baru dari gelandangan.
@@ -2698,10 +2698,10 @@ EN: Transistors can be found hidden around the world.
 ID: Transistor bisa ditemukan tersembunyi di seluruh dunia.
 >>> 1_06_01.bin #37 id=0x6C38243E max=55 tags=-
 EN: You shouldn't hit Gary or Petey.
-ID: Kau tak seharusnya memukul Gary atau Petey.
+ID: Kamu tak seharusnya memukul Gary atau Petey.
 >>> 1_06_01.bin #38 id=0x6D2F42E3 max=36 tags=-
 EN: You angered the Hobo.
-ID: Kau membuat Gelandangan marah.
+ID: Kamu membuat Gelandangan marah.
 >>> 1_06_01.bin #39 id=0x6EA3752B max=45 tags=-
 EN: You better try that again.
 ID: Sebaiknya kau coba lagi.
@@ -3013,7 +3013,7 @@ EN: The speakers have all been destroyed.
 ID: Semua pengeras suara sudah hancur.
 >>> 1_09.bin #36 id=0x2BAB4562 max=48 tags=-
 EN: You missed Earnest's speech.
-ID: Kau melewatkan pidato Earnest.
+ID: Kamu melewatkan pidato Earnest.
 >>> 1_09.bin #37 id=0x378FA4F8 max=24 tags=-
 EN: Let me repeat.
 ID: Kuangkat lagi.
@@ -3578,7 +3578,7 @@ EN: Gary was knocked out.
 ID: Gary pingsan.
 >>> 1_11X2.bin #49 id=0x43A9FD84 max=36 tags=-
 EN: You ruined the prank.
-ID: Kau merusak kejahilannya.
+ID: Kamu merusak kejahilannya.
 >>> 1_11X2.bin #50 id=0x57386B76 max=1 tags=-
 EN:  
 ID: 

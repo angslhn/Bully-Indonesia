@@ -40,7 +40,7 @@ text/batch/indonesian_batch_3.txt   1200 baris   GENERAL #1200-2399   [selesai]
 text/batch/indonesian_batch_4.txt    933 baris   GENERAL #2400-3332   [selesai]
 text/batch/indonesian_batch_5.txt   1192 baris   dialog Bab 1         [selesai]
 text/batch/indonesian_batch_6.txt   1103 baris   sisa Bab 1 + Bab 2   [selesai]
-text/batch/indonesian_batch_7.txt   1184 baris   sisa Bab 2 + Bab 3
+text/batch/indonesian_batch_7.txt   1184 baris   sisa Bab 2 + Bab 3   [selesai]
 text/batch/indonesian_batch_8.txt   1170 baris   sisa Bab 3 + Bab 4
 text/batch/indonesian_batch_9.txt   1142 baris   sisa Bab 5-6 + pelajaran kelas
 text/batch/indonesian_batch_10.txt   998 baris  kredit + minigame
@@ -125,7 +125,8 @@ bukan bahasa chat, bukan bahasa sekolah.
   `Escaped From Teacher` → `Kabur dari Guru`, bukan `Kabur Dari Guru`.
 
 **Dilarang:** `nggak` `gak` `gimana` `udah` `aja` `dong` `banget` `gue` `lu`
-`elo` `kalo` `gitu` `bikin` `sampe` `emang` `deh` `nih` `sih` `Anda`.
+`elo` `kalo` `gitu` `bikin` `sampe` `emang` `deh` `nih` `sih` `makasih`
+`Anda`.
 
 **Ejaan ikuti KBBI.** Salah eja yang bentuknya mirip kata baku paling sulit
 terlihat, jadi periksa kalau ragu. Contoh nyata: `karnival` salah, yang baku
@@ -164,12 +165,26 @@ ucapan orang (→ `kau`) atau informasi untuk pemain (→ `kamu`).
 
 **Pesan sistem dikenali dari pola `EN:`-nya**, bukan dari isi terjemahan.
 `batch.py check` menandai baris berjenis `sistem` yang masih memakai `kau`
-sebagai peringatan `kau_sistem`. Pola yang dikenali (lihat `PESAN_SISTEM`):
-`You attacked …`, `You got the …`, `You've earned …`, `You were caught …`,
-`You lost …`, `You left …`, `You ran out of …`, `You wandered …`,
-`You were knocked out`, `You already hit …`, `You dropped …`,
-`You've unlocked …`, `You were too violent`, `You can buy …`, `You need …`,
-dan sejenisnya.
+sebagai peringatan `kau_sistem`. Polanya memakai **bentuk kalimat**, bukan
+awalan `You` (lihat `PESAN_SISTEM`): pernyataan tentang tindakan atau hasil
+pemain, tanpa menyapa lawan bicara.
+
+```
+pesan sistem  You attacked Eunice.   -> Kamu menyerang Eunice.
+pesan sistem  You were spotted.      -> Kamu terlihat.
+dialog        You blew it Jimmy.     -> Kau gagal, Jimmy.
+dialog        You're dead new kid.   -> Kau mati, anak baru.
+```
+
+Kenapa bukan awalan `You`: terlalu banyak dialog juga diawali `You`. Kalau
+polanya dibuat longgar, `You blew it Jimmy.` ikut dianggap pesan sistem dan
+kata gantinya salah diubah. Karena itu ada dua saringan — pola bentuk kalimat
+**dan** syarat deklaratif: kalimat bertanya tidak pernah pesan sistem. Saringan
+kedua menangkap `Got the eggs, Hopkins?` yang awalannya sama dengan
+`Got the Candy.` tetapi sebenarnya ucapan tokoh.
+
+Kalau ragu, **biarkan `kau`**: salah register di dialog lebih ringan daripada
+salah mengubah ucapan tokoh menjadi bahasa antarmuka.
 
 Alat **tidak** memeriksa kata ganti di file campuran, karena tidak ada
 petunjuk mekanis yang bisa memisahkannya dengan andal. Di file yang jenisnya
@@ -209,6 +224,10 @@ Contoh: `Mr. Galloway` → `Pak Galloway`, `Miss Abby` → `Nona Abby`,
 **Pengecualian:** baris yang hanya berisi **nama pembicara** (EN-nya persis
 `Miss Danvers` atau `Mrs.Lisburn`) adalah label di subtitle, bukan kalimat.
 Biarkan apa adanya — sama seperti aturan nama pembicara di §3.7.
+
+**Julukan, bukan gelar:** kalau kata setelah gelar bukan nama orang, terjemahkan
+seluruhnya. `Mr. Big` → `Tuan Besar` (julukan sarkastis), bukan `Pak Big` yang
+menyisakan kata Inggris. Bandingkan `Mr. Galloway` → `Pak Galloway`.
 
 **Nama tempat:** bagian nama khas tetap, bagian kata umum diterjemahkan.
 `Bullworth`, `Old Bullworth Vale`, `New Coventry` tetap; `Bullworth Academy`

@@ -318,6 +318,21 @@ backup/          ISO asli + file teks asli (jangan dihapus)
        letak asli. Dulu pembuka bisa hilang (deteksi entri hilang mati) dan
        baris kosong pemisah ditambahkan ke semua batch (diff membengkak).
        Uji regresi `tools/test_tulis_batch.py` (8/8 lolos).
-- [ ] Terjemahan fase 1: batch 7–10 (4.494 baris sisa)
+- [x] **Batch 7 (sisa Bab 2 + dialog Bab 3, 1.184 baris) diterjemah & masuk
+       ISO** — 1.180 terisi (99,7%), 4 kosong (aslinya memang satu spasi).
+       43 file, register `kau` 229 / `kamu` 47 / `aku` 219, tanpa `saya`/`anda`.
+       Diverifikasi langsung dari ISO: 1.180/1.180 cocok, batch 1–6 tetap utuh
+       (total 7.321/7.321).
+- [x] **Celah kata ganti ditutup lagi (audit batch 7):** `PESAN_SISTEM` hanya
+       mengenal 20 bentuk, sehingga 46 baris benar dilaporkan salah **dan** 13
+       baris salah lolos. Pola diperluas memakai bentuk kalimat + aturan
+       deklaratif (kalimat bertanya tidak pernah pesan sistem), supaya
+       `You blew it Jimmy.` tetap dialog. 13 baris `kau`→`kamu`; uji
+       `test_kata_ganti.py` bertambah 8 kasus (17/17).
+- [x] **Normalisasi lintas batch:** `Makasih`→`Terima kasih`, `Mr. Big`→`Tuan
+       Besar`, `Grottos and Gremlins`→`Grottos dan Gremlins` (4 baris),
+       `ngomong-omong`→`omong-omong`, kapital awal `4-02_SUB #13`, dan
+       `Apa masalahmu, sih?`→`Apa masalahmu?`. `makasih` masuk `NONBAKU`.
+- [ ] Terjemahan fase 1: batch 8–10 (3.310 baris sisa)
 - [ ] Terjemahan fase 2: 27 baris (`text/scripts_english.txt`)
 - [ ] Uji main di PCSX2 (belum pernah sama sekali)

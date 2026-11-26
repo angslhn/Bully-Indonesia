@@ -59,7 +59,8 @@ Tulis seperti **subtitle film Indonesia** — bukan bahasa gaul, bukan bahasa
 sekolahan, bukan bahasa chat.
 
 - **Baku tapi luwes.** Kalimat terasa alami diucapkan, tapi tidak memakai
-  bentuk non-baku (`nggak`, `gimana`, `udah`, `bikin`, `aja`, `dong`, `banget`).
+  bentuk non-baku (`nggak`, `gimana`, `udah`, `bikin`, `aja`, `dong`, `banget`,
+  `makasih`).
 - **Jangan ramah berlebihan.** Hindari menambah sapaan, pemanis, atau
   partikel yang tidak ada di teks Inggris. Kalimat Inggris yang ketus tetap
   ketus; yang kasar tetap kasar; yang datar tetap datar.
@@ -156,6 +157,13 @@ Contoh: `Mr. Galloway` → `Pak Galloway`, `Miss Abby` → `Nona Abby`,
 `Miss Danvers`, `Mrs.Lisburn`) adalah label nama di subtitle, bukan kalimat.
 Baris itu dibiarkan apa adanya, sama seperti aturan nama pembicara di
 `RULES.md` §3.7.
+
+**Julukan, bukan gelar.** `Mr. Big` di `4-03_SUB.bin #0` bukan sapaan sopan,
+melainkan julukan sarkastis untuk seseorang yang merasa berkuasa. Diterjemahkan
+utuh menjadi `Tuan Besar` — `Pak Big` akan menyisakan kata Inggris di tengah
+kalimat Indonesia. Aturannya: kalau kata setelah gelar **bukan nama orang**
+(`Mr. Big`, `Mr. Muscles`), terjemahkan seluruhnya; kalau itu nama keluarga
+(`Mr. Galloway`), gelarnya saja yang diterjemahkan.
 
 **Nama tempat:** bagian yang berupa nama khas tetap, bagian yang berupa kata
 umum diterjemahkan.

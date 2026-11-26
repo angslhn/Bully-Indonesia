@@ -490,7 +490,7 @@ EN: He's trying to hide the evidence!
 ID: Dia mencoba menyembunyikan bukti!
 >>> 1_S01.bin #55 id=0x6F707EBB max=86 tags=-
 EN: Probably not Ms.  This is the last one by the way.
-ID: Sepertinya tidak, Nona.  Ini yang terakhir, ngomong-ngomong.
+ID: Sepertinya tidak, Nona.  Ini yang terakhir, omong-omong.
 >>> 1_S01.bin #56 id=0x6F707F3B max=165 tags=-
 EN: ...brings us by a commodius vicus of recirculation back to Howth Castle and Environs... I think
 ID: ...membawa kita lewat commodius vicus dari resirkulasi kembali ke Howth Castle dan Environs... kurasa
@@ -1575,7 +1575,7 @@ EN: took it upon themselves to steal
 ID: tega mencuri
 >>> 2-S04_SUB.bin #5 id=0x4A321BAC max=69 tags=-
 EN: my Grottos and Gremlins character sheets
-ID: lembar karakter Grottos and Gremlins-ku
+ID: lembar karakter Grottos dan Gremlins-ku
 >>> 2-S04_SUB.bin #6 id=0x4A321BAD max=38 tags=-
 EN: and won't return them.
 ID: dan tidak mau mengembalikannya.
@@ -1587,7 +1587,7 @@ EN: The whole situation is untenable.
 ID: Seluruh situasi ini tidak bisa ditoleransi.
 >>> 2-S04_SUB.bin #9 id=0x4A321C29 max=67 tags=-
 EN: Grottos and Gremlins? Boy, you are sad.
-ID: Grottos and Gremlins? Kau ini menyedihkan.
+ID: Grottos dan Gremlins? Kau ini menyedihkan.
 >>> 2-S04_SUB.bin #10 id=0x4A321C2A max=34 tags=-
 EN: Sad? I'm distraught.
 ID: Menyedihkan? Aku putus asa.

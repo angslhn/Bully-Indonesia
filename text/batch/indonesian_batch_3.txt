@@ -2221,7 +2221,7 @@ EN: Swirly ~i~ students.
 ID: Putar ~i~ murid.
 >>> GENERAL.bin #1938 id=0x420D819D max=20 tags=-
 EN: Thanks man! 
-ID: Makasih, kawan! 
+ID: Terima kasih, kawan! 
 >>> GENERAL.bin #1939 id=0x420D819E max=36 tags=-
 EN: Thanks! Here you go! 
 ID: Terima kasih! Ini dia! 

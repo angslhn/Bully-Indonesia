@@ -135,6 +135,45 @@ kena = ada_kategori(out, "ejaan")
 hasil.append(("ejaan 'karnival'", rc == 0 and kena,
               "ditandai" if kena else "TIDAK ditandai"))
 
+# 10. pesan sistem bentuk BARU yang dulu lolos (audit batch 7).
+#     'You were spotted.' / 'You harassed Gary.' / 'You knocked out ...'
+#     Semua ini pernyataan tentang tindakan pemain, bukan ucapan tokoh.
+for i, (nm, ix, en, idn) in enumerate([
+        ("1_04.bin", 48, "You were spotted.", "Kau terlihat."),
+        ("1_02A.bin", 7, "You harassed Gary.", "Kau mengganggu Gary."),
+        ("1_04.bin", 25, "You knocked out Mr. Burton.",
+         "Kau membuat Pak Burton pingsan."),
+        ("2_S05.bin", 26, "Got the Candy.", "Kau dapat Permen."),
+        ("3_05.bin", 3, "You got Lola's Lipstick.", "Kau dapat Lipstik Lola."),
+]):
+    p = tulis("sistem_baru_%d.txt" % i, [blok(nm, ix, idn)])
+    rc, out = run(p)
+    kena = ada_kategori(out, "kau_sistem")
+    hasil.append(("sistem baru %d" % (i + 1), rc == 0 and kena,
+                  "ditandai" if kena else "TIDAK ditandai"))
+
+# 11. KALIMAT BERTANYA tidak boleh dianggap pesan sistem.
+#     'Got the eggs, Hopkins?' awalannya sama dengan 'Got the Candy.',
+#     tetapi itu ucapan tokoh. Pesan sistem selalu deklaratif.
+p = tulis("tanya.txt", [blok("2-03B_SUB.bin", 0, "Kau dapat telurnya, Hopkins?")])
+rc, out = run(p)
+kena = ada_kategori(out, "kau_sistem")
+hasil.append(("pertanyaan bukan sistem", rc == 0 and not kena,
+              "tidak ditandai" if not kena else "SALAH ditandai"))
+
+# 12. 'You blew it Jimmy.' dan 'You have earned it... wenches' adalah DIALOG.
+#     Pola tidak boleh menangkapnya, walaupun ada kata 'blew'/'earned'.
+for i, (nm, ix, en, idn) in enumerate([
+        ("1_11.bin", 12, "You blew it Jimmy.", "Kau gagal, Jimmy."),
+        ("2_S04.bin", 8, "You have earned it... and don't forget about the wenches.",
+         "Kau sudah mendapatkannya... dan jangan lupa soal pelayannya."),
+]):
+    p = tulis("dialog_you_%d.txt" % i, [blok(nm, ix, idn)])
+    rc, out = run(p)
+    kena = ada_kategori(out, "kau_sistem")
+    hasil.append(("dialog 'You %d' bebas" % (i + 1), rc == 0 and not kena,
+                  "tidak ditandai" if not kena else "SALAH ditandai"))
+
 print("%-22s %-8s %s" % ("KASUS", "LULUS", "KETERANGAN"))
 ok = True
 for nama, lulus, ket in hasil:

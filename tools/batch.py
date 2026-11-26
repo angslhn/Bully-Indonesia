@@ -63,7 +63,7 @@ NONBAKU = [
     "nggak", "ngga", "gak", "gimana", "gimane", "udah", "udh", "aja", "ajah",
     "dong", "banget", "bgt", "gue", "gw", "lu", "lo", "elu", "elo", "kalo",
     "gitu", "gini", "dibikin", "sampe", "emang", "udahan", "bener", "beneran",
-    "tuh", "deh", "nih", "sih",
+    "tuh", "deh", "nih", "sih", "makasih",
 ]
 
 # Ejaan yang tidak ada di KBBI beserta bentuk bakunya. Ini beda dari NONBAKU:
@@ -88,18 +88,45 @@ EJAAN_SALAH = {
 # peringatan PALSU (pesan sistem dianggap dialog) sekaligus melewatkan 38
 # baris yang benar-benar salah (pesan sistem ditulis 'kau').
 #
-# Sengaja hanya pola yang TIDAK ambigu. 'You need ...' dan 'You can buy ...'
-# ikut dimasukkan karena di file misi keduanya selalu sasaran misi/petunjuk;
-# di GENERAL.bin pola itu bisa berupa ejekan NPC ("You need a haircut."),
-# tapi GENERAL.bin berjenis 'campur' dan tidak pernah diperiksa.
+# Pola ini diperluas saat audit batch 7. Daftar pertama hanya menangkap 20
+# bentuk, padahal bahasa sistemnya jauh lebih banyak: 'You got the meat.',
+# 'You knocked out Mr. Burton.', 'You were spotted.', 'You harassed Gary.',
+# 'You missed ...', 'You ruined ...'. Akibatnya 13 baris yang benar-benar
+# salah tetap lolos, dan 46 baris yang benar tetap dilaporkan sebagai
+# 'kamu_dialog' -- dua-duanya salah.
+#
+# Cara memperluasnya TIDAK boleh asal tambah awalan 'You'. Banyak dialog
+# juga diawali 'You' ("You're dead new kid, dead.", "You blew it Jimmy.").
+# Karena itu polanya memakai BENTUK KALIMAT, bukan awalan:
+#
+#   pesan sistem  : pernyataan tentang tindakan/hasil pemain, tanpa menyapa
+#                   lawan bicara. "You attacked Eunice." / "You were spotted."
+#   ucapan tokoh  : menyapa, bertanya, memerintah, atau menilai lawan bicara.
+#                   "You're dead new kid, dead." / "You blew it Jimmy."
+#
+# Pola di bawah sengaja TIDAK memuat '^You' sendirian, dan tidak memuat
+# bentuk yang lazim dipakai berdialog ('You're ', 'You'll ', 'You know',
+# 'You think', 'You want', 'You better', 'You and me', 'You can't reach').
 PESAN_SISTEM = re.compile(
-    r"^(You attacked |You got the |You've earned the |You've earned \d|"
-    r"You have earned the |You will now earn |You were caught |You lost |"
-    r"You left |You abandoned |You ran out of |You wandered |"
+    # --- perolehan & kehilangan barang ---
+    r"^(Got the |You got the |You got [A-Z]|You got busted|"
+    r"You have hit |You hit |You knocked out |You harassed |You angered |"
+    r"You alerted |You missed |You ruined |You used the wrong |"
+    r"You pissed off |You failed |"
+    # --- kondisi & status pemain ---
+    r"You were spotted|You were late |You ran from |You ran out of |"
+    r"You lost |"
+    r"You have lost |You left |You already have |You didn't take |"
+    r"You did not |You're losing |You're supposed to |You shouldn't |"
+    # --- petunjuk & sasaran misi ---
+    r"You can now buy |You can't buy |You can buy |You need |"
+    r"You can fill up |You can restart |"
+    # --- hadiah, tangkapan, kekerasan ---
+    r"You've got a new |You've earned|You will now earn |"
+    r"You were caught |You abandoned |You wandered |You attacked |"
     r"You were knocked out|You already hit |You have already hit |"
     r"You dropped |You've unlocked|You have unlocked|You were too violent|"
-    r"You are not supposed to|You have gone far enough|You can restart |"
-    r"You can buy |You need )")
+    r"You are not supposed to|You have gone far enough)")
 
 
 def parse_blocks(path):
@@ -250,10 +277,21 @@ def jenis_baris(block):
     Hanya file 'dialog' yang dipisah begini. Di file 'campur' (GENERAL.bin)
     pola yang sama bisa berupa ucapan NPC, jadi di sana hasilnya selalu
     'ucap' -- lebih baik tidak memeriksa daripada menuduh yang benar.
+
+    Dua saringan dipakai:
+
+      1. POLA PESAN_SISTEM cocok dengan awal kalimatnya.
+      2. Kalimatnya DEKLARATIF, bukan pertanyaan. Pesan sistem selalu
+         memberi tahu, tidak pernah bertanya. Saringan ini menangkap kasus
+         seperti 'Got the eggs, Hopkins?' yang awalannya sama dengan
+         'Got the Candy.' tetapi sebenarnya ucapan tokoh.
     """
     if jenis_file(block.get("name")) != "dialog":
         return "ucap"
-    if PESAN_SISTEM.match((block.get("en") or "").strip()):
+    en = (block.get("en") or "").strip()
+    if "?" in en:
+        return "ucap"
+    if PESAN_SISTEM.match(en):
         return "sistem"
     return "ucap"
 

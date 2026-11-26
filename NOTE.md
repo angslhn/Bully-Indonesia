@@ -27,6 +27,7 @@ tiga lapis.
 | 5 | Pemeriksaan kata ganti hanya memakai **nama file**, padahal file misi (`*_SUB.bin`) memuat pesan sistem **dan** dialog | 9 baris benar dilaporkan salah, **38 baris salah lolos** (`Kau menyerang Eunice.` seharusnya `Kamu menyerang Eunice.`) | audit batch 6, `kau_sistem` 0 |
 | 6 | Skrip sekali pakai menulis ulang batch hanya dari daftar blok, membuang baris komentar pembuka | deteksi entri HILANG kehilangan acuan; percobaan perbaikan berikutnya menghapus **entri pertama** batch | `test_check` gagal pada kasus "entri hilang" |
 | 7 | Penulis batch menambahkan baris kosong pemisah ke semua batch, padahal tata letaknya tidak seragam | diff batch 2–5 membengkak 3.600 baris padahal hanya 48 ID berubah | `git diff --numstat` |
+| 8 | `PESAN_SISTEM` hanya mengenal 20 bentuk pesan sistem, lalu diperluas dengan menambah awalan `You` — terlalu sempit **dan** terlalu luas sekaligus | 46 baris benar dilaporkan salah, **13 baris salah lolos** (`Kau terlihat.`), dan `You blew it Jimmy.` nyaris dianggap pesan sistem | audit batch 7; `test_kata_ganti` kasus 10–12 |
 
 Yang paling berbahaya adalah **#1**, karena `batch.py check` versi lama
 **meloloskannya**. Semua tag benar, semua ASCII benar — yang salah hanya
@@ -177,7 +178,7 @@ supaya satu adegan/misi tidak terbelah ke dua penerjemah berbeda.
 | 4 | 933 | `GENERAL.bin` #2400–3332 | lanjutan: pakaian, harga, sisa GENERAL | ✅ selesai |
 | 5 | 1.192 | 38 file `1_*` dan `1-*_SUB` | **dialog Bab 1** | ✅ selesai |
 | 6 | 1.103 | 41 file `1_*`, `2_*`, `2-*_SUB` | sisa Bab 1 + **dialog Bab 2** | ✅ selesai |
-| 7 | 1.184 | 44 file `2_*`, `3_*`, `4-*_SUB` | sisa Bab 2 + **dialog Bab 3** | ⬜ belum |
+| 7 | 1.184 | 44 file `2_*`, `3_*`, `4-*_SUB` | sisa Bab 2 + **dialog Bab 3** | ✅ selesai |
 | 8 | 1.170 | 41 file `4_*`, `5_*`, `5-*_SUB` | sisa Bab 3 + **dialog Bab 4** | ⬜ belum |
 | 9 | 1.142 | 32 file `5_*`, `6_*`, `CLASS*`, `CHAPT*` | sisa Bab 5–6 + **pelajaran kelas** | ⬜ belum |
 | 10 | 998 | 21 file minigame + `CREDITS` | **kredit** (643 baris) + minigame | ⬜ belum |
@@ -221,6 +222,28 @@ semua barisnya `kamu`. `batch.py check` sekarang mengenali ini dari pola `EN:`
 (`You attacked …`, `You got the …`, `You ran out of …`, dan seterusnya) dan
 melaporkan `kau_sistem`. Sebelum celah ini ditutup, audit batch 6 melaporkan
 9 peringatan palsu sekaligus melewatkan 38 baris yang benar-benar salah.
+
+**Pola itu diperluas lagi saat audit batch 7.** Daftar pertama hanya mengenal
+20 bentuk, padahal bahasa sistemnya jauh lebih banyak. Akibatnya dua kesalahan
+terjadi sekaligus: 46 baris yang **sudah benar** (`Kamu mendapat Permen.`)
+dilaporkan sebagai `kamu_dialog`, sementara 13 baris yang **benar-benar salah**
+(`Kau terlihat.`, `Kau mengganggu Gary.`) lolos tanpa peringatan. Yang terakhir
+ini yang lebih berbahaya, karena tidak pernah muncul di laporan mana pun.
+
+Pelajarannya: **jangan menambah awalan `You` begitu saja.** Banyak dialog juga
+diawali `You`:
+
+```
+pesan sistem  You attacked Eunice.        -> Kamu menyerang Eunice.
+dialog        You blew it Jimmy.          -> Kau gagal, Jimmy.
+dialog        You're dead new kid, dead.  -> Kau mati, anak baru.
+```
+
+Karena itu `PESAN_SISTEM` memakai **bentuk kalimat**, bukan awalan: pernyataan
+tentang tindakan/hasil pemain, tanpa menyapa lawan bicara. Ditambah satu aturan
+struktural — pesan sistem selalu **deklaratif**, jadi kalimat bertanya tidak
+pernah dianggap pesan sistem. Aturan ini menangkap `Got the eggs, Hopkins?`
+yang awalannya sama dengan `Got the Candy.` tetapi sebenarnya ucapan tokoh.
 
 **Batch 9 — jebakan `CLASSENGLISH.bin`.** Berisi 369 entri, dan **344 di
 antaranya adalah kata bahasa Inggris untuk minigame menyusun kata**:
