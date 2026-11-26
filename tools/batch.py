@@ -139,7 +139,19 @@ PESAN_SISTEM = re.compile(
     r"You were caught |You abandoned |You wandered |You attacked |"
     r"You were knocked out|You already hit |You have already hit |"
     r"You dropped |You've unlocked|You have unlocked|You were too violent|"
-    r"You are not supposed to|You have gone far enough)")
+    r"You are not supposed to|You have gone far enough|"
+    # --- tambahan audit batch 9 ---
+    # Semua bentuk di bawah ini muncul SEKALI di seluruh bank teks dan
+    # semuanya pesan status misi, bukan ucapan tokoh:
+    #   'You have been expelled.'      (6_01, layar dikeluarkan)
+    #   "You've left the school grounds."  (6_03, keluar area misi)
+    #   'You are falling behind.'      (5_06, Russell tertinggal)
+    #   'You tagged City Hall.'        (5_09, sasaran graffiti)
+    #   'You beat/didn't beat Zoe's score.' + 'Your Score' (5_G5, papan skor)
+    # 'You beat ' TIDAK boleh ditambahkan sendirian: 4-B2B_SUB.bin #4
+    # ("You beat them all in front of everybody.") adalah ucapan tokoh.
+    r"You have been expelled|You've left |You are falling behind|You tagged |"
+    r"You beat [A-Z][a-z]+'s score|You didn't beat |Your [Ss]core)")
 
 
 def parse_blocks(path):
@@ -309,6 +321,29 @@ def jenis_baris(block):
     return "ucap"
 
 
+_KATA_MINIGAME = None
+
+
+def kata_minigame():
+    """
+    Himpunan kata Inggris yang harus TETAP Inggris (huruf besar).
+
+    Diambil dari CLASSENGLISH.bin: semua entri satu kata tanpa spasi. Itu
+    kosakata yang harus disusun pemain di kelas Bahasa Inggris, jadi tidak
+    boleh diterjemahkan.
+    """
+    global _KATA_MINIGAME
+    if _KATA_MINIGAME is None:
+        _KATA_MINIGAME = set()
+        for b in parse_blocks(ENGLISH):
+            if b["name"] != "CLASSENGLISH.bin":
+                continue
+            en = (b["en"] or "").strip()
+            if en and " " not in en and en.isalpha():
+                _KATA_MINIGAME.add(en.upper())
+    return _KATA_MINIGAME
+
+
 def kata_minigame_salah(block):
     """
     True kalau entri ini kata minigame Inggris yang DITERJEMAHKAN.
@@ -317,18 +352,21 @@ def kata_minigame_salah(block):
     kata seperti ELM, SLIME, SMILES harus tetap Inggris. Kalau ID: diisi
     teks lain, minigame-nya rusak. Ini pernah nyaris terjadi di batch 9.
 
-    Syarat dianggap salah: file CLASS*, EN berupa satu kata tanpa spasi
-    (murni huruf), dan ID: berbeda dari EN.
+    Pemeriksaannya memakai DAFTAR KATA, bukan nama file. Versi pertama
+    menandai SEMUA entri satu kata di file CLASS*, dan itu salah: di
+    CLASSART.bin satu kata berarti label kemampuan ('Exploder', 'Freeze',
+    'Reversal'), bukan kata yang harus disusun. Akibatnya 'Reversal ->
+    Serangan Balik' dilaporkan sebagai minigame rusak padahal justru harus
+    diterjemahkan. Sekarang yang ditandai hanya kata yang benar-benar ada
+    di kosakata CLASSENGLISH.bin.
     """
-    if not (block["name"] or "").startswith("CLASS"):
-        return False
     en = (block["en"] or "").strip()
     idn = (block["idn"] or "").strip()
     if not en or not idn or idn == en:
         return False
     if " " in en or not en.isalpha():
         return False
-    return True
+    return en.upper() in kata_minigame()
 
 
 def label_pendek(teks):

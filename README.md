@@ -273,9 +273,9 @@ backup/          ISO asli + file teks asli (jangan dihapus)
 - [x] Kapitalisasi ikut EYD (`TRANSLATE.md` §2.6) + `batch.py case --write`
        + uji regresi permanen `tools/test_case.py` (9/9 lolos)
 - [x] Deteksi kata minigame yang diterjemahkan (`CLASSENGLISH.bin`)
-       + `tools/test_minigame.py` (3/3 lolos)
+       + `tools/test_minigame.py` (5/5 lolos)
 - [x] Aturan kata ganti berbasis jenis teks, bukan nama file
-       + `tools/test_kata_ganti.py` (9/9 lolos, termasuk pesan sistem)
+       + `tools/test_kata_ganti.py` (33/33 lolos, termasuk pesan sistem)
 - [x] `inject` menolak `work/` yang tidak sinkron dengan ISO
        + `tools/test_sinkron.py` (3/3 lolos)
 - [x] Catatan kegagalan & pencegahan: [`NOTE.md`](NOTE.md)
@@ -347,6 +347,31 @@ backup/          ISO asli + file teks asli (jangan dihapus)
        `di atas sini`, `Dah` nonbaku, kata sambung Inggris tertinggal, dan
        kapital lanjutan; plus koreksi kapital `4-02_SUB #13`.
        `test_kata_ganti.py` kini 25/25.
-- [ ] Terjemahan fase 1: batch 9–10 (2.140 baris sisa)
+- [x] **Batch 9 (sisa Bab 5–6 + pelajaran kelas, 1.142 baris) diterjemah &
+       masuk ISO** — 786 terisi (68,8%), 356 kosong: **340 kata minigame
+       `CLASSENGLISH`** + 16 nama pembicara/placeholder. 32 file, register
+       `kau` 163 / `kamu` 24 / `aku` 107, tanpa `saya`/`anda`. Diverifikasi
+       langsung dari ISO: 786/786 cocok, batch 1–8 tetap utuh
+       (total 9.272/9.272).
+- [x] **Bug alat diperbaiki (audit batch 9):** `kata_minigame_salah()`
+       menandai **semua** entri satu kata di file `CLASS*`, sehingga
+       `CLASSART #25 Reversal → Serangan Balik` dilaporkan sebagai minigame
+       rusak padahal label kemampuan memang harus diterjemahkan. Sekarang
+       daftar katanya diambil dari `CLASSENGLISH.bin` (`kata_minigame()`).
+       `test_minigame.py` bertambah 2 kasus (5/5).
+- [x] **`PESAN_SISTEM` diperluas lagi** untuk 6 bentuk status misi pendek
+       (`You have been expelled.`, `You've left …`, `You are falling behind.`,
+       `You tagged …`, `You beat/didn't beat …score`, `Your Score`). Pola
+       `You beat ` sengaja dibatasi ke `You beat [Nama]'s score`, karena
+       `You beat them all in front of everybody.` adalah dialog.
+       `test_kata_ganti.py` bertambah 8 kasus (33/33).
+- [x] **63 koreksi audit batch 9** yang tidak bisa ditangkap `check`: salah
+       makna (`You wish you'd done it yourself`, `Bring 'em on`, `next head of
+       this school`), polaritas terbalik (`Why he should be head of the
+       school!`), register (`terlihat` → `ketahuan`, `nongkrong`), istilah
+       (`peeling kimia` → `kupasan kimia`, `reset` → `setel ulang`, `orang
+       kedua` → `wakil`), kapital `Balai Kota`, dan 12 baris kosong yang
+       ternyata dialog/label (termasuk `6-0_SUB #0`).
+- [ ] Terjemahan fase 1: batch 10 (998 baris sisa)
 - [ ] Terjemahan fase 2: 27 baris (`text/scripts_english.txt`)
 - [ ] Uji main di PCSX2 (belum pernah sama sekali)

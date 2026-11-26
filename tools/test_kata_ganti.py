@@ -204,6 +204,36 @@ for i, (nm, ix) in enumerate([
     hasil.append(("dialog 'You can't %d'" % (i + 1), rc == 0 and not kena,
                   "tidak ditandai" if not kena else "SALAH ditandai"))
 
+# 15. pesan status misi bentuk baru (audit batch 9): layar skor, area misi,
+#     dan status tertinggal. Semuanya deklaratif tentang pemain.
+for i, (nm, ix) in enumerate([
+        ("6_01.bin", 1),     # You have been expelled.
+        ("6_03.bin", 47),    # You've left the school grounds.
+        ("5_06.bin", 10),    # You are falling behind.
+        ("5_09.bin", 2),     # You tagged City Hall.
+        ("5_G5.bin", 17),    # You beat Zoe's score.
+        ("5_G5.bin", 25),    # You didn't beat Zoe's score.
+        ("5_G5.bin", 14),    # Your Score~n~$~i~
+]):
+    # ID harus memuat tag yang sama dengan EN, kalau tidak check melaporkan
+    # TAG dan uji mengukur hal lain (exit != 0), bukan klasifikasi sistem.
+    idn = "Skor Kau~n~$~i~" if ix == 14 else "Kau berhasil."
+    p = tulis("sistem_status_%d.txt" % i, [blok(nm, ix, idn)])
+    rc, out = run(p)
+    kena = ada_kategori(out, "kau_sistem")
+    hasil.append(("sistem status %d" % (i + 1), rc == 0 and kena,
+                  "ditandai" if kena else "TIDAK ditandai"))
+
+# 16. penjaga untuk pola baru di atas: 'You beat them all in front of
+#     everybody.' adalah UCAPAN tokoh. Kalau 'You beat ' ditambahkan
+#     sendirian ke PESAN_SISTEM, baris ini ikut tertangkap.
+p = tulis("dialog_beat.txt", [blok("4-B2B_SUB.bin", 4,
+                                   "Kau mengalahkan mereka semua di depan semua orang.")])
+rc, out = run(p)
+kena = ada_kategori(out, "kau_sistem")
+hasil.append(("dialog 'You beat' bebas", rc == 0 and not kena,
+              "tidak ditandai" if not kena else "SALAH ditandai"))
+
 print("%-22s %-8s %s" % ("KASUS", "LULUS", "KETERANGAN"))
 ok = True
 for nama, lulus, ket in hasil:

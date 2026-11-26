@@ -9302,1433 +9302,1433 @@ ID: Keluar dari rumah sakit jiwa.
 >>> 5_03.bin #55 id=0x7EFA12E8 max=40 tags=-
 ID: Johnny pingsan.
 >>> 5_04.bin #0 id=0x0030A56C max=8 tags=-
-ID: 
+ID: Brengsek.
 >>> 5_04.bin #1 id=0x0030E9FB max=52 tags=-
-ID: 
+ID: Jimmy, itu kau? Terima kasih.
 >>> 5_04.bin #2 id=0x0031B009 max=80 tags=-
-ID: 
+ID: Kurasa apinya mulai tak terkendali.
 >>> 5_04.bin #3 id=0x00526E7F max=60 tags=-
-ID: 
+ID: Jimmy, dasar sampah pembakar, kau akan bayar!
 >>> 5_04.bin #4 id=0x0053BA95 max=33 tags=-
-ID: 
+ID: Sekarang Kirby, keluar.
 >>> 5_04.bin #5 id=0x0074FD17 max=41 tags=-
-ID: 
+ID: Aku pergi dari sini.
 >>> 5_04.bin #6 id=0x007609BD max=33 tags=-
-ID: 
+ID: Aaaaah! Aku terjebak!
 >>> 5_04.bin #7 id=0x00B8D13D max=85 tags=-
-ID: 
+ID: Aku tidak tahu... tapi aku melihat orang aneh di lantai bawah.
 >>> 5_04.bin #8 id=0x00B9543C max=27 tags=-
-ID: 
+ID: Apa yang terjadi?
 >>> 5_04.bin #9 id=0x00DB60DD max=88 tags=-
-ID: 
+ID: Apakah semua orang selamat? Ya Tuhan, Jimmy, tolong selamatkan mereka.
 >>> 5_04.bin #10 id=0x00DC2B7F max=59 tags=-
-ID: 
+ID: Hei! Apa yang sedang kau lakukan?
 >>> 5_04.bin #11 id=0x0B2D687F max=22 tags=-
-ID: 
+ID: Terima kasih, Jimmy.
 >>> 5_04.bin #12 id=0x0B2E3090 max=55 tags=-
-ID: 
+ID: Kau mau ke mana?
 >>> 5_04.bin #13 id=0x0E87F9C5 max=27 tags=-
-ID: 
+ID: Respek Jock +10
 >>> 5_04.bin #14 id=0x10B52F61 max=34 tags=-
-ID: 
+ID: Waktumu habis.
 >>> 5_04.bin #15 id=0x10B52F62 max=46 tags=-
-ID: 
+ID: Townie itu kabur.
 >>> 5_04.bin #16 id=0x10B52F63 max=33 tags=-
-ID: 
+ID: Townie itu lolos.
 >>> 5_04.bin #17 id=0x10B52F64 max=45 tags=-
-ID: 
+ID: Kamu menyerang para siswa.
 >>> 5_04.bin #18 id=0x10B52FE1 max=45 tags=-
-ID: 
+ID: Ambil alat pemadam kebakaran.
 >>> 5_04.bin #19 id=0x10B52FE2 max=59 tags=-
-ID: 
+ID: Cari si pembakar di gym.
 >>> 5_04.bin #20 id=0x10B52FE3 max=60 tags=-
-ID: 
+ID: Tangkap Townie itu sebelum kabur.
 >>> 5_04.bin #21 id=0x10B530EB max=78 tags=-
-ID: 
+ID: Padamkan semua api sebelum polisi datang.
 >>> 5_04.bin #22 id=0x10B530EC max=38 tags=-
-ID: 
+ID: Selamatkan semua siswa.
 >>> 5_04.bin #23 id=0x10B530ED max=24 tags=-
-ID: 
+ID: Bicara pada Mandy.
 >>> 5_04.bin #24 id=0x10B53169 max=52 tags=-
-ID: 
+ID: Jangan biarkan Townie itu kabur.
 >>> 5_04.bin #25 id=0x10B5316A max=52 tags=-
-ID: 
+ID: Tidak ada api di lantai bawah.
 >>> 5_04.bin #26 id=0x119B017A max=71 tags=-
-ID: 
+ID: Akan kuperiksa... kau keluar dari sini.
 >>> 5_04.bin #27 id=0x11BD9222 max=99 tags=-
-ID: 
+ID: Uhm... Jimmy... maukah kau membantuku lagi? Kumohon?
 >>> 5_04.bin #28 id=0x11BDD7B9 max=59 tags=-
-ID: 
+ID: Kau tidak diinginkan di sini, anak sekolah.
 >>> 5_04.bin #29 id=0x11BE19BC max=34 tags=-
-ID: 
+ID: Nah, begitu lebih baik.
 >>> 5_04.bin #30 id=0x11BE5D47 max=93 tags=-
-ID: 
+ID: Hahaha! Aku menyalakan api kecil di bawah bokongmu, kan.
 >>> 5_04.bin #31 id=0x11BFAC6E max=78 tags=-
-ID: 
+ID: Aku benci sekolah itu! Benci, benci, benci!
 >>> 5_04.bin #32 id=0x11DF9B25 max=83 tags=-
-ID: 
+ID: Bullworth dipimpin para psikopat! Kau tahu itu!
 >>> 5_04.bin #33 id=0x11DFE2CB max=55 tags=-
-ID: 
+ID: Tidak masalah, Mandy, kau akan baik-baik saja.
 >>> 5_04.bin #34 id=0x11E064C7 max=29 tags=-
-ID: 
+ID: Aku TIDAK menyesal apa pun!
 >>> 5_04.bin #35 id=0x11E064C9 max=104 tags=-
-ID: 
+ID: Kuharap tidak ada yang terluka. Oh Jimmy, maukah kau menyelamatkan mereka?
 >>> 5_04.bin #36 id=0x11E06758 max=36 tags=-
-ID: 
+ID: Itu dia, tangkap!
 >>> 5_04.bin #37 id=0x1201ED5B max=40 tags=-
-ID: 
+ID: Minggir, anak sekolah!
 >>> 5_04.bin #38 id=0x12037B7B max=29 tags=-
-ID: 
+ID: Hati-hati, Jimmy.
 >>> 5_04.bin #39 id=0x126AEB60 max=24 tags=-
-ID: 
+ID: Enyah, bocah.
 >>> 5_04.bin #40 id=0x128B1F2F max=29 tags=-
-ID: 
+ID: Tolong aku!
 >>> 5_04.bin #41 id=0x12AE39FD max=41 tags=-
-ID: 
+ID: Siapa yang membakar gym?
 >>> 5_04.bin #42 id=0x37F8630A max=19 tags=-
-ID: 
+ID: Terima kasih, kawan!
 >>> 5_04.bin #43 id=0x381A6E9F max=66 tags=-
-ID: 
+ID: Di mana yang lain? Apakah semua baik-baik saja?
 >>> 5_04.bin #44 id=0x383B6C0C max=64 tags=-
-ID: 
+ID: Jimmy! Tolong selamatkan gym! Kumohon!
 >>> 5_04.bin #45 id=0x383BAC84 max=20 tags=-
-ID: 
+ID: Hei, anak baru.
 >>> 5_04.bin #46 id=0x383C3210 max=128 tags=-
-ID: 
+ID: Bakar, bakar! Ahahaha! Sudah kubilang kalian akan menyesal mengeluarkanku.
 >>> 5_04.bin #47 id=0x383CB827 max=36 tags=-
-ID: 
+ID: Oh Jimmy! Terima kasih!
 >>> 5_04.bin #48 id=0x6EA2F09F max=36 tags=-
-ID: 
+ID: Apa yang terjadi, Mandy?
 >>> 5_04.bin #49 id=0x6EA37738 max=48 tags=-
-ID: 
+ID: "Hei, bung, tolong aku di sini!"
 >>> 5_04.bin #50 id=0x6EE67EAF max=53 tags=-
-ID: 
+ID: Gym-nya! Bagaimana bisa kau melakukannya!?
 >>> 5_04.bin #51 id=0x6EE89569 max=67 tags=-
-ID: 
+ID: Jimmy! Apinya! Tolong padamkan apinya!
 >>> 5_04.bin #52 id=0x6F0994E5 max=33 tags=-
-ID: 
+ID: Jimmy... di sini!
 >>> 5_04.bin #53 id=0x6F2B19E4 max=73 tags=-
-ID: 
+ID: Akui saja! Kau berharap kaulah yang melakukannya.
 >>> 5_04.bin #54 id=0x6F2CA989 max=67 tags=-
-ID: 
+ID: Kau tidak lain hanyalah teroris, Hopkins!
 >>> 5_04.bin #55 id=0x6F2D30A7 max=81 tags=-
-ID: 
+ID: Oh, terima kasih banyak. Aku bisa saja melakukannya sendiri.
 >>> 5_04.bin #56 id=0x6F4D6578 max=46 tags=-
-ID: 
+ID: Di sini! Tolong aku.
 >>> 5_05.bin #0 id=0x00317010 max=64 tags=-
-ID: 
+ID: Hopkins, aku tahu kau sedang merencanakan sesuatu!
 >>> 5_05.bin #1 id=0x00764ED1 max=203 tags=-
-ID: 
+ID: Burton selalu ke toilet saat jogging. Kita harus pastikan dia memakai yang ini, dan mengirimnya meluncur.
 >>> 5_05.bin #2 id=0x00974BB7 max=31 tags=-
-ID: 
+ID: Ah... jauh lebih baik.
 >>> 5_05.bin #3 id=0x00FEFFAD max=46 tags=-
-ID: 
+ID: Ih... bau apa itu?
 >>> 5_05.bin #4 id=0x0284A9AE max=74 tags=-
-ID: 
+ID: Temui Zoe di taman di Old Bullworth Vale.
 >>> 5_05.bin #5 id=0x0A455BE3 max=29 tags=-
-ID: 
+ID: Kamu menyerang Zoe.
 >>> 5_05.bin #6 id=0x0CE96380 max=36 tags=-
-ID: 
+ID: Sabotase toilet portabel.
 >>> 5_05.bin #7 id=0x10D77D82 max=74 tags=-
-ID: 
+ID: Temui Zoe di taman di Old Bullworth Vale.
 >>> 5_05.bin #8 id=0x1119555F max=55 tags=-
-ID: 
+ID: Burton selesai memakai toilet.
 >>> 5_05.bin #9 id=0x1119DE7D max=41 tags=-
-ID: 
+ID: Burton selesai jogging.
 >>> 5_05.bin #10 id=0x119BCB9F max=41 tags=-
-ID: 
+ID: Aku TIDAK akan masuk ke sana.
 >>> 5_05.bin #11 id=0x119CD94B max=64 tags=-
-ID: 
+ID: Heh. Terima kasih. Dia memang pantas mendapatkannya.
 >>> 5_05.bin #12 id=0x1225471D max=29 tags=-
-ID: 
+ID: Kau sudah mendapatkannya?
 >>> 5_05.bin #13 id=0x12695BC1 max=73 tags=-
-ID: 
+ID: Jangan macam-macam, Hopkins! Aku mengawasimu.
 >>> 5_05.bin #14 id=0x24B20886 max=95 tags=-
-ID: 
+ID: Hancurkan toilet portabel sebelum Pak Burton selesai jogging.
 >>> 5_05.bin #15 id=0x344F0260 max=45 tags=-
-ID: 
+ID: Toilet portabel disabotase.
 >>> 5_05.bin #16 id=0x37D6166F max=60 tags=-
-ID: 
+ID: Si brengsek sombong itu akan tumbang!
 >>> 5_05.bin #17 id=0x3818DBE6 max=48 tags=-
-ID: 
+ID: Ya, sudah kudapat. Lalu apa?
 >>> 5_05.bin #18 id=0x3925F137 max=33 tags=-
-ID: 
+ID: Kembali ke taman.
 >>> 5_05.bin #19 id=0x3CC01C84 max=40 tags=-
-ID: 
+ID: Bersembunyi di toilet portabel terakhir.
 >>> 5_05.bin #20 id=0x40887615 max=62 tags=-
-ID: 
+ID: Dorong toilet portabel melewati tepian.
 >>> 5_05.bin #21 id=0x469CFBF4 max=31 tags=-
-ID: 
+ID: Zoe sekarang menyukaimu.
 >>> 5_05.bin #22 id=0x4A8927D9 max=34 tags=-
-ID: 
+ID: Ambil pemotong baut.
 >>> 5_05.bin #23 id=0x4B365994 max=81 tags=-
-ID: 
+ID: Pergi ke toko perkakas di Bullworth Town.
 >>> 5_05.bin #24 id=0x4B5A3D7C max=34 tags=-
-ID: 
+ID: Ambil pemotong baut.
 >>> 5_05.bin #25 id=0x4D02EB48 max=53 tags=-
-ID: 
+ID: Tabrakkan traktor ke toilet portabel.
 >>> 5_05.bin #26 id=0x6EC4FA2C max=133 tags=-
-ID: 
+ID: Aku akan urus ini... kau pastikan dia tidak memakai yang lain.
 >>> 5_05.bin #27 id=0x6EE8D7F8 max=64 tags=-
-ID: 
+ID: Pasti Hopkins dalangnya.
 >>> 5_05.bin #28 id=0x6F0994DE max=67 tags=-
-ID: 
+ID: Sepertinya ini akan seru.
 >>> 5_05.bin #29 id=0x6F0A1B7A max=22 tags=-
-ID: 
+ID: Dasar perusak.
 >>> 5_05.bin #30 id=0x6F0B28A3 max=45 tags=-
-ID: 
+ID: Apa yang terjadi di luar?
 >>> 5_05.bin #31 id=0x6F4EFB3D max=43 tags=-
-ID: 
+ID: Astaga, itu cukup menjijikkan.
 >>> 5_05.bin #32 id=0x6F71CE65 max=38 tags=-
-ID: 
+ID: Melihat sesuatu yang seru?
 >>> 5_05.bin #33 id=0x763CE49D max=78 tags=-
-ID: 
+ID: Kembali ke Zoe untuk membalas dendam pada Pak Burton.
 >>> 5_05.bin #34 id=0x7900C439 max=31 tags=-
-ID: 
+ID: Kamu meninggalkan taman.
 >>> 5_06.bin #0 id=0x00522B76 max=113 tags=-
-ID: 
+ID: Hei Russell, aku butuh bantuanmu untuk mendobrak markas para Dropout.
 >>> 5_06.bin #1 id=0x00DBE870 max=40 tags=-
-ID: 
+ID: Sial... pintunya terkunci.
 >>> 5_06.bin #2 id=0x00FF85BC max=55 tags=-
-ID: 
+ID: Asal Russell boleh merusak.
 >>> 5_06.bin #3 id=0x10F9CA94 max=83 tags=-
-ID: 
+ID: Pergi ke rumah Russell di Old Bullworth Vale.
 >>> 5_06.bin #4 id=0x10F9CA95 max=111 tags=-
-ID: 
+ID: Hei Russell, aku butuh bantuanmu untuk mendobrak markas Townie.
 >>> 5_06.bin #5 id=0x10F9CA96 max=90 tags=-
-ID: 
+ID: Baiklah, ini saat yang tepat untuk menunjukkan mainan baruku.
 >>> 5_06.bin #6 id=0x10F9CA97 max=33 tags=-
-ID: 
+ID: Naiki skuter.
 >>> 5_06.bin #7 id=0x10F9CA98 max=26 tags=-
-ID: 
+ID: Ikuti Russell.
 >>> 5_06.bin #8 id=0x10F9CA99 max=15 tags=-
-ID: 
+ID: Lalu apa?
 >>> 5_06.bin #9 id=0x10F9CA9A max=13 tags=-
-ID: 
+ID: Aku Hancurkan!
 >>> 5_06.bin #10 id=0x10F9CA9B max=40 tags=-
-ID: 
+ID: Kamu tertinggal.
 >>> 5_06.bin #11 id=0x10F9CA9C max=43 tags=-
-ID: 
+ID: Russell terlalu jauh.
 >>> 5_07.bin #0 id=0x0074767B max=34 tags=-
-ID: 
+ID: Baiklah, ayo.
 >>> 5_07.bin #1 id=0x00754123 max=126 tags=-
-ID: 
+ID: Sekarang listrik sudah pulih, kita harus sampai ke pabrik kimia...
 >>> 5_07.bin #2 id=0x00754225 max=59 tags=-
-ID: 
+ID: Aku suka kalau kau berlagak jago begitu.
 >>> 5_07.bin #3 id=0x009708AA max=67 tags=-
-ID: 
+ID: Kalau begitu sebaiknya kau pergi dari sini.
 >>> 5_07.bin #4 id=0x00B9DE61 max=149 tags=-
-ID: 
+ID: Hei bodoh. Kau harus temukan sakelar setel ulang dulu. Di rumah jagal. Bodoh.
 >>> 5_07.bin #5 id=0x00BA647A max=8 tags=-
-ID: 
+ID: Ya.
 >>> 5_07.bin #6 id=0x00BAE881 max=62 tags=-
-ID: 
+ID: Kami tidak suka orang sepertimu di sini.
 >>> 5_07.bin #7 id=0x00DC2769 max=41 tags=-
-ID: 
+ID: Ambil sakelarnya, bodoh.
 >>> 5_07.bin #8 id=0x00FE360E max=43 tags=-
-ID: 
+ID: Beri pelajaran berandal itu!
 >>> 5_07.bin #9 id=0x00FEB806 max=52 tags=-
-ID: 
+ID: Cukup main-mainnya.
 >>> 5_07.bin #10 id=0x00FFC4AE max=71 tags=-
-ID: 
+ID: Kita harus hati-hati agar mereka tidak menyadari kita.
 >>> 5_07.bin #11 id=0x0B2C5E63 max=73 tags=-
-ID: 
+ID: Kita harus lewat gedung Red Star.
 >>> 5_07.bin #12 id=0x0B2D2365 max=31 tags=-
-ID: 
+ID: Yah, ayo lakukan.
 >>> 5_07.bin #13 id=0x11BD9328 max=41 tags=-
-ID: 
+ID: Lukai dia! Lukai dia habis-habisan!
 >>> 5_07.bin #14 id=0x11E0ABE8 max=160 tags=-
-ID: 
+ID: Kurasa dia tidak mau bicara denganmu. Lagipula kau tidak bisa masuk selama listriknya mati.
 >>> 5_07.bin #15 id=0x12044827 max=147 tags=-
-ID: 
+ID: Menabrak barikade kami seperti itu? Benar-benar di luar kendali. Kau gila?
 >>> 5_07.bin #16 id=0x1268D218 max=41 tags=-
-ID: 
+ID: Oooh! Itu pasti sakit.
 >>> 5_07.bin #17 id=0x128C2B56 max=34 tags=-
-ID: 
+ID: Serang dia dari belakang!
 >>> 5_07.bin #18 id=0x128C2E68 max=151 tags=-
-ID: 
+ID: Gerbang ini dikendalikan sakelar keamanan elektronik... sepertinya di kantor.
 >>> 5_07.bin #19 id=0x378FA601 max=97 tags=-
-ID: 
+ID: Itu dia. Akhirnya kau menemukan tombol yang benar.
 >>> 5_07.bin #20 id=0x37B236A6 max=64 tags=-
-ID: 
+ID: Kurasa aku tidak bisa mengalahkan mereka semua.
 >>> 5_07.bin #21 id=0x37D58C4D max=69 tags=-
-ID: 
+ID: Kau pikir apa yang sedang kau lakukan?
 >>> 5_07.bin #22 id=0x37D5D368 max=59 tags=-
-ID: 
+ID: Kau mau ambil sakelar itu atau tidak?
 >>> 5_07.bin #23 id=0x37F6D1D5 max=60 tags=-
-ID: 
+ID: Aku harus bicara dengan Edgar.
 >>> 5_07.bin #24 id=0x37F711D3 max=29 tags=-
-ID: 
+ID: Apa maksudmu?
 >>> 5_07.bin #25 id=0x37F7DAEC max=126 tags=-
-ID: 
+ID: Dia tangan kanan Edgar... hanya dia yang punya kunci pabrik.
 >>> 5_07.bin #26 id=0x383B6A7F max=22 tags=-
-ID: 
+ID: Hehe... boom!
 >>> 5_07.bin #27 id=0x383C7499 max=60 tags=-
-ID: 
+ID: Uh oh... ini tidak terlihat bagus.
 >>> 5_07.bin #28 id=0x385E7F29 max=81 tags=-
-ID: 
+ID: Aku ambil sakelar ini, kau ambil yang satunya.
 >>> 5_07.bin #29 id=0x38A3E47C max=34 tags=-
-ID: 
+ID: Hapus noda itu!
 >>> 5_07.bin #30 id=0x6EA266F9 max=45 tags=-
-ID: 
+ID: Dia masih di sini! Tangkap!
 >>> 5_07.bin #31 id=0x6EC4FB36 max=80 tags=-
-ID: 
+ID: ... dan untuk itu, kita harus melawan Omar.
 >>> 5_07.bin #32 id=0x6EE85572 max=8 tags=-
-ID: 
+ID: Ya.
 >>> 5_07.bin #33 id=0x6F4FC03E max=64 tags=-
-ID: 
+ID: Kita harus lewat jalur kereta.
 >>> 5_07.bin #34 id=0x6FB559E8 max=50 tags=-
-ID: 
+ID: Tunjukkan apa yang sudah kita siapkan untuknya!
 >>> 5_07A.bin #0 id=0x0074767B max=34 tags=-
-ID: 
+ID: Baiklah, ayo.
 >>> 5_07A.bin #1 id=0x00754123 max=126 tags=-
-ID: 
+ID: Sekarang listrik sudah pulih, kita harus sampai ke pabrik kimia...
 >>> 5_07A.bin #2 id=0x00754225 max=59 tags=-
-ID: 
+ID: Aku suka kalau kau berlagak jago begitu.
 >>> 5_07A.bin #3 id=0x009708AA max=67 tags=-
-ID: 
+ID: Kalau begitu sebaiknya kau pergi dari sini.
 >>> 5_07A.bin #4 id=0x00B9DE61 max=149 tags=-
-ID: 
+ID: Hei bodoh. Kau harus temukan sakelar setel ulang dulu. Di rumah jagal. Bodoh.
 >>> 5_07A.bin #5 id=0x00BA647A max=8 tags=-
-ID: 
+ID: Ya.
 >>> 5_07A.bin #6 id=0x00BAE881 max=62 tags=-
-ID: 
+ID: Kami tidak suka orang sepertimu di sini.
 >>> 5_07A.bin #7 id=0x00DB615D max=29 tags=-
-ID: 
+ID: Tunggu, Jimmy... 
 >>> 5_07A.bin #8 id=0x00DC2769 max=41 tags=-
-ID: 
+ID: Ambil sakelarnya, bodoh.
 >>> 5_07A.bin #9 id=0x00FE360E max=43 tags=-
-ID: 
+ID: Beri pelajaran berandal itu!
 >>> 5_07A.bin #10 id=0x00FEB806 max=52 tags=-
-ID: 
+ID: Cukup main-mainnya.
 >>> 5_07A.bin #11 id=0x00FFC4AE max=71 tags=-
-ID: 
+ID: Kita harus hati-hati agar mereka tidak menyadari kita.
 >>> 5_07A.bin #12 id=0x0B2C5E63 max=73 tags=-
-ID: 
+ID: Kita harus lewat gedung Red Star.
 >>> 5_07A.bin #13 id=0x0B2D2365 max=31 tags=-
-ID: 
+ID: Yah, ayo lakukan.
 >>> 5_07A.bin #14 id=0x11BD9328 max=41 tags=-
-ID: 
+ID: Lukai dia! Lukai dia habis-habisan!
 >>> 5_07A.bin #15 id=0x11BFAB69 max=19 tags=-
-ID: 
+ID: Kau akan lihat.
 >>> 5_07A.bin #16 id=0x11E0ABE8 max=160 tags=-
-ID: 
+ID: Kurasa dia tidak mau bicara denganmu. Lagipula kau tidak bisa masuk selama listriknya mati.
 >>> 5_07A.bin #17 id=0x12044827 max=147 tags=-
-ID: 
+ID: Menabrak barikade kami seperti itu? Benar-benar di luar kendali. Kau gila?
 >>> 5_07A.bin #18 id=0x1268D218 max=41 tags=-
-ID: 
+ID: Oooh! Itu pasti sakit.
 >>> 5_07A.bin #19 id=0x128C2B56 max=34 tags=-
-ID: 
+ID: Serang dia dari belakang!
 >>> 5_07A.bin #20 id=0x128C2E68 max=151 tags=-
-ID: 
+ID: Gerbang ini dikendalikan sakelar keamanan elektronik... sepertinya di kantor.
 >>> 5_07A.bin #21 id=0x378FA601 max=97 tags=-
-ID: 
+ID: Itu dia. Akhirnya kau menemukan tombol yang benar.
 >>> 5_07A.bin #22 id=0x37B236A6 max=64 tags=-
-ID: 
+ID: Kurasa aku tidak bisa mengalahkan mereka semua.
 >>> 5_07A.bin #23 id=0x37D58C4D max=69 tags=-
-ID: 
+ID: Kau pikir apa yang sedang kau lakukan?
 >>> 5_07A.bin #24 id=0x37D5D368 max=59 tags=-
-ID: 
+ID: Kau mau ambil sakelar itu atau tidak?
 >>> 5_07A.bin #25 id=0x37F6D1D5 max=60 tags=-
-ID: 
+ID: Aku harus bicara dengan Edgar.
 >>> 5_07A.bin #26 id=0x37F711D3 max=29 tags=-
-ID: 
+ID: Apa maksudmu?
 >>> 5_07A.bin #27 id=0x37F7DAEC max=126 tags=-
-ID: 
+ID: Dia tangan kanan Edgar... hanya dia yang punya kunci pabrik.
 >>> 5_07A.bin #28 id=0x383B6A7F max=22 tags=-
-ID: 
+ID: Hehe... boom!
 >>> 5_07A.bin #29 id=0x383C7499 max=60 tags=-
-ID: 
+ID: Uh oh... ini tidak terlihat bagus.
 >>> 5_07A.bin #30 id=0x385E7F29 max=81 tags=-
-ID: 
+ID: Aku ambil sakelar ini, kau ambil yang satunya.
 >>> 5_07A.bin #31 id=0x38A3E47C max=34 tags=-
-ID: 
+ID: Hapus noda itu!
 >>> 5_07A.bin #32 id=0x3D6797C2 max=73 tags=-
-ID: 
+ID: Generator pembangkit listrik kelebihan beban.
 >>> 5_07A.bin #33 id=0x3D6797C3 max=86 tags=-
-ID: 
+ID: Setel ulang sakelar generator untuk memulihkan listrik.
 >>> 5_07A.bin #34 id=0x3D6797C4 max=31 tags=~n~ ~i~ ~i~
-ID: 
+ID: Sakelar~n~~i~/~i~
 >>> 5_07A.bin #35 id=0x3D6797C5 max=29 tags=-
-ID: 
+ID: Kamu menyerang Zoe.
 >>> 5_07A.bin #36 id=0x3D6797C6 max=5 tags=-
 ID: 
 >>> 5_07A.bin #37 id=0x4920EF65 max=52 tags=-
-ID: 
+ID: Setel ulang kedua sakelar generator.
 >>> 5_07A.bin #38 id=0x4920EF66 max=31 tags=-
-ID: 
+ID: Setel ulang pemutus arus.
 >>> 5_07A.bin #39 id=0x4920EF67 max=102 tags=-
-ID: 
+ID: Setel ulang pemutus arus di dalam gedung Wonder Meats.
 >>> 5_07A.bin #40 id=0x4920EF68 max=48 tags=-
-ID: 
+ID: Pergi ke gedung Red Star.
 >>> 5_07A.bin #41 id=0x4920EF69 max=67 tags=-
-ID: 
+ID: Cari jalan memutar menuju pabrik kimia.
 >>> 5_07A.bin #42 id=0x4920EF6A max=67 tags=-
-ID: 
+ID: Cari Omar dan ambil kunci pabrik.
 >>> 5_07A.bin #43 id=0x4920EF6B max=53 tags=-
-ID: 
+ID: Capai pintu masuk pabrik kimia.
 >>> 5_07A.bin #44 id=0x4920EF6C max=73 tags=-
-ID: 
+ID: Pergi ke halaman kereta dan cari jalan memutar.
 >>> 5_07A.bin #45 id=0x4920EF6D max=52 tags=-
-ID: 
+ID: Ambil kunci pabrik kimia.
 >>> 5_07A.bin #46 id=0x6BDA80DF max=60 tags=-
-ID: 
+ID: Cari sakelar untuk membiarkan Zoe lewat.
 >>> 5_07A.bin #47 id=0x6EA266F9 max=45 tags=-
-ID: 
+ID: Dia masih di sini! Tangkap!
 >>> 5_07A.bin #48 id=0x6EC4FB36 max=80 tags=-
-ID: 
+ID: ... dan untuk itu, kita harus melawan Omar.
 >>> 5_07A.bin #49 id=0x6EE85572 max=8 tags=-
-ID: 
+ID: Ya.
 >>> 5_07A.bin #50 id=0x6F4FC03E max=64 tags=-
-ID: 
+ID: Kita harus lewat jalur kereta.
 >>> 5_07A.bin #51 id=0x6FB559E8 max=50 tags=-
-ID: 
+ID: Tunjukkan apa yang sudah kita siapkan untuknya!
 >>> 5_07B.bin #0 id=0x3D89E3D3 max=73 tags=-
-ID: 
+ID: Kau tidak akan bisa lewat jalur ini.
 >>> 5_07B.bin #1 id=0x3D89E3D4 max=193 tags=-
-ID: 
+ID: Seluruh Blue Skies Industrial Park sudah kami tutup. Kau harus lewat area Red Star Industries.
 >>> 5_07B.bin #2 id=0x3D89E3D5 max=151 tags=-
-ID: 
+ID: Sepertinya pemadaman listrik menyetel ulang gerbang ini. Kita harus lewat jalan belakang.
 >>> 5_07B.bin #3 id=0x3D89E3D6 max=86 tags=-
-ID: 
+ID: Ada gang belakang dari halaman kereta. Ayo!
 >>> 5_07B.bin #4 id=0x3D89E3D7 max=135 tags=-
-ID: 
+ID: Tidak ada jalan melewati barikade ini. Kau harus cari jalur lain.
 >>> 5_07B.bin #5 id=0x3D89E3D8 max=165 tags=-
-ID: 
+ID: Pemadaman listrik ini pasti menyetel ulang gerbang keamanan. Kau harus cari jalur lain.
 >>> 5_07B.bin #6 id=0x3D89E3D9 max=126 tags=-
-ID: 
+ID: Sekarang listrik sudah pulih, kita harus sampai ke pabrik kimia.
 >>> 5_07B.bin #7 id=0x3D89E3DA max=86 tags=-
-ID: 
+ID: Dan untuk itu, kau harus melawan Omar.
 >>> 5_07B.bin #8 id=0x3D89E3DB max=19 tags=-
-ID: 
+ID: Siapa Omar?
 >>> 5_07B.bin #9 id=0x3D89E455 max=135 tags=-
-ID: 
+ID: Omar adalah wakil Edgar. Hanya dia yang punya kunci gerbang pabrik kimia.
 >>> 5_07B.bin #10 id=0x3D89E456 max=38 tags=-
-ID: 
+ID: Di mana aku bisa menemukan Omar?
 >>> 5_07B.bin #11 id=0x3D89E457 max=90 tags=-
-ID: 
+ID: Dia biasanya berkumpul di sekitar kontainer Gloop Oil.
 >>> 5_07B.bin #12 id=0x3D89E458 max=31 tags=-
-ID: 
+ID: Baiklah, ayo.
 >>> 5_07B.bin #13 id=0x3D89E459 max=118 tags=-
-ID: 
+ID: Gerbang ini terkunci. Tanpa listrik, tidak ada cara membukanya lagi.
 >>> 5_07B.bin #14 id=0x3D89E45A max=142 tags=-
-ID: 
+ID: Gerbang ini dikendalikan sakelar elektronik. Pasti ada di sekitar sini.
 >>> 5_07B.bin #15 id=0x3D89E45B max=130 tags=-
-ID: 
+ID: Gerbang ini dikendalikan sakelar elektronik di dalam kantor keamanan.
 >>> 5_07B.bin #16 id=0x3D89E45C max=154 tags=-
-ID: 
+ID: Hati-hati. Edgar menempatkan beberapa anak buahnya di sana untuk memantau siapa yang masuk dan keluar.
 >>> 5_07B.bin #17 id=0x3D89E45D max=57 tags=-
-ID: 
+ID: Edgar agak paranoid, ya?
 >>> 5_07B.bin #18 id=0x3D89E45E max=85 tags=-
-ID: 
+ID: Ada alasan dia dimasukkan ke rumah sakit jiwa, Jimmy.
 >>> 5_07B.bin #19 id=0x3D89E4D8 max=95 tags=-
-ID: 
+ID: Kau tahu dia gila, tapi kau tetap bergaul dengannya?
 >>> 5_07B.bin #20 id=0x3D89E4D9 max=107 tags=-
-ID: 
+ID: Jimmy, kau baru saja menabrakkan mobil buatan para nerd ke barikade kami.
 >>> 5_07B.bin #21 id=0x3D89E4DA max=182 tags=-
-ID: 
+ID: Sekarang kau berencana bertarung menembus kompleks kami untuk menghadapi Edgar, brengsek paling tangguh yang pernah kutemui.
 >>> 5_07B.bin #22 id=0x3D89E4DB max=114 tags=-
-ID: 
+ID: Aku tidak akan bilang peganganmu sendiri pada kenyataan itu begitu kuat.
 >>> 5_07B.bin #23 id=0x3D89E4DC max=50 tags=-
-ID: 
+ID: Apa maksudnya?
 >>> 5_07B.bin #24 id=0x3D89E4DD max=132 tags=-
-ID: 
+ID: Jangan khawatir, aku suka yang agak gila. Asal jangan sampai berbusa di mulut.
 >>> 5_07B.bin #25 id=0x3D89E4DE max=43 tags=-
-ID: 
+ID: Aku baru saja mencuci kemeja ini.
 >>> 5_07B.bin #26 id=0x3D89E4DF max=53 tags=-
-ID: 
+ID: Capai pintu masuk pabrik kimia.
 >>> 5_07B.bin #27 id=0x3D89E4E0 max=59 tags=~L1~ ~L3~
-ID: 
+ID: Tahan ~L1~ dan tekan ~L3~ untuk merangkak.
 >>> 5_07C.bin #0 id=0x3DAC316E max=83 tags=-
-ID: 
+ID: Halo, Zoe. Pengkhianatanmu tidak akan dilupakan.
 >>> 5_07C.bin #1 id=0x3DAC316F max=76 tags=-
-ID: 
+ID: Persetan, Omar. Jimmy perlu bicara dengan Edgar.
 >>> 5_07C.bin #2 id=0x3DAC3170 max=139 tags=-
-ID: 
+ID: Tidak ada yang boleh menemui Edgar sampai rencananya selesai, Zoe. Apalagi orang luar ini.
 >>> 5_07C.bin #3 id=0x3DAC3171 max=120 tags=-
-ID: 
+ID: Aku akan menemui Edgar, Omar. Sebaiknya kau berikan saja kuncinya.
 >>> 5_07C.bin #4 id=0x3DAC3172 max=86 tags=-
-ID: 
+ID: Kau mau kuncinya, Hopkins? Kau harus merebutnya.
 >>> 5_07C.bin #5 id=0x3DAC3173 max=38 tags=-
-ID: 
+ID: Aku di sini untuk menemui Edgar.
 >>> 5_07C.bin #6 id=0x3DAC3174 max=126 tags=-
-ID: 
+ID: Tidak ada yang boleh menemui Edgar sampai rencananya selesai. Apalagi orang luar.
 >>> 5_07C.bin #7 id=0x3DAC3175 max=123 tags=-
-ID: 
+ID: Mendapatkan akses ke Edgar tidak semudah yang kau kira, Hopkins.
 >>> 5_07C.bin #8 id=0x3DAC3176 max=128 tags=-
-ID: 
+ID: Setiap anggota ordo kami akan dengan senang hati bertarung untuk menghalangimu.
 >>> 5_07C.bin #9 id=0x3DAC31F0 max=38 tags=-
-ID: 
+ID: Baiklah. Ayo, lawan aku.
 >>> 5_07C.bin #10 id=0x3DAC31F1 max=62 tags=-
-ID: 
+ID: Aku tidak bisa naik ke sana bersamamu, Jimmy.
 >>> 5_07C.bin #11 id=0x3DAC31F2 max=24 tags=-
-ID: 
+ID: Apa? Kenapa tidak?
 >>> 5_07C.bin #12 id=0x3DAC31F3 max=144 tags=-
-ID: 
+ID: Aku sudah melakukan lebih dari yang seharusnya. Mereka temanku. Aku... aku tidak bisa.
 >>> 5_07C.bin #13 id=0x3DAC31F4 max=107 tags=-
-ID: 
+ID: Baiklah, Zoe. Sampai jumpa saat aku turun membawa kunci.
 >>> 5_07C.bin #14 id=0x3DAC31F5 max=109 tags=-
-ID: 
+ID: Tidak. Sebaiknya aku pergi. Semoga berhasil dengan Omar, Jimmy... dan dengan Edgar.
 >>> 5_07C.bin #15 id=0x3DAC31F6 max=10 tags=-
-ID: 
+ID: Mulai!
 >>> 5_07C.bin #16 id=0x3DAC31F7 max=20 tags=-
-ID: 
+ID: Kalahkan Omar.
 >>> 5_07C.bin #17 id=0x3DAC31F8 max=34 tags=-
-ID: 
+ID: Kelompok pertama, maju!
 >>> 5_07C.bin #18 id=0x3DAC31F9 max=88 tags=-
-ID: 
+ID: Kelompok kedua, maju! Lakukan lebih baik dari kawan-kawanmu!
 >>> 5_07C.bin #19 id=0x3DAC3273 max=83 tags=-
-ID: 
+ID: Jangan biarkan dia menang! Keroyok brengsek itu.
 >>> 5_07C.bin #20 id=0x3DAC3274 max=64 tags=-
-ID: 
+ID: Aku harus mengurusmu sendiri!
 >>> 5_07C.bin #21 id=0x3DAC3275 max=81 tags=-
-ID: 
+ID: Pintu masuk pabrik kimia sekarang terbuka.
 >>> 5_07C.bin #22 id=0x3DAC3276 max=6 tags=-
 ID: 
 >>> 5_09.bin #0 id=0x0B594013 max=48 tags=-
-ID: 
+ID: Kamu tidak bisa membeli semprotan lagi.
 >>> 5_09.bin #1 id=0x119780F5 max=31 tags=-
-ID: 
+ID: Kamu mendapat cat semprot.
 >>> 5_09.bin #2 id=0x119780F6 max=36 tags=-
-ID: 
+ID: Kamu menandai Balai Kota.
 >>> 5_09.bin #3 id=0x119780F7 max=31 tags=-
-ID: 
+ID: Kamu mendapat fotonya.
 >>> 5_09.bin #4 id=0x12C5F702 max=31 tags=-
-ID: 
+ID: Respek Townie +50
 >>> 5_09.bin #5 id=0x12C5F705 max=33 tags=-
-ID: 
+ID: Respek Greaser -60
 >>> 5_09.bin #6 id=0x12C5F708 max=27 tags=-
-ID: 
+ID: Respek Jock -60
 >>> 5_09.bin #7 id=0x12C5F70C max=27 tags=-
-ID: 
+ID: Respek Nerd -60
 >>> 5_09.bin #8 id=0x12C5F70E max=31 tags=-
-ID: 
+ID: Respek Preppy -60
 >>> 5_09.bin #9 id=0x13DEA843 max=60 tags=-
-ID: 
+ID: Pergi ke Balai Kota Bullworth Town.
 >>> 5_09.bin #10 id=0x13DEA844 max=88 tags=-
-ID: 
+ID: Panjat dinding pintu masuk samping tanpa ketahuan.
 >>> 5_09.bin #11 id=0x13DEA845 max=52 tags=-
-ID: 
+ID: Panjat sampai puncak Balai Kota.
 >>> 5_09.bin #12 id=0x13DEA847 max=60 tags=-
-ID: 
+ID: Foto tanda itu dari jalan.
 >>> 5_09.bin #13 id=0x13DEA8C1 max=46 tags=-
-ID: 
+ID: Kembali ke asrama putra.
 >>> 5_09.bin #14 id=0x1768C592 max=26 tags=-
-ID: 
+ID: Beli semprotan.
 >>> 5_09.bin #15 id=0x1AD39666 max=43 tags=-
-ID: 
+ID: Ambil fotonya dari sini.
 >>> 5_09.bin #16 id=0x1B5B063C max=60 tags=-
-ID: 
+ID: Pergi ke Balai Kota Bullworth Town.
 >>> 5_09.bin #17 id=0x3E4BCD6B max=43 tags=-
-ID: 
+ID: Kembali ke kamar asramamu.
 >>> 5_09.bin #18 id=0x758018BE max=40 tags=-
-ID: 
+ID: Buat tanda di Balai Kota.
 >>> 5_B.bin #0 id=0x000D4DB4 max=85 tags=-
-ID: 
+ID: Hahaha... Kau tidak bisa mengalahkanku dengan tangan lemahmu.
 >>> 5_B.bin #1 id=0x0030A6EF max=53 tags=-
-ID: 
+ID: Kau tahu, kau lumayan juga, Jimmy.
 >>> 5_B.bin #2 id=0x00317112 max=36 tags=-
-ID: 
+ID: Baiklah! Ayo bertarung!
 >>> 5_B.bin #3 id=0x00533589 max=93 tags=-
-ID: 
+ID: Kau pikir pipa bisa menjatuhkanku? Tidak mungkin.
 >>> 5_B.bin #4 id=0x007541A4 max=95 tags=-
-ID: 
+ID: Heh... memakai alat. Kau monyet pintar, ya?
 >>> 5_B.bin #5 id=0x00BAE87B max=26 tags=-
-ID: 
+ID: Sebaiknya kau lari sekarang!
 >>> 5_B.bin #6 id=0x00BB28FA max=102 tags=-
-ID: 
+ID: Ha... usaha bagus, nak. Kau butuh lebih dari itu untuk mengalahkanku.
 >>> 5_B.bin #7 id=0x00FF853C max=93 tags=-
-ID: 
+ID: Tak ada yang seperti kupasan kimia untuk kulitmu, ya Jimmy?
 >>> 5_B.bin #8 id=0x0E9EA0FC max=17 tags=~R3~
-ID: 
+ID: ~R3~ Merangkak
 >>> 5_B.bin #9 id=0x119B8A19 max=90 tags=-
-ID: 
+ID: Ide bagus, nak. Kita lihat apa yang bisa kau lakukan dengan itu.
 >>> 5_B.bin #10 id=0x119C5028 max=29 tags=-
-ID: 
+ID: Ya oke.  Sampai jumpa.
 >>> 5_B.bin #11 id=0x11E024D1 max=33 tags=-
-ID: 
+ID: Selamatkan dirimu. Lari.
 >>> 5_B.bin #12 id=0x1225C917 max=66 tags=-
-ID: 
+ID: Jimmy kecil malang mandi asam.
 >>> 5_B.bin #13 id=0x1247D73B max=55 tags=-
-ID: 
+ID: Terus bicara, itu tidak akan menolongmu.
 >>> 5_B.bin #14 id=0x12AE38F4 max=40 tags=-
-ID: 
+ID: Kau mau bersenang-senang, ya!?
 >>> 5_B.bin #15 id=0x12AE79F2 max=113 tags=-
-ID: 
+ID: Memakai pipa tidak akan menolongmu, Jimmy, aku tetap akan menghajarmu.
 >>> 5_B.bin #16 id=0x1EEB41EC max=8 tags=-
 ID: 
 >>> 5_B.bin #17 id=0x2CB214B9 max=62 tags=-
-ID: 
+ID: Cari Edgar di pabrik kimia.
 >>> 5_B.bin #18 id=0x2CB214BA max=22 tags=-
-ID: 
+ID: Ikuti Edgar.
 >>> 5_B.bin #19 id=0x2CB214BB max=22 tags=-
-ID: 
+ID: Kalahkan Edgar.
 >>> 5_B.bin #20 id=0x2D629789 max=97 tags=~L1~
-ID: 
+ID: Tahan ~L1~ untuk memakai perisai menangkis pukulan Edgar.
 >>> 5_B.bin #21 id=0x2D62978A max=67 tags=-
-ID: 
+ID: Kau bisa melepas perisai lain dari dinding.
 >>> 5_B.bin #22 id=0x2D62978B max=85 tags=-
-ID: 
+ID: Lepaskan pipa dari dinding untuk dipakai melawan Edgar.
 >>> 5_B.bin #23 id=0x37D58FDA max=46 tags=-
-ID: 
+ID: Itu perih, kan?!!?
 >>> 5_B.bin #24 id=0x37F79AF7 max=45 tags=-
-ID: 
+ID: Aku akan meremukkan wajahmu!
 >>> 5_B.bin #25 id=0x6EE7484A max=151 tags=-
-ID: 
+ID: Haha... kau tidak sekuat yang kau kira, nak. Kau butuh lebih banyak bantuan.
 >>> 5_B.bin #26 id=0x6F2D33B3 max=60 tags=-
-ID: 
+ID: Akan kutunjukkan bagaimana sebenarnya melakukannya.
 >>> 5_B.bin #27 id=0x6F2D343B max=46 tags=-
-ID: 
+ID: Kau pikir kau pintar, ya?
 >>> 5_B.bin #28 id=0x6F4E2F15 max=41 tags=-
-ID: 
+ID: Ini akan seru.
 >>> 5_B.bin #29 id=0x6F4F3ECC max=45 tags=-
-ID: 
+ID: Kesenangannya di sini, Jimmy!
 >>> 5_B.bin #30 id=0x6F707EB5 max=40 tags=-
-ID: 
+ID: Ayo Jimmy! Maju!
 >>> 5_B.bin #31 id=0x6FB55B70 max=80 tags=-
-ID: 
+ID: Nah, begitu. Sekarang mungkin kau punya kesempatan.
 >>> 5_B.bin #32 id=0x6FB5A10A max=66 tags=-
-ID: 
+ID: Terserah, bung - kau akan terluka.
 >>> 5_G5.bin #0 id=0x003020DD max=100 tags=-
-ID: 
+ID: Kuharap aku bisa melihat wajah mereka saat masuk besok.
 >>> 5_G5.bin #1 id=0x00764B3F max=88 tags=-
-ID: 
+ID: Meminta bantuan. Sepertinya ada situasi di sini.
 >>> 5_G5.bin #2 id=0x00970931 max=62 tags=-
-ID: 
+ID: Waktunya berburu berandal. Kalian ikut?
 >>> 5_G5.bin #3 id=0x00DCF205 max=59 tags=-
-ID: 
+ID: Baiklah Jimmy... kita sudah sampai....
 >>> 5_G5.bin #4 id=0x01420722 max=64 tags=-
-ID: 
+ID: Ayolah Jimmy... hanya itu kemampuanmu?
 >>> 5_G5.bin #5 id=0x0B2D2576 max=10 tags=-
-ID: 
+ID: Whooo!
 >>> 5_G5.bin #6 id=0x0B2DA8F3 max=41 tags=-
-ID: 
+ID: Oke... cukup... kau menang.
 >>> 5_G5.bin #7 id=0x0B2E339D max=41 tags=-
-ID: 
+ID: Hancurkan! Hancurkan semuanya!
 >>> 5_G5.bin #8 id=0x119B43FE max=62 tags=-
-ID: 
+ID: Tunggu, bukankah nama belakang Tad itu Spencer?
 >>> 5_G5.bin #9 id=0x1247D637 max=46 tags=-
-ID: 
+ID: Ini kencan terbaik!
 >>> 5_G5.bin #10 id=0x126918B5 max=8 tags=-
-ID: 
+ID: Ya!
 >>> 5_G5.bin #11 id=0x12ADF4E2 max=74 tags=-
-ID: 
+ID: Gudang penuh barang rongsokan yang terlihat mahal.
 >>> 5_G5.bin #12 id=0x1965B2CB max=34 tags=-
-ID: 
+ID: Zoe pingsan.
 >>> 5_G5.bin #13 id=0x269A53BE max=15 tags=~i~
 ID: 
 >>> 5_G5.bin #14 id=0x30CA4540 max=29 tags=~n~ ~i~
-ID: 
+ID: Skor Kamu~n~$~i~
 >>> 5_G5.bin #15 id=0x30CA4541 max=31 tags=~n~ ~i~
-ID: 
+ID: Skor Zoe~n~$~i~
 >>> 5_G5.bin #16 id=0x34011ADF max=17 tags=-
-ID: 
+ID: Waktu Habis!
 >>> 5_G5.bin #17 id=0x373200C7 max=36 tags=-
-ID: 
+ID: Kamu mengalahkan skor Zoe.
 >>> 5_G5.bin #18 id=0x37F68A35 max=41 tags=-
-ID: 
+ID: Siapa yang mau membayar barang rongsokan ini?
 >>> 5_G5.bin #19 id=0x388046B3 max=53 tags=-
-ID: 
+ID: Aku menang, Jimmy! Ayo cepat!
 >>> 5_G5.bin #20 id=0x3882208B max=156 tags=-
-ID: 
+ID: Ya... dan sekarang kita akan main permainan kecil. Siapa yang paling banyak menghancurkan barang, dia menang.
 >>> 5_G5.bin #21 id=0x3B3D3716 max=34 tags=-
-ID: 
+ID: Masuk ke gudang.
 >>> 5_G5.bin #22 id=0x3B3D3717 max=45 tags=-
-ID: 
+ID: Hancurkan lebih banyak barang daripada Zoe.
 >>> 5_G5.bin #23 id=0x3B3D3718 max=29 tags=-
-ID: 
+ID: Temui Zoe.
 >>> 5_G5.bin #24 id=0x3C9247DE max=83 tags=-
-ID: 
+ID: Ada lebih banyak barang untuk dihancurkan di lantai dua.
 >>> 5_G5.bin #25 id=0x3D1D130F max=48 tags=-
-ID: 
+ID: Kamu tidak mengalahkan skor Zoe.
 >>> 5_G5.bin #26 id=0x4ABB607E max=1 tags=-
 ID: 
 >>> 5_G5.bin #27 id=0x50310790 max=41 tags=~i~ ~n~ ~i~
 ID: 
 >>> 5_G5.bin #28 id=0x626C76DA max=46 tags=-
-ID: 
+ID: Zoe akan menerima hadiahmu.
 >>> 5_G5.bin #29 id=0x6E80E506 max=74 tags=-
-ID: 
+ID: Kau memang tahu cara bersenang-senang, Zoe.
 >>> 5_G5.bin #30 id=0x6EA1E582 max=45 tags=-
-ID: 
+ID: Bukankah ini seru, Jimmy?
 >>> 5_G5.bin #31 id=0x6EA3F9B9 max=20 tags=-
-ID: 
+ID: Sampah murahan.
 >>> 5_G5.bin #32 id=0x6EC4B59F max=99 tags=-
-ID: 
+ID: Sepertinya kau tidak sekeras yang kau pura-purakan, ya Jimmy?
 >>> 5_G5.bin #33 id=0x6EE8D9FB max=17 tags=-
-ID: 
+ID: Rasakan itu!
 >>> 5_G5.bin #34 id=0x6F2D33B9 max=24 tags=-
-ID: 
+ID: Ayolah Jimmy!
 >>> 5_G5.bin #35 id=0x6F4DAB0C max=33 tags=-
-ID: 
+ID: Ini terasa sangat menyenangkan.
 >>> 5_G5.bin #36 id=0x6F4DAB91 max=36 tags=-
-ID: 
+ID: Sampai jumpa, Jimmy.
 >>> 5_G5.bin #37 id=0x6F703C35 max=60 tags=-
-ID: 
+ID: "Ini BPD, kami masuk!"
 >>> 5_G5.bin #38 id=0x6F924746 max=99 tags=-
-ID: 
+ID: Ayo... kita pergi ke gudang Spencer Shipping.
 >>> 5_G5.bin #39 id=0x6F93D770 max=116 tags=-
-ID: 
+ID: Makin memuaskan karena semua ini milik Spencer Shipping.
 >>> 6-02B_SUB.bin #0 id=0x4452AEE4 max=93 tags=-
-ID: 
+ID: Hei, Jim, ini wilayahmu. Apa-apaan yang terjadi?
 >>> 6-02B_SUB.bin #1 id=0x4452AEE5 max=55 tags=-
-ID: 
+ID: Seluruh tempat ini jadi gila.
 >>> 6-02B_SUB.bin #2 id=0x4452AEE6 max=123 tags=-
-ID: 
+ID: Ya, itu teman lamamu, Gary. Dialah yang menyebabkan semua masalah. 
 >>> 6-02B_SUB.bin #3 id=0x4452AEE7 max=50 tags=-
-ID: 
+ID: Anak itu psikopat total, 
 >>> 6-02B_SUB.bin #4 id=0x4452AEE8 max=95 tags=-
-ID: 
+ID: dan sekarang dia punya para guru dan prefek di pihaknya.
 >>> 6-02B_SUB.bin #5 id=0x4452AEE9 max=5 tags=-
-ID: 
+ID: Jadi?
 >>> 6-02B_SUB.bin #6 id=0x4452AEEA max=81 tags=-
-ID: 
+ID: Jadi, kita masuk ke sana, coba hentikan perkelahian, 
 >>> 6-02B_SUB.bin #7 id=0x4452AEEB max=57 tags=-
-ID: 
+ID: dan cari cara untuk menghadapi Gary.
 >>> 6-02B_SUB.bin #8 id=0x4452AEEC max=40 tags=-
-ID: 
+ID: Baiklah, satu pertanyaan. 
 >>> 6-02B_SUB.bin #9 id=0x4452AF66 max=67 tags=-
-ID: 
+ID: Bagaimana kita menghentikan banyak anak
 >>> 6-02B_SUB.bin #10 id=0x4452AF67 max=69 tags=-
-ID: 
+ID: yang sedang saling menghajar habis-habisan?
 >>> 6-02B_SUB.bin #11 id=0x4452AF68 max=24 tags=-
-ID: 
+ID: Ini Amerika! 
 >>> 6-02B_SUB.bin #12 id=0x4452AF69 max=113 tags=-
-ID: 
+ID: Kita masuk dengan ancaman dan suap sampai kita dapat yang kita mau.
 >>> 6-02B_SUB.bin #13 id=0x4452AF6A max=92 tags=-
-ID: 
+ID: Kalau semua gagal, kita hajar semua orang. 
 >>> 6-02B_SUB.bin #14 id=0x4452AF6B max=60 tags=-
-ID: 
+ID: Itu sebabnya aku bawa cadangan.
 >>> 6-02B_SUB.bin #15 id=0x4452AF6C max=78 tags=-
-ID: 
+ID: Russell... suka melukai orang... demi perdamaian!
 >>> 6-02B_SUB.bin #16 id=0x4452AF6D max=8 tags=-
-ID: 
+ID: Keren.
 >>> 6-02B_SUB.bin #17 id=0x4452AF6E max=29 tags=-
-ID: 
+ID: Kalau begitu, ini rencananya.
 >>> 6-02_SUB.bin #0 id=0x496E0190 max=57 tags=-
-ID: 
+ID: Apa-apaan yang kau lakukan di sini?
 >>> 6-02_SUB.bin #1 id=0x496E0191 max=76 tags=-
-ID: 
+ID: Mencarimu, Zoe. Sepertinya aku jatuh cinta...
 >>> 6-02_SUB.bin #2 id=0x496E0192 max=71 tags=-
-ID: 
+ID: Jangan konyol... kau belum dengar?
 >>> 6-02_SUB.bin #3 id=0x496E0193 max=34 tags=-
-ID: 
+ID: Dengar apa, cintaku?
 >>> 6-02_SUB.bin #4 id=0x496E0194 max=81 tags=-
-ID: 
+ID: Sekolah dilanda perkelahian besar.
 >>> 6-02_SUB.bin #5 id=0x496E0195 max=83 tags=-
-ID: 
+ID: Setiap geng dan faksi saling berkelahi...
 >>> 6-02_SUB.bin #6 id=0x496E0196 max=8 tags=-
-ID: 
+ID: Apa?
 >>> 6-02_SUB.bin #7 id=0x496E0197 max=12 tags=-
-ID: 
+ID: Ya...
 >>> 6-02_SUB.bin #8 id=0x496E0198 max=33 tags=-
-ID: 
+ID: Astaga, aku harus pergi.
 >>> 6-02_SUB.bin #9 id=0x496E0212 max=57 tags=-
-ID: 
+ID: Bagaimana aku menghadapi ini?
 >>> 6-02_SUB.bin #10 id=0x496E0213 max=62 tags=-
-ID: 
+ID: Aku butuh bantuan yang serius.
 >>> 6-02_SUB.bin #11 id=0x496E0214 max=73 tags=-
-ID: 
+ID: Di mana Russell? Di mana temanmu Edgar?
 >>> 6-02_SUB.bin #12 id=0x496E0215 max=43 tags=-
-ID: 
+ID: Russell mengurung diri
 >>> 6-02_SUB.bin #13 id=0x496E0216 max=60 tags=-
-ID: 
+ID: di rumah jagal Wonder Meats,
 >>> 6-02_SUB.bin #14 id=0x496E0217 max=36 tags=-
-ID: 
+ID: bersembunyi dari polisi.
 >>> 6-02_SUB.bin #15 id=0x496E0218 max=59 tags=-
-ID: 
+ID: Dia khawatir masuk penjara
 >>> 6-02_SUB.bin #16 id=0x496E0219 max=43 tags=-
-ID: 
+ID: setelah mencuri sepeda itu.
 >>> 6-02_SUB.bin #17 id=0x496E021A max=52 tags=-
-ID: 
+ID: Russell bisa memahami penjara?
 >>> 6-02_SUB.bin #18 id=0x496E021B max=52 tags=-
-ID: 
+ID: Wow. Begini, sampai jumpa nanti.
 >>> 6-02_SUB.bin #19 id=0x496E0295 max=38 tags=-
-ID: 
+ID: Lalu, bagaimana dengan cinta?
 >>> 6-02_SUB.bin #20 id=0x496E0296 max=62 tags=-
-ID: 
+ID: Cinta harus menunggu, Zoe. Tugas memanggil!
 >>> 6-0_SUB.bin #0 id=0x3AF14D24 max=22 tags=-
-ID: 
+ID: Ah, Hopkins.
 >>> 6-0_SUB.bin #1 id=0x3AF14D25 max=83 tags=-
-ID: 
+ID: Begini, aku bukan orang yang ikut arus pendapat umum.
 >>> 6-0_SUB.bin #2 id=0x3AF14D26 max=59 tags=-
-ID: 
+ID: Kau bisa tahu dari pakaianmu.
 >>> 6-0_SUB.bin #3 id=0x3AF14D27 max=8 tags=-
-ID: 
+ID: Apa?
 >>> 6-0_SUB.bin #4 id=0x3AF14D28 max=48 tags=-
-ID: 
+ID: Maksudku, kau berpakaian bagus.
 >>> 6-0_SUB.bin #5 id=0x3AF14D29 max=88 tags=-
-ID: 
+ID: Tidak relevan... seperti kubilang, aku tidak suka menyenangkan orang,
 >>> 6-0_SUB.bin #6 id=0x3AF14D2A max=83 tags=-
-ID: 
+ID: tapi untuk kasusmu aku akan membuat pengecualian.
 >>> 6-0_SUB.bin #7 id=0x3AF14D2B max=33 tags=-
-ID: 
+ID: Pengecualian? Keren.
 >>> 6-0_SUB.bin #8 id=0x3AF14D2C max=88 tags=-
-ID: 
+ID: Ya - kau jelas murid paling tidak populer
 >>> 6-0_SUB.bin #9 id=0x3AF14DA6 max=78 tags=-
-ID: 
+ID: di sekolah ini sekarang, bahkan anak gendut itu
 >>> 6-0_SUB.bin #10 id=0x3AF14DA7 max=73 tags=-
-ID: 
+ID: yang mengompol lebih populer darimu.
 >>> 6-0_SUB.bin #11 id=0x3AF14DA8 max=92 tags=-
-ID: 
+ID: Kebetulan, aku juga mendapat kabar bahwa
 >>> 6-0_SUB.bin #12 id=0x3AF14DA9 max=100 tags=-
-ID: 
+ID: kau ini perusak kecil yang kotor, jorok, dan mulutnya kasar.
 >>> 6-0_SUB.bin #13 id=0x3AF14DAA max=55 tags=-
-ID: 
+ID: Yah, itu sudah kami tahu.
 >>> 6-0_SUB.bin #14 id=0x3AF14DAB max=62 tags=-
-ID: 
+ID: Sangat lucu. Pelawak sampai akhir.
 >>> 6-0_SUB.bin #15 id=0x3AF14DAC max=107 tags=-
-ID: 
+ID: Kau harus mengejar bakat melawakmu di tempat lain, nak;
 >>> 6-0_SUB.bin #16 id=0x3AF14DAD max=43 tags=-
-ID: 
+ID: Bullworth bukan untukmu.
 >>> 6-0_SUB.bin #17 id=0x3AF14DAE max=88 tags=-
-ID: 
+ID: Bukan aku yang lucu. Kau tahu apa yang lucu?
 >>> 6-0_SUB.bin #18 id=0x3AF14DAF max=59 tags=-
-ID: 
+ID: Kau. Kau ini lelucon, dasar orang tua mesum.
 >>> 6-0_SUB.bin #19 id=0x3AF14E29 max=67 tags=-
-ID: 
+ID: Kau dan sekolahmu yang sombong dan menyedihkan,
 >>> 6-0_SUB.bin #20 id=0x3AF14E2A max=62 tags=-
-ID: 
+ID: dengan para perundung dan guru mesumnya.
 >>> 6-0_SUB.bin #21 id=0x3AF14E2B max=86 tags=-
-ID: 
+ID: Tempat ini bagai tong sampah dan kau orang aneh berhidung besar.
 >>> 6-0_SUB.bin #22 id=0x3AF14E2C max=67 tags=-
-ID: 
+ID: Sekolah ini memberi hadiah pada pecundang dan perundung.
 >>> 6-0_SUB.bin #23 id=0x3AF14E2D max=41 tags=-
-ID: 
+ID: Aku hanya melawan mereka.
 >>> 6-0_SUB.bin #24 id=0x3AF14E2E max=88 tags=-
-ID: 
+ID: Kau mengecat graffiti cabul di Balai Kota, nak.
 >>> 6-0_SUB.bin #25 id=0x3AF14E2F max=67 tags=-
-ID: 
+ID: Aku punya sumber terpercaya bahwa itu kau.
 >>> 6-0_SUB.bin #26 id=0x3AF14E30 max=71 tags=-
-ID: 
+ID: Oh ya? Lalu siapa yang melapor? Coba bilang.
 >>> 6-0_SUB.bin #27 id=0x3AF14E31 max=64 tags=-
-ID: 
+ID: Seorang murid yang patut dipuji merasa perlu
 >>> 6-0_SUB.bin #28 id=0x3AF14E32 max=85 tags=-
-ID: 
+ID: memberitahuku bahwa kau yang bertanggung jawab atas kehebohan ini.
 >>> 6-0_SUB.bin #29 id=0x3AF14EAC max=19 tags=-
-ID: 
+ID: Gary Smith!
 >>> 6-0_SUB.bin #30 id=0x3AF14EAD max=93 tags=-
-ID: 
+ID: Begini, mungkin aku mengecat beberapa lelucon di Balai Kota,
 >>> 6-0_SUB.bin #31 id=0x3AF14EAE max=64 tags=-
-ID: 
+ID: tapi anak itu suka menyiksa orang.
 >>> 6-0_SUB.bin #32 id=0x3AF14EAF max=74 tags=-
-ID: 
+ID: Gary Smith adalah kepala sekolah berikutnya.
 >>> 6-0_SUB.bin #33 id=0x3AF14EB0 max=48 tags=-
-ID: 
+ID: Dia bertanggung jawab, sopan,
 >>> 6-0_SUB.bin #34 id=0x3AF14EB1 max=76 tags=-
-ID: 
+ID: dan tidak takut menjadi pemimpin yang tidak populer.
 >>> 6-0_SUB.bin #35 id=0x3AF14EB2 max=52 tags=-
-ID: 
+ID: Kau buta, orang tua. Buta.
 >>> 6-0_SUB.bin #36 id=0x3AF14EB3 max=34 tags=-
-ID: 
+ID: Dan kau akan pergi.
 >>> 6-0_SUB.bin #37 id=0x3AF14EB4 max=111 tags=-
-ID: 
+ID: Aku sudah mencoba menghubungi ibumu, tapi dia masih berpesiar.
 >>> 6-0_SUB.bin #38 id=0x3AF14EB5 max=38 tags=-
-ID: 
+ID: Sampai aku mendapat kabar darinya,
 >>> 6-0_SUB.bin #39 id=0x3AF14F2F max=80 tags=-
-ID: 
+ID: aku terpaksa membiarkanmu tinggal di kamarmu,
 >>> 6-0_SUB.bin #40 id=0x3AF14F30 max=67 tags=-
-ID: 
+ID: tapi kau tidak boleh memakai seragam sekolah
 >>> 6-0_SUB.bin #41 id=0x3AF14F31 max=31 tags=-
-ID: 
+ID: atau mengikuti kelas.
 >>> 6-0_SUB.bin #42 id=0x3AF14F32 max=43 tags=-
-ID: 
+ID: Ah, kau pasti bercanda.
 >>> 6-0_SUB.bin #43 id=0x3AF14F33 max=46 tags=-
-ID: 
+ID: Kau akan meninggalkan akademi ini
 >>> 6-0_SUB.bin #44 id=0x3AF14F34 max=66 tags=-
-ID: 
+ID: untuk melanjutkan pendidikanmu di tempat lain.
 >>> 6-0_SUB.bin #45 id=0x3AF14F35 max=20 tags=-
-ID: 
+ID: Sekarang keluar.
 >>> 6-0_SUB.bin #46 id=0x3AF14F36 max=24 tags=-
-ID: 
+ID: Terserah, bung.
 >>> 6-BB_SUB.bin #0 id=0x3F99B496 max=86 tags=-
-ID: 
+ID: Masalahnya - kalau aku menang, kau cuma berandal biasa.
 >>> 6-BB_SUB.bin #1 id=0x3F99B497 max=76 tags=-
-ID: 
+ID: Kau menang dan kau akan dikeluarkan lebih cepat
 >>> 6-BB_SUB.bin #2 id=0x3F99B498 max=48 tags=-
-ID: 
+ID: karena menghajar ketua murid.
 >>> 6-BB_SUB.bin #3 id=0x3F99B499 max=38 tags=-
-ID: 
+ID: Kenapa kau lakukan itu, Gary?
 >>> 6-BB_SUB.bin #4 id=0x3F99B49A max=90 tags=-
-ID: 
+ID: Karena aku bisa. Karena membuat orang kecil sepertimu
 >>> 6-BB_SUB.bin #5 id=0x3F99B49B max=57 tags=-
-ID: 
+ID: dan para bodoh yang mengurus tempat ini
 >>> 6-BB_SUB.bin #6 id=0x3F99B49C max=74 tags=-
-ID: 
+ID: tunduk pada telapak tanganku terasa hebat!
 >>> 6-BB_SUB.bin #7 id=0x3F99B49D max=55 tags=-
-ID: 
+ID: Tapi aku tidak pernah melakukan apa pun padamu.
 >>> 6-BB_SUB.bin #8 id=0x3F99B49E max=78 tags=-
-ID: 
+ID: Kau pasti akan melakukannya - kalau aku memberimu kesempatan.
 >>> 6-BB_SUB.bin #9 id=0x3F99B518 max=52 tags=-
-ID: 
+ID: Akui saja, aku lebih pintar darimu.
 >>> 6-BB_SUB.bin #10 id=0x3F99B519 max=76 tags=-
-ID: 
+ID: Oh, selamat. Kau lebih pintar dariku.
 >>> 6-BB_SUB.bin #11 id=0x3F99B51A max=85 tags=-
-ID: 
+ID: Kau membenci semua orang dan semua orang membencimu. Jenius.
 >>> 6-BB_SUB.bin #12 id=0x3F99B51B max=57 tags=-
-ID: 
+ID: Kepala sekolah menyukaiku. Aku mengikatnya,
 >>> 6-BB_SUB.bin #13 id=0x3F99B51C max=74 tags=-
-ID: 
+ID: mengubah sekolah bodohnya menjadi medan perang,
 >>> 6-BB_SUB.bin #14 id=0x3F99B51D max=107 tags=-
-ID: 
+ID: membuat anak-anak dikeluarkan - secara tidak adil, membuat beberapa lainnya masuk terapi,
 >>> 6-BB_SUB.bin #15 id=0x3F99B51E max=38 tags=-
-ID: 
+ID: dan dia masih menyukaiku!
 >>> 6-BB_SUB.bin #16 id=0x3F99B51F max=34 tags=-
-ID: 
+ID: Kau benar-benar pecundang.
 >>> 6-BB_SUB.bin #17 id=0x3F99B520 max=100 tags=-
-ID: 
+ID: Yah, setidaknya ibuku tidak mencari nafkah dengan berbaring.
 >>> 6-BB_SUB.bin #18 id=0x3F99B521 max=20 tags=-
-ID: 
+ID: Kau mati!
 >>> 6-BC_SUB.bin #0 id=0x58AAFA37 max=83 tags=-
-ID: 
+ID: Smith! Aku mendengar semuanya. Kau dikeluarkan.
 >>> 6-BC_SUB.bin #1 id=0x58AAFA38 max=38 tags=-
-ID: 
+ID: Ayo lepaskan ikatanku, nak!
 >>> 6-BC_SUB.bin #2 id=0x58AAFA39 max=15 tags=-
-ID: 
+ID: Ya, Pak!
 >>> 6-BC_SUB.bin #3 id=0x58AAFA3A max=48 tags=-
-ID: 
+ID: Maaf, tidak melihatmu di sana.
 >>> 6-BC_SUB.bin #4 id=0x58AAFA3B max=102 tags=-
-ID: 
+ID: Kau tahu, sepertinya aku terlalu tidak adil menilaimu, nak...
 >>> 6-BC_SUB.bin #5 id=0x58AAFA3C max=64 tags=-
-ID: 
+ID: Ya, sedikit kasar,
 >>> 6-BC_SUB.bin #6 id=0x58AAFA3D max=64 tags=-
-ID: 
+ID: tapi kau berlian, nak. Sebuah berlian.
 >>> 6-BC_SUB.bin #7 id=0x58AAFA3E max=24 tags=-
-ID: 
+ID: Terima kasih, Pak.
 >>> 6-BC_SUB.bin #8 id=0x58AAFA3F max=73 tags=-
-ID: 
+ID: Sekarang buang sampahnya, Hopkins?
 >>> 6-BC_SUB.bin #9 id=0x58AAFAB9 max=20 tags=-
-ID: 
+ID: Dengan senang hati.
 >>> 6-BC_SUB.bin #10 id=0x58AAFABA max=109 tags=-
-ID: 
+ID: Jadi kau yang menghadapi bocah kecil mengerikan ini, ya?
 >>> 6-BC_SUB.bin #11 id=0x58AAFABB max=6 tags=-
-ID: 
+ID: Ya.
 >>> 6-BC_SUB.bin #12 id=0x58AAFABC max=46 tags=-
-ID: 
+ID: Sungguh pahlawan, serigala penyendiri...
 >>> 6-BC_SUB.bin #13 id=0x58AAFABD max=66 tags=-
-ID: 
+ID: Uh huh... sebenarnya, tidak. Jujur saja, Pak,
 >>> 6-BC_SUB.bin #14 id=0x58AAFABE max=74 tags=-
-ID: 
+ID: aku mendapat banyak bantuan dari beberapa teman.
 >>> 6-BC_SUB.bin #15 id=0x58AAFABF max=64 tags=-
-ID: 
+ID: Seperti gadis ini, Zoe, dia dikeluarkan
 >>> 6-BC_SUB.bin #16 id=0x58AAFAC0 max=95 tags=-
-ID: 
+ID: karena mengeluh soal Pak Burton yang menggoda-godainya.
 >>> 6-BC_SUB.bin #17 id=0x58AAFAC1 max=85 tags=-
-ID: 
+ID: Burton? Dia dipecat! Kuharap dia membusuk di neraka!
 >>> 6-BC_SUB.bin #18 id=0x58AAFAC2 max=93 tags=-
-ID: 
+ID: Dan orang bernama Peter Kowalski. Teman baikku.
 >>> 6-BC_SUB.bin #19 id=0x58AAFB3C max=33 tags=-
-ID: 
+ID: Tidak pernah dengar namanya.
 >>> 6-BC_SUB.bin #20 id=0x58AAFB3D max=73 tags=-
-ID: 
+ID: Yah, dia pendiam. Agak pemalu.
 >>> 6-BC_SUB.bin #21 id=0x58AAFB3E max=52 tags=-
-ID: 
+ID: Pemalu! Anak itu pasti jenius.
 >>> 6-BC_SUB.bin #22 id=0x58AAFB3F max=62 tags=-
-ID: 
+ID: Dia seharusnya jadi kepala sekolah!
 >>> 6-BC_SUB.bin #23 id=0x58AAFB40 max=29 tags=-
-ID: 
+ID: Pete? Ide bagus!
 >>> 6-BC_SUB.bin #24 id=0x58AAFB41 max=60 tags=-
-ID: 
+ID: Nah, bagaimana soal surat untuk ibuku?
 >>> 6-BC_SUB.bin #25 id=0x58AAFB42 max=20 tags=-
-ID: 
+ID: Surat apa?
 >>> 6-BD_SUB.bin #0 id=0x71BC3FD8 max=83 tags=-
-ID: 
+ID: Smith! Aku mendengar semuanya. Kau dikeluarkan.
 >>> 6-BD_SUB.bin #1 id=0x71BC3FD9 max=38 tags=-
-ID: 
+ID: Ayo lepaskan ikatanku, nak!
 >>> 6-BD_SUB.bin #2 id=0x71BC3FDA max=15 tags=-
-ID: 
+ID: Ya, Pak!
 >>> 6-BD_SUB.bin #3 id=0x71BC3FDB max=48 tags=-
-ID: 
+ID: Maaf, tidak melihatmu di sana.
 >>> 6-BD_SUB.bin #4 id=0x71BC3FDC max=102 tags=-
-ID: 
+ID: Kau tahu, sepertinya aku terlalu tidak adil menilaimu, nak...
 >>> 6-BD_SUB.bin #5 id=0x71BC3FDD max=64 tags=-
-ID: 
+ID: Ya, sedikit kasar,
 >>> 6-BD_SUB.bin #6 id=0x71BC3FDE max=64 tags=-
-ID: 
+ID: tapi kau berlian, nak. Sebuah berlian.
 >>> 6-BD_SUB.bin #7 id=0x71BC3FDF max=24 tags=-
-ID: 
+ID: Terima kasih, Pak.
 >>> 6-BD_SUB.bin #8 id=0x71BC3FE0 max=73 tags=-
-ID: 
+ID: Sekarang buang sampahnya, Hopkins?
 >>> 6-BD_SUB.bin #9 id=0x71BC405A max=20 tags=-
-ID: 
+ID: Dengan senang hati.
 >>> 6-BD_SUB.bin #10 id=0x71BC405B max=109 tags=-
-ID: 
+ID: Jadi kau yang menghadapi bocah kecil mengerikan ini, ya?
 >>> 6-BD_SUB.bin #11 id=0x71BC405C max=6 tags=-
-ID: 
+ID: Ya.
 >>> 6-BD_SUB.bin #12 id=0x71BC405D max=46 tags=-
-ID: 
+ID: Sungguh pahlawan, serigala penyendiri...
 >>> 6-BD_SUB.bin #13 id=0x71BC405E max=67 tags=-
-ID: 
+ID: Uh huh... sebenarnya, tidak. Jujur saja, Pak, 
 >>> 6-BD_SUB.bin #14 id=0x71BC405F max=74 tags=-
-ID: 
+ID: aku mendapat banyak bantuan dari beberapa teman.
 >>> 6-BD_SUB.bin #15 id=0x71BC4060 max=66 tags=-
-ID: 
+ID: Seperti gadis ini, Zoe, dia dikeluarkan 
 >>> 6-BD_SUB.bin #16 id=0x71BC4061 max=95 tags=-
-ID: 
+ID: karena mengeluh soal Pak Burton yang menggoda-godainya.
 >>> 6-BD_SUB.bin #17 id=0x71BC4062 max=85 tags=-
-ID: 
+ID: Burton? Dia dipecat! Kuharap dia membusuk di neraka!
 >>> 6-BD_SUB.bin #18 id=0x71BC4063 max=93 tags=-
-ID: 
+ID: Dan orang bernama Peter Kowalski. Teman baikku.
 >>> 6-BD_SUB.bin #19 id=0x71BC40DD max=33 tags=-
-ID: 
+ID: Tidak pernah dengar namanya.
 >>> 6-BD_SUB.bin #20 id=0x71BC40DE max=73 tags=-
-ID: 
+ID: Yah, dia pendiam. Agak pemalu.
 >>> 6-BD_SUB.bin #21 id=0x71BC40DF max=53 tags=-
-ID: 
+ID: Pemalu! Anak itu pasti jenius. 
 >>> 6-BD_SUB.bin #22 id=0x71BC40E0 max=62 tags=-
-ID: 
+ID: Dia seharusnya jadi kepala sekolah!
 >>> 6-BD_SUB.bin #23 id=0x71BC40E1 max=29 tags=-
-ID: 
+ID: Pete? Ide bagus!
 >>> 6-BD_SUB.bin #24 id=0x71BC40E2 max=60 tags=-
-ID: 
+ID: Nah, bagaimana soal surat untuk ibuku?
 >>> 6-BD_SUB.bin #25 id=0x71BC40E3 max=20 tags=-
-ID: 
+ID: Surat apa?
 >>> 6-B_SUB.bin #0 id=0x7E283276 max=8 tags=-
-ID: 
+ID: Gary!
 >>> 6-B_SUB.bin #1 id=0x7E283277 max=10 tags=-
-ID: 
+ID: Bodoh!
 >>> 6-B_SUB.bin #2 id=0x7E283278 max=38 tags=-
-ID: 
+ID: Kenapa kau lakukan itu, Gary?
 >>> 6-B_SUB.bin #3 id=0x7E283279 max=60 tags=-
-ID: 
+ID: Kenapa tidak? Aku menang, aku menipu semua orang,
 >>> 6-B_SUB.bin #4 id=0x7E28327A max=88 tags=-
-ID: 
+ID: mulai darimu, kepala sekolah, anak-anak pecundang di kota
 >>> 6-B_SUB.bin #5 id=0x7E28327B max=48 tags=-
-ID: 
+ID: dan para prefek. Aku! Aku menang.
 >>> 6-B_SUB.bin #6 id=0x7E28327C max=29 tags=-
-ID: 
+ID: Kau menyedihkan, bung.
 >>> 6-B_SUB.bin #7 id=0x7E28327D max=78 tags=-
-ID: 
+ID: Mungkin aku menyedihkan, tapi aku mengendalikan duniamu, bodoh...
 >>> 6-B_SUB.bin #8 id=0x7E28327E max=41 tags=-
-ID: 
+ID: dan jangan lupakan itu.
 >>> 6-B_SUB.bin #9 id=0x7E2832F8 max=73 tags=-
-ID: 
+ID: Kau melakukan semua pekerjaan kotorku, Hopkins.
 >>> 6-B_SUB.bin #10 id=0x7E2832F9 max=59 tags=-
-ID: 
+ID: Kau seperti boneka, hanya lebih bodoh!
 >>> 6-B_SUB.bin #11 id=0x7E2832FA max=48 tags=-
-ID: 
+ID: Terserah. Ayo selesaikan ini.
 >>> 6_01.bin #0 id=0x2C74A703 max=78 tags=-
-ID: 
+ID: Temui Pak Crabblesnitch di kantornya.
 >>> 6_01.bin #1 id=0x5B1AF574 max=40 tags=-
-ID: 
+ID: Kamu telah dikeluarkan.
 >>> 6_02.bin #0 id=0x0030205C max=121 tags=-
-ID: 
+ID: Jimmy! Itu kau! Aku tidak tahu harus berbuat apa dan bauku seperti daging.
 >>> 6_02.bin #1 id=0x00522A70 max=114 tags=-
-ID: 
+ID: Ayo... kita harus ke sekolah. Semua kacau balau.
 >>> 6_02.bin #2 id=0x012212D2 max=92 tags=-
-ID: 
+ID: Mohon perhatian: Jimmy adalah sampah manusia seutuhnya.
 >>> 6_02.bin #3 id=0x014354C7 max=45 tags=-
-ID: 
+ID: Tinggal menunggu perintah.
 >>> 6_02.bin #4 id=0x08C65698 max=50 tags=~t~
-ID: 
+ID: Tekan ~t~ untuk bicara dengan Russell.
 >>> 6_02.bin #5 id=0x128D3B0E max=50 tags=-
-ID: 
+ID: Ini akan seru, anak-anak.
 >>> 6_02.bin #6 id=0x128D7D11 max=52 tags=-
-ID: 
+ID: Hanya ada satu tersangka.
 >>> 6_02.bin #7 id=0x27F8F276 max=73 tags=-
-ID: 
+ID: Masuk ke pabrik Wonder Meats.
 >>> 6_02.bin #8 id=0x27F8F277 max=57 tags=-
-ID: 
+ID: Selamatkan Russell dari Wonder Meats.
 >>> 6_02.bin #9 id=0x27F8F278 max=69 tags=-
-ID: 
+ID: Kabur dari Wonder Meats bersama Russell.
 >>> 6_02.bin #10 id=0x27F8F279 max=64 tags=-
-ID: 
+ID: Kabur dari polisi dan bersembunyi di terowongan.
 >>> 6_02.bin #11 id=0x33D9A892 max=12 tags=-
 ID: 
 >>> 6_02.bin #12 id=0x37B2BAAB max=40 tags=-
-ID: 
+ID: Bebek karet dalam posisi.
 >>> 6_02.bin #13 id=0x385D7512 max=22 tags=-
-ID: 
+ID: Terima kasih, Jimmy.
 >>> 6_02.bin #14 id=0x50849AD7 max=41 tags=-
-ID: 
+ID: Russell pingsan.
 >>> 6_03.bin #0 id=0x000FA4EF max=41 tags=-
-ID: 
+ID: Lepaskan temanku!
 >>> 6_03.bin #1 id=0x0030205C max=121 tags=-
-ID: 
+ID: Jimmy! Itu kau! Aku tidak tahu harus berbuat apa dan bauku seperti daging.
 >>> 6_03.bin #2 id=0x00522A70 max=114 tags=-
-ID: 
+ID: Ayo... kita harus ke sekolah. Semua kacau balau.
 >>> 6_03.bin #3 id=0x0052F286 max=52 tags=-
-ID: 
+ID: Senjata hanya untuk prefek.
 >>> 6_03.bin #4 id=0x00537AA0 max=97 tags=-
-ID: 
+ID: Bagaimana rasanya dikeluarkan untuk terakhir kalinya, Jimmy?
 >>> 6_03.bin #5 id=0x00DBE870 max=40 tags=-
-ID: 
+ID: Sial... pintunya terkunci.
 >>> 6_03.bin #6 id=0x00FDF0FB max=128 tags=-
-ID: 
+ID: Edgar, kita habisi para pemimpin geng. Tanpa mereka, Gary tidak punya apa-apa.
 >>> 6_03.bin #7 id=0x00FF81A3 max=95 tags=-
-ID: 
+ID: Jimmy, menghajar orang tidak membuat siapa pun menyukaimu.
 >>> 6_03.bin #8 id=0x012211C4 max=88 tags=-
-ID: 
+ID: Kenapa kau mencoba, Jimmy? Kau pikir ada peluang?
 >>> 6_03.bin #9 id=0x012212D2 max=92 tags=-
-ID: 
+ID: Mohon perhatian: Jimmy adalah sampah manusia seutuhnya.
 >>> 6_03.bin #10 id=0x01424AB1 max=168 tags=-
-ID: 
+ID: Aku bisa bilang apa kata orang tentangmu, Jimmy, tapi aku tak mau menyakiti perasaanmu. Hahaha.
 >>> 6_03.bin #11 id=0x01428BAA max=55 tags=-
-ID: 
+ID: Kau! Apa itu di tanganmu?
 >>> 6_03.bin #12 id=0x01428E3E max=102 tags=-
-ID: 
+ID: Gary bilang kau akan muncul. Kau tidak mungkin masuk.
 >>> 6_03.bin #13 id=0x01439959 max=64 tags=-
-ID: 
+ID: Aku mengalahkanmu sekali, akan kukalahkan lagi.
 >>> 6_03.bin #14 id=0x069AFE7E max=64 tags=-
-ID: 
+ID: Cari pemimpin faksi lainnya.
 >>> 6_03.bin #15 id=0x069AFF01 max=50 tags=-
-ID: 
+ID: Temui Edgar di dalam sekolah.
 >>> 6_03.bin #16 id=0x069AFF84 max=29 tags=-
-ID: 
+ID: Earnest dikalahkan.
 >>> 6_03.bin #17 id=0x069B0007 max=22 tags=-
-ID: 
+ID: Ted dikalahkan.
 >>> 6_03.bin #18 id=0x0B2D2467 max=48 tags=-
-ID: 
+ID: Ted. Aku butuh bantuanmu.
 >>> 6_03.bin #19 id=0x119C0EA0 max=62 tags=-
-ID: 
+ID: Tidak ada yang lebih baik dari ini.
 >>> 6_03.bin #20 id=0x119D5ED9 max=52 tags=-
-ID: 
+ID: Sudah kubilang aku punya rencana, Jimmy.
 >>> 6_03.bin #21 id=0x11BFAB70 max=59 tags=-
-ID: 
+ID: Jangan khawatir. Russell akan mengurusnya.
 >>> 6_03.bin #22 id=0x1201EACD max=60 tags=-
-ID: 
+ID: Pergi sana, Jimmy! Kau bukan siapa-siapa!
 >>> 6_03.bin #23 id=0x1203C21D max=8 tags=-
-ID: 
+ID: Tidaaak!
 >>> 6_03.bin #24 id=0x12044826 max=104 tags=-
-ID: 
+ID: Oh... si berandal. Jangan khawatir, anak-anak, aku akan mengurusnya.
 >>> 6_03.bin #25 id=0x12489DC6 max=86 tags=-
-ID: 
+ID: Kau benar-benar menjengkelkan, Derby. Hentikan.
 >>> 6_03.bin #26 id=0x12AF0002 max=60 tags=-
-ID: 
+ID: Pelankan supaya Russell bisa menghajarmu!
 >>> 6_03.bin #27 id=0x2916ADE8 max=90 tags=-
-ID: 
+ID: Cari pemimpin faksi di gedung-gedung sekolah.
 >>> 6_03.bin #28 id=0x2916ADE9 max=38 tags=-
-ID: 
+ID: Habisi para greaser.
 >>> 6_03.bin #29 id=0x2916ADEA max=33 tags=-
-ID: 
+ID: Habisi para preppy.
 >>> 6_03.bin #30 id=0x2916ADEB max=33 tags=-
-ID: 
+ID: Habisi para nerd.
 >>> 6_03.bin #31 id=0x2916ADEC max=33 tags=-
-ID: 
+ID: Habisi para jock.
 >>> 6_03.bin #32 id=0x2916ADED max=24 tags=-
-ID: 
+ID: Habisi Gary.
 >>> 6_03.bin #33 id=0x3791FE3E max=111 tags=-
-ID: 
+ID: Jadi benarkah kata orang, Jimmy? Soal kau dan hewan-hewan itu?
 >>> 6_03.bin #34 id=0x37B2BBAD max=62 tags=-
-ID: 
+ID: Aww, apa aku menyakiti perasaanmu, Jimmy?
 >>> 6_03.bin #35 id=0x37B385CD max=93 tags=-
-ID: 
+ID: Kau sakit jiwa, Jimmy, dan semua orang tahu.
 >>> 6_03.bin #36 id=0x37B3C859 max=57 tags=-
-ID: 
+ID: Gary, dasar bajingan! Keluar!
 >>> 6_03.bin #37 id=0x37F798E3 max=45 tags=-
-ID: 
+ID: Kau sendiri yang minta.
 >>> 6_03.bin #38 id=0x3819A2FA max=83 tags=-
-ID: 
+ID: Pinky bilang ciumanmu mengerikan, Jimmy.
 >>> 6_03.bin #39 id=0x381A6D15 max=43 tags=-
-ID: 
+ID: Lambat seperti biasa, ya Jimmy?
 >>> 6_03.bin #40 id=0x385D738A max=116 tags=-
-ID: 
+ID: Kami sudah pegang tersangkanya. Kami menjepitnya di sekitar Wonder Meats.
 >>> 6_03.bin #41 id=0x385D7512 max=22 tags=-
-ID: 
+ID: Terima kasih, Jimmy.
 >>> 6_03.bin #42 id=0x385DF995 max=126 tags=-
-ID: 
+ID: Apa-apaan yang kau lakukan, Johnny? Kenapa kau menerima perintah Gary?
 >>> 6_03.bin #43 id=0x385DFB27 max=81 tags=-
-ID: 
+ID: James, aku sudah menunggu. Biarkan permainan dimulai!
 >>> 6_03.bin #44 id=0x385F09DA max=109 tags=-
-ID: 
+ID: Dasar bodoh! Kau tidak melihatnya. Gary punya rencana. Rencana besar.
 >>> 6_03.bin #45 id=0x388112E0 max=126 tags=-
-ID: 
+ID: Edgar, bantu tenangkan semua orang. Aku ada urusan dengan Gary.
 >>> 6_03.bin #46 id=0x38A35EF1 max=48 tags=-
-ID: 
+ID: HA HA HA! Ini yang terbaik!
 >>> 6_03.bin #47 id=0x3A2C75A2 max=53 tags=-
-ID: 
+ID: Kamu meninggalkan area sekolah.
 >>> 6_03.bin #48 id=0x4CEAEE33 max=12 tags=-
 ID: 
 >>> 6_03.bin #49 id=0x59DA5ECF max=36 tags=-
-ID: 
+ID: Kembali ke sekolah.
 >>> 6_03.bin #50 id=0x5C14CA12 max=41 tags=-
-ID: 
+ID: Russell pingsan.
 >>> 6_03.bin #51 id=0x6514F082 max=50 tags=-
-ID: 
+ID: Cari pemimpin faksi terakhir.
 >>> 6_03.bin #52 id=0x6E801AED max=60 tags=-
-ID: 
+ID: Menyerahlah, Jimmy. Kau menyedihkan.
 >>> 6_03.bin #53 id=0x6E805DF1 max=95 tags=-
-ID: 
+ID: Jimmy, kau tahu ibumu tidak pernah mencintaimu, kan?
 >>> 6_03.bin #54 id=0x6E805DF6 max=132 tags=-
-ID: 
+ID: Kau tidak paham. Dengan otakku dan akhlaknya yang buruk, tidak ada yang bisa menghentikan kami.
 >>> 6_03.bin #55 id=0x6E816889 max=109 tags=-
-ID: 
+ID: Dasar idiot. Semua rencana Gary itu omong kosong. Aku tahu betul.
 >>> 6_03.bin #56 id=0x6EA2AA07 max=66 tags=-
-ID: 
+ID: Terserah. Aku akan menghentikan kalian berdua.
 >>> 6_03.bin #57 id=0x6EA2F023 max=38 tags=-
-ID: 
+ID: Itu... agak... menyakitkan.
 >>> 6_03.bin #58 id=0x6EE8DB06 max=53 tags=-
-ID: 
+ID: Itu sangat memuaskan.
 >>> 6_03.bin #59 id=0x6F0952E1 max=60 tags=-
-ID: 
+ID: Kau tamat, dasar sekelompok bajingan.
 >>> 6_03.bin #60 id=0x6F09D76A max=111 tags=-
-ID: 
+ID: Diam, Jimmy! Kau tinggalkan kami dan semuanya jadi kacau.
 >>> 6_03.bin #61 id=0x6F0A9FFB max=120 tags=-
-ID: 
+ID: Mempermainkanmu mudah sekali, sampai menggelikan. Apa itu mengganggumu, Jimmy?
 >>> 6_03.bin #62 id=0x6F2D73B0 max=73 tags=-
-ID: 
+ID: Sudah terlambat, Jimmy - semua orang membencimu.
 >>> 6_03.bin #63 id=0x6F71464B max=40 tags=-
-ID: 
+ID: Dimengerti. Semoga berhasil.
 >>> 6_03.bin #64 id=0x6F928AD6 max=73 tags=-
-ID: 
+ID: Earnest, dasar nerd, apa yang kau PIKIRKAN?!
 >>> 6_03.bin #65 id=0x6FB55C73 max=43 tags=-
-ID: 
+ID: Dia murid Bullworth.
 >>> 6_03.bin #66 id=0x6FB62304 max=64 tags=-
-ID: 
+ID: Hei Derby, ada yang ingin menemuimu.
 >>> 6_03.bin #67 id=0x6FB6AB1C max=19 tags=-
-ID: 
+ID: RRRRAAARRR!
 >>> 6_B.bin #0 id=0x000D9042 max=288 tags=-
-ID: 
+ID: Dan begitu kita berteman, semuanya jelas. Kau punya hasrat akan kekuasaan, tapi tanpa kecerdasan untuk mendukungnya. Memanfaatkanmu sebagai pion begitu jelas dan menyenangkan.
 >>> 6_B.bin #1 id=0x000F657E max=161 tags=-
-ID: 
+ID: Begitu sedih, begitu putus asa, hanya butuh teman. Teman apa saja. Kau begitu mudah dipermainkan, Jimmy.
 >>> 6_B.bin #2 id=0x0052B28A max=15 tags=-
-ID: 
+ID: Awas!
 >>> 6_B.bin #3 id=0x0053BA99 max=217 tags=-
-ID: 
+ID: Tidak ada sekolah yang mau menerima anak dengan riwayatmu. Tanpa masa depan, kau akan mengemis di jalan, kalau beruntung.
 >>> 6_B.bin #4 id=0x00B914CA max=107 tags=-
-ID: 
+ID: Seru, bukan, Jimmy! Apakah kau punya nyali untuk terus begini?
 >>> 6_B.bin #5 id=0x00DC2A74 max=147 tags=-
-ID: 
+ID: Kau membuktikan satu hal tahun ini: kau lambat. Kau tak akan pernah menangkapku, Hopkins.
 >>> 6_B.bin #6 id=0x00FFC5B4 max=62 tags=-
-ID: 
+ID: Aww, kau seharusnya sudah menduganya!
 >>> 6_B.bin #7 id=0x0121D04D max=53 tags=-
-ID: 
+ID: Aww, Jimmy kecil terluka?
 >>> 6_B.bin #8 id=0x11BD51A8 max=83 tags=-
-ID: 
+ID: Menyerah saja, Jimmy, sebelum kau benar-benar terluka.
 >>> 6_B.bin #9 id=0x11BE5AB6 max=193 tags=-
-ID: 
+ID: Sakit, ya? Mengingat semua waktu yang kau buang setahun terakhir? Semua waktu kau bekerja untukku.
 >>> 6_B.bin #10 id=0x11DFE0C1 max=50 tags=-
-ID: 
+ID: Sudah bersenang-senang, Jimmy?
 >>> 6_B.bin #11 id=0x11E1FA0C max=186 tags=-
-ID: 
+ID: Setelah kau dikeluarkan dari sini karena ulahmu beberapa minggu terakhir, tidak ada tempat lagi untukmu.
 >>> 6_B.bin #12 id=0x122436E4 max=43 tags=-
-ID: 
+ID: Sudah kubilang menyerah saja.
 >>> 6_B.bin #13 id=0x12470B95 max=153 tags=-
-ID: 
+ID: Sementara kau membuang waktu dengan pelacur seperti Lola, aku di asrama, menyusun rencana.
 >>> 6_B.bin #14 id=0x1ACC3E84 max=19 tags=-
-ID: 
+ID: Kejar Gary.
 >>> 6_B.bin #15 id=0x1ACC3E85 max=20 tags=-
-ID: 
+ID: Kalahkan Gary.
 >>> 6_B.bin #16 id=0x23052923 max=6 tags=-
 ID: 
 >>> 6_B.bin #17 id=0x378FE6FC max=147 tags=-
-ID: 
+ID: Pantas ibumu meninggalkanmu di sini, dia pasti sangat malu padamu, Jimmy Hopkins.
 >>> 6_B.bin #18 id=0x37B23206 max=52 tags=-
-ID: 
+ID: Hati-hati! Jangan melukai dirimu.
 >>> 6_B.bin #19 id=0x37D612DF max=189 tags=-
-ID: 
+ID: Sementara kau balapan sepeda, sementara kau bermain di karnaval seperti anak kecil, rencanaku mulai tersusun
 >>> 6_B.bin #20 id=0x37F81F7A max=295 tags=-
-ID: 
+ID: Biarkan Jimmy bersenang-senang, biarkan dia main permainan kekanakannya dengan Earnest, Ted, Derby, Johnny, dan Edgar, lalu tunggu saat tepat untuk menyambar dan mengambil semuanya.
 >>> 6_B.bin #21 id=0x387FC4BA max=38 tags=-
-ID: 
+ID: Ada sesuatu untukmu.
 >>> 6_B.bin #22 id=0x388048BA max=123 tags=-
-ID: 
+ID: Kau terlalu mudah percaya, Jimmy. Sejak awal kau naif sekali, sampai menyedihkan.
 >>> 6_B.bin #23 id=0x4A23BB43 max=1 tags=-
 ID: 
 >>> 6_B.bin #24 id=0x63D272B8 max=53 tags=-
-ID: 
+ID: Kamu seharusnya mengikuti Gary.
 >>> 6_B.bin #25 id=0x63D272B9 max=36 tags=-
-ID: 
+ID: Kamu dibuat pingsan.
 >>> 6_B.bin #26 id=0x63D272BA max=24 tags=-
-ID: 
+ID: Gary kabur.
 >>> 6_B.bin #27 id=0x6E81AE28 max=29 tags=-
-ID: 
+ID: Kiriman khusus.
 >>> 6_B.bin #28 id=0x6EC57EB4 max=31 tags=-
-ID: 
+ID: Awas! Hahaha!
 >>> 6_B.bin #29 id=0x6F09D768 max=113 tags=-
-ID: 
+ID: Seperti menyusun domino, semuanya jatuh begitu sempurna.
 >>> 6_B.bin #30 id=0x6F4D66FA max=193 tags=-
-ID: 
+ID: Jimmy kecil malang, sendirian di Bullworth yang besar dan menakutkan. Dihujani serangan Russell dan kaki tangannya, putus asa mencari bantuan.
 >>> 6_B.bin #31 id=0x6F720EDE max=149 tags=-
-ID: 
+ID: Ada penyesalan, Jimmy? Menantikan kehancuran yang akan menjadi hidupmu?
 >>> 6_B.bin #32 id=0x6FB6250F max=41 tags=-
-ID: 
+ID: Aku bisa mengalahkanmu, Hopkins!
 >>> 6_B.bin #33 id=0x72AF7ABF max=36 tags=~left~ ~lstick~ ~right~
 ID: 
 >>> CHAPT1TRANS.bin #0 id=0x34BBC238 max=27 tags=-
-ID: 
+ID: "Blues Anak Kaya"
 >>> CHAPT1TRANS.bin #1 id=0x47C5D01D max=8 tags=-
-ID: 
+ID: Sepeda
 >>> CHAPT1TRANS.bin #2 id=0x47E6090E max=59 tags=-
-ID: 
+ID: Karnaval Keliling Billy Crane.
 >>> CHAPT1TRANS.bin #3 id=0x4A30DD66 max=41 tags=-
-ID: 
+ID: Bullworth Town terbuka.
 >>> CHAPT1TRANS.bin #4 id=0x51283512 max=31 tags=-
-ID: 
+ID: Respek Bully +100
 >>> CHAPT1TRANS.bin #5 id=0x5128351E max=27 tags=-
-ID: 
+ID: Respek Nerd +10
 >>> CHAPT1TRANS.bin #6 id=0x51283520 max=31 tags=-
-ID: 
+ID: Respek Preppy +25
 >>> CHAPT1TRANS.bin #7 id=0x572BB01E max=17 tags=-
-ID: 
+ID: Bab 2
 >>> CHAPT1TRANS.bin #8 id=0x67FAF730 max=1 tags=-
 ID: 
 >>> CHAPT1TRANS.bin #9 id=0x769507AF max=57 tags=-
-ID: 
+ID: Para Bully sekarang jadi temanmu.
 >>> CHAPT2TRANS.bin #0 id=0x015E5B71 max=27 tags=-
-ID: 
+ID: Respek Nerd +10
 >>> CHAPT2TRANS.bin #1 id=0x015E5B73 max=29 tags=-
-ID: 
+ID: Respek Preppy +100
 >>> CHAPT2TRANS.bin #2 id=0x14FB452F max=19 tags=-
-ID: 
+ID: Bab 3
 >>> CHAPT2TRANS.bin #3 id=0x3033F1C8 max=55 tags=-
-ID: 
+ID: "Cinta Membuat Dunia Berputar"
 >>> CHAPT2TRANS.bin #4 id=0x3126ED50 max=36 tags=-
-ID: 
+ID: New Coventry terbuka
 >>> CHAPT2TRANS.bin #5 id=0x5639012C max=46 tags=-
-ID: 
+ID: Para Preppy sekarang jadi temanmu.
 >>> CHAPT2TRANS.bin #6 id=0x596663AF max=1 tags=-
 ID: 
 >>> CHAPT3TRANS.bin #0 id=0x17088771 max=90 tags=~n~
-ID: 
+ID: "Pikiran Sehat dalam~n~Tubuh Sehat, dan Dusta Lainnya"
 >>> CHAPT3TRANS.bin #1 id=0x33C3DAAA max=17 tags=-
-ID: 
+ID: Bab 4
 >>> CHAPT3TRANS.bin #2 id=0x3FF3B528 max=29 tags=-
-ID: 
+ID: Respek Bully -20
 >>> CHAPT3TRANS.bin #3 id=0x3FF3B52D max=34 tags=-
-ID: 
+ID: Respek Greaser +100
 >>> CHAPT3TRANS.bin #4 id=0x3FF3B534 max=27 tags=-
-ID: 
+ID: Respek Nerd +10
 >>> CHAPT3TRANS.bin #5 id=0x47FAD8DF max=52 tags=-
-ID: 
+ID: Para Greaser sekarang jadi temanmu.
 >>> CHAPT3TRANS.bin #6 id=0x782EF92A max=1 tags=-
 ID: 
 >>> CHAPT4TRANS.bin #0 id=0x16F78EA5 max=1 tags=-
 ID: 
 >>> CHAPT4TRANS.bin #1 id=0x23CCAE8F max=53 tags=-
-ID: 
+ID: Para Jock sekarang jadi temanmu.
 >>> CHAPT4TRANS.bin #2 id=0x3759753B max=29 tags=-
-ID: 
+ID: Respek Jock +100
 >>> CHAPT4TRANS.bin #3 id=0x3759753F max=27 tags=-
-ID: 
+ID: Respek Nerd +10
 >>> CHAPT4TRANS.bin #4 id=0x43407514 max=62 tags=-
-ID: 
+ID: Blue Skies Industrial Park terbuka.
 >>> CHAPT4TRANS.bin #5 id=0x528C7025 max=15 tags=-
-ID: 
+ID: Bab 5
 >>> CHAPT4TRANS.bin #6 id=0x7DDD1D1A max=81 tags=~n~
-ID: 
+ID: "Kejatuhan dan Kebangkitan~n~Jimmy Hopkins, Usia 15"
 >>> CHAPT5TRANS.bin #0 id=0x34C2B04A max=15 tags=-
-ID: 
+ID: Bab 6
 >>> CHAPT5TRANS.bin #1 id=0x7AF29B7C max=27 tags=-
-ID: 
+ID: "Musim Panas Tanpa Akhir"
 >>> CLASSART.bin #0 id=0x00750027 max=217 tags=-
-ID: 
+ID: Dalam tugas ini, aku ingin kau memperhatikan betul emosi yang kau rasakan dan coba tuangkan ke halaman.
 >>> CLASSART.bin #1 id=0x00B8CF2D max=43 tags=-
-ID: 
+ID: Karya yang sangat menyenangkan, Jimmy.
 >>> CLASSART.bin #2 id=0x00B8D13B max=86 tags=-
-ID: 
+ID: Tidak apa-apa, Jimmy... aku juga punya hari seperti itu.
 >>> CLASSART.bin #3 id=0x00B99744 max=208 tags=-
-ID: 
+ID: Kepala sekolah memberitahuku soal beberapa gambar di toilet laki-laki. Katanya, detailnya menunjukkan bakat nyata.
 >>> CLASSART.bin #4 id=0x00BAA6FB max=74 tags=-
-ID: 
+ID: Bagus sekali, Jimmy. Boleh kusimpan?
 >>> CLASSART.bin #5 id=0x119BCB1A max=88 tags=-
-ID: 
+ID: Mari kita mulai? Dan tolong, jangan bicara.
 >>> CLASSART.bin #6 id=0x119C533A max=99 tags=-
-ID: 
+ID: Ini sangat bagus. Pernah kau belajar privat?
 >>> CLASSART.bin #7 id=0x12033B85 max=125 tags=-
-ID: 
+ID: Sepertinya kau kesulitan hari ini. Jangan khawatir... nanti bisa.
 >>> CLASSART.bin #8 id=0x1204049A max=62 tags=-
-ID: 
+ID: Ah Jimmy... tidak bisa konsentrasi hari ini?
 >>> CLASSART.bin #9 id=0x128B63C1 max=100 tags=-
-ID: 
+ID: Ah... kita di sini lagi. Tolong keluarkan buku sketsamu.
 >>> CLASSART.bin #10 id=0x1C20EAF7 max=38 tags=-
-ID: 
+ID: Petunjuk Kelas Seni
 >>> CLASSART.bin #11 id=0x1E36BC8C max=13 tags=-
-ID: 
+ID: Peledak
 >>> CLASSART.bin #12 id=0x2966DF9C max=10 tags=-
-ID: 
+ID: Pembeku
 >>> CLASSART.bin #13 id=0x2F7C4A7F max=12 tags=-
-ID: 
+ID: Pelayang
 >>> CLASSART.bin #14 id=0x2FFFAC23 max=13 tags=~t~
-ID: 
+ID: ~t~ Keluar
 >>> CLASSART.bin #15 id=0x31B31251 max=8 tags=-
-ID: 
+ID: Kecepatan
 >>> CLASSART.bin #16 id=0x33F0BF52 max=20 tags=~x~
-ID: 
+ID: ~x~ Lanjut
 >>> CLASSART.bin #17 id=0x3790F115 max=80 tags=-
-ID: 
+ID: Sungguh penuh semangat karyamu, Jimmy. Sangat menyentuh.
 >>> CLASSART.bin #18 id=0x37D58D53 max=102 tags=-
-ID: 
+ID: Jimmy, sepertinya kau tidak benar-benar menjiwainya hari ini, ya?
 >>> CLASSART.bin #19 id=0x37D65878 max=180 tags=-
-ID: 
+ID: Halo hadirin. Aku Nona Philips, dan dengan senang hati aku memperkenalkan kalian pada dunia seni.
 >>> CLASSART.bin #20 id=0x4278489A max=12 tags=-
-ID: 
+ID: Musuh
 >>> CLASSART.bin #21 id=0x451672B6 max=10 tags=-
-ID: 
+ID: Pembeku
 >>> CLASSART.bin #22 id=0x459DAE56 max=12 tags=-
-ID: 
+ID: Perangkak
 >>> CLASSART.bin #23 id=0x49644AF7 max=19 tags=-
-ID: 
+ID: Peningkatan Kecepatan
 >>> CLASSART.bin #24 id=0x4E10FF5B max=8 tags=-
-ID: 
+ID: Kuas
 >>> CLASSART.bin #25 id=0x569430A1 max=13 tags=-
-ID: 
+ID: Balik Arah
 >>> CLASSART.bin #26 id=0x5EE71658 max=71 tags=~x~ ~o~ ~t~
-ID: 
+ID: ~x~ Coba lagi  ~o~ Petunjuk  ~t~ Keluar
 >>> CLASSART.bin #27 id=0x6993AEE5 max=15 tags=-
-ID: 
+ID: Penguat
 >>> CLASSART.bin #28 id=0x6EE852E5 max=222 tags=-
-ID: 
+ID: Bagus, Jimmy... kau telah menyelesaikan semua tugas. Kalau kau mau kembali untuk melatih kemampuanmu, kau sangat dipersilakan.
 >>> CLASSART.bin #29 id=0x6F2B195F max=123 tags=-
-ID: 
+ID: Kau benar-benar berhasil menangkap karakterku... kau sangat berbakat.
 >>> CLASSART.bin #30 id=0x6F945BFA max=85 tags=-
-ID: 
+ID: Ada apa, Jimmy? Pikiranmu ke mana?
 >>> CLASSART.bin #31 id=0x70EA916A max=22 tags=-
-ID: 
+ID: Bersihkan Musuh
 >>> CLASSART.bin #32 id=0x710DB048 max=8 tags=-
-ID: 
+ID: Bersihkan
 >>> CLASSART.bin #33 id=0x794E3BC5 max=304 tags=-
-ID: 
+ID: Tujuan Kelas Seni adalah menggambar kotak dengan kuas untuk menyingkap gambar tersembunyi. Kuasai kanvas sebanyak mungkin tanpa melintasi jalur musuh.
 >>> CLASSART.bin #34 id=0x799E769B max=64 tags=~x~ ~o~ ~t~
-ID: 
+ID: ~x~ Mulai  ~o~ Petunjuk  ~t~ Keluar
 >>> CLASSCHEM.bin #0 id=0x000E5853 max=69 tags=-
-ID: 
+ID: Banyak pekerjaan menanti kita hari ini!
 >>> CLASSCHEM.bin #1 id=0x007541A3 max=53 tags=-
-ID: 
+ID: Silakan ke meja lab kalian.
 >>> CLASSCHEM.bin #2 id=0x00968010 max=62 tags=-
-ID: 
+ID: Ah, James. Cepat cari meja
 >>> CLASSCHEM.bin #3 id=0x01435342 max=59 tags=-
-ID: 
+ID: Kerja bagus hari ini, Pak Hopkins.
 >>> CLASSCHEM.bin #4 id=0x11E024CE max=80 tags=-
-ID: 
+ID: Oh benar... aku belum memberi tugas, ya? Ya sudah.
 >>> CLASSCHEM.bin #5 id=0x11E17503 max=93 tags=-
-ID: 
+ID: Tolong tinggalkan tugasmu di mejaku saat masuk.
 >>> CLASSCHEM.bin #6 id=0x12247A67 max=80 tags=-
-ID: 
+ID: Kau mungkin punya masa depan, anak muda.
 >>> CLASSCHEM.bin #7 id=0x128BA6C4 max=81 tags=-
-ID: 
+ID: Kau benar-benar ilmuwan muda yang berbakat, Pak Hopkins.
 >>> CLASSCHEM.bin #8 id=0x37B2FB23 max=114 tags=-
-ID: 
+ID: Jangan terlalu kreatif, dan demi Tuhan jangan makan apa pun.
 >>> CLASSCHEM.bin #9 id=0x37D43EA0 max=86 tags=-
-ID: 
+ID: Kerja yang memuaskan, James. Sampai jumpa di kelas berikutnya.
 >>> CLASSCHEM.bin #10 id=0x38A46C9F max=236 tags=-
-ID: 
+ID: Pelajaran sudah selesai, Tuan-tuan, kalian boleh pergi. Yang sangat tertarik pada pelajaran ini boleh kembali dan mengerjakan tugas untuk nilai tambahan.
 >>> CLASSCHEM.bin #11 id=0x401E4983 max=15 tags=-
-ID: 
+ID: Bersiap
 >>> CLASSCHEM.bin #12 id=0x4F7F9E3B max=15 tags=-
-ID: 
+ID: Coba Lagi
 >>> CLASSCHEM.bin #13 id=0x4F7F9E3C max=19 tags=-
-ID: 
+ID: Kesempatan Terakhir
 >>> CLASSCHEM.bin #14 id=0x59DB9373 max=8 tags=-
-ID: 
+ID: Mulai
 >>> CLASSCHEM.bin #15 id=0x6F0A1B7B max=172 tags=-
-ID: 
+ID: Ikuti instruksiku dengan tepat, karena hari ini kita akan bekerja dengan bahan kimia yang mudah meledak.
 >>> CLASSCHEM.bin #16 id=0x6FB66918 max=81 tags=-
-ID: 
+ID: Apa yang kau lakukan di sini? Oh benar... kelas.
 >>> CLASSCHEM.bin #17 id=0x7B946255 max=142 tags=-
-ID: 
+ID: Tekan tombol yang benar saat melewati kotak di tengah layar.
 >>> CLASSENGLISH.bin #0 id=0x000D8CAD max=133 tags=-
-ID: 
+ID: Kenapa tidak kau selesaikan di kelas? Dengan begitu kau punya lebih banyak waktu luang.
 >>> CLASSENGLISH.bin #1 id=0x00974BB3 max=120 tags=-
-ID: 
+ID: Jangan khawatir, James... kegagalan hanyalah akibat wajar dari mencoba.
 >>> CLASSENGLISH.bin #2 id=0x00B9133E max=64 tags=-
-ID: 
+ID: Kau memang bersemangat, ya, James?
 >>> CLASSENGLISH.bin #3 id=0x00DD7AA8 max=59 tags=-
-ID: 
+ID: Bagus, James. Bagus sekali.
 >>> CLASSENGLISH.bin #4 id=0x01428EBC max=128 tags=-
-ID: 
+ID: Kurikulum menuntut kau mengerjakan kosakata... uhm... tugas ini.
 >>> CLASSENGLISH.bin #5 id=0x01435653 max=88 tags=-
-ID: 
+ID: Ah, kau punya bakat jadi Penyair Besar, James.
 >>> CLASSENGLISH.bin #6 id=0x015B6807 max=3 tags=-
 ID: 
 >>> CLASSENGLISH.bin #7 id=0x0AE3BFAA max=5 tags=-
@@ -10872,13 +10872,13 @@ ID:
 >>> CLASSENGLISH.bin #76 id=0x0AE3C33E max=1 tags=-
 ID: 
 >>> CLASSENGLISH.bin #77 id=0x1202F901 max=78 tags=-
-ID: 
+ID: Maaf, aku tidak bisa memberi nilai lulus untuk itu.
 >>> CLASSENGLISH.bin #78 id=0x122438ED max=69 tags=-
-ID: 
+ID: Hahaha... maaf, aku tidak bisa mengizinkan itu.
 >>> CLASSENGLISH.bin #79 id=0x128C72F7 max=133 tags=-
-ID: 
+ID: Kerjakan tugasnya dan diam. Aku akan duduk di sini minum... tehku.
 >>> CLASSENGLISH.bin #80 id=0x128CF677 max=144 tags=-
-ID: 
+ID: Bagus. Aku jadi penasaran bagaimana hasilnya dengan kurikulum yang lebih menantang.
 >>> CLASSENGLISH.bin #81 id=0x186D34DF max=1 tags=-
 ID: 
 >>> CLASSENGLISH.bin #82 id=0x1A6CADA8 max=3 tags=-
@@ -11044,9 +11044,9 @@ ID:
 >>> CLASSENGLISH.bin #162 id=0x217E8A86 max=1 tags=-
 ID: 
 >>> CLASSENGLISH.bin #163 id=0x22C29DF0 max=17 tags=~s~
-ID: 
+ID: ~s~ Hapus
 >>> CLASSENGLISH.bin #164 id=0x22C68B77 max=17 tags=~x~
-ID: 
+ID: ~x~ Pilih
 >>> CLASSENGLISH.bin #165 id=0x2913FD77 max=10 tags=-
 ID: 
 >>> CLASSENGLISH.bin #166 id=0x2913FD78 max=15 tags=-
@@ -11058,23 +11058,23 @@ ID:
 >>> CLASSENGLISH.bin #169 id=0x2F37644F max=6 tags=~i~
 ID: 
 >>> CLASSENGLISH.bin #170 id=0x2F3824BF max=22 tags=~R1~
-ID: 
+ID: ~R1~ Acak
 >>> CLASSENGLISH.bin #171 id=0x337DF349 max=3 tags=-
 ID: 
 >>> CLASSENGLISH.bin #172 id=0x37B33E2E max=144 tags=-
-ID: 
+ID: Hmmm... mungkin kau harus lebih banyak membaca, James. Itu bagus untukmu.
 >>> CLASSENGLISH.bin #173 id=0x37D482B1 max=33 tags=-
-ID: 
+ID: Uhm... halo, kelas.
 >>> CLASSENGLISH.bin #174 id=0x37F81F7D max=170 tags=-
-ID: 
+ID: Sepertinya sudah waktunya mengerjakan tugas kedua. Kalau kau selesai lebih awal, kau boleh pulang cepat.
 >>> CLASSENGLISH.bin #175 id=0x38191C64 max=92 tags=-
-ID: 
+ID: Ayolah, James... coba lebih bersungguh-sungguh.
 >>> CLASSENGLISH.bin #176 id=0x383BEF8B max=104 tags=-
-ID: 
+ID: Belajar sejati itu tanpa struktur, itu yang selalu kukatakan.
 >>> CLASSENGLISH.bin #177 id=0x385F07CD max=133 tags=-
-ID: 
+ID: Ah... kau mengingatkanku pada diriku saat seusiamu. Penuh harapan. Penuh semangat.
 >>> CLASSENGLISH.bin #178 id=0x38815568 max=205 tags=-
-ID: 
+ID: Kudengar beberapa dari kalian saling membantu mengerjakan tugas... kerja sama tim yang patut dipuji.
 >>> CLASSENGLISH.bin #179 id=0x3AF20A1D max=8 tags=-
 ID: 
 >>> CLASSENGLISH.bin #180 id=0x3F965B83 max=5 tags=-
@@ -11222,11 +11222,11 @@ ID:
 >>> CLASSENGLISH.bin #251 id=0x458E7C1B max=1 tags=-
 ID: 
 >>> CLASSENGLISH.bin #252 id=0x49BE17E1 max=13 tags=~t~
-ID: 
+ID: ~t~ Keluar
 >>> CLASSENGLISH.bin #253 id=0x4A44AE65 max=177 tags=~n~ ~n~ ~n~ ~n~ ~n~ ~n~
-ID: 
+ID: Temukan kata tersembunyi~n~ ~n~sebanyak mungkin dari~n~ ~n~huruf acak sebelum~n~ ~n~kelas berakhir.
 >>> CLASSENGLISH.bin #254 id=0x4BBCB86C max=24 tags=~i~ ~z~
-ID: 
+ID: Waktu:  ~i~:~z~
 >>> CLASSENGLISH.bin #255 id=0x4D1FD0B8 max=1 tags=-
 ID: 
 >>> CLASSENGLISH.bin #256 id=0x4F38DCC5 max=3 tags=-
@@ -11342,15 +11342,15 @@ ID:
 >>> CLASSENGLISH.bin #311 id=0x684A2266 max=3 tags=-
 ID: 
 >>> CLASSENGLISH.bin #312 id=0x6E81F2B4 max=153 tags=-
-ID: 
+ID: Senang melihat semangatmu sebelum dipukuli habis... namun... aku tak bisa mengizinkan itu.
 >>> CLASSENGLISH.bin #313 id=0x6F0A1BFC max=147 tags=-
-ID: 
+ID: Yah, Jimmy... sepertinya kau tak perlu kembali lagi kecuali kau mau.
 >>> CLASSENGLISH.bin #314 id=0x6F2B5A60 max=55 tags=-
-ID: 
+ID: Baiklah... kau tahu caranya.
 >>> CLASSENGLISH.bin #315 id=0x6F2CED9E max=160 tags=-
-ID: 
+ID: Hahaha. Baiklah, kali ini kuampuni, James, karena aku tak mau mematikan semangat kreatifmu.
 >>> CLASSENGLISH.bin #316 id=0x6FB4D5DF max=118 tags=-
-ID: 
+ID: Tidak apa-apa, James... kau bisa mengerjakan tugasnya di kelas berikutnya.
 >>> CLASSENGLISH.bin #317 id=0x7448F75C max=5 tags=-
 ID: 
 >>> CLASSENGLISH.bin #318 id=0x7448F75D max=5 tags=-
@@ -11454,137 +11454,137 @@ ID:
 >>> CLASSENGLISH.bin #367 id=0x7A556154 max=1 tags=-
 ID: 
 >>> CLASSENGLISH.bin #368 id=0x7D6ED115 max=13 tags=~o~
-ID: 
+ID: ~o~ Info
 >>> CLASSPHOTO.bin #0 id=0x11E0EBDA max=97 tags=-
-ID: 
+ID: Kerja bagus, Jimmy... ini benar-benar menunjukkan sisi lembutmu.
 >>> CLASSPHOTO.bin #1 id=0x126A22C9 max=158 tags=-
-ID: 
+ID: Tidak ada tugas lagi untukmu, Jimmy. Aku akan merindukan sore-sore yang kita habiskan bersama.
 >>> CLASSPHOTO.bin #2 id=0x1F49C162 max=38 tags=-
-ID: 
+ID: Kamu gagal di kelas ini.
 >>> CLASSPHOTO.bin #3 id=0x1F49C163 max=41 tags=-
-ID: 
+ID: Kembali ke ruang kelas.
 >>> CLASSPHOTO.bin #4 id=0x1F49C164 max=41 tags=-
-ID: 
+ID: Foto buku tahunan baru ditambahkan
 >>> CLASSPHOTO.bin #5 id=0x1F49C165 max=43 tags=-
-ID: 
+ID: Foto buku tahunan baru ditambahkan
 >>> CLASSPHOTO.bin #6 id=0x1F49C166 max=48 tags=-
-ID: 
+ID: Foto kelas berhasil diambil
 >>> CLASSPHOTO.bin #7 id=0x1F49C167 max=50 tags=-
-ID: 
+ID: Foto kelas berhasil diambil
 >>> CLASSPHOTO.bin #8 id=0x1F49C168 max=1 tags=-
 ID: 
 >>> CLASSPHOTO.bin #9 id=0x1F49C169 max=74 tags=-
-ID: 
+ID: Ambil foto para siswa untuk buku tahunan.
 >>> CLASSPHOTO.bin #10 id=0x1F49C16A max=109 tags=-
-ID: 
+ID: Ambil foto spanduk yang ada di sekitar area sekolah.
 >>> CLASSPHOTO.bin #11 id=0x1F49C1E4 max=111 tags=-
-ID: 
+ID: Pergi ke lokasi bertanda di sekitar kota untuk mengambil foto panorama.
 >>> CLASSPHOTO.bin #12 id=0x1F49C1E5 max=78 tags=-
-ID: 
+ID: Ambil foto gelandangan atau anjing di New Coventry.
 >>> CLASSPHOTO.bin #13 id=0x1F49C1E6 max=73 tags=-
-ID: 
+ID: Ambil foto orang-orang aneh di karnaval.
 >>> CLASSPHOTO.bin #14 id=0x1F49C1E7 max=76 tags=-
-ID: 
+ID: Cari gelandangan atau anjing lalu potret mereka.
 >>> CLASSPHOTO.bin #15 id=0x37F71359 max=147 tags=-
-ID: 
+ID: Aku yakin kalian senang mendengar bahwa ini tugas terakhir dariku.
 >>> CLASSPHOTO.bin #16 id=0x3819A0EC max=114 tags=-
-ID: 
+ID: Sebentar lagi aku akan membagikan kamera dan tugas pertama kalian.
 >>> CLASSPHOTO.bin #17 id=0x38804AC9 max=170 tags=-
-ID: 
+ID: Aku memeriksa tugas terakhir kalian dan beberapa dari kalian benar-benar berbakat. Sungguh menyenangkan.
 >>> CLASSPHOTO.bin #18 id=0x38821C6F max=114 tags=-
-ID: 
+ID: Aku sangat senang dengan kemajuanmu, Jimmy. Kau punya bakat nyata.
 >>> CLASSPHOTO.bin #19 id=0x38A3A386 max=177 tags=-
-ID: 
+ID: Kau tahu, Jimmy, kau agak kasar, tapi aku benar-benar merasa ada sesuatu yang istimewa darimu.
 >>> CLASSPHOTO.bin #20 id=0x38A42701 max=85 tags=-
-ID: 
+ID: Kerja bagus, Jimmy... kau fotografer yang hebat.
 >>> CLASSPHOTO.bin #21 id=0x67A77FA2 max=71 tags=-
-ID: 
+ID: Ambil foto gedung utama sekolah.
 >>> CLASSPHOTO.bin #22 id=0x67A77FA3 max=64 tags=-
-ID: 
+ID: Ambil foto patung Bullworth.
 >>> CLASSPHOTO.bin #23 id=0x67A77FA4 max=59 tags=-
-ID: 
+ID: Ambil foto Bendungan Bullworth.
 >>> CLASSPHOTO.bin #24 id=0x67A77FA5 max=64 tags=-
-ID: 
+ID: Ambil foto mercusuar di pantai.
 >>> CLASSPHOTO.bin #25 id=0x67A77FA6 max=50 tags=-
-ID: 
+ID: Ambil foto karnaval.
 >>> CLASSPHOTO.bin #26 id=0x67A77FA7 max=62 tags=-
-ID: 
+ID: Ambil foto Balai Kota Bullworth.
 >>> CLASSPHOTO.bin #27 id=0x67A77FA8 max=71 tags=-
-ID: 
+ID: Ambil foto Gereja Bullworth lama.
 >>> CLASSPHOTO.bin #28 id=0x67A77FA9 max=57 tags=-
-ID: 
+ID: Ambil foto kedai burger.
 >>> CLASSPHOTO.bin #29 id=0x6F0AE594 max=111 tags=-
-ID: 
+ID: Selamat datang kembali. Kuharap tak ada yang lupa membawa kameranya.
 >>> CLASSPHOTO.bin #30 id=0x6F70BFB2 max=80 tags=-
-ID: 
+ID: Selamat datang di kelas fotografi, aku Nona Philips.
 >>> CLASSSHOP.bin #0 id=0x000F22F4 max=36 tags=-
-ID: 
+ID: Mobil untuk siswa tingkat akhir!
 >>> CLASSSHOP.bin #1 id=0x0030A4EC max=135 tags=-
-ID: 
+ID: Apa-apaan yang kau pikirkan, Hopkins? Bukan pekerjaanmu, itu pasti.
 >>> CLASSSHOP.bin #2 id=0x00DD7697 max=137 tags=-
-ID: 
+ID: Lain kali bawa kemampuan terbaikmu, Jim. Aku tak mau ada pemalas di sini.
 >>> CLASSSHOP.bin #3 id=0x119BCC1A max=74 tags=-
-ID: 
+ID: Jim, berdiri di dekat meja kerja sepeda.
 >>> CLASSSHOP.bin #4 id=0x12250391 max=179 tags=-
-ID: 
+ID: Oke, nak, kau sudah belajar semua yang perlu dipelajari. Kapan pun kau mau datang mengutak-atik, silakan.
 >>> CLASSSHOP.bin #5 id=0x124750A4 max=74 tags=-
-ID: 
+ID: Kau cukup tak berguna. Pergi dari pandanganku.
 >>> CLASSSHOP.bin #6 id=0x1247D5B6 max=90 tags=-
-ID: 
+ID: Kau sedikit lebih baik dari anak nakal biasanya, nak. Kerja bagus.
 >>> CLASSSHOP.bin #7 id=0x1D28C98D max=15 tags=-
-ID: 
+ID: Coba Lagi
 >>> CLASSSHOP.bin #8 id=0x1D28C98E max=19 tags=-
-ID: 
+ID: Kesempatan Terakhir
 >>> CLASSSHOP.bin #9 id=0x37B384CA max=90 tags=-
-ID: 
+ID: Bagian mana dari diam dan bekerja yang tidak kau pahami?
 >>> CLASSSHOP.bin #10 id=0x37D44132 max=60 tags=-
-ID: 
+ID: Kau punya keterampilan nyata, nak.
 >>> CLASSSHOP.bin #11 id=0x37F710C9 max=123 tags=-
-ID: 
+ID: Baiklah, anak-anak, hari ini suasana hatiku sedang bagus, jadi diam dan mulai bekerja.
 >>> CLASSSHOP.bin #12 id=0x38191F74 max=123 tags=-
-ID: 
+ID: Baiklah, anak-anak, hari ini suasana hatiku sedang buruk, jadi diam dan mulai bekerja.
 >>> CLASSSHOP.bin #13 id=0x381960F1 max=53 tags=-
-ID: 
+ID: Kau menunjukkan bakat, Hopkins.
 >>> CLASSSHOP.bin #14 id=0x383BAD88 max=179 tags=-
-ID: 
+ID: Kalau kau ragu harus berbuat apa, lebih baik tutup mulut dan terus bekerja... jadi mulai.
 >>> CLASSSHOP.bin #15 id=0x385F48C5 max=69 tags=-
-ID: 
+ID: Kau harus bisa berjalan sebelum berlari, bocah.
 >>> CLASSSHOP.bin #16 id=0x65AFBF6E max=38 tags=-
-ID: 
+ID: Kamu gagal di kelas ini.
 >>> CLASSSHOP.bin #17 id=0x6706CCA1 max=38 tags=-
-ID: 
+ID: Kamu lulus di kelas ini.
 >>> CLASSSHOP.bin #18 id=0x6A5FE26B max=76 tags=-
-ID: 
+ID: Cocokkan tombol kontrol untuk memperbaiki sepeda.
 >>> CLASSSHOP.bin #19 id=0x6A85116F max=15 tags=-
-ID: 
+ID: Bersiap
 >>> CLASSSHOP.bin #20 id=0x6A851170 max=8 tags=-
-ID: 
+ID: Mulai
 >>> CLASSSHOP.bin #21 id=0x6B67C298 max=45 tags=-
-ID: 
+ID: Kamu membuka BMX Dasar
 >>> CLASSSHOP.bin #22 id=0x6B67C299 max=38 tags=-
-ID: 
+ID: Kamu membuka BMX baru
 >>> CLASSSHOP.bin #23 id=0x6B67C29A max=38 tags=-
-ID: 
+ID: Kamu membuka BMX baru
 >>> CLASSSHOP.bin #24 id=0x6B67C29B max=38 tags=-
-ID: 
+ID: Kamu membuka BMX baru
 >>> CLASSSHOP.bin #25 id=0x6B67C29C max=43 tags=-
-ID: 
+ID: Kamu membuka BMX terbaik
 >>> CLASSSHOP.bin #26 id=0x6E816A1B max=217 tags=-
-ID: 
+ID: Kalian tidak tahu betapa bodohnya kalian. Ada begitu banyak siasat dan rencana dalam rencana. Sudahlah... diam dan mulai bekerja.
 >>> CLASSSHOP.bin #27 id=0x6EA373A2 max=102 tags=-
-ID: 
+ID: Kukira kau bukan pecundang, Hopkins. Sepertinya aku salah.
 >>> CLASSSHOP.bin #28 id=0x6EC43197 max=59 tags=-
-ID: 
+ID: Tunggu, aku tidak boleh mengerjakan mobil?
 >>> CLASSSHOP.bin #29 id=0x6F2B17D9 max=50 tags=-
-ID: 
+ID: Oke. Sampai jumpa lagi, Jim.
 >>> COASTER.bin #0 id=0x1DB907A7 max=17 tags=-
-ID: 
+ID: Aku siap!
 >>> COASTER.bin #1 id=0x341344F7 max=29 tags=-
-ID: 
+ID: Naik roller coaster?
 >>> COASTER.bin #2 id=0x61EFBE0D max=53 tags=-
-ID: 
+ID: Wahana roller coaster! Hanya $3!
 >>> COASTER.bin #3 id=0x61EFCD85 max=52 tags=-
-ID: 
+ID: Wahana itu membuatku mual.
 >>> CREDITS.bin #0 id=0x006BA0FD max=24 tags=-
 ID: 
 >>> CREDITS.bin #1 id=0x006BA0FE max=19 tags=-

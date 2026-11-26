@@ -38,6 +38,13 @@ def blok(idx, idn):
             % (idx, a["id"], a["en"], idn))
 
 
+def blok_umum(nama, idx, idn):
+    """Blok dari file apa pun, EN diambil dari english.txt asli."""
+    a = ASLI[(nama, idx)]
+    return (">>> %s #%d id=0x%s max=200 tags=-\nEN: %s\nID: %s\n\n"
+            % (nama, idx, a["id"], a["en"], idn))
+
+
 def run(path):
     p = subprocess.run([sys.executable, "tools/batch.py", "check", path],
                        capture_output=True, text=True, encoding="utf-8",
@@ -74,6 +81,32 @@ rc, out = run(p)
 tidak = not any(l.strip().startswith("minigame") for l in out.split("\n"))
 hasil.append(("dialog kelas bebas", rc == 0 and tidak,
               "tidak ditandai" if tidak else "salah ditandai"))
+
+# 4. label kemampuan di CLASSART tetap boleh diterjemahkan.
+#    Ini kasus nyata batch 9: 'Reversal -> Serangan Balik' dulu dilaporkan
+#    sebagai minigame rusak, padahal CLASSART bukan kelas menyusun kata.
+#    Pemeriksaan berbasis nama file CLASS* membuat SEMUA entri satu kata
+#    dianggap kosakata minigame -- tuduhan palsu.
+p = tulis("label_art.txt", [
+    blok_umum("CLASSART.bin", 25, "Serangan Balik"),
+    blok_umum("CLASSART.bin", 12, "Pembeku"),
+])
+rc, out = run(p)
+tidak = not any(l.strip().startswith("minigame") for l in out.split("\n"))
+hasil.append(("label CLASSART bebas", rc == 0 and tidak,
+              "tidak ditandai" if tidak else "salah ditandai"))
+
+# 5. penjaga: daftar kata minigame diambil dari CLASSENGLISH, dan label
+#    kemampuan CLASSART TIDAK boleh ada di dalamnya. Kalau suatu saat
+#    daftarnya diganti lagi jadi berbasis nama file, uji ini ikut gagal.
+KATA = B.kata_minigame()
+ada = "ELM" in KATA and "SLIMES" in KATA
+tiada = not any(k in KATA for k in
+                ("EXPLODER", "FREEZE", "FLOATER", "SPEED", "ENEMIES",
+                 "CRAWLER", "BRUSH", "REVERSAL", "CLEAR", "BEGIN"))
+hasil.append(("daftar kata minigame", ada and tiada,
+              "kosakata saja" if ada and tiada
+              else "salah: ada=%s tiada=%s" % (ada, tiada)))
 
 print("%-26s %-8s %s" % ("KASUS", "LULUS", "KETERANGAN"))
 ok = True

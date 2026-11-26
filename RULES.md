@@ -42,7 +42,7 @@ text/batch/indonesian_batch_5.txt   1192 baris   dialog Bab 1         [selesai]
 text/batch/indonesian_batch_6.txt   1103 baris   sisa Bab 1 + Bab 2   [selesai]
 text/batch/indonesian_batch_7.txt   1184 baris   sisa Bab 2 + Bab 3   [selesai]
 text/batch/indonesian_batch_8.txt   1170 baris   sisa Bab 3 + Bab 4   [selesai]
-text/batch/indonesian_batch_9.txt   1142 baris   sisa Bab 5-6 + pelajaran kelas
+text/batch/indonesian_batch_9.txt   1142 baris   sisa Bab 5-6 + pelajaran kelas  [selesai]
 text/batch/indonesian_batch_10.txt   998 baris  kredit + minigame
 ```
 
@@ -239,7 +239,7 @@ menyisakan kata Inggris. Bandingkan `Mr. Galloway` → `Pak Galloway`.
 ### 3.5a Jangan terjemahkan KATA MINIGAME
 
 `CLASSENGLISH.bin` (batch 9) berisi **permainan menyusun kata bahasa Inggris**.
-344 dari 369 entrinya adalah kata Inggris yang harus tetap Inggris, karena
+**340** dari 369 entrinya adalah kata Inggris yang harus tetap Inggris, karena
 pemain diminta menyusunnya:
 
 ```
@@ -249,8 +249,16 @@ pemain diminta menyusunnya:
 Kalau kata-kata ini diterjemahkan, minigame-nya **rusak total**. Biarkan
 `ID:` kosong untuk baris seperti ini — kosong berarti teks Inggris dipakai.
 
-Aturan umumnya: kalau `EN:` berupa **satu kata tanpa spasi** dan file-nya
-`CLASS*`, jangan diterjemahkan. Kalau ragu, kosongkan `ID:`.
+Aturannya **berbasis DAFTAR KATA, bukan nama file**. Versi pertama aturan ini
+berbunyi "satu kata tanpa spasi di file `CLASS*` jangan diterjemahkan", dan itu
+**salah**: di `CLASSART.bin` satu kata berarti label kemampuan
+(`Exploder`, `Freeze`, `Reversal`, `Brush`), yang justru **harus**
+diterjemahkan. Aturan lama melaporkan `Reversal` → `Serangan Balik` sebagai
+minigame rusak. Sekarang `batch.py` mengambil daftar kata dari
+`CLASSENGLISH.bin` (`kata_minigame()`) dan hanya menandai kata yang benar-benar
+ada di daftar itu. Dikunci di `tools/test_minigame.py` (5 kasus).
+
+Kalau ragu, kosongkan `ID:`.
 
 ### 3.5b Kredit: nama, jabatan, dan angka
 

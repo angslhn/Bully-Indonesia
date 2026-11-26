@@ -30,6 +30,8 @@ tiga lapis.
 | 8 | `PESAN_SISTEM` hanya mengenal 20 bentuk pesan sistem, lalu diperluas dengan menambah awalan `You` — terlalu sempit **dan** terlalu luas sekaligus | 46 baris benar dilaporkan salah, **13 baris salah lolos** (`Kau terlihat.`), dan `You blew it Jimmy.` nyaris dianggap pesan sistem | audit batch 7; `test_kata_ganti` kasus 10–12 |
 | 9 | `PESAN_SISTEM` belum mengenal pesan misi bentuk panjang (`You are too far away…`, `You didn't reach…`, `You let too many…`, `You have the <barang>.`, `You've been spotted.`, `You do NOT have permission…`) | 9 pesan sistem di batch 8 sudah memakai `kamu`, tapi dilaporkan sebagai `kamu_dialog` | audit batch 8; `test_kata_ganti` kasus 13–14 |
 | 10 | `check` hanya memeriksa struktur, tag, dan ejaan — **bukan makna** | 8 baris batch 8 lolos `check` padahal salah arti atau kaku (`Oh yeah they do` → `Oh tidak`, `fearless leader` → `pemimpin tak takut`, `Dah` nonbaku) | audit manual batch 8 |
+| 11 | `kata_minigame_salah()` menandai **semua** entri satu kata di file `CLASS*` | `CLASSART.bin #25 Reversal → Serangan Balik` dilaporkan sebagai minigame rusak, padahal itu label kemampuan yang **harus** diterjemahkan; 10 label `CLASSART` lain ikut terbengkalai | audit batch 9; `test_minigame` kasus 4 |
+| 12 | `PESAN_SISTEM` belum mengenal pesan status misi bentuk pendek (`You have been expelled.`, `You've left …`, `You are falling behind.`, `You tagged …`, `You beat/didn't beat …score`, `Your Score`) | 6 baris batch 9 yang sudah memakai `kamu` dilaporkan `kamu_dialog`, dan 1 baris (`You've left the school grounds.`) masih `kau` tapi lolos | audit batch 9; `test_kata_ganti` kasus 15–16 |
 
 Yang paling berbahaya adalah **#1**, karena `batch.py check` versi lama
 **meloloskannya**. Semua tag benar, semua ASCII benar — yang salah hanya
@@ -256,6 +258,14 @@ seperti `You have the nerve to say that.` **Jangan** menambah awalan `You`
 polos: `You can't beat all of us!` dan `You can't keep me locked up!` adalah
 dialog, dan itu dikunci di `test_kata_ganti` kasus 14.
 
+**Audit batch 9 menambah enam bentuk pendek**, semuanya muncul **sekali** di
+seluruh bank teks: `You have been expelled.`, `You've left …`, `You are falling
+behind.`, `You tagged …`, `You beat/didn't beat …score`, dan `Your Score`.
+Yang terakhir perlu diperhatikan: `You beat ` **tidak boleh** ditambahkan
+sendirian, karena `4-B2B_SUB.bin #4` (`You beat them all in front of
+everybody.`) adalah ucapan tokoh. Karena itu polanya dibatasi ke
+`You beat [Nama]'s score`. Dikunci di `test_kata_ganti` kasus 16.
+
 **Batch 8 — pesan misi & dialog campur.** 41 file, 1.165 terisi (99,6%).
 Audit menemukan 9 pesan sistem yang sudah `kamu` tetapi dilaporkan salah
 karena bentuknya belum dikenal `PESAN_SISTEM` (semuanya deklaratif), plus 8
@@ -283,7 +293,28 @@ Cara cepat memisahkannya: kalau `EN:` tidak mengandung spasi, itu kata
 minigame — kosongkan `ID:`.
 
 File `CLASSART`, `CLASSCHEM`, `CLASSPHOTO`, `CLASSSHOP` juga berisi dialog guru
-dan komentar siswa — itu boleh diterjemahkan.
+dan komentar siswa — itu boleh diterjemahkan. **Jangan pakai aturan "satu kata
+di file CLASS\* berarti minigame"**: di `CLASSART.bin` sepuluh entri satu kata
+adalah label kemampuan (`Exploder`, `Freeze`, `Floater`, `Speed`, `Enemies`,
+`Crawler`, `Brush`, `Reversal`, `Clear`) dan semuanya **harus** diterjemahkan.
+Itu kesalahan yang benar-benar terjadi di audit batch 9 — lihat tabel #11.
+
+**Hasil batch 9.** 32 file, 1.142 baris, **786 terisi (68,8%)**, 356 kosong:
+340 kata minigame `CLASSENGLISH` + 16 nama pembicara/placeholder. Register
+`kau` 163 / `kamu` 24 / `aku` 107, tanpa `saya`/`anda`. Diverifikasi langsung
+dari ISO: 9.272/9.272 cocok.
+
+Audit menemukan 2 bug alat (#11, #12) dan **63 koreksi** yang tidak bisa
+ditangkap `check`: salah makna (`Akui saja! Kau ingin melakukannya sendiri`
+untuk `You wish you'd done it yourself`, `Bawa mereka semua` untuk
+`Bring 'em on`, `Kepala sekolah berikutnya` untuk `next head of this school`),
+polaritas terbalik (`Kenapa dia tidak jadi kepala sekolah saja!` untuk
+`Why he should be head of the school!`), register (`terlihat` → `ketahuan`,
+`nongkrong` → `berkumpul`), istilah (`peeling kimia` → `kupasan kimia`,
+`reset` → `setel ulang`, `orang kedua` → `wakil`), dan 13 label kelas
+(`CLASSART`/`CLASSCHEM`/`CLASSSHOP`, 11 di antaranya masih kosong). Satu baris
+dialog yang benar-benar kosong (`6-0_SUB.bin #0 Aah, Hopkins.`) juga terisi —
+total 12 baris yang tadinya kosong.
 
 **Batch 10 — kredit.** `CREDITS.bin` 643 baris, dan sebagian besar **bukan
 kalimat**:
