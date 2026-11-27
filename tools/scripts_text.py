@@ -99,6 +99,24 @@ WHITELIST = [
 TAG_RE = re.compile(r"~[A-Za-z0-9_]+~")
 
 
+# ---------------------------------------------------------------- offset tulis
+
+def offset_tulis(img_lba, idx):
+    """
+    Offset byte di dalam ISO untuk file ke-idx di dalam SCRIPTS.IMG.
+
+    idx dari SCRIPTS.DIR adalah blok RELATIF terhadap awal IMG, bukan awal ISO.
+    Dulu fungsi ini ditulis sebagai idx * SECTOR sehingga inject fase 2 menimpa
+    awal ISO dan merusak ISO9660 (lihat NOTE.md #14).
+    """
+    return (img_lba + idx) * B.SECTOR
+
+
+def potong_dalam_batas(idx, blocks, total):
+    """True kalau potongan file masih berada di dalam SCRIPTS.IMG."""
+    return 0 <= idx and blocks > 0 and idx + blocks <= total
+
+
 # ---------------------------------------------------------------- .lur scan
 
 def parse_dir(dirb):
@@ -409,9 +427,22 @@ def cmd_inject(c, a):
     B.ensure_iso_backup(c.iso, os.path.join(ROOT, "backup"))
 
     dirb = B.read_iso_file(c.iso, DIR_PATH)
+
+    # SCRIPTS.IMG ada di dalam ISO, bukan di awal file. idx dari SCRIPTS.DIR
+    # adalah blok relatif terhadap awal IMG, jadi harus ditambah LBA IMG.
+    # Tanpa ini penulisan mendarat di offset 0 dan merusak ISO9660.
+    img_lba, img_size = B.iso_lookup(c.iso, IMG_PATH)
+    total = img_size // B.SECTOR
+    if img_lba <= 0 or total <= 0:
+        raise SystemExit("LBA SCRIPTS.IMG tidak masuk akal: %d (%d blok)"
+                         % (img_lba, total))
+
     for idx, blocks, name in parse_dir(dirb):
         if name in new:
-            B.write_iso_at(c.iso, idx * B.SECTOR, bytes(new[name]))
+            if not potong_dalam_batas(idx, blocks, total):
+                raise SystemExit("%s keluar batas IMG (%d+%d > %d)"
+                                 % (name, idx, blocks, total))
+            B.write_iso_at(c.iso, offset_tulis(img_lba, idx), bytes(new[name]))
 
     # verifikasi: baca balik dari ISO
     after = load(c.iso)

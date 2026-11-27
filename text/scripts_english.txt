@@ -18,109 +18,109 @@
 
 >>> 1_02.lur @0x4D9F len=25 tags=-
 EN: Hey you two, break it up!
-ID: 
+ID: Hei kalian berdua, bubar!
 
 >>> 1_02.lur @0x4DD6 len=55 tags=-
 EN: And you, go into the dorm and change into your uniform!
-ID: 
+ID: Dan kau, masuk ke asrama dan ganti seragammu!
 
 >>> 2_01.lur @0x0DD3 len=20 tags=-
 EN: Go Find Edna's Bike.
-ID: 
+ID: Cari Sepeda Edna.
 
 >>> 3_G3.lur @0x18CE len=37 tags=-
 EN: LOLA: Wow Jimmy, you really are FAST.
-ID: 
+ID: LOLA: Wow Jimmy, kau memang CEPAT.
 
 >>> 3_G3.lur @0x1916 len=27 tags=-
 EN: LOLA: Here's your reward...
-ID: 
+ID: LOLA: Ini hadiahmu...
 
 >>> 3_G3.lur @0x1B64 len=39 tags=-
 EN: JOHNNY: What do you think you're doing?
-ID: 
+ID: JOHNNY: Kau pikir sedang apa?
 
 >>> 3_G3.lur @0x1C01 len=44 tags=-
 EN: JIMMY: Don't hate the player, hate the game.
-ID: 
+ID: JIMMY: Benci permainannya, bukan pemainnya.
 
 >>> 3_G3.lur @0x31AC len=28 tags=-
 EN: Try to stay out of the water
-ID: 
+ID: Jangan sampai masuk air
 
 >>> 5_06.lur @0x337D len=71 tags=-
 EN: Jimmy: Maybe we can steal that bike and crash it against the barricade!
-ID: 
+ID: Jimmy: Kita bisa curi sepeda itu dan menabrakkannya ke barikade!
 
 >>> 5_06.lur @0x33CA len=31 tags=-
 EN: Russell: Sure, I like crushing!
-ID: 
+ID: Russell: Aku suka meremukkan!
 
 >>> 5_06.lur @0x33EF len=49 tags=-
 EN: Jimmy: I'll distract the cop, you drive the bike!
-ID: 
+ID: Jimmy: Aku alihkan polisi, kau bawa sepedanya!
 
 >>> 5_06.lur @0x3456 len=15 tags=-
 EN: Get to the Bike
-ID: 
+ID: Ke Sepeda
 
 >>> 5_07a.lur @0x6A83 len=30 tags=-
 EN:  Now we can open the main door
-ID: 
+ID:  Kini pintu utama bisa dibuka
 
 >>> LibDelivery.lur @0x1CF0 len=11 tags=-
 EN: Your made $
-ID: 
+ID: Untung $
 
 >>> LibDelivery.lur @0x1D41 len=10 tags=-
 EN:  in profit
-ID: 
+ID:  bersih
 
 >>> MGArcade.lur @0x0639 len=8 tags=-
 EN: You win!
-ID: 
+ID: Menang!
 
 >>> MGFend.lur @0x0D15 len=8 tags=-
 EN: You win!
-ID: 
+ID: Menang!
 
 >>> MGFling.lur @0x09B7 len=8 tags=-
 EN: You win!
-ID: 
+ID: Menang!
 
 >>> MGLock.lur @0x03BC len=8 tags=-
 EN: You win!
-ID: 
+ID: Menang!
 
 >>> MGLock.lur @0x03CF len=21 tags=-
 EN: You lose.  GAME OVER.
-ID: 
+ID: Kalah.  GAME OVER.
 
 >>> PhotoFilters.lur @0x02F9 len=42 tags=-
 EN: Excellent job, now return to the classroom
-ID: 
+ID: Kerja bagus, sekarang kembali ke kelas
 
 >>> PhotoFilters.lur @0x103F len=61 tags=-
 EN: Ms. Phillips: Nice work Jimmy, you're quite the photographer.
-ID: 
+ID: Ms. Phillips: Kerja bagus Jimmy, kau memang fotografer.
 
 >>> PhotoFilters.lur @0x12FA len=62 tags=-
 EN: Ms. Phillips: Welcome to photography class, I'm Miss Phillips.
-ID: 
+ID: Ms. Phillips: Selamat datang di kelas fotografi.
 
 >>> PhotoFilters.lur @0x134D len=80 tags=-
 EN: Ms. Phillips: I'll be handing out your cameras and first assignment in a moment.
-ID: 
+ID: Ms. Phillips: Sebentar lagi aku akan membagikan kameramu dan tugas pertama.
 
 >>> PhotoFilters.lur @0x13A3 len=77 tags=-
 EN: Ms. Phillips: Welcome back everybody. I hope none of you forgot your cameras.
-ID: 
+ID: Ms. Phillips: Selamat datang kembali. Jangan lupa kameramu.
 
 >>> StaffRoom.lur @0x0489 len=70 tags=-
 EN: Hey you ! What the hell you think you are doing ! Get out of my here !
-ID: 
+ID: Hei kau! Apa yang kau pikir sedang kau lakukan! Keluar dari sini!
 
 >>> STimeCycle.lur @0x04C6 len=31 tags=-
 EN: You got home in time for curfew
-ID: 
+ID: Kamu pulang tepat jam malam
 

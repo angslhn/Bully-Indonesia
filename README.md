@@ -387,5 +387,16 @@ backup/          ISO asli + file teks asli (jangan dihapus)
 - [x] **Verifikasi ISO kini menangani escape:** batch menyimpan newline
        sebagai `\n`, `inject` membalikkannya lewat `unesc()`. Tanpa itu 70
        baris `CREDITS` terlihat "beda" padahal sama (NOTE.md #13).
-- [ ] Terjemahan fase 2: 27 baris (`text/scripts_english.txt`)
+- [x] **Fase 2 (27 kalimat hardcoded di `SCRIPTS.IMG`) diterjemah & masuk
+       ISO** — 27/27 terisi. Batasnya bukan gaya tapi teknis: bytecode Lua
+       memakai offset absolut, jadi terjemahan wajib <= panjang asli dan sisa
+       ruang diisi spasi. Diverifikasi baca-ulang dari ISO: 27/27 cocok, fase 1
+       tetap utuh (**9.656/9.656**), ukuran ISO tidak berubah.
+- [x] **Bug offset inject fase 2 diperbaiki + uji regresi** — dulu menulis di
+       `idx * 2048`, padahal `idx` blok relatif terhadap awal `SCRIPTS.IMG`
+       (LBA 539.585). Akibatnya 4.188.160 byte pertama ISO tertimpa dan
+       ISO9660 rusak. Sekarang `(lba_img + idx) * 2048`, dengan penjaga batas.
+       `tools/test_scripts_offset.py` (9/9) mengunci rumusnya; ISO dipulihkan
+       dari `backup/Bully.iso.original` lalu layout `expand` dipasang ulang
+       (NOTE.md #14).
 - [ ] Uji main di PCSX2 (belum pernah sama sekali)

@@ -33,6 +33,7 @@ tiga lapis.
 | 11 | `kata_minigame_salah()` menandai **semua** entri satu kata di file `CLASS*` | `CLASSART.bin #25 Reversal → Serangan Balik` dilaporkan sebagai minigame rusak, padahal itu label kemampuan yang **harus** diterjemahkan; 10 label `CLASSART` lain ikut terbengkalai | audit batch 9; `test_minigame` kasus 4 |
 | 12 | `PESAN_SISTEM` belum mengenal pesan status misi bentuk pendek (`You have been expelled.`, `You've left …`, `You are falling behind.`, `You tagged …`, `You beat/didn't beat …score`, `Your Score`) | 6 baris batch 9 yang sudah memakai `kamu` dilaporkan `kamu_dialog`, dan 1 baris (`You've left the school grounds.`) masih `kau` tapi lolos | audit batch 9; `test_kata_ganti` kasus 15–16 |
 | 13 | Verifikasi ISO membandingkan teks batch **mentah**, padahal batch menyimpan newline sebagai `\n` dan `inject` membalikkannya lewat `unesc()` | 70 baris `CREDITS` dilaporkan `beda` padahal isinya sama; terlihat seperti kegagalan inject padahal salah alat ukur | audit batch 10 |
+| 14 | `inject` fase 2 menulis di `idx * 2048`, padahal `idx` dari `SCRIPTS.DIR` adalah blok **relatif terhadap awal `SCRIPTS.IMG`** (LBA 539.585), bukan awal ISO | 4.188.160 byte pertama ISO tertimpa isi `SCRIPTS.IMG`; offset 0 jadi bytecode Lua, `\x01CD001` hilang, semua perintah gagal dengan `Bukan ISO9660.` | `tools/test_scripts_offset.py` 9/9; ISO dipulihkan dari backup |
 
 Yang paling berbahaya adalah **#1**, karena `batch.py check` versi lama
 **meloloskannya**. Semua tag benar, semua ASCII benar — yang salah hanya
@@ -358,6 +359,37 @@ Istilah yang **sudah konsisten** dengan batch 1–9 dan sengaja tidak diubah:
 `unlocked` → `terbuka` (93 baris), `You Win/Lose` → `Kamu Menang/Kalah`,
 `Graffiti` tetap `Graffiti`, `Uh huh` tetap `Uh huh`, `None` → `Tidak Ada`,
 `Bola Dodge`.
+
+---
+
+### Fase 2 — 27 kalimat di `SCRIPTS.IMG`
+
+Fase 1 hanya menyentuh bank teks `AMERICAN.IMG`. Ada 27 kalimat yang ditulis
+langsung di bytecode Lua (dialog Lola/Johnny/Jimmy, tujuan misi, pesan minigame,
+kelas fotografi, skolding guru, pesan jam malam), dan semuanya masuk
+`WHITELIST` `tools/scripts_text.py` karena ada bukti `TextPrintString`/
+`QueueTextString` di fungsi yang sama. String lain di `SCRIPTS.IMG` **tidak**
+boleh diterjemah: banyak yang berfungsi sebagai kunci pencarian ke bank teks.
+
+Batasnya teknis, bukan gaya: bytecode menyimpan offset absolut, jadi panjang
+string tidak boleh berubah. Terjemahan yang lebih pendek diisi spasi, yang lebih
+panjang ditolak. Tiga kompromi yang diambil karena batas itu: `Sure,` hilang di
+`Russell` (31 byte), klausa `I'm Miss Phillips` hilang di baris 62 byte, dan
+`Your made $` / ` in profit` (teks aslinya rusak) disusun ulang jadi
+`Untung $` + angka + ` bersih`.
+
+**Bug yang hampir merusak ISO (tabel #14).** `inject` fase 2 menulis di
+`idx * 2048`; `idx` itu blok relatif terhadap awal `SCRIPTS.IMG` (LBA 539.585),
+bukan awal ISO. Sekali jalan, 4.188.160 byte pertama ISO tertimpa isi
+`SCRIPTS.IMG`: offset 0 jadi bytecode Lua dan `\x01CD001` hilang, sehingga
+semua perintah berhenti dengan `Bukan ISO9660.`
+
+Pemulihannya: salin `backup/Bully.iso.original` menimpa ISO, lalu pasang lagi
+layout `expand` (IMG 1.377 blok di LBA 95.696, DIR di 7.366, record ISO9660
+diperbarui) memakai `work/AMERICAN.{DIR,IMG}` yang tidak tersentuh. Hasil:
+9.656/9.656 cocok lagi. Setelah itu rumusnya diperbaiki menjadi
+`(lba_img + idx) * 2048` + penjaga batas, dan dikunci
+`tools/test_scripts_offset.py` (9/9).
 
 ---
 
