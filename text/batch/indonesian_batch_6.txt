@@ -1294,7 +1294,7 @@ EN: Yeah, whatever.
 ID: Ya, terserahlah.
 >>> 2-0_SUB.bin #20 id=0x1F9EF786 max=12 tags=-
 EN: O... K.
-ID: O... K.
+ID: Oke...
 
 >>> 2-BB_SUB.bin #0 id=0x44775EAA max=33 tags=-
 EN: Who's the boss now?

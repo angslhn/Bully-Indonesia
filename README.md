@@ -399,4 +399,16 @@ backup/          ISO asli + file teks asli (jangan dihapus)
        `tools/test_scripts_offset.py` (9/9) mengunci rumusnya; ISO dipulihkan
        dari `backup/Bully.iso.original` lalu layout `expand` dipasang ulang
        (NOTE.md #14).
+- [x] **Putaran bersih-bersih 8 baris** — tiga label hasil minigame
+       (`Passed`/`Excellent`/`Perfect` → `Lulus`/`Luar Biasa`/`Sempurna`),
+       onomatope `Hehe... boom!` → `Hehe... duar!` (dua file misi), dan dialog
+       `Uh huh.` → `Iya.` (plus kalimat guru yang mengulangnya, `Apa? Iya
+       apa?`), `O... K.` → `Oke...`. Nama geng (`Bullies`/`Preppies`/
+       `Greasers`) sengaja tetap Inggris sebagai nama diri. Total **9.659**
+       terisi; delapan barisnya diverifikasi baca-ulang dari ISO.
+- [x] **`kata_minigame()` menyaring `isupper()`** — dari 155 entri satu kata
+       di `CLASSENGLISH.bin`, 152 berhuruf besar semua (kosakata yang harus
+       disusun) dan hanya 3 label layar yang campuran huruf. Tanpa saringan
+       ini ketiga label itu selamanya dilaporkan "minigame rusak".
+       `test_minigame.py` bertambah 2 kasus (7/7).
 - [ ] Uji main di PCSX2 (belum pernah sama sekali)

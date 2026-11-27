@@ -328,9 +328,16 @@ def kata_minigame():
     """
     Himpunan kata Inggris yang harus TETAP Inggris (huruf besar).
 
-    Diambil dari CLASSENGLISH.bin: semua entri satu kata tanpa spasi. Itu
-    kosakata yang harus disusun pemain di kelas Bahasa Inggris, jadi tidak
-    boleh diterjemahkan.
+    Diambil dari CLASSENGLISH.bin: kosakata satu kata tanpa spasi yang
+    ditulis HURUF BESAR SEMUA. Itu kata yang harus disusun pemain di kelas
+    Bahasa Inggris, jadi tidak boleh diterjemahkan.
+
+    Saringan `isupper()` bukan hiasan: dari 155 entri satu kata di file itu,
+    152 berhuruf besar semua (ELM, SLIME, DAGGER) dan hanya tiga yang
+    campuran huruf -- Passed, Excellent, Perfect. Ketiganya label hasil di
+    layar (tetangganya `~s~ Delete` dan `~x~ Select`), bukan kata yang
+    disusun, jadi justru harus diterjemahkan. Tanpa saringan ini ketiganya
+    dilaporkan sebagai minigame rusak dan tidak pernah bisa dirapikan.
     """
     global _KATA_MINIGAME
     if _KATA_MINIGAME is None:
@@ -339,8 +346,8 @@ def kata_minigame():
             if b["name"] != "CLASSENGLISH.bin":
                 continue
             en = (b["en"] or "").strip()
-            if en and " " not in en and en.isalpha():
-                _KATA_MINIGAME.add(en.upper())
+            if en and " " not in en and en.isalpha() and en.isupper():
+                _KATA_MINIGAME.add(en)
     return _KATA_MINIGAME
 
 

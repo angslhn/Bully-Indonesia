@@ -1080,10 +1080,10 @@ EN: Ah, yes, so you must be Hopkins.
 ID: Ah, ya, jadi kau pasti Hopkins.
 >>> 1-1-2_SUB.bin #1 id=0x33AB4DDA max=12 tags=-
 EN: Uh huh.
-ID: Uh huh.
+ID: Iya.
 >>> 1-1-2_SUB.bin #2 id=0x33AB4DDB max=31 tags=-
 EN: What? Uh huh what?
-ID: Apa? Uh huh apa?
+ID: Apa? Iya apa?
 >>> 1-1-2_SUB.bin #3 id=0x33AB4DDC max=29 tags=-
 EN: I meant, yes Sir.
 ID: Maksudku, ya Pak.

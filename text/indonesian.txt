@@ -710,9 +710,9 @@ ID: Brilian.
 >>> 1-1-2_SUB.bin #0 id=0x33AB4DD9 max=55 tags=-
 ID: Ah, ya, jadi kau pasti Hopkins.
 >>> 1-1-2_SUB.bin #1 id=0x33AB4DDA max=12 tags=-
-ID: Uh huh.
+ID: Iya.
 >>> 1-1-2_SUB.bin #2 id=0x33AB4DDB max=31 tags=-
-ID: Apa? Uh huh apa?
+ID: Apa? Iya apa?
 >>> 1-1-2_SUB.bin #3 id=0x33AB4DDC max=29 tags=-
 ID: Maksudku, ya Pak.
 >>> 1-1-2_SUB.bin #4 id=0x33AB4DDD max=48 tags=-
@@ -3236,7 +3236,7 @@ ID: Ya - aku sudah dengar banyak hal tentangmu.
 >>> 2-0_SUB.bin #19 id=0x1F9EF785 max=26 tags=-
 ID: Ya, terserahlah.
 >>> 2-0_SUB.bin #20 id=0x1F9EF786 max=12 tags=-
-ID: O... K.
+ID: Oke...
 >>> 2-BB_SUB.bin #0 id=0x44775EAA max=33 tags=-
 ID: Sekarang siapa bosnya?
 >>> 2-BB_SUB.bin #1 id=0x44775EAB max=48 tags=-
@@ -9562,7 +9562,7 @@ ID: Apa maksudmu?
 >>> 5_07.bin #25 id=0x37F7DAEC max=126 tags=-
 ID: Dia tangan kanan Edgar... hanya dia yang punya kunci pabrik.
 >>> 5_07.bin #26 id=0x383B6A7F max=22 tags=-
-ID: Hehe... boom!
+ID: Hehe... duar!
 >>> 5_07.bin #27 id=0x383C7499 max=60 tags=-
 ID: Uh oh... ini tidak terlihat bagus.
 >>> 5_07.bin #28 id=0x385E7F29 max=81 tags=-
@@ -9636,7 +9636,7 @@ ID: Apa maksudmu?
 >>> 5_07A.bin #27 id=0x37F7DAEC max=126 tags=-
 ID: Dia tangan kanan Edgar... hanya dia yang punya kunci pabrik.
 >>> 5_07A.bin #28 id=0x383B6A7F max=22 tags=-
-ID: Hehe... boom!
+ID: Hehe... duar!
 >>> 5_07A.bin #29 id=0x383C7499 max=60 tags=-
 ID: Uh oh... ini tidak terlihat bagus.
 >>> 5_07A.bin #30 id=0x385E7F29 max=81 tags=-
@@ -11048,11 +11048,11 @@ ID: ~s~ Hapus
 >>> CLASSENGLISH.bin #164 id=0x22C68B77 max=17 tags=~x~
 ID: ~x~ Pilih
 >>> CLASSENGLISH.bin #165 id=0x2913FD77 max=10 tags=-
-ID: 
+ID: Lulus
 >>> CLASSENGLISH.bin #166 id=0x2913FD78 max=15 tags=-
-ID: 
+ID: Luar Biasa
 >>> CLASSENGLISH.bin #167 id=0x2913FD79 max=12 tags=-
-ID: 
+ID: Sempurna
 >>> CLASSENGLISH.bin #168 id=0x2F07FD2D max=1 tags=-
 ID: 
 >>> CLASSENGLISH.bin #169 id=0x2F37644F max=6 tags=~i~

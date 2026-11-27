@@ -400,7 +400,7 @@ EN: He's Edgar's right hand man... he's the only one with a key to the plant.
 ID: Dia tangan kanan Edgar... hanya dia yang punya kunci pabrik.
 >>> 5_07.bin #26 id=0x383B6A7F max=22 tags=-
 EN: Hehe... boom!
-ID: Hehe... boom!
+ID: Hehe... duar!
 >>> 5_07.bin #27 id=0x383C7499 max=60 tags=-
 EN: Uh oh... this doesn't look so good.
 ID: Uh oh... ini tidak terlihat bagus.
@@ -512,7 +512,7 @@ EN: He's Edgar's right hand man... he's the only one with a key to the plant.
 ID: Dia tangan kanan Edgar... hanya dia yang punya kunci pabrik.
 >>> 5_07A.bin #28 id=0x383B6A7F max=22 tags=-
 EN: Hehe... boom!
-ID: Hehe... boom!
+ID: Hehe... duar!
 >>> 5_07A.bin #29 id=0x383C7499 max=60 tags=-
 EN: Uh oh... this doesn't look so good.
 ID: Uh oh... ini tidak terlihat bagus.
@@ -2654,13 +2654,13 @@ EN: ~x~ Select
 ID: ~x~ Pilih
 >>> CLASSENGLISH.bin #165 id=0x2913FD77 max=10 tags=-
 EN: Passed
-ID: 
+ID: Lulus
 >>> CLASSENGLISH.bin #166 id=0x2913FD78 max=15 tags=-
 EN: Excellent
-ID: 
+ID: Luar Biasa
 >>> CLASSENGLISH.bin #167 id=0x2913FD79 max=12 tags=-
 EN: Perfect
-ID: 
+ID: Sempurna
 >>> CLASSENGLISH.bin #168 id=0x2F07FD2D max=1 tags=-
 EN: 1
 ID: 

@@ -291,8 +291,14 @@ jawabannya harus tetap Inggris. Ada **29 entri** yang mengandung spasi: 22
 dialog guru (`#0–5`, `#77–80`, `#172–178`, `#312–316`) dan 7 label/petunjuk
 (`#163–164`, `#170`, `#252–254`, `#368`) — semuanya boleh diterjemahkan.
 
-Cara cepat memisahkannya: kalau `EN:` tidak mengandung spasi, itu kata
-minigame — kosongkan `ID:`.
+Cara cepat memisahkannya: `EN:` tanpa spasi **dan berhuruf besar semua** →
+kata minigame, kosongkan `ID:`. Saringan huruf besar itu penting: dari 155
+entri satu kata di file ini, tiga justru label layar yang **harus**
+diterjemahkan — `Passed`, `Excellent`, `Perfect` (tetangganya `~s~ Delete`,
+`~x~ Select`). Versi pertama aturan ini hanya melihat ada-tidaknya spasi, jadi
+ketiganya selalu dilaporkan "minigame rusak" dan tidak pernah bisa dirapikan.
+Sekarang `kata_minigame()` menyaring `isupper()` dan `test_minigame.py`
+mengunci aturannya (kasus 6–7).
 
 File `CLASSART`, `CLASSCHEM`, `CLASSPHOTO`, `CLASSSHOP` juga berisi dialog guru
 dan komentar siswa — itu boleh diterjemahkan. **Jangan pakai aturan "satu kata

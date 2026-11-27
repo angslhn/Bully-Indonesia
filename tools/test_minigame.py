@@ -108,6 +108,26 @@ hasil.append(("daftar kata minigame", ada and tiada,
               "kosakata saja" if ada and tiada
               else "salah: ada=%s tiada=%s" % (ada, tiada)))
 
+# 6. label hasil di layar tetap boleh diterjemahkan. Passed, Excellent, dan
+#    Perfect adalah satu-satunya entri campuran huruf di CLASSENGLISH.bin
+#    (152 dari 155 berhuruf besar semua), dan tetangganya `~s~ Delete`,
+#    `~x~ Select`. Dulu ketiganya mustahil dirapikan karena ikut dianggap
+#    kosakata minigame.
+p = tulis("label_hasil.txt", [
+    blok(165, "Lulus"),
+    blok(166, "Luar Biasa"),
+    blok(167, "Sempurna"),
+])
+rc, out = run(p)
+tidak = not any(l.strip().startswith("minigame") for l in out.split("\n"))
+hasil.append(("label hasil bebas", rc == 0 and tidak,
+              "tidak ditandai" if tidak else "salah ditandai"))
+
+# 7. penjaga daftar: yang masuk kosakata hanya entri HURUF BESAR semua.
+tidak = not any(k in KATA for k in ("PASSED", "EXCELLENT", "PERFECT"))
+hasil.append(("label campuran bukan kosakata", tidak,
+              "bersih" if tidak else "salah: label UI masuk daftar"))
+
 print("%-26s %-8s %s" % ("KASUS", "LULUS", "KETERANGAN"))
 ok = True
 for nama, lulus, ket in hasil:
